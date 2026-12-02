@@ -97,7 +97,7 @@
    "target": 396.51,
    "risk_eur": 30.62,
    "status": "open",
-   "last_bid": 389.85,
+   "last_bid": 389.5,
    "last_time": "",
    "stop_usd": 418.74,
    "target_usd": 429.06,
@@ -166,8 +166,8 @@
    "stop": 80.92,
    "target": 83.55,
    "risk_eur": 41.6,
-   "status": "open",
-   "last_bid": 81.0,
+   "status": "closed",
+   "last_bid": 80.8,
    "last_time": "",
    "stop_usd": 87.7,
    "target_usd": 90.55,
@@ -195,7 +195,9 @@
     "500 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 2.88
+     "risk": 2.88,
+     "pnl": -3.0,
+     "r": -1.04
     },
     "5.000 EUR": {
      "in": false,
@@ -204,9 +206,16 @@
     "10.000 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 2.88
+     "risk": 2.88,
+     "pnl": -3.0,
+     "r": -1.04
     }
-   }
+   },
+   "exit": 80.8,
+   "exit_reason": "Stop",
+   "exit_time": "18:11:53",
+   "pnl": -47.0,
+   "r": -1.13
   },
   {
    "id": "20261202-KO",
@@ -228,7 +237,7 @@
    "target": 88.85,
    "risk_eur": 21.32,
    "status": "open",
-   "last_bid": 88.0,
+   "last_bid": 88.01,
    "last_time": "",
    "stop_usd": 94.89,
    "target_usd": 96.39,
@@ -296,7 +305,7 @@
    "target": 336.64,
    "risk_eur": 37.42,
    "status": "open",
-   "last_bid": 329.4,
+   "last_bid": 328.6,
    "last_time": "",
    "stop_usd": 354.35,
    "target_usd": 364.82,
@@ -431,7 +440,7 @@
    "target": 591.22,
    "risk_eur": 23.66,
    "status": "open",
-   "last_bid": 584.0,
+   "last_bid": 583.0,
    "last_time": "",
    "stop_usd": 628.72,
    "target_usd": 640.45,
@@ -494,7 +503,7 @@
    "target": 404.45,
    "risk_eur": 26.75,
    "status": "open",
-   "last_bid": 398.1,
+   "last_bid": 398.05,
    "last_time": "",
    "stop_usd": 429.5,
    "target_usd": 438.44,
@@ -541,9 +550,75 @@
      "note": "schon 3 Trades heute"
     }
    }
+  },
+  {
+   "id": "20261202-DDOG",
+   "day": "2026-12-02",
+   "symbol": "DDOG",
+   "name": "DATADOG INC.  A DL-,00001",
+   "isin": "US23804L1035",
+   "ls_id": 1187399,
+   "link": "/de/aktie/1187399",
+   "signal_at": "12:10 PM",
+   "signal_usd": 183.88,
+   "or_high": 183.79,
+   "or_low": 177.09,
+   "qty": 15,
+   "entry": 169.6,
+   "entry_time": "18:11:31",
+   "spread_entry": 0.2,
+   "stop": 166.43,
+   "target": 175.95,
+   "risk_eur": 49.55,
+   "status": "open",
+   "last_bid": 169.8,
+   "last_time": "",
+   "stop_usd": 180.44,
+   "target_usd": 190.76,
+   "forecast": {
+    "p_target": 0.0244,
+    "p_stop": 0.2255,
+    "p_neither": 0.7501,
+    "avg_r": -0.017,
+    "hist_triggered": 33,
+    "hist_target": 4,
+    "hist_stop": 12,
+    "hist_avg_r": -0.016,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 10 % (target first 2.4 % vs stop first 22.6 %)."
+   },
+   "news": {
+    "count": 3,
+    "tags": [],
+    "top": [
+     "MongoDB Sinks 15% on Slowing Customer Adds Despite Beat-and-Raise: Citi Flags “Unexpected Softness”",
+     "How Risky Is Datadog Stock Now?",
+     "Nebius Expands Partner Ecosystem: Can Enterprise Demand Fuel Growth?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "02.12. 18:11:53  VERKAUF 45 PDD zu 80.80 EUR (Stop): -47.00 EUR nach Gebuehren",
+  "02.12. 18:11:31  KAUF 15 DDOG zu 169.60 EUR (Brief), Stop 166.43, Ziel 175.95, Risiko 49.55 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 2 % / Stop 23 %, Ø -0.02 R",
+  "02.12. 18:11:28  Scan 12:10 NY: 80 Ausbrueche bisher, 1 neu",
   "02.12. 18:06:18  Scan 12:05 NY: 79 Ausbrueche bisher, 0 neu",
   "02.12. 18:01:33  Scan 12:00 NY: 78 Ausbrueche bisher, 0 neu",
   "02.12. 17:56:23  Scan 11:55 NY: 80 Ausbrueche bisher, 0 neu",
@@ -627,24 +702,24 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-02 12:09:44",
+ "clock_ny": "2026-12-02 12:14:58",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:05",
-  "hits": 79,
-  "fresh": 0,
+  "at": "12:10",
+  "hits": 80,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 2,
+  "n": 3,
   "wins": 0,
   "winrate": 0.0,
   "targets": 0,
-  "stops": 2,
+  "stops": 3,
   "flat": 0,
-  "pnl": -53.92,
-  "fees": 4.0,
-  "avg_r": -1.08,
+  "pnl": -100.92,
+  "fees": 6.0,
+  "avg_r": -1.1,
   "pf": 0.0
  },
  "konten": [
@@ -681,13 +756,13 @@
   {
    "name": "500 EUR",
    "start": 500.0,
-   "realized": -4.28,
-   "cash": 60.2,
-   "invested": 435.52,
-   "equity": 491.2,
-   "return_pct": -1.76,
-   "risk_eur": 4.96,
-   "open": 2,
+   "realized": -7.28,
+   "cash": 140.0,
+   "invested": 352.72,
+   "equity": 491.04,
+   "return_pct": -1.79,
+   "risk_eur": 4.93,
+   "open": 1,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -696,15 +771,15 @@
     "startkapital_eur": 500
    },
    "stats": {
-    "n": 1,
+    "n": 2,
     "wins": 0,
     "winrate": 0.0,
     "targets": 0,
-    "stops": 1,
+    "stops": 2,
     "flat": 0,
-    "pnl": -4.28,
-    "fees": 2.0,
-    "avg_r": -1.09,
+    "pnl": -7.28,
+    "fees": 4.0,
+    "avg_r": -1.06,
     "pf": 0.0
    }
   },
@@ -714,8 +789,8 @@
    "realized": -27.08,
    "cash": 107.41,
    "invested": 4865.51,
-   "equity": 4970.96,
-   "return_pct": -0.58,
+   "equity": 4970.33,
+   "return_pct": -0.59,
    "risk_eur": 49.73,
    "open": 2,
    "cfg": {
@@ -741,13 +816,13 @@
   {
    "name": "10.000 EUR",
    "start": 10000.0,
-   "realized": -52.16,
-   "cash": 7523.14,
-   "invested": 2424.7,
-   "equity": 9941.24,
-   "return_pct": -0.59,
-   "risk_eur": 99.48,
-   "open": 2,
+   "realized": -55.16,
+   "cash": 7602.94,
+   "invested": 2341.9,
+   "equity": 9938.94,
+   "return_pct": -0.61,
+   "risk_eur": 99.45,
+   "open": 1,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -756,34 +831,34 @@
     "startkapital_eur": 10000
    },
    "stats": {
-    "n": 1,
+    "n": 2,
     "wins": 0,
     "winrate": 0.0,
     "targets": 0,
-    "stops": 1,
+    "stops": 2,
     "flat": 0,
-    "pnl": -52.16,
-    "fees": 2.0,
-    "avg_r": -1.17,
+    "pnl": -55.16,
+    "fees": 4.0,
+    "avg_r": -1.1,
     "pf": 0.0
    }
   }
  ],
  "forecast_eval": {
-  "n": 2,
-  "pred_target": 23.4,
+  "n": 3,
+  "pred_target": 17.1,
   "real_target": 0.0,
-  "pred_stop": 52.1,
+  "pred_stop": 43.3,
   "real_stop": 100.0,
-  "pred_r": 0.05,
-  "real_r": -1.08,
+  "pred_r": 0.06,
+  "real_r": -1.1,
   "buckets": [
    {
     "range": "0–20 %",
-    "n": 1,
-    "pred": 15.0,
+    "n": 2,
+    "pred": 9.8,
     "real": 0.0,
-    "pnl": -26.84
+    "pnl": -73.84
    },
    {
     "range": "30–40 %",
@@ -794,15 +869,15 @@
    }
   ],
   "tm_pos": {
-   "n": 2,
+   "n": 3,
    "wins": 0,
    "winrate": 0.0,
    "targets": 0,
-   "stops": 2,
+   "stops": 3,
    "flat": 0,
-   "pnl": -53.92,
-   "fees": 4.0,
-   "avg_r": -1.08,
+   "pnl": -100.92,
+   "fees": 6.0,
+   "avg_r": -1.1,
    "pf": 0.0
   },
   "tm_neg": {
@@ -818,8 +893,8 @@
    "pf": null
   }
  },
- "now_de": "02.12.2026 18:10:11",
- "now_ny": "12:10:11",
+ "now_de": "02.12.2026 18:15:25",
+ "now_ny": "12:15:25",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
