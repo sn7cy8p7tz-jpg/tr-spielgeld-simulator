@@ -1083,6 +1083,7 @@
   }
  ],
  "log": [
+  "02.12. 22:05:05  Cloud-Lauf beendet.",
   "02.12. 21:55:41  VERKAUF 31 DIS zu 121.10 EUR (Glattstellen 15:55 NY): +9.16 EUR nach Gebuehren",
   "02.12. 21:55:40  VERKAUF 22 PLTR zu 169.76 EUR (Glattstellen 15:55 NY): +5.92 EUR nach Gebuehren",
   "02.12. 21:55:39  VERKAUF 39 CSCO zu 93.51 EUR (Glattstellen 15:55 NY): -18.38 EUR nach Gebuehren",
@@ -1227,8 +1228,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-02 16:02:43",
- "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
+ "clock_ny": "2026-12-02 16:04:45",
+ "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
  "last_scan": {
   "at": "15:30",
   "hits": 61,
