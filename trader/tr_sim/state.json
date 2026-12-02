@@ -97,7 +97,7 @@
    "target": 396.51,
    "risk_eur": 30.62,
    "status": "closed",
-   "last_bid": 392.5,
+   "last_bid": 391.45,
    "last_time": "",
    "stop_usd": 418.74,
    "target_usd": 429.06,
@@ -139,22 +139,22 @@
      "in": true,
      "qty": 3,
      "risk": 11.54,
-     "pnl": 5.05,
-     "r": 0.44
+     "pnl": 1.9,
+     "r": 0.16
     },
     "10.000 EUR": {
      "in": true,
      "qty": 6,
      "risk": 21.08,
-     "pnl": 12.1,
-     "r": 0.57
+     "pnl": 5.8,
+     "r": 0.28
     }
    },
-   "exit": 392.5,
+   "exit": 391.45,
    "exit_reason": "Glattstellen 15:55 NY",
-   "exit_time": "21:55:31",
-   "pnl": 19.15,
-   "r": 0.63
+   "exit_time": "22:05:15",
+   "pnl": 9.7,
+   "r": 0.32
   },
   {
    "id": "20261202-PDD",
@@ -507,7 +507,7 @@
    },
    "exit": 585.0,
    "exit_reason": "Glattstellen 15:55 NY",
-   "exit_time": "21:55:32",
+   "exit_time": "22:05:16",
    "pnl": 4.0,
    "r": 0.17
   },
@@ -531,7 +531,7 @@
    "target": 404.45,
    "risk_eur": 26.75,
    "status": "closed",
-   "last_bid": 399.2,
+   "last_bid": 398.4,
    "last_time": "",
    "stop_usd": 429.5,
    "target_usd": 438.44,
@@ -578,11 +578,11 @@
      "note": "schon 3 Trades heute"
     }
    },
-   "exit": 399.2,
+   "exit": 398.4,
    "exit_reason": "Glattstellen 15:55 NY",
-   "exit_time": "21:55:33",
-   "pnl": 0.25,
-   "r": 0.01
+   "exit_time": "22:05:17",
+   "pnl": -6.95,
+   "r": -0.26
   },
   {
    "id": "20261202-DDOG",
@@ -604,7 +604,7 @@
    "target": 175.95,
    "risk_eur": 49.55,
    "status": "closed",
-   "last_bid": 172.6,
+   "last_bid": 170.8,
    "last_time": "",
    "stop_usd": 180.44,
    "target_usd": 190.76,
@@ -646,11 +646,11 @@
      "note": "schon 3 Trades heute"
     }
    },
-   "exit": 172.6,
+   "exit": 170.8,
    "exit_reason": "Glattstellen 15:55 NY",
-   "exit_time": "21:55:34",
-   "pnl": 43.0,
-   "r": 0.87
+   "exit_time": "22:05:18",
+   "pnl": 16.0,
+   "r": 0.32
   },
   {
    "id": "20261202-CRWD",
@@ -672,7 +672,7 @@
    "target": 225.12,
    "risk_eur": 49.97,
    "status": "closed",
-   "last_bid": 220.3,
+   "last_bid": 218.95,
    "last_time": "",
    "stop_usd": 226.6,
    "target_usd": 243.94,
@@ -719,11 +719,11 @@
      "note": "schon 3 Trades heute"
     }
    },
-   "exit": 220.3,
+   "exit": 218.95,
    "exit_reason": "Glattstellen 15:55 NY",
-   "exit_time": "21:55:36",
-   "pnl": 50.65,
-   "r": 1.01
+   "exit_time": "22:05:19",
+   "pnl": 38.5,
+   "r": 0.77
   },
   {
    "id": "20261202-ZS",
@@ -745,7 +745,7 @@
    "target": 249.4,
    "risk_eur": 48.4,
    "status": "closed",
-   "last_bid": 244.15,
+   "last_bid": 242.3,
    "last_time": "",
    "stop_usd": 251.12,
    "target_usd": 269.96,
@@ -793,11 +793,11 @@
      "note": "schon 3 Trades heute"
     }
    },
-   "exit": 244.15,
+   "exit": 242.3,
    "exit_reason": "Glattstellen 15:55 NY",
-   "exit_time": "21:55:37",
-   "pnl": 48.8,
-   "r": 1.01
+   "exit_time": "22:05:20",
+   "pnl": 34.0,
+   "r": 0.7
   },
   {
    "id": "20261202-AVGO",
@@ -819,7 +819,7 @@
    "target": 321.45,
    "risk_eur": 30.82,
    "status": "closed",
-   "last_bid": 314.9,
+   "last_bid": 312.85,
    "last_time": "",
    "stop_usd": 339.32,
    "target_usd": 347.84,
@@ -867,11 +867,11 @@
      "note": "schon 3 Trades heute"
     }
    },
-   "exit": 314.9,
-   "exit_reason": "Glattstellen 15:55 NY",
-   "exit_time": "21:55:38",
-   "pnl": -16.3,
-   "r": -0.53
+   "exit": 312.85,
+   "exit_reason": "Stop",
+   "exit_time": "22:05:21",
+   "pnl": -38.85,
+   "r": -1.26
   },
   {
    "id": "20261202-CSCO",
@@ -893,7 +893,7 @@
    "target": 94.93,
    "risk_eur": 21.5,
    "status": "closed",
-   "last_bid": 93.51,
+   "last_bid": 93.32,
    "last_time": "",
    "stop_usd": 101.28,
    "target_usd": 102.9,
@@ -934,11 +934,11 @@
      "note": "schon 3 Trades heute"
     }
    },
-   "exit": 93.51,
-   "exit_reason": "Glattstellen 15:55 NY",
-   "exit_time": "21:55:39",
-   "pnl": -18.38,
-   "r": -0.85
+   "exit": 93.32,
+   "exit_reason": "Stop",
+   "exit_time": "22:05:22",
+   "pnl": -25.79,
+   "r": -1.2
   },
   {
    "id": "20261202-PLTR",
@@ -960,7 +960,7 @@
    "target": 173.11,
    "risk_eur": 42.7,
    "status": "closed",
-   "last_bid": 169.76,
+   "last_bid": 168.44,
    "last_time": "",
    "stop_usd": 181.77,
    "target_usd": 187.8,
@@ -1005,11 +1005,11 @@
      "note": "schon 3 Trades heute"
     }
    },
-   "exit": 169.76,
+   "exit": 168.44,
    "exit_reason": "Glattstellen 15:55 NY",
-   "exit_time": "21:55:40",
-   "pnl": 5.92,
-   "r": 0.14
+   "exit_time": "22:05:23",
+   "pnl": -23.12,
+   "r": -0.54
   },
   {
    "id": "20261202-DIS",
@@ -1031,7 +1031,7 @@
    "target": 122.07,
    "risk_eur": 22.46,
    "status": "closed",
-   "last_bid": 121.1,
+   "last_bid": 121.04,
    "last_time": "",
    "stop_usd": 130.09,
    "target_usd": 132.25,
@@ -1075,25 +1075,26 @@
      "note": "schon 3 Trades heute"
     }
    },
-   "exit": 121.1,
+   "exit": 121.04,
    "exit_reason": "Glattstellen 15:55 NY",
-   "exit_time": "21:55:41",
-   "pnl": 9.16,
-   "r": 0.41
+   "exit_time": "22:05:24",
+   "pnl": 7.3,
+   "r": 0.33
   }
  ],
  "log": [
-  "02.12. 22:05:05  Cloud-Lauf beendet.",
-  "02.12. 21:55:41  VERKAUF 31 DIS zu 121.10 EUR (Glattstellen 15:55 NY): +9.16 EUR nach Gebuehren",
-  "02.12. 21:55:40  VERKAUF 22 PLTR zu 169.76 EUR (Glattstellen 15:55 NY): +5.92 EUR nach Gebuehren",
-  "02.12. 21:55:39  VERKAUF 39 CSCO zu 93.51 EUR (Glattstellen 15:55 NY): -18.38 EUR nach Gebuehren",
-  "02.12. 21:55:38  VERKAUF 11 AVGO zu 314.90 EUR (Glattstellen 15:55 NY): -16.30 EUR nach Gebuehren",
-  "02.12. 21:55:37  VERKAUF 8 ZS zu 244.15 EUR (Glattstellen 15:55 NY): +48.80 EUR nach Gebuehren",
-  "02.12. 21:55:36  VERKAUF 9 CRWD zu 220.30 EUR (Glattstellen 15:55 NY): +50.65 EUR nach Gebuehren",
-  "02.12. 21:55:34  VERKAUF 15 DDOG zu 172.60 EUR (Glattstellen 15:55 NY): +43.00 EUR nach Gebuehren",
-  "02.12. 21:55:33  VERKAUF 9 V zu 399.20 EUR (Glattstellen 15:55 NY): +0.25 EUR nach Gebuehren",
-  "02.12. 21:55:32  VERKAUF 6 SPOT zu 585.00 EUR (Glattstellen 15:55 NY): +4.00 EUR nach Gebuehren",
-  "02.12. 21:55:31  VERKAUF 9 TSLA zu 392.50 EUR (Glattstellen 15:55 NY): +19.15 EUR nach Gebuehren",
+  "02.12. 22:05:25  Cloud-Lauf beendet.",
+  "02.12. 22:05:24  VERKAUF 31 DIS zu 121.04 EUR (Glattstellen 15:55 NY): +7.30 EUR nach Gebuehren",
+  "02.12. 22:05:23  VERKAUF 22 PLTR zu 168.44 EUR (Glattstellen 15:55 NY): -23.12 EUR nach Gebuehren",
+  "02.12. 22:05:22  VERKAUF 39 CSCO zu 93.32 EUR (Stop): -25.79 EUR nach Gebuehren",
+  "02.12. 22:05:21  VERKAUF 11 AVGO zu 312.85 EUR (Stop): -38.85 EUR nach Gebuehren",
+  "02.12. 22:05:20  VERKAUF 8 ZS zu 242.30 EUR (Glattstellen 15:55 NY): +34.00 EUR nach Gebuehren",
+  "02.12. 22:05:19  VERKAUF 9 CRWD zu 218.95 EUR (Glattstellen 15:55 NY): +38.50 EUR nach Gebuehren",
+  "02.12. 22:05:18  VERKAUF 15 DDOG zu 170.80 EUR (Glattstellen 15:55 NY): +16.00 EUR nach Gebuehren",
+  "02.12. 22:05:17  VERKAUF 9 V zu 398.40 EUR (Glattstellen 15:55 NY): -6.95 EUR nach Gebuehren",
+  "02.12. 22:05:16  VERKAUF 6 SPOT zu 585.00 EUR (Glattstellen 15:55 NY): +4.00 EUR nach Gebuehren",
+  "02.12. 22:05:15  VERKAUF 9 TSLA zu 391.45 EUR (Glattstellen 15:55 NY): +9.70 EUR nach Gebuehren",
+  "02.12. 22:05:14  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "02.12. 21:31:20  Scan 15:30 NY: 61 Ausbrueche bisher, 0 neu",
   "02.12. 21:26:27  Scan 15:25 NY: 71 Ausbrueche bisher, 0 neu",
   "02.12. 21:21:40  Scan 15:20 NY: 72 Ausbrueche bisher, 1 neu",
@@ -1228,7 +1229,7 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-02 16:04:45",
+ "clock_ny": "2026-12-02 15:52:19",
  "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
  "last_scan": {
   "at": "15:30",
