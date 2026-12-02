@@ -97,7 +97,7 @@
    "target": 396.51,
    "risk_eur": 30.62,
    "status": "open",
-   "last_bid": 393.9,
+   "last_bid": 393.8,
    "last_time": "",
    "stop_usd": 418.74,
    "target_usd": 429.06,
@@ -236,8 +236,8 @@
    "stop": 87.47,
    "target": 88.85,
    "risk_eur": 21.32,
-   "status": "open",
-   "last_bid": 87.51,
+   "status": "closed",
+   "last_bid": 87.47,
    "last_time": "",
    "stop_usd": 94.89,
    "target_usd": 96.39,
@@ -272,18 +272,27 @@
     "500 EUR": {
      "in": true,
      "qty": 4,
-     "risk": 3.84
+     "risk": 3.84,
+     "pnl": -3.84,
+     "r": -1.0
     },
     "5.000 EUR": {
      "in": true,
      "qty": 42,
-     "risk": 21.32
+     "risk": 21.32,
+     "pnl": -21.32,
+     "r": -1.0
     },
     "10.000 EUR": {
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 87.47,
+   "exit_reason": "Stop",
+   "exit_time": "21:15:33",
+   "pnl": -21.32,
+   "r": -1.0
   },
   {
    "id": "20261202-UNH",
@@ -445,7 +454,7 @@
    "target": 591.22,
    "risk_eur": 23.66,
    "status": "open",
-   "last_bid": 585.0,
+   "last_bid": 584.0,
    "last_time": "",
    "stop_usd": 628.72,
    "target_usd": 640.45,
@@ -508,7 +517,7 @@
    "target": 404.45,
    "risk_eur": 26.75,
    "status": "open",
-   "last_bid": 399.15,
+   "last_bid": 399.6,
    "last_time": "",
    "stop_usd": 429.5,
    "target_usd": 438.44,
@@ -576,7 +585,7 @@
    "target": 175.95,
    "risk_eur": 49.55,
    "status": "open",
-   "last_bid": 172.8,
+   "last_bid": 173.0,
    "last_time": "",
    "stop_usd": 180.44,
    "target_usd": 190.76,
@@ -639,7 +648,7 @@
    "target": 225.12,
    "risk_eur": 49.97,
    "status": "open",
-   "last_bid": 218.25,
+   "last_bid": 218.4,
    "last_time": "",
    "stop_usd": 226.6,
    "target_usd": 243.94,
@@ -707,7 +716,7 @@
    "target": 249.4,
    "risk_eur": 48.4,
    "status": "open",
-   "last_bid": 242.05,
+   "last_bid": 241.95,
    "last_time": "",
    "stop_usd": 251.12,
    "target_usd": 269.96,
@@ -776,7 +785,7 @@
    "target": 321.45,
    "risk_eur": 30.82,
    "status": "open",
-   "last_bid": 316.65,
+   "last_bid": 316.25,
    "last_time": "",
    "stop_usd": 339.32,
    "target_usd": 347.84,
@@ -845,7 +854,7 @@
    "target": 94.93,
    "risk_eur": 21.5,
    "status": "open",
-   "last_bid": 93.8,
+   "last_bid": 93.72,
    "last_time": "",
    "stop_usd": 101.28,
    "target_usd": 102.9,
@@ -907,7 +916,7 @@
    "target": 173.11,
    "risk_eur": 42.7,
    "status": "open",
-   "last_bid": 168.8,
+   "last_bid": 169.0,
    "last_time": "",
    "stop_usd": 181.77,
    "target_usd": 187.8,
@@ -973,7 +982,7 @@
    "target": 122.07,
    "risk_eur": 22.46,
    "status": "open",
-   "last_bid": 120.9,
+   "last_bid": 120.92,
    "last_time": "",
    "stop_usd": 130.09,
    "target_usd": 132.25,
@@ -1020,6 +1029,8 @@
   }
  ],
  "log": [
+  "02.12. 21:16:20  Scan 15:15 NY: 71 Ausbrueche bisher, 0 neu",
+  "02.12. 21:15:33  VERKAUF 42 KO zu 87.47 EUR (Stop): -21.32 EUR nach Gebuehren",
   "02.12. 21:11:21  Scan 15:10 NY: 71 Ausbrueche bisher, 0 neu",
   "02.12. 21:06:21  Scan 15:05 NY: 71 Ausbrueche bisher, 0 neu",
   "02.12. 21:01:56  Scan 15:00 NY: 71 Ausbrueche bisher, 0 neu",
@@ -1149,10 +1160,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-02 15:14:25",
+ "clock_ny": "2026-12-02 15:19:49",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:10",
+  "at": "15:15",
   "hits": 71,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
