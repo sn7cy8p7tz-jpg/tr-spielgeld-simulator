@@ -19,8 +19,8 @@
    "stop": 169.37,
    "target": 172.27,
    "risk_eur": 23.34,
-   "status": "open",
-   "last_bid": 169.98,
+   "status": "closed",
+   "last_bid": 169.2,
    "last_time": "",
    "stop_usd": 183.99,
    "target_usd": 187.14,
@@ -52,19 +52,30 @@
     "500 EUR": {
      "in": true,
      "qty": 2,
-     "risk": 3.94
+     "risk": 3.94,
+     "pnl": -4.28,
+     "r": -1.09
     },
     "5.000 EUR": {
      "in": true,
      "qty": 22,
-     "risk": 23.34
+     "risk": 23.34,
+     "pnl": -27.08,
+     "r": -1.16
     },
     "10.000 EUR": {
      "in": true,
      "qty": 44,
-     "risk": 44.68
+     "risk": 44.68,
+     "pnl": -52.16,
+     "r": -1.17
     }
-   }
+   },
+   "exit": 169.2,
+   "exit_reason": "Stop",
+   "exit_time": "16:28:36",
+   "pnl": -27.08,
+   "r": -1.16
   },
   {
    "id": "20261202-TSLA",
@@ -86,7 +97,7 @@
    "target": 396.51,
    "risk_eur": 30.62,
    "status": "open",
-   "last_bid": 390.25,
+   "last_bid": 389.75,
    "last_time": "",
    "stop_usd": 418.74,
    "target_usd": 429.06,
@@ -135,9 +146,75 @@
      "risk": 21.08
     }
    }
+  },
+  {
+   "id": "20261202-PDD",
+   "day": "2026-12-02",
+   "symbol": "PDD",
+   "name": "PINDUODUO INC. SP.ADR/4",
+   "isin": "US7223041028",
+   "ls_id": 714189,
+   "link": "/de/aktie/714189",
+   "signal_at": "10:25 AM",
+   "signal_usd": 88.65,
+   "or_high": 88.46,
+   "or_low": 86.95,
+   "qty": 45,
+   "entry": 81.8,
+   "entry_time": "16:26:19",
+   "spread_entry": 0.2,
+   "stop": 80.92,
+   "target": 83.55,
+   "risk_eur": 41.6,
+   "status": "open",
+   "last_bid": 81.6,
+   "last_time": "",
+   "stop_usd": 87.7,
+   "target_usd": 90.55,
+   "forecast": {
+    "p_target": 0.0471,
+    "p_stop": 0.2559,
+    "p_neither": 0.697,
+    "avg_r": 0.063,
+    "hist_triggered": 27,
+    "hist_target": 2,
+    "hist_stop": 5,
+    "hist_avg_r": -0.049,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 16 % (target first 4.7 % vs stop first 25.6 %)."
+   },
+   "news": {
+    "count": 0,
+    "tags": [],
+    "top": []
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 2.88
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (80.07 EUR frei, 1 Stueck kostet 81.80 EUR)"
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 2.88
+    }
+   }
   }
  ],
  "log": [
+  "02.12. 16:28:36  VERKAUF 22 ABNB zu 169.20 EUR (Stop): -27.08 EUR nach Gebuehren",
+  "02.12. 16:26:19  KAUF 45 PDD zu 81.80 EUR (Brief), Stop 80.92, Ziel 83.55, Risiko 41.60 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: 1 Stk | Prognose: Ziel 5 % / Stop 26 %, Ø +0.06 R",
+  "02.12. 16:26:16  Scan 10:25 NY: 80 Ausbrueche bisher, 1 neu",
+  "02.12. 16:24:44  Kurs TSLA nicht lesbar: could not convert string to float: '-'",
+  "02.12. 16:24:22  Kurs TSLA nicht lesbar: could not convert string to float: '-'",
   "02.12. 16:23:59  Kurs TSLA nicht lesbar: could not convert string to float: '-'",
   "02.12. 16:21:24  PINS uebersprungen: Stop zu eng fuer den Spread (0.33 EUR Risiko, 0.20 EUR Spread)",
   "02.12. 16:21:23  Scan 10:20 NY: 79 Ausbrueche bisher, 1 neu",
@@ -168,11 +245,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-02 10:23:57",
+ "clock_ny": "2026-12-02 10:28:59",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:20",
-  "hits": 79,
+  "at": "10:25",
+  "hits": 80,
   "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
