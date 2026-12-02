@@ -57,7 +57,7 @@ svg{width:100%;height:140px;display:block}
 <section class="card">
   <h2>Erfolgsquote – alle Signale, die bei Trade Republic handelbar waren</h2>
   <div class="grid" id="kpiAll"></div>
-  <p class="note">Mehr Daten für die Frage „taugt der Skill?“: jedes Signal wird gehandelt, auch wenn das Konto schon voll oder das Tageslimit erreicht wäre. Risiko je Trade wie im Konto, inkl. 2 × 1 € Fremdkostenpauschale. Ausführung zum Live-Geld/Brief von Lang &amp; Schwarz (Handelsplatz von Trade Republic), nur ganze Stücke. Keine Steuern berücksichtigt. Kein echtes Geld, keine Anlageberatung.</p>
+  <p class="note">Mehr Daten für die Frage „taugt der Skill?“: jedes Signal wird gehandelt, auch wenn das Konto schon voll oder das Tageslimit erreicht wäre. Feste 50 € Risiko je Trade (unabhängig vom Konto), inkl. 2 × 1 € Fremdkostenpauschale. Ausführung zum Live-Geld/Brief von Lang &amp; Schwarz (Handelsplatz von Trade Republic), nur ganze Stücke. Keine Steuern berücksichtigt. Kein echtes Geld, keine Anlageberatung.</p>
 </section>
 
 <section class="card">
@@ -108,6 +108,7 @@ function kpis(el, s){
 const pct = v => v==null ? "–" : (100*v).toLocaleString("de-DE",{maximumFractionDigits:0})+" %";
 const fcCell = f => !f ? "–" : f.error ? `<span class="muted" title="${esc(f.error)}">keine</span>` :
   `<span title="${esc(f.verdict)}">${pct(f.p_target)} / ${pct(f.p_stop)} · <span class="${cls(f.avg_r)}">${f.avg_r>0?"+":""}${f.avg_r.toLocaleString("de-DE")} R</span></span>`;
+const kontoCell = t => t.in_konto ? `<span class="up">${t.konto_qty} Stk.</span>${t.konto_pnl!=null ? ` <span class="${cls(t.konto_pnl)}">${sign(t.konto_pnl)} €</span>` : ""}` : `<span class="muted" title="${esc(t.konto_note)}">nein</span>`;
 const newsCell = n => !n || n.error ? "–" : `<span class="muted" title="${esc((n.top||[]).join(" | "))}">${n.count} · ${esc((n.tags||[]).join(", ")||"–")}</span>`;
 
 function renderFc(f){
@@ -154,17 +155,17 @@ function render(d){
   kpis(document.getElementById("kpiAll"), d.stats_all);
   kpis(document.getElementById("kpiSkill"), d.stats_skill);
 
-  document.getElementById("open").innerHTML = open.length ? `<table><tr><th>Aktie</th><th class="l">Name</th><th>Stück</th><th>Kauf (Brief)</th><th>Geld jetzt</th><th>Stop</th><th class="l">Stop → Ziel</th><th>Ziel</th><th>Offen €</th><th>Signal</th><th>Prognose Ziel/Stop</th><th>News</th></tr>` +
+  document.getElementById("open").innerHTML = open.length ? `<table><tr><th>Aktie</th><th class="l">Name</th><th>Stück</th><th>Kauf (Brief)</th><th>Geld jetzt</th><th>Stop</th><th class="l">Stop → Ziel</th><th>Ziel</th><th>Offen €</th><th>Signal</th><th>Prognose Ziel/Stop</th><th>News</th><th>Konto</th></tr>` +
     open.map(t=>{
       const u = (t.last_bid - t.entry)*t.qty - 2*d.cfg.fee_eur;
       const pos = Math.max(0,Math.min(100,(t.last_bid - t.stop)/(t.target - t.stop)*100));
       const ent = Math.max(0,Math.min(100,(t.entry - t.stop)/(t.target - t.stop)*100));
       return `<tr><td><a href="https://www.ls-tc.de${esc(t.link)}" target="_blank" rel="noopener">${esc(t.symbol)}</a></td><td class="l muted">${esc(t.name)}</td><td>${t.qty}</td><td>${eur(t.entry)}</td><td>${eur(t.last_bid)}</td><td class="down">${eur(t.stop)}</td>
-      <td class="l"><div class="bar" title="Strich = aktueller Kurs"><i style="left:${ent}%;opacity:.3"></i><i style="left:${pos}%"></i></div></td><td class="up">${eur(t.target)}</td><td class="${cls(u)}">${sign(u)}</td><td class="muted">${esc(t.signal_at)} NY</td><td>${fcCell(t.forecast)}</td><td>${newsCell(t.news)}</td></tr>`;
+      <td class="l"><div class="bar" title="Strich = aktueller Kurs"><i style="left:${ent}%;opacity:.3"></i><i style="left:${pos}%"></i></div></td><td class="up">${eur(t.target)}</td><td class="${cls(u)}">${sign(u)}</td><td class="muted">${esc(t.signal_at)} NY</td><td>${fcCell(t.forecast)}</td><td>${newsCell(t.news)}</td><td>${kontoCell(t)}</td></tr>`;
     }).join("") + "</table>" : `<div class="empty">Keine offenen Positionen.</div>`;
 
-  document.getElementById("closed").innerHTML = closed.length ? `<table><tr><th>Tag</th><th>Aktie</th><th>Stück</th><th>Kauf</th><th>Verkauf</th><th class="l">Grund</th><th>Netto €</th><th>R</th><th>Prognose Ziel/Stop</th><th>News</th><th>Zeit</th></tr>` +
-    closed.map(t=>`<tr><td>${esc(t.day)}</td><td>${esc(t.symbol)}</td><td>${t.qty}</td><td>${eur(t.entry)}</td><td>${eur(t.exit)}</td><td class="l">${esc(t.exit_reason)}</td><td class="${cls(t.pnl)}">${sign(t.pnl)}</td><td class="${cls(t.r)}">${t.r.toLocaleString("de-DE")}</td><td>${fcCell(t.forecast)}</td><td>${newsCell(t.news)}</td><td class="muted">${esc(t.entry_time)}–${esc(t.exit_time)}</td></tr>`).join("") + "</table>"
+  document.getElementById("closed").innerHTML = closed.length ? `<table><tr><th>Tag</th><th>Aktie</th><th>Stück</th><th>Kauf</th><th>Verkauf</th><th class="l">Grund</th><th>Netto €</th><th>R</th><th>Prognose Ziel/Stop</th><th>News</th><th>Konto</th><th>Zeit</th></tr>` +
+    closed.map(t=>`<tr><td>${esc(t.day)}</td><td>${esc(t.symbol)}</td><td>${t.qty}</td><td>${eur(t.entry)}</td><td>${eur(t.exit)}</td><td class="l">${esc(t.exit_reason)}</td><td class="${cls(t.pnl)}">${sign(t.pnl)}</td><td class="${cls(t.r)}">${t.r.toLocaleString("de-DE")}</td><td>${fcCell(t.forecast)}</td><td>${newsCell(t.news)}</td><td>${kontoCell(t)}</td><td class="muted">${esc(t.entry_time)}–${esc(t.exit_time)}</td></tr>`).join("") + "</table>"
     : `<div class="empty">Noch keine abgeschlossenen Trades. Signale gibt es zwischen 15:50 und 21:30 Uhr deutscher Zeit (US-Handelstage).</div>`;
 
   const rej = d.rejected || [];

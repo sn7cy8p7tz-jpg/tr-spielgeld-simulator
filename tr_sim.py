@@ -37,6 +37,8 @@ PORT = 8765
 CFG = {
     "fee_eur": 1.0,            # Trade Republic Fremdkostenpauschale je Order
     "max_position_pct": 75.0,  # Skill-Standard: max. 75 % des Kontos in einer Position
+    "research_risk_eur": 50.0,         # Auswertung "alle Signale": festes Risiko je Trade,
+    "research_max_position_eur": 3750.0,  # unabhaengig vom Spielgeld-Konto
     "target_r": 2.0,           # Ziel = 2 x Risiko (Skill-Standard)
     "max_trades_per_day": 15,  # alle Signale mitnehmen, Skill-Regeln werden extra ausgewertet
     "no_entries_after": "15:30", "flat_by": "15:55",   # New York
@@ -219,10 +221,11 @@ def konto_status(trades, k=None):
     """Kontostand wie im Depot: Startkapital + realisierte Gewinne/Verluste, offene Positionen gebunden."""
     k = k or konto_cfg()
     kt = [x for x in trades if x.get("in_konto")]
-    realized = sum(x["pnl"] for x in kt if x["status"] == "closed")
+    realized = sum(x["konto_pnl"] for x in kt if x["status"] == "closed")
     open_ = [x for x in kt if x["status"] == "open"]
-    invested = sum(x["entry"] * x["qty"] + CFG["fee_eur"] for x in open_)
-    unreal = sum((x.get("last_bid", x["entry"]) - x["entry"]) * x["qty"] - 2 * CFG["fee_eur"] for x in open_)
+    invested = sum(x["entry"] * x["konto_qty"] + CFG["fee_eur"] for x in open_)
+    unreal = sum((x.get("last_bid", x["entry"]) - x["entry"]) * x["konto_qty"] - 2 * CFG["fee_eur"]
+                 for x in open_)
     start = float(k["startkapital_eur"])
     equity = start + realized + unreal
     return {"start": start, "realized": round(realized, 2), "cash": round(start + realized - invested, 2),
@@ -232,18 +235,27 @@ def konto_status(trades, k=None):
             "open": len(open_), "cfg": k}
 
 
-def konto_decision(state, day, cost, k):
-    """Haette das Spielgeld-Konto diesen Trade machen duerfen? (Skill-Regeln + freies Geld)"""
+def konto_decision(state, day, entry, risk_sh, k):
+    """Haette das Spielgeld-Konto diesen Trade machen koennen? Skill-Regeln, Risiko, freies Geld.
+    Gibt (ja/nein, Grund, Stueckzahl, Risiko EUR) zurueck."""
     kt = [x for x in state["trades"] if x.get("in_konto") and x["day"] == day]
-    loss = -sum(x["pnl"] for x in kt if x["status"] == "closed" and x["pnl"] < 0)
+    loss = -sum(x["konto_pnl"] for x in kt if x["status"] == "closed" and x["konto_pnl"] < 0)
     ks = konto_status(state["trades"], k)
     if len(kt) >= int(k["max_trades_pro_tag"]):
-        return False, "Konto: schon %d Trades heute" % len(kt)
+        return False, "Konto: schon %d Trades heute" % len(kt), 0, 0
     if loss >= ks["start"] * float(k["max_tagesverlust_prozent"]) / 100:
-        return False, "Konto: Tagesverlust-Limit erreicht"
-    if cost > ks["cash"]:
-        return False, "Konto: nicht genug freies Geld (%.2f EUR frei, %.2f EUR noetig)" % (ks["cash"], cost)
-    return True, ""
+        return False, "Konto: Tagesverlust-Limit erreicht", 0, 0
+    budget = ks["risk_eur"] - 2 * CFG["fee_eur"]
+    qty = int(budget // risk_sh) if budget > 0 else 0
+    max_pos = (ks["start"] + ks["realized"]) * CFG["max_position_pct"] / 100
+    qty = min(qty, int(max_pos // entry), int((ks["cash"] - CFG["fee_eur"]) // entry))
+    if qty < 1:
+        why = ("Gebuehren (2 EUR) fressen das Risiko von %.2f EUR auf" % ks["risk_eur"] if budget <= 0 else
+               "Konto: %.2f EUR Risiko reichen nicht fuer 1 Stueck (%.2f EUR Risiko/Stueck)" % (ks["risk_eur"], risk_sh)
+               if int(budget // risk_sh) < 1 else
+               "Konto: nicht genug freies Geld (%.2f EUR frei, 1 Stueck kostet %.2f EUR)" % (ks["cash"], entry))
+        return False, why, 0, 0
+    return True, "", qty, round(qty * risk_sh + 2 * CFG["fee_eur"], 2)
 
 
 # ------------------------------------------------------------------ trading
@@ -317,8 +329,7 @@ def open_trade(state, h, inst, t):
     if risk_sh < 2 * spread:
         return "Stop zu eng fuer den Spread (%.2f EUR Risiko, %.2f EUR Spread)" % (risk_sh, spread)
     k = konto_cfg()
-    ks = konto_status(state["trades"], k)
-    risk_eur, max_pos = ks["risk_eur"], (ks["start"] + ks["realized"]) * CFG["max_position_pct"] / 100
+    risk_eur, max_pos = CFG["research_risk_eur"], CFG["research_max_position_eur"]
     qty = int((risk_eur - 2 * CFG["fee_eur"]) // risk_sh)
     qty = min(qty, int(max_pos // entry))
     if qty < 1:
@@ -343,12 +354,13 @@ def open_trade(state, h, inst, t):
           "stop": stop, "target": target, "risk_eur": round(qty * risk_sh + 2 * CFG["fee_eur"], 2),
           "status": "open", "last_bid": q["bid"], "last_time": q["time"],
           "stop_usd": stop_usd, "target_usd": target_usd, "forecast": fc, "news": nw}
-    tr["in_konto"], tr["konto_note"] = konto_decision(state, tr["day"], qty * entry + CFG["fee_eur"], k)
+    tr["in_konto"], tr["konto_note"], tr["konto_qty"], tr["konto_risk_eur"] = konto_decision(
+        state, tr["day"], entry, risk_sh, k)
     state["trades"].append(tr)
     pt = fc.get("p_target")
     log(state, "KAUF %d %s zu %.2f EUR (Brief), Stop %.2f, Ziel %.2f, Risiko %.2f EUR, %s | Prognose: %s"
         % (qty, h["symbol"], entry, stop, target, tr["risk_eur"],
-           "im Spielgeld-Konto" if tr["in_konto"] else tr["konto_note"],
+           "Konto: %d Stueck" % tr["konto_qty"] if tr["in_konto"] else tr["konto_note"],
            "Ziel %.0f %% / Stop %.0f %%, Ø %+.2f R" % (100 * pt, 100 * fc["p_stop"], fc["avg_r"])
            if pt is not None else "keine (%s)" % fc.get("error")))
     return None
@@ -359,6 +371,9 @@ def close_trade(state, tr, bid, reason):
     gross = (bid - tr["entry"]) * tr["qty"]
     tr["pnl"] = round(gross - 2 * CFG["fee_eur"], 2)
     tr["r"] = round(tr["pnl"] / tr["risk_eur"], 2) if tr["risk_eur"] else 0
+    if tr.get("in_konto"):
+        tr["konto_pnl"] = round((bid - tr["entry"]) * tr["konto_qty"] - 2 * CFG["fee_eur"], 2)
+        tr["konto_r"] = round(tr["konto_pnl"] / tr["konto_risk_eur"], 2) if tr["konto_risk_eur"] else 0
     log(state, "VERKAUF %d %s zu %.2f EUR (%s): %+.2f EUR nach Gebuehren"
         % (tr["qty"], tr["symbol"], bid, reason, tr["pnl"]))
 
@@ -534,7 +549,8 @@ def forecast_eval(trades):
 def snapshot():
     s = load(STATE, {"trades": [], "log": [], "rejected": []})
     s["stats_all"] = stats(s["trades"])
-    s["stats_skill"] = stats([x for x in s["trades"] if x.get("in_konto")])
+    s["stats_skill"] = stats([dict(x, qty=x["konto_qty"], pnl=x.get("konto_pnl"), r=x.get("konto_r"))
+                              for x in s["trades"] if x.get("in_konto")])
     s["konto"] = konto_status(s["trades"])
     s["forecast_eval"] = forecast_eval(s["trades"])
     s["now_de"] = datetime.now(DE).strftime("%d.%m.%Y %H:%M:%S")
