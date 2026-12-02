@@ -1,6 +1,8 @@
 {
  "trades": [],
  "log": [
+  "02.12. 10:47:32  Cloud-Lauf beendet.",
+  "02.12. 10:44:31  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "02.12. 10:19:43  Simulator gestartet: 135 Aktien bei Trade Republic handelbar. Dashboard: http://localhost:8765",
   "02.12. 10:09:22  Simulator gestartet: 135 Aktien bei Trade Republic handelbar. Dashboard: http://localhost:8765",
   "02.12. 10:04:35  Simulator gestartet: 135 Aktien bei Trade Republic handelbar. Dashboard: http://localhost:8765",
@@ -8,8 +10,8 @@
  ],
  "rejected": [],
  "watchlist": 135,
- "clock_ny": "2026-12-02 04:43:44",
- "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
+ "clock_ny": "2026-12-02 04:47:12",
+ "status": "Cloud-Lauf pausiert, der naechste Lauf uebernimmt",
  "stats_all": {
   "n": 0,
   "wins": 0,
@@ -78,8 +80,8 @@
    "pf": null
   }
  },
- "now_de": "02.12.2026 10:44:31",
- "now_ny": "04:44:31",
+ "now_de": "02.12.2026 10:47:32",
+ "now_ny": "04:47:32",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
