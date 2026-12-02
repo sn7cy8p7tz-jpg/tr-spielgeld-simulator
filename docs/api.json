@@ -1,0 +1,93 @@
+{
+ "trades": [],
+ "log": [
+  "02.12. 10:19:43  Simulator gestartet: 135 Aktien bei Trade Republic handelbar. Dashboard: http://localhost:8765",
+  "02.12. 10:09:22  Simulator gestartet: 135 Aktien bei Trade Republic handelbar. Dashboard: http://localhost:8765",
+  "02.12. 10:04:35  Simulator gestartet: 135 Aktien bei Trade Republic handelbar. Dashboard: http://localhost:8765",
+  "02.12. 09:47:06  Simulator gestartet: 135 Aktien bei Trade Republic handelbar. Dashboard: http://localhost:8765"
+ ],
+ "rejected": [],
+ "watchlist": 135,
+ "clock_ny": "2026-12-02 04:43:44",
+ "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
+ "stats_all": {
+  "n": 0,
+  "wins": 0,
+  "winrate": null,
+  "targets": 0,
+  "stops": 0,
+  "flat": 0,
+  "pnl": 0,
+  "fees": 0.0,
+  "avg_r": null,
+  "pf": null
+ },
+ "stats_skill": {
+  "n": 0,
+  "wins": 0,
+  "winrate": null,
+  "targets": 0,
+  "stops": 0,
+  "flat": 0,
+  "pnl": 0,
+  "fees": 0.0,
+  "avg_r": null,
+  "pf": null
+ },
+ "konto": {
+  "start": 5000.0,
+  "realized": 0,
+  "cash": 5000.0,
+  "invested": 0,
+  "equity": 5000.0,
+  "return_pct": 0.0,
+  "risk_eur": 50.0,
+  "open": 0,
+  "cfg": {
+   "startkapital_eur": 5000,
+   "risiko_pro_trade_prozent": 1.0,
+   "max_trades_pro_tag": 3,
+   "max_tagesverlust_prozent": 3.0
+  }
+ },
+ "forecast_eval": {
+  "n": 0,
+  "buckets": [],
+  "tm_pos": {
+   "n": 0,
+   "wins": 0,
+   "winrate": null,
+   "targets": 0,
+   "stops": 0,
+   "flat": 0,
+   "pnl": 0,
+   "fees": 0.0,
+   "avg_r": null,
+   "pf": null
+  },
+  "tm_neg": {
+   "n": 0,
+   "wins": 0,
+   "winrate": null,
+   "targets": 0,
+   "stops": 0,
+   "flat": 0,
+   "pnl": 0,
+   "fees": 0.0,
+   "avg_r": null,
+   "pf": null
+  }
+ },
+ "now_de": "02.12.2026 10:44:31",
+ "now_ny": "04:44:31",
+ "cfg": {
+  "fee_eur": 1.0,
+  "max_position_pct": 75.0,
+  "target_r": 2.0,
+  "max_trades_per_day": 15,
+  "no_entries_after": "15:30",
+  "flat_by": "15:55",
+  "poll_sec": 20,
+  "price_tolerance": 0.08
+ }
+}
