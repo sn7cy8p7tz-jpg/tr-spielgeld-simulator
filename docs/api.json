@@ -97,7 +97,7 @@
    "target": 396.51,
    "risk_eur": 30.62,
    "status": "open",
-   "last_bid": 389.9,
+   "last_bid": 389.85,
    "last_time": "",
    "stop_usd": 418.74,
    "target_usd": 429.06,
@@ -167,7 +167,7 @@
    "target": 83.55,
    "risk_eur": 41.6,
    "status": "open",
-   "last_bid": 81.2,
+   "last_bid": 81.0,
    "last_time": "",
    "stop_usd": 87.7,
    "target_usd": 90.55,
@@ -228,7 +228,7 @@
    "target": 88.85,
    "risk_eur": 21.32,
    "status": "open",
-   "last_bid": 88.02,
+   "last_bid": 88.0,
    "last_time": "",
    "stop_usd": 94.89,
    "target_usd": 96.39,
@@ -296,7 +296,7 @@
    "target": 336.64,
    "risk_eur": 37.42,
    "status": "open",
-   "last_bid": 329.6,
+   "last_bid": 329.4,
    "last_time": "",
    "stop_usd": 354.35,
    "target_usd": 364.82,
@@ -494,7 +494,7 @@
    "target": 404.45,
    "risk_eur": 26.75,
    "status": "open",
-   "last_bid": 398.0,
+   "last_bid": 398.1,
    "last_time": "",
    "stop_usd": 429.5,
    "target_usd": 438.44,
@@ -544,6 +544,7 @@
   }
  ],
  "log": [
+  "02.12. 18:06:18  Scan 12:05 NY: 79 Ausbrueche bisher, 0 neu",
   "02.12. 18:01:33  Scan 12:00 NY: 78 Ausbrueche bisher, 0 neu",
   "02.12. 17:56:23  Scan 11:55 NY: 80 Ausbrueche bisher, 0 neu",
   "02.12. 17:51:39  Scan 11:50 NY: 80 Ausbrueche bisher, 0 neu",
@@ -626,11 +627,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-02 12:04:33",
+ "clock_ny": "2026-12-02 12:09:44",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:00",
-  "hits": 78,
+  "at": "12:05",
+  "hits": 79,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -683,8 +684,8 @@
    "realized": -4.28,
    "cash": 60.2,
    "invested": 435.52,
-   "equity": 491.48,
-   "return_pct": -1.7,
+   "equity": 491.2,
+   "return_pct": -1.76,
    "risk_eur": 4.96,
    "open": 2,
    "cfg": {
@@ -713,8 +714,8 @@
    "realized": -27.08,
    "cash": 107.41,
    "invested": 4865.51,
-   "equity": 4971.95,
-   "return_pct": -0.56,
+   "equity": 4970.96,
+   "return_pct": -0.58,
    "risk_eur": 49.73,
    "open": 2,
    "cfg": {
@@ -743,8 +744,8 @@
    "realized": -52.16,
    "cash": 7523.14,
    "invested": 2424.7,
-   "equity": 9941.74,
-   "return_pct": -0.58,
+   "equity": 9941.24,
+   "return_pct": -0.59,
    "risk_eur": 99.48,
    "open": 2,
    "cfg": {
@@ -817,8 +818,8 @@
    "pf": null
   }
  },
- "now_de": "02.12.2026 18:05:00",
- "now_ny": "12:05:00",
+ "now_de": "02.12.2026 18:10:11",
+ "now_ny": "12:10:11",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
