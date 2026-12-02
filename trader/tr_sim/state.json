@@ -97,7 +97,7 @@
    "target": 396.51,
    "risk_eur": 30.62,
    "status": "open",
-   "last_bid": 390.35,
+   "last_bid": 389.8,
    "last_time": "",
    "stop_usd": 418.74,
    "target_usd": 429.06,
@@ -167,7 +167,7 @@
    "target": 83.55,
    "risk_eur": 41.6,
    "status": "open",
-   "last_bid": 81.4,
+   "last_bid": 81.2,
    "last_time": "",
    "stop_usd": 87.7,
    "target_usd": 90.55,
@@ -228,7 +228,7 @@
    "target": 88.85,
    "risk_eur": 21.32,
    "status": "open",
-   "last_bid": 87.74,
+   "last_bid": 87.93,
    "last_time": "",
    "stop_usd": 94.89,
    "target_usd": 96.39,
@@ -296,7 +296,7 @@
    "target": 336.64,
    "risk_eur": 37.42,
    "status": "open",
-   "last_bid": 329.0,
+   "last_bid": 329.4,
    "last_time": "",
    "stop_usd": 354.35,
    "target_usd": 364.82,
@@ -339,9 +339,77 @@
      "note": "schon 3 Trades heute"
     }
    }
+  },
+  {
+   "id": "20261202-GILD",
+   "day": "2026-12-02",
+   "symbol": "GILD",
+   "name": "GILEAD SCIENCES   DL-,001",
+   "isin": "US3755581036",
+   "ls_id": 46349,
+   "link": "/de/aktie/gilead-sciences-dl-001-aktie",
+   "signal_at": "11:20 AM",
+   "signal_usd": 176.04,
+   "or_high": 175.96,
+   "or_low": 173.78,
+   "qty": 23,
+   "entry": 162.66,
+   "entry_time": "17:21:27",
+   "spread_entry": 0.26,
+   "stop": 161.58,
+   "target": 164.82,
+   "risk_eur": 26.84,
+   "status": "open",
+   "last_bid": 162.3,
+   "last_time": "",
+   "stop_usd": 174.87,
+   "target_usd": 178.38,
+   "forecast": {
+    "p_target": 0.1496,
+    "p_stop": 0.406,
+    "p_neither": 0.4444,
+    "avg_r": 0.086,
+    "hist_triggered": 30,
+    "hist_target": 1,
+    "hist_stop": 9,
+    "hist_avg_r": 0.088,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 27 % (target first 15.0 % vs stop first 40.6 %)."
+   },
+   "news": {
+    "count": 5,
+    "tags": [
+     "analyst",
+     "capital"
+    ],
+    "top": [
+     "Wells Fargo lifts Amgen, cuts Gilead: Here’s why",
+     "The Global Market for Cancer Gene Therapy 2026-2032: Capitalize on 20.8% CAGR with Gilead Sciences, Novartis, Merck, Adaptimmune and GlaxoSmithKline",
+     "Target downgraded, Amgen upgraded: Wall Street's top analyst calls"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "02.12. 17:21:27  KAUF 23 GILD zu 162.66 EUR (Brief), Stop 161.58, Ziel 164.82, Risiko 26.84 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 15 % / Stop 41 %, Ø +0.09 R",
+  "02.12. 17:21:24  Scan 11:20 NY: 80 Ausbrueche bisher, 1 neu",
   "02.12. 17:16:34  Scan 11:15 NY: 79 Ausbrueche bisher, 0 neu",
   "02.12. 17:11:18  Scan 11:10 NY: 80 Ausbrueche bisher, 0 neu",
   "02.12. 17:06:27  Scan 11:05 NY: 81 Ausbrueche bisher, 0 neu",
@@ -397,12 +465,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-02 11:16:54",
+ "clock_ny": "2026-12-02 11:22:13",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:15",
-  "hits": 79,
-  "fresh": 0,
+  "at": "11:20",
+  "hits": 80,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
