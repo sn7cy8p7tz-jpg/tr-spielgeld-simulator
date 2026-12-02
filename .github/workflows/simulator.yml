@@ -12,6 +12,10 @@ on:
       minutes:
         description: "Laufzeit in Minuten (zum Testen z. B. 3)"
         default: "350"
+      check:
+        description: "Nur Verbindungstest (Yahoo, L&S, Time Machine, News)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -33,7 +37,11 @@ jobs:
         run: |
           git config user.name "tr-simulator[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Verbindungstest
+        if: ${{ github.event.inputs.check == 'true' }}
+        run: python3 -I tr_sim.py check
       - name: Simulator
+        if: ${{ github.event.inputs.check != 'true' }}
         env:
           TZ: Europe/Berlin
         run: python3 -I tr_sim.py run --cloud --max-minutes "${{ github.event.inputs.minutes || '350' }}"

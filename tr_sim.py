@@ -581,6 +581,22 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "run"
     if cmd == "map":
         cmd_map(sys.argv[2].split(",") if len(sys.argv) > 2 else None, force="--force" in sys.argv)
+    elif cmd == "check":
+        ok = True
+        for name, fn in (("Yahoo Kurs", lambda: yahoo_meta("TSLA")["regularMarketPrice"]),
+                         ("L&S Geld/Brief", lambda: ls_quote(load(MAP, {})["TSLA"])),
+                         ("Time Machine", lambda: forecast({"symbol": "TSLA", "at": "10:15 AM", "price": 400},
+                                                           390, 420, now_ny() - timedelta(days=1))),
+                         ("News", lambda: news_check("TSLA"))):
+            try:
+                r = fn()
+                bad = isinstance(r, dict) and "error" in r
+                print("%-15s %s %s" % (name, "FEHLER" if bad else "ok", str(r)[:150]), flush=True)
+                ok = ok and not bad
+            except Exception as e:
+                print("%-15s FEHLER %s" % (name, e), flush=True)
+                ok = False
+        sys.exit(0 if ok else 1)
     elif cmd == "stats":
         cmd_stats()
     elif cmd == "serve":
