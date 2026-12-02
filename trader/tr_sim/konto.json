@@ -1,6 +1,18 @@
 {
- "startkapital_eur": 500,
- "risiko_pro_trade_prozent": 1.0,
- "max_trades_pro_tag": 3,
- "max_tagesverlust_prozent": 3.0
+ "konten": [
+  {
+   "name": "500 EUR",
+   "startkapital_eur": 500,
+   "risiko_pro_trade_prozent": 1.0,
+   "max_trades_pro_tag": 3,
+   "max_tagesverlust_prozent": 3.0
+  },
+  {
+   "name": "5.000 EUR",
+   "startkapital_eur": 5000,
+   "risiko_pro_trade_prozent": 1.0,
+   "max_trades_pro_tag": 3,
+   "max_tagesverlust_prozent": 3.0
+  }
+ ]
 }

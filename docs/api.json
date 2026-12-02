@@ -24,34 +24,68 @@
   "avg_r": null,
   "pf": null
  },
- "stats_skill": {
-  "n": 0,
-  "wins": 0,
-  "winrate": null,
-  "targets": 0,
-  "stops": 0,
-  "flat": 0,
-  "pnl": 0,
-  "fees": 0.0,
-  "avg_r": null,
-  "pf": null
- },
- "konto": {
-  "start": 500.0,
-  "realized": 0,
-  "cash": 500.0,
-  "invested": 0,
-  "equity": 500.0,
-  "return_pct": 0.0,
-  "risk_eur": 5.0,
-  "open": 0,
-  "cfg": {
-   "startkapital_eur": 500,
-   "risiko_pro_trade_prozent": 1.0,
-   "max_trades_pro_tag": 3,
-   "max_tagesverlust_prozent": 3.0
+ "konten": [
+  {
+   "name": "500 EUR",
+   "start": 500.0,
+   "realized": 0,
+   "cash": 500.0,
+   "invested": 0,
+   "equity": 500.0,
+   "return_pct": 0.0,
+   "risk_eur": 5.0,
+   "open": 0,
+   "cfg": {
+    "risiko_pro_trade_prozent": 1.0,
+    "max_trades_pro_tag": 3,
+    "max_tagesverlust_prozent": 3.0,
+    "name": "500 EUR",
+    "startkapital_eur": 500
+   },
+   "stats": {
+    "n": 0,
+    "wins": 0,
+    "winrate": null,
+    "targets": 0,
+    "stops": 0,
+    "flat": 0,
+    "pnl": 0,
+    "fees": 0.0,
+    "avg_r": null,
+    "pf": null
+   }
+  },
+  {
+   "name": "5.000 EUR",
+   "start": 5000.0,
+   "realized": 0,
+   "cash": 5000.0,
+   "invested": 0,
+   "equity": 5000.0,
+   "return_pct": 0.0,
+   "risk_eur": 50.0,
+   "open": 0,
+   "cfg": {
+    "risiko_pro_trade_prozent": 1.0,
+    "max_trades_pro_tag": 3,
+    "max_tagesverlust_prozent": 3.0,
+    "name": "5.000 EUR",
+    "startkapital_eur": 5000
+   },
+   "stats": {
+    "n": 0,
+    "wins": 0,
+    "winrate": null,
+    "targets": 0,
+    "stops": 0,
+    "flat": 0,
+    "pnl": 0,
+    "fees": 0.0,
+    "avg_r": null,
+    "pf": null
+   }
   }
- },
+ ],
  "forecast_eval": {
   "n": 0,
   "buckets": [],
@@ -80,8 +114,8 @@
    "pf": null
   }
  },
- "now_de": "02.12.2026 12:17:25",
- "now_ny": "06:17:25",
+ "now_de": "02.12.2026 12:30:04",
+ "now_ny": "06:30:04",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,

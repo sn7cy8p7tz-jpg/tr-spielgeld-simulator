@@ -204,58 +204,74 @@ def cmd_map(symbols=None, force=False):
     return m
 
 
-# ------------------------------------------------------------------ Spielgeld-Konto
-KONTO_DEFAULT = {"startkapital_eur": 5000, "risiko_pro_trade_prozent": 1.0,
-                 "max_trades_pro_tag": 3, "max_tagesverlust_prozent": 3.0}
+# ------------------------------------------------------------------ Spielgeld-Konten
+# Mehrere Konten laufen parallel mit denselben Signalen, z. B. 500 EUR und 5.000 EUR.
+KONTO_REGELN = {"risiko_pro_trade_prozent": 1.0, "max_trades_pro_tag": 3, "max_tagesverlust_prozent": 3.0}
+KONTEN_DEFAULT = [dict(KONTO_REGELN, name="500 EUR", startkapital_eur=500),
+                  dict(KONTO_REGELN, name="5.000 EUR", startkapital_eur=5000)]
 
 
-def konto_cfg():
-    k = dict(KONTO_DEFAULT)
-    k.update(load(KONTO, {}))
-    if not os.path.exists(KONTO):
-        save(KONTO, k)
-    return k
+def konten_cfg():
+    raw = load(KONTO, None)
+    if raw is None:
+        raw = {"konten": KONTEN_DEFAULT}
+        save(KONTO, raw)
+    lst = raw.get("konten") if isinstance(raw, dict) and "konten" in raw else [dict(raw or {}, name="Konto")]
+    out = []
+    for k in lst:
+        c = dict(KONTO_REGELN)
+        c.update(k)
+        c.setdefault("name", "%g EUR" % float(c["startkapital_eur"]))
+        out.append(c)
+    return out
 
 
-def konto_status(trades, k=None):
+def kd(x, name):
+    """Daten eines Trades fuer ein bestimmtes Konto (oder None)."""
+    d = (x.get("konten") or {}).get(name)
+    return d if d and d.get("in") else None
+
+
+def konto_status(trades, k):
     """Kontostand wie im Depot: Startkapital + realisierte Gewinne/Verluste, offene Positionen gebunden."""
-    k = k or konto_cfg()
-    kt = [x for x in trades if x.get("in_konto")]
-    realized = sum(x["konto_pnl"] for x in kt if x["status"] == "closed")
+    n = k["name"]
+    kt = [x for x in trades if kd(x, n)]
+    realized = sum(kd(x, n)["pnl"] for x in kt if x["status"] == "closed")
     open_ = [x for x in kt if x["status"] == "open"]
-    invested = sum(x["entry"] * x["konto_qty"] + CFG["fee_eur"] for x in open_)
-    unreal = sum((x.get("last_bid", x["entry"]) - x["entry"]) * x["konto_qty"] - 2 * CFG["fee_eur"]
+    invested = sum(x["entry"] * kd(x, n)["qty"] + CFG["fee_eur"] for x in open_)
+    unreal = sum((x.get("last_bid", x["entry"]) - x["entry"]) * kd(x, n)["qty"] - 2 * CFG["fee_eur"]
                  for x in open_)
     start = float(k["startkapital_eur"])
     equity = start + realized + unreal
-    return {"start": start, "realized": round(realized, 2), "cash": round(start + realized - invested, 2),
-            "invested": round(invested, 2), "equity": round(equity, 2),
-            "return_pct": round(100 * (equity / start - 1), 2) if start else None,
+    return {"name": n, "start": start, "realized": round(realized, 2),
+            "cash": round(start + realized - invested, 2), "invested": round(invested, 2),
+            "equity": round(equity, 2), "return_pct": round(100 * (equity / start - 1), 2) if start else None,
             "risk_eur": round((start + realized) * float(k["risiko_pro_trade_prozent"]) / 100, 2),
             "open": len(open_), "cfg": k}
 
 
 def konto_decision(state, day, entry, risk_sh, k):
-    """Haette das Spielgeld-Konto diesen Trade machen koennen? Skill-Regeln, Risiko, freies Geld.
-    Gibt (ja/nein, Grund, Stueckzahl, Risiko EUR) zurueck."""
-    kt = [x for x in state["trades"] if x.get("in_konto") and x["day"] == day]
-    loss = -sum(x["konto_pnl"] for x in kt if x["status"] == "closed" and x["konto_pnl"] < 0)
+    """Haette dieses Spielgeld-Konto den Trade machen koennen? Skill-Regeln, Risiko, freies Geld."""
+    n = k["name"]
+    kt = [x for x in state["trades"] if kd(x, n) and x["day"] == day]
+    loss = -sum(kd(x, n)["pnl"] for x in kt if x["status"] == "closed" and kd(x, n)["pnl"] < 0)
     ks = konto_status(state["trades"], k)
+    no = lambda why: {"in": False, "note": why}
     if len(kt) >= int(k["max_trades_pro_tag"]):
-        return False, "Konto: schon %d Trades heute" % len(kt), 0, 0
+        return no("schon %d Trades heute" % len(kt))
     if loss >= ks["start"] * float(k["max_tagesverlust_prozent"]) / 100:
-        return False, "Konto: Tagesverlust-Limit erreicht", 0, 0
+        return no("Tagesverlust-Limit erreicht")
     budget = ks["risk_eur"] - 2 * CFG["fee_eur"]
     qty = int(budget // risk_sh) if budget > 0 else 0
     max_pos = (ks["start"] + ks["realized"]) * CFG["max_position_pct"] / 100
     qty = min(qty, int(max_pos // entry), int((ks["cash"] - CFG["fee_eur"]) // entry))
     if qty < 1:
-        why = ("Gebuehren (2 EUR) fressen das Risiko von %.2f EUR auf" % ks["risk_eur"] if budget <= 0 else
-               "Konto: %.2f EUR Risiko reichen nicht fuer 1 Stueck (%.2f EUR Risiko/Stueck)" % (ks["risk_eur"], risk_sh)
-               if int(budget // risk_sh) < 1 else
-               "Konto: nicht genug freies Geld (%.2f EUR frei, 1 Stueck kostet %.2f EUR)" % (ks["cash"], entry))
-        return False, why, 0, 0
-    return True, "", qty, round(qty * risk_sh + 2 * CFG["fee_eur"], 2)
+        if budget <= 0:
+            return no("Gebuehren (2 EUR) fressen das Risiko von %.2f EUR auf" % ks["risk_eur"])
+        if int(budget // risk_sh) < 1:
+            return no("%.2f EUR Risiko reichen nicht fuer 1 Stueck (%.2f EUR Risiko/Stueck)" % (ks["risk_eur"], risk_sh))
+        return no("nicht genug freies Geld (%.2f EUR frei, 1 Stueck kostet %.2f EUR)" % (ks["cash"], entry))
+    return {"in": True, "qty": qty, "risk": round(qty * risk_sh + 2 * CFG["fee_eur"], 2)}
 
 
 # ------------------------------------------------------------------ trading
@@ -328,7 +344,6 @@ def open_trade(state, h, inst, t):
     spread = q["ask"] - q["bid"]
     if risk_sh < 2 * spread:
         return "Stop zu eng fuer den Spread (%.2f EUR Risiko, %.2f EUR Spread)" % (risk_sh, spread)
-    k = konto_cfg()
     risk_eur, max_pos = CFG["research_risk_eur"], CFG["research_max_position_eur"]
     qty = int((risk_eur - 2 * CFG["fee_eur"]) // risk_sh)
     qty = min(qty, int(max_pos // entry))
@@ -354,13 +369,12 @@ def open_trade(state, h, inst, t):
           "stop": stop, "target": target, "risk_eur": round(qty * risk_sh + 2 * CFG["fee_eur"], 2),
           "status": "open", "last_bid": q["bid"], "last_time": q["time"],
           "stop_usd": stop_usd, "target_usd": target_usd, "forecast": fc, "news": nw}
-    tr["in_konto"], tr["konto_note"], tr["konto_qty"], tr["konto_risk_eur"] = konto_decision(
-        state, tr["day"], entry, risk_sh, k)
+    tr["konten"] = {k["name"]: konto_decision(state, tr["day"], entry, risk_sh, k) for k in konten_cfg()}
     state["trades"].append(tr)
     pt = fc.get("p_target")
     log(state, "KAUF %d %s zu %.2f EUR (Brief), Stop %.2f, Ziel %.2f, Risiko %.2f EUR, %s | Prognose: %s"
         % (qty, h["symbol"], entry, stop, target, tr["risk_eur"],
-           "Konto: %d Stueck" % tr["konto_qty"] if tr["in_konto"] else tr["konto_note"],
+           ", ".join("%s: %s" % (n, "%d Stk" % d["qty"] if d["in"] else "nein") for n, d in tr["konten"].items()),
            "Ziel %.0f %% / Stop %.0f %%, Ø %+.2f R" % (100 * pt, 100 * fc["p_stop"], fc["avg_r"])
            if pt is not None else "keine (%s)" % fc.get("error")))
     return None
@@ -371,9 +385,10 @@ def close_trade(state, tr, bid, reason):
     gross = (bid - tr["entry"]) * tr["qty"]
     tr["pnl"] = round(gross - 2 * CFG["fee_eur"], 2)
     tr["r"] = round(tr["pnl"] / tr["risk_eur"], 2) if tr["risk_eur"] else 0
-    if tr.get("in_konto"):
-        tr["konto_pnl"] = round((bid - tr["entry"]) * tr["konto_qty"] - 2 * CFG["fee_eur"], 2)
-        tr["konto_r"] = round(tr["konto_pnl"] / tr["konto_risk_eur"], 2) if tr["konto_risk_eur"] else 0
+    for d in (tr.get("konten") or {}).values():
+        if d.get("in"):
+            d["pnl"] = round((bid - tr["entry"]) * d["qty"] - 2 * CFG["fee_eur"], 2)
+            d["r"] = round(d["pnl"] / d["risk"], 2) if d["risk"] else 0
     log(state, "VERKAUF %d %s zu %.2f EUR (%s): %+.2f EUR nach Gebuehren"
         % (tr["qty"], tr["symbol"], bid, reason, tr["pnl"]))
 
@@ -549,9 +564,12 @@ def forecast_eval(trades):
 def snapshot():
     s = load(STATE, {"trades": [], "log": [], "rejected": []})
     s["stats_all"] = stats(s["trades"])
-    s["stats_skill"] = stats([dict(x, qty=x["konto_qty"], pnl=x.get("konto_pnl"), r=x.get("konto_r"))
-                              for x in s["trades"] if x.get("in_konto")])
-    s["konto"] = konto_status(s["trades"])
+    s["konten"] = []
+    for k in konten_cfg():
+        ks = konto_status(s["trades"], k)
+        ks["stats"] = stats([dict(x, qty=kd(x, k["name"])["qty"], pnl=kd(x, k["name"]).get("pnl"),
+                                  r=kd(x, k["name"]).get("r")) for x in s["trades"] if kd(x, k["name"])])
+        s["konten"].append(ks)
     s["forecast_eval"] = forecast_eval(s["trades"])
     s["now_de"] = datetime.now(DE).strftime("%d.%m.%Y %H:%M:%S")
     s["now_ny"] = now_ny().strftime("%H:%M:%S")
@@ -561,11 +579,10 @@ def snapshot():
 
 def cmd_stats():
     s = snapshot()
-    ko = s["konto"]
-    print("Spielgeld-Konto: Start %.2f EUR, jetzt %.2f EUR (%+.2f %%), frei %.2f EUR"
-          % (ko["start"], ko["equity"], ko["return_pct"], ko["cash"]))
-    for k, label in (("stats_all", "Alle Signale"), ("stats_skill", "Spielgeld-Konto")):
-        v = s[k]
+    for ko in s["konten"]:
+        print("Konto %-10s Start %.2f EUR, jetzt %.2f EUR (%+.2f %%), frei %.2f EUR"
+              % (ko["name"], ko["start"], ko["equity"], ko["return_pct"], ko["cash"]))
+    for label, v in [("Alle Signale", s["stats_all"])] + [("Konto " + k["name"], k["stats"]) for k in s["konten"]]:
         print("%-22s %d Trades, Gewinnquote %s %%, Ziel %d / Stop %d / Glatt %d, Netto %+.2f EUR, "
               "Profitfaktor %s" % (label, v["n"], v["winrate"], v["targets"], v["stops"], v["flat"],
                                    v["pnl"], v["pf"]))
