@@ -97,7 +97,7 @@
    "target": 396.51,
    "risk_eur": 30.62,
    "status": "open",
-   "last_bid": 390.0,
+   "last_bid": 390.15,
    "last_time": "",
    "stop_usd": 418.74,
    "target_usd": 429.06,
@@ -167,7 +167,7 @@
    "target": 83.55,
    "risk_eur": 41.6,
    "status": "open",
-   "last_bid": 81.8,
+   "last_bid": 81.6,
    "last_time": "",
    "stop_usd": 87.7,
    "target_usd": 90.55,
@@ -228,7 +228,7 @@
    "target": 88.85,
    "risk_eur": 21.32,
    "status": "open",
-   "last_bid": 87.83,
+   "last_bid": 87.86,
    "last_time": "",
    "stop_usd": 94.89,
    "target_usd": 96.39,
@@ -275,9 +275,75 @@
      "note": "schon 3 Trades heute"
     }
    }
+  },
+  {
+   "id": "20261202-UNH",
+   "day": "2026-12-02",
+   "symbol": "UNH",
+   "name": "UNITEDHEALTH GROUP DL-,01",
+   "isin": "US91324P1021",
+   "ls_id": 45920,
+   "link": "/de/aktie/unitedhealth-group-aktie",
+   "signal_at": "10:45 AM",
+   "signal_usd": 357.84,
+   "or_high": 357.5,
+   "or_low": 351.19,
+   "qty": 11,
+   "entry": 330.2,
+   "entry_time": "16:46:40",
+   "spread_entry": 1.6,
+   "stop": 326.98,
+   "target": 336.64,
+   "risk_eur": 37.42,
+   "status": "open",
+   "last_bid": 328.8,
+   "last_time": "",
+   "stop_usd": 354.35,
+   "target_usd": 364.82,
+   "forecast": {
+    "p_target": 0.1035,
+    "p_stop": 0.3827,
+    "p_neither": 0.5138,
+    "avg_r": 0.053,
+    "hist_triggered": 30,
+    "hist_target": 1,
+    "hist_stop": 10,
+    "hist_avg_r": -0.154,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 21 % (target first 10.3 % vs stop first 38.3 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [
+     "capital"
+    ],
+    "top": [
+     "UnitedHealth Gets Booted Off Goldman Conviction List. 5 Stocks It Added.",
+     "The 3 Highest-Yielding Dividend Stocks Among Ken Fisher’s Top Holdings"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "02.12. 16:46:40  KAUF 11 UNH zu 330.20 EUR (Brief), Stop 326.98, Ziel 336.64, Risiko 37.42 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 10 % / Stop 38 %, Ø +0.05 R",
+  "02.12. 16:46:37  Scan 10:45 NY: 83 Ausbrueche bisher, 1 neu",
   "02.12. 16:41:10  Scan 10:40 NY: 71 Ausbrueche bisher, 0 neu",
   "02.12. 16:36:35  KAUF 42 KO zu 87.93 EUR (Brief), Stop 87.47, Ziel 88.85, Risiko 21.32 EUR, 200 EUR: nein, 500 EUR: 4 Stk, 5.000 EUR: 42 Stk, 10.000 EUR: nein | Prognose: Ziel 11 % / Stop 37 %, Ø +0.06 R",
   "02.12. 16:36:32  DOCU uebersprungen: Stop zu eng fuer den Spread (0.54 EUR Risiko, 0.30 EUR Spread)",
@@ -324,12 +390,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-02 10:44:36",
+ "clock_ny": "2026-12-02 10:49:51",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:40",
-  "hits": 71,
-  "fresh": 0,
+  "at": "10:45",
+  "hits": 83,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
