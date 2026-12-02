@@ -97,7 +97,7 @@
    "target": 396.51,
    "risk_eur": 30.62,
    "status": "open",
-   "last_bid": 390.35,
+   "last_bid": 390.4,
    "last_time": "",
    "stop_usd": 418.74,
    "target_usd": 429.06,
@@ -167,7 +167,7 @@
    "target": 83.55,
    "risk_eur": 41.6,
    "status": "open",
-   "last_bid": 81.4,
+   "last_bid": 81.2,
    "last_time": "",
    "stop_usd": 87.7,
    "target_usd": 90.55,
@@ -228,7 +228,7 @@
    "target": 88.85,
    "risk_eur": 21.32,
    "status": "open",
-   "last_bid": 88.07,
+   "last_bid": 88.06,
    "last_time": "",
    "stop_usd": 94.89,
    "target_usd": 96.39,
@@ -296,7 +296,7 @@
    "target": 336.64,
    "risk_eur": 37.42,
    "status": "open",
-   "last_bid": 329.0,
+   "last_bid": 329.8,
    "last_time": "",
    "stop_usd": 354.35,
    "target_usd": 364.82,
@@ -494,7 +494,7 @@
    "target": 404.45,
    "risk_eur": 26.75,
    "status": "open",
-   "last_bid": 398.1,
+   "last_bid": 398.15,
    "last_time": "",
    "stop_usd": 429.5,
    "target_usd": 438.44,
@@ -544,6 +544,7 @@
   }
  ],
  "log": [
+  "02.12. 17:56:23  Scan 11:55 NY: 80 Ausbrueche bisher, 0 neu",
   "02.12. 17:51:39  Scan 11:50 NY: 80 Ausbrueche bisher, 0 neu",
   "02.12. 17:49:34  VERKAUF 23 GILD zu 161.58 EUR (Stop): -26.84 EUR nach Gebuehren",
   "02.12. 17:46:20  Scan 11:45 NY: 67 Ausbrueche bisher, 0 neu",
@@ -624,10 +625,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-02 11:54:12",
+ "clock_ny": "2026-12-02 11:59:22",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:50",
+  "at": "11:55",
   "hits": 80,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
@@ -681,8 +682,8 @@
    "realized": -4.28,
    "cash": 60.2,
    "invested": 435.52,
-   "equity": 491.88,
-   "return_pct": -1.62,
+   "equity": 491.64,
+   "return_pct": -1.67,
    "risk_eur": 4.96,
    "open": 2,
    "cfg": {
@@ -711,8 +712,8 @@
    "realized": -27.08,
    "cash": 107.41,
    "invested": 4865.51,
-   "equity": 4975.4,
-   "return_pct": -0.49,
+   "equity": 4975.13,
+   "return_pct": -0.5,
    "risk_eur": 49.73,
    "open": 2,
    "cfg": {
@@ -741,7 +742,7 @@
    "realized": -52.16,
    "cash": 7523.14,
    "invested": 2424.7,
-   "equity": 9944.64,
+   "equity": 9944.74,
    "return_pct": -0.55,
    "risk_eur": 99.48,
    "open": 2,
@@ -815,8 +816,8 @@
    "pf": null
   }
  },
- "now_de": "02.12.2026 17:54:39",
- "now_ny": "11:54:39",
+ "now_de": "02.12.2026 17:59:49",
+ "now_ny": "11:59:49",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
