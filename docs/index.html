@@ -35,6 +35,12 @@ th{font-size:12px;color:var(--muted);font-weight:500}
 .log{font:12px/1.6 ui-monospace,Menlo,monospace;max-height:260px;overflow:auto;color:var(--muted);white-space:pre-wrap}
 .empty{color:var(--muted);padding:8px 0}
 svg{width:100%;height:140px;display:block}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 14px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--chip)}
+.ctl label{font-weight:600}
+.ctl input[type=range]{flex:1;min-width:180px;accent-color:var(--accent)}
+.ctl .val{font-size:20px;font-weight:650;min-width:64px;font-variant-numeric:tabular-nums}
+.ctl button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:5px 10px;cursor:pointer}
+.ctl .hint{flex-basis:100%;font-size:12px;color:var(--muted)}
 .note{font-size:12px;color:var(--muted);margin-top:8px}
 </style>
 </head>
@@ -48,6 +54,13 @@ svg{width:100%;height:140px;display:block}
 
 <section class="card">
   <h2>Deine Spielgeld-Konten – dieselben Signale, unterschiedlich viel Geld</h2>
+  <div class="ctl">
+    <label for="risk">Risiko pro Trade</label>
+    <input type="range" id="risk" min="0.5" max="10" step="0.5" value="1">
+    <span class="val" id="riskVal">1 %</span>
+    <button type="button" id="riskReset">wie in der Cloud</button>
+    <span class="hint" id="riskHint"></span>
+  </div>
   <div class="scroll" id="konten"></div>
   <p class="note" id="kontoNote"></p>
 </section>
@@ -125,8 +138,68 @@ function renderFc(f){
     f.buckets.map(b=>`<tr><td>${b.range}</td><td>${b.n}</td><td>${b.pred.toLocaleString("de-DE")} %</td><td><b>${b.real.toLocaleString("de-DE")} %</b></td><td class="${cls(b.pnl)}">${sign(b.pnl)}</td></tr>`).join("") + "</table></div>" : "");
 }
 
-function renderKonten(list){
-  if (!list || !list.length) return;
+// Rechnet alle bisherigen Trades fuer ein Konto mit beliebigem Risiko nach – gleiche Regeln wie der Simulator:
+// Risiko = % vom Konto (Start + realisiert), 2 x Gebuehr, max. Positionsgroesse, freies Geld, Trades/Tag, Tagesverlust.
+function simulateKonto(trades, k, pct, cfg){
+  const fee = cfg.fee_eur, maxPosPct = cfg.max_position_pct, start = +k.start;
+  const ts = (d, t) => `${d} ${t||"99:99:99"}`;
+  const ev = [];
+  trades.forEach((t,i) => {
+    ev.push({at: ts(t.day, t.entry_time), kind: 1, i});
+    if (t.status === "closed") ev.push({at: ts(t.day, t.exit_time), kind: 0, i});
+  });
+  // gleiche Sekunde: andere Verkaeufe vor dem Kauf (Geld wird frei), der eigene Verkauf aber nach dem eigenen Kauf
+  ev.sort((a,b) => a.at < b.at ? -1 : a.at > b.at ? 1 : a.i === b.i ? b.kind - a.kind : a.kind - b.kind);
+  let realized = 0; const pos = {}; const closed = []; const perDay = {};
+  for (const e of ev){
+    const t = trades[e.i];
+    if (e.kind === 0){
+      const p = pos[e.i]; if (!p) continue;
+      const pnl = (t.exit - t.entry) * p.qty - 2*fee;
+      realized += pnl; delete pos[e.i];
+      closed.push({pnl, r: p.risk ? pnl/p.risk : 0, reason: t.exit_reason});
+      const d = perDay[t.day]; if (pnl < 0) d.loss -= pnl;
+      continue;
+    }
+    const d = perDay[t.day] ??= {n:0, loss:0};
+    if (d.n >= k.cfg.max_trades_pro_tag || d.loss >= start * k.cfg.max_tagesverlust_prozent/100) continue;
+    const invested = Object.values(pos).reduce((a,p) => a + p.entry*p.qty + fee, 0);
+    const cash = start + realized - invested;
+    const riskEur = (start + realized) * pct/100, riskSh = t.entry - t.stop;
+    const budget = riskEur - 2*fee;
+    if (budget <= 0 || riskSh <= 0) continue;
+    const qty = Math.min(Math.floor(budget/riskSh), Math.floor((start+realized)*maxPosPct/100/t.entry), Math.floor((cash-fee)/t.entry));
+    if (qty < 1) continue;
+    d.n++; pos[e.i] = {qty, entry: t.entry, risk: qty*riskSh + 2*fee};
+  }
+  const open = Object.entries(pos);
+  const invested = open.reduce((a,[,p]) => a + p.entry*p.qty + fee, 0);
+  const unreal = open.reduce((a,[i,p]) => a + ((trades[i].last_bid ?? p.entry) - p.entry)*p.qty - 2*fee, 0);
+  const equity = start + realized + unreal, n = closed.length, wins = closed.filter(c=>c.pnl>0).length;
+  return {name: k.name, cfg: k.cfg, start, equity, cash: start + realized - invested, invested, open: open.length,
+    return_pct: +(100*(equity/start-1)).toFixed(2), risk_eur: (start+realized)*pct/100,
+    stats: {n, winrate: n ? +(100*wins/n).toFixed(1) : null,
+      targets: closed.filter(c=>c.reason==="Ziel").length, stops: closed.filter(c=>c.reason==="Stop").length,
+      flat: closed.filter(c=>(c.reason||"").startsWith("Glatt")).length,
+      pnl: closed.reduce((a,c)=>a+c.pnl,0), fees: 2*fee*n, avg_r: n ? +(closed.reduce((a,c)=>a+c.r,0)/n).toFixed(2) : null}};
+}
+
+let lastData = null, riskPct = null;
+const cloudPct = d => d.konten?.[0]?.cfg?.risiko_pro_trade_prozent ?? 1;
+const riskEl = document.getElementById("risk");
+try { const v = parseFloat(localStorage.getItem("trsim-risk")); if (v) riskPct = v; } catch(e) {}
+riskEl.addEventListener("input", () => { riskPct = parseFloat(riskEl.value); try { localStorage.setItem("trsim-risk", riskPct); } catch(e) {} if (lastData) renderKonten(lastData); });
+document.getElementById("riskReset").addEventListener("click", () => { riskPct = null; try { localStorage.removeItem("trsim-risk"); } catch(e) {} if (lastData) renderKonten(lastData); });
+
+function renderKonten(d){
+  if (!d.konten || !d.konten.length) return;
+  const cp = cloudPct(d), pct = riskPct ?? cp, sameAsCloud = Math.abs(pct - cp) < 1e-9;
+  riskEl.value = pct;
+  document.getElementById("riskVal").textContent = pct.toLocaleString("de-DE") + " %";
+  document.getElementById("riskHint").textContent = sameAsCloud
+    ? `So handelt die Cloud gerade (${cp.toLocaleString("de-DE")} %). Schieb den Regler, um alle bisherigen Trades mit anderem Risiko nachzurechnen.`
+    : `Was-wäre-wenn: alle bisherigen Trades mit ${pct.toLocaleString("de-DE")} % statt ${cp.toLocaleString("de-DE")} % Risiko nachgerechnet. Die Cloud handelt weiter mit ${cp.toLocaleString("de-DE")} % (ändern in trader/tr_sim/konto.json).`;
+  const list = d.konten.map(k => simulateKonto(d.trades, k, pct, d.cfg));
   const pctTxt = v => `<span class="${cls(v)}">${v>0?"+":""}${(v??0).toLocaleString("de-DE")} %</span>`;
   const rows = [
     ["Kontostand", k => `<b class="${cls(k.equity-k.start)}">${eur(k.equity)} €</b>`],
@@ -134,7 +207,7 @@ function renderKonten(list){
     ["Startkapital", k => eur(k.start)+" €"],
     ["Freies Geld", k => eur(k.cash)+" €"],
     ["Investiert", k => `${eur(k.invested)} € <span class="muted">(${k.open} offen)</span>`],
-    ["Risiko nächster Trade", k => eur(k.risk_eur)+" €"],
+    ["Risiko nächster Trade", k => eur(k.risk_eur)+" €" + (k.risk_eur - 2*d.cfg.fee_eur <= 0 ? ` <span class="down" title="Die 2 € Gebühren sind schon so hoch wie das Risiko">kein Trade möglich</span>` : "")],
     ["Abgeschlossene Trades", k => k.stats.n],
     ["Gewinnquote", k => k.stats.winrate==null ? "–" : k.stats.winrate.toLocaleString("de-DE")+" %"],
     ["Ziel / Stop / Glatt", k => `${k.stats.targets} / ${k.stats.stops} / ${k.stats.flat}`],
@@ -144,11 +217,12 @@ function renderKonten(list){
   ];
   document.getElementById("konten").innerHTML = `<table><tr><th class="l"></th>${list.map(k=>`<th>Konto ${esc(k.name)}</th>`).join("")}</tr>` +
     rows.map(([l,f]) => `<tr><td class="l">${l}</td>${list.map(k=>`<td>${f(k)}</td>`).join("")}</tr>`).join("") + "</table>";
-  document.getElementById("kontoNote").textContent = "Regeln je Konto: " + list.map(k => `${k.name}: ${k.cfg.risiko_pro_trade_prozent} % Risiko je Trade, max. ${k.cfg.max_trades_pro_tag} Trades/Tag, Schluss ab ${k.cfg.max_tagesverlust_prozent} % Tagesverlust`).join(" · ") + ". Ändern oder weitere Konten anlegen in trader/tr_sim/konto.json.";
+  const c0 = d.konten[0].cfg;
+  document.getElementById("kontoNote").textContent = `Regeln: max. ${c0.max_trades_pro_tag} Trades/Tag, Schluss ab ${c0.max_tagesverlust_prozent} % Tagesverlust, max. ${d.cfg.max_position_pct} % des Kontos in einer Position, 1 € Gebühr je Order. Konten und Cloud-Risiko ändern in trader/tr_sim/konto.json.`;
 }
 
 function render(d){
-  renderKonten(d.konten);
+  lastData = d; renderKonten(d);
   renderFc(d.forecast_eval);
   const open = d.trades.filter(t=>t.status==="open");
   const closed = d.trades.filter(t=>t.status==="closed").slice().reverse();
