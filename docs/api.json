@@ -11,7 +11,7 @@
  "rejected": [],
  "watchlist": 135,
  "clock_ny": "2026-12-02 04:47:12",
- "status": "Cloud-Lauf pausiert, der naechste Lauf uebernimmt",
+ "status": "Boerse zu, naechster Cloud-Lauf ab 14:10 Uhr (Mo-Fr)",
  "stats_all": {
   "n": 0,
   "wins": 0,
@@ -37,16 +37,16 @@
   "pf": null
  },
  "konto": {
-  "start": 5000.0,
+  "start": 500.0,
   "realized": 0,
-  "cash": 5000.0,
+  "cash": 500.0,
   "invested": 0,
-  "equity": 5000.0,
+  "equity": 500.0,
   "return_pct": 0.0,
-  "risk_eur": 50.0,
+  "risk_eur": 5.0,
   "open": 0,
   "cfg": {
-   "startkapital_eur": 5000,
+   "startkapital_eur": 500,
    "risiko_pro_trade_prozent": 1.0,
    "max_trades_pro_tag": 3,
    "max_tagesverlust_prozent": 3.0
@@ -80,11 +80,13 @@
    "pf": null
   }
  },
- "now_de": "02.12.2026 10:47:32",
- "now_ny": "04:47:32",
+ "now_de": "02.12.2026 12:17:25",
+ "now_ny": "06:17:25",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
+  "research_risk_eur": 50.0,
+  "research_max_position_eur": 3750.0,
   "target_r": 2.0,
   "max_trades_per_day": 15,
   "no_entries_after": "15:30",
