@@ -97,7 +97,7 @@
    "target": 396.51,
    "risk_eur": 30.62,
    "status": "open",
-   "last_bid": 390.15,
+   "last_bid": 389.5,
    "last_time": "",
    "stop_usd": 418.74,
    "target_usd": 429.06,
@@ -228,7 +228,7 @@
    "target": 88.85,
    "risk_eur": 21.32,
    "status": "open",
-   "last_bid": 87.86,
+   "last_bid": 87.83,
    "last_time": "",
    "stop_usd": 94.89,
    "target_usd": 96.39,
@@ -296,7 +296,7 @@
    "target": 336.64,
    "risk_eur": 37.42,
    "status": "open",
-   "last_bid": 328.8,
+   "last_bid": 329.0,
    "last_time": "",
    "stop_usd": 354.35,
    "target_usd": 364.82,
@@ -342,6 +342,7 @@
   }
  ],
  "log": [
+  "02.12. 16:51:30  Scan 10:50 NY: 81 Ausbrueche bisher, 0 neu",
   "02.12. 16:46:40  KAUF 11 UNH zu 330.20 EUR (Brief), Stop 326.98, Ziel 336.64, Risiko 37.42 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 10 % / Stop 38 %, Ø +0.05 R",
   "02.12. 16:46:37  Scan 10:45 NY: 83 Ausbrueche bisher, 1 neu",
   "02.12. 16:41:10  Scan 10:40 NY: 71 Ausbrueche bisher, 0 neu",
@@ -390,12 +391,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-02 10:49:51",
+ "clock_ny": "2026-12-02 10:55:05",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:45",
-  "hits": 83,
-  "fresh": 1,
+  "at": "10:50",
+  "hits": 81,
+  "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
