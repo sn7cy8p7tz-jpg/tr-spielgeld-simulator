@@ -1,0 +1,1112 @@
+{
+ "TSLA": {
+  "ok": true,
+  "id": 41933,
+  "isin": "US88160R1014",
+  "name": "TESLA INC. DL -,001",
+  "link": "/de/aktie/tesla-motors-aktie",
+  "check": "L&S 386.12 EUR vs Yahoo 424.46 USD / 1.0868 = 390.56 EUR"
+ },
+ "AAPL": {
+  "ok": true,
+  "id": 41780,
+  "isin": "US0378331005",
+  "name": "Apple Inc.",
+  "link": "/de/aktie/apple-aktie",
+  "check": "L&S 324.68 EUR vs Yahoo 351.19 USD / 1.0868 = 323.14 EUR"
+ },
+ "GOOGL": {
+  "ok": true,
+  "id": 162462,
+  "isin": "US02079K1079",
+  "name": "ALPHABET INC.CL.C DL-,001",
+  "link": "/de/aktie/alphabet-c-aktie",
+  "check": "L&S 269.57 EUR vs Yahoo 299.98 USD / 1.0868 = 276.02 EUR"
+ },
+ "SOFI": {
+  "ok": true,
+  "id": 1579533,
+  "isin": "US83406F1021",
+  "name": "SOFI TECHNOLOGIES",
+  "link": "/de/aktie/1579533",
+  "check": "L&S 12.63 EUR vs Yahoo 13.85 USD / 1.0868 = 12.74 EUR"
+ },
+ "TSM": {
+  "ok": true,
+  "id": 308950,
+  "isin": "US8740391003",
+  "name": "TAIWAN SEMICON.MANU.ADR/5",
+  "link": "/de/aktie/308950",
+  "check": "L&S 342.50 EUR vs Yahoo 378.32 USD / 1.0868 = 348.10 EUR"
+ },
+ "XYZ": {
+  "ok": true,
+  "id": 271725,
+  "isin": "US8522341036",
+  "name": "BLOCK INC. A",
+  "link": "/de/aktie/square-aktie",
+  "check": "L&S 72.90 EUR vs Yahoo 79.51 USD / 1.0868 = 73.16 EUR"
+ },
+ "BA": {
+  "ok": true,
+  "id": 44606,
+  "isin": "US0970231058",
+  "name": "BOEING CO. DL 5",
+  "link": "/de/aktie/boeing-co-dl-5-aktie",
+  "check": "L&S 159.77 EUR vs Yahoo 173.57 USD / 1.0868 = 159.71 EUR"
+ },
+ "C": {
+  "ok": true,
+  "id": 41774,
+  "isin": "US1729674242",
+  "name": "CITIGROUP INC. DL -,01",
+  "link": "/de/aktie/citigroup-dl-01-aktie",
+  "check": "L&S 109.69 EUR vs Yahoo 119.09 USD / 1.0868 = 109.58 EUR"
+ },
+ "MSFT": {
+  "ok": true,
+  "id": 42026,
+  "isin": "US5949181045",
+  "name": "MICROSOFT    DL-,00000625",
+  "link": "/de/aktie/microsoft-dl-001-aktie",
+  "check": "L&S 438.68 EUR vs Yahoo 475.46 USD / 1.0868 = 437.49 EUR"
+ },
+ "NVDA": {
+  "ok": true,
+  "id": 43763,
+  "isin": "US67066G1040",
+  "name": "NVIDIA CORP.      DL-,001",
+  "link": "/de/aktie/nvidia-dl-01-aktie",
+  "check": "L&S 141.30 EUR vs Yahoo 156.67 USD / 1.0868 = 144.16 EUR"
+ },
+ "AMZN": {
+  "ok": true,
+  "id": 41786,
+  "isin": "US0231351067",
+  "name": "AMAZON.COM INC.    DL-,01",
+  "link": "/de/aktie/amazon-com-dl-01-aktie",
+  "check": "L&S 241.05 EUR vs Yahoo 262.48 USD / 1.0868 = 241.52 EUR"
+ },
+ "META": {
+  "ok": true,
+  "id": 41765,
+  "isin": "US30303M1027",
+  "name": "META PLATF.  A DL-,000006",
+  "link": "/de/aktie/facebook-aktie",
+  "check": "L&S 591.35 EUR vs Yahoo 647.97 USD / 1.0868 = 596.22 EUR"
+ },
+ "AVGO": {
+  "ok": true,
+  "id": 604621,
+  "isin": "US11135F1012",
+  "name": "BROADCOM INC.     DL-,001",
+  "link": "/de/aktie/604621",
+  "check": "L&S 307.80 EUR vs Yahoo 341.86 USD / 1.0868 = 314.56 EUR"
+ },
+ "AMD": {
+  "ok": true,
+  "id": 41789,
+  "isin": "US0079031078",
+  "name": "ADVANCED MIC.DEV.  DL-,01",
+  "link": "/de/aktie/advanced-mic-dev-dl-01-aktie",
+  "check": "L&S 411.30 EUR vs Yahoo 463.70 USD / 1.0866 = 426.74 EUR"
+ },
+ "NFLX": {
+  "ok": true,
+  "id": 41939,
+  "isin": "US64110L1061",
+  "name": "NETFLIX INC.      DL-,001",
+  "link": "/de/aktie/netflix-aktie",
+  "check": "L&S 56.49 EUR vs Yahoo 61.02 USD / 1.0868 = 56.15 EUR"
+ },
+ "ADBE": {
+  "ok": true,
+  "id": 44597,
+  "isin": "US00724F1012",
+  "name": "ADOBE INC.",
+  "link": "/de/aktie/adobe-systems-aktie",
+  "check": "L&S 206.03 EUR vs Yahoo 223.14 USD / 1.0868 = 205.32 EUR"
+ },
+ "CRM": {
+  "ok": true,
+  "id": 43904,
+  "isin": "US79466L3024",
+  "name": "SALESFORCE.COM    DL-,001",
+  "link": "/de/aktie/salesforce-aktie",
+  "check": "L&S 180.05 EUR vs Yahoo 194.49 USD / 1.0868 = 178.96 EUR"
+ },
+ "ORCL": {
+  "ok": true,
+  "id": 41996,
+  "isin": "US68389X1054",
+  "name": "ORACLE CORP.       DL-,01",
+  "link": "/de/aktie/oracle-dl-01-aktie",
+  "check": "L&S 98.92 EUR vs Yahoo 109.23 USD / 1.0868 = 100.51 EUR"
+ },
+ "INTC": {
+  "ok": true,
+  "id": 42023,
+  "isin": "US4581401001",
+  "name": "INTEL CORP.       DL-,001",
+  "link": "/de/aktie/intel-dl-001-aktie",
+  "check": "L&S 55.48 EUR vs Yahoo 62.54 USD / 1.0866 = 57.56 EUR"
+ },
+ "QCOM": {
+  "ok": true,
+  "id": 41753,
+  "isin": "US7475251036",
+  "name": "QUALCOMM INC.    DL-,0001",
+  "link": "/de/aktie/qualcomm-dl-0001-aktie",
+  "check": "L&S 154.60 EUR vs Yahoo 170.67 USD / 1.0868 = 157.04 EUR"
+ },
+ "MU": {
+  "ok": true,
+  "id": 52571,
+  "isin": "US5951121038",
+  "name": "MICRON TECHN. INC. DL-,10",
+  "link": "/de/aktie/micron-techn-dl-10-aktie",
+  "check": "L&S 656.50 EUR vs Yahoo 731.58 USD / 1.0868 = 673.15 EUR"
+ },
+ "TXN": {
+  "ok": true,
+  "id": 41963,
+  "isin": "US8825081040",
+  "name": "TEXAS INSTR.         DL 1",
+  "link": "/de/aktie/texas-instr-dl-1-aktie",
+  "check": "L&S 267.70 EUR vs Yahoo 295.00 USD / 1.0868 = 271.44 EUR"
+ },
+ "AMAT": {
+  "ok": true,
+  "id": 54050,
+  "isin": "US0382221051",
+  "name": "APPLIED MATERIALS INC.",
+  "link": "/de/aktie/applied-materials-aktie",
+  "check": "L&S 308.18 EUR vs Yahoo 345.56 USD / 1.0868 = 317.96 EUR"
+ },
+ "LRCX": {
+  "ok": true,
+  "id": 3383719,
+  "isin": "US5128073062",
+  "name": "LAM RESEARCH CORP. NEW",
+  "link": "/de/aktie/3383719",
+  "check": "L&S 184.50 EUR vs Yahoo 207.14 USD / 1.0868 = 190.60 EUR"
+ },
+ "KLAC": {
+  "ok": true,
+  "id": 284804,
+  "isin": "US4824801009",
+  "name": "KLA CORP.        DL -,001",
+  "link": "/de/aktie/284804",
+  "check": "L&S 136.35 EUR vs Yahoo 152.66 USD / 1.0868 = 140.47 EUR"
+ },
+ "MRVL": {
+  "ok": true,
+  "id": 1449099,
+  "isin": "US5738741041",
+  "name": "MARVELL TECH. GRP DL-,002",
+  "link": "/de/aktie/1449099",
+  "check": "L&S 130.22 EUR vs Yahoo 153.67 USD / 1.0866 = 141.42 EUR"
+ },
+ "ARM": {
+  "ok": true,
+  "id": 176724,
+  "isin": "US04247X1028",
+  "name": "ARMSTRONG WLD IND. NEW",
+  "link": "/de/aktie/armstrong-world-industries-aktie",
+  "check": "L&S 169.00 EUR vs Yahoo 179.48 USD / 1.0868 = 165.15 EUR"
+ },
+ "SMCI": {
+  "ok": true,
+  "id": 3378406,
+  "isin": "US86800U3023",
+  "name": "SUPER MICRO O.N.",
+  "link": "/de/aktie/3378406",
+  "check": "L&S 22.78 EUR vs Yahoo 25.62 USD / 1.0868 = 23.58 EUR"
+ },
+ "PLTR": {
+  "ok": true,
+  "id": 1241119,
+  "isin": "US69608A1088",
+  "name": "PALANTIR TECHNOLOGIES INC",
+  "link": "/de/aktie/1241119",
+  "check": "L&S 164.89 EUR vs Yahoo 180.55 USD / 1.0868 = 166.13 EUR"
+ },
+ "SNOW": {
+  "ok": true,
+  "id": 1231791,
+  "isin": "US8334451098",
+  "name": "SNOWFLAKE INC. A DL-,0001",
+  "link": "/de/aktie/1231791",
+  "check": "L&S 274.00 EUR vs Yahoo 299.72 USD / 1.0868 = 275.78 EUR"
+ },
+ "CRWD": {
+  "ok": true,
+  "id": 886944,
+  "isin": "US22788C1053",
+  "name": "CROWDSTRIKE HLD. DL-,0005",
+  "link": "/de/aktie/886944",
+  "check": "L&S 208.05 EUR vs Yahoo 232.97 USD / 1.0868 = 214.36 EUR"
+ },
+ "PANW": {
+  "ok": true,
+  "id": 56456,
+  "isin": "US6974351057",
+  "name": "PALO ALTO NETWKS DL-,0001",
+  "link": "/de/aktie/palo-alto-networks-aktie",
+  "check": "L&S 358.95 EUR vs Yahoo 397.57 USD / 1.0868 = 365.82 EUR"
+ },
+ "ZS": {
+  "ok": true,
+  "id": 964132,
+  "isin": "US98980G1022",
+  "name": "ZSCALER INC.      DL-,001",
+  "link": "/de/aktie/964132",
+  "check": "L&S 231.75 EUR vs Yahoo 257.89 USD / 1.0868 = 237.29 EUR"
+ },
+ "NET": {
+  "ok": true,
+  "id": 1189460,
+  "isin": "US18915M1071",
+  "name": "CLOUDFLARE INC. A DL-,001",
+  "link": "/de/aktie/1189460",
+  "check": "L&S 298.10 EUR vs Yahoo 332.50 USD / 1.0868 = 305.94 EUR"
+ },
+ "DDOG": {
+  "ok": true,
+  "id": 1187399,
+  "isin": "US23804L1035",
+  "name": "DATADOG INC.  A DL-,00001",
+  "link": "/de/aktie/1187399",
+  "check": "L&S 167.40 EUR vs Yahoo 184.87 USD / 1.0868 = 170.10 EUR"
+ },
+ "SHOP": {
+  "ok": true,
+  "id": 174831,
+  "isin": "CA82509L1076",
+  "name": "SHOPIFY A SUB.VTG",
+  "link": "/de/aktie/shopify-aktie",
+  "check": "L&S 128.14 EUR vs Yahoo 140.88 USD / 1.0868 = 129.63 EUR"
+ },
+ "UBER": {
+  "ok": true,
+  "id": 858912,
+  "isin": "US90353T1007",
+  "name": "UBER TECH.      DL-,00001",
+  "link": "/de/aktie/858912",
+  "check": "L&S 60.66 EUR vs Yahoo 65.96 USD / 1.0868 = 60.69 EUR"
+ },
+ "LYFT": {
+  "ok": true,
+  "id": 832005,
+  "isin": "US55087P1049",
+  "name": "LYFT INC. CL.A -,00001",
+  "link": "/de/aktie/832005",
+  "check": "L&S 15.90 EUR vs Yahoo 17.34 USD / 1.0868 = 15.96 EUR"
+ },
+ "ABNB": {
+  "ok": true,
+  "id": 1302916,
+  "isin": "US0090661010",
+  "name": "AIRBNB INC.     DL-,01",
+  "link": "/de/aktie/1302916",
+  "check": "L&S 170.19 EUR vs Yahoo 184.54 USD / 1.0868 = 169.80 EUR"
+ },
+ "DASH": {
+  "ok": true,
+  "id": 2862702,
+  "isin": "US25809K1051",
+  "name": "DOORDASH INC.CL.A -,00001",
+  "link": "/de/aktie/2862702",
+  "check": "L&S 155.80 EUR vs Yahoo 169.16 USD / 1.0868 = 155.65 EUR"
+ },
+ "COIN": {
+  "ok": true,
+  "id": 1423488,
+  "isin": "US19260Q1076",
+  "name": "COINBASE GLB.CL.A -,00001",
+  "link": "/de/aktie/1423488",
+  "check": "L&S 100.27 EUR vs Yahoo 109.59 USD / 1.0868 = 100.84 EUR"
+ },
+ "HOOD": {
+  "ok": true,
+  "id": 1626099,
+  "isin": "US7707001027",
+  "name": "ROBINH.MKTS CL.A DL-,0001",
+  "link": "/de/aktie/1626099",
+  "check": "L&S 67.17 EUR vs Yahoo 73.83 USD / 1.0866 = 67.95 EUR"
+ },
+ "PYPL": {
+  "ok": true,
+  "id": 104289,
+  "isin": "US70450Y1038",
+  "name": "PAYPAL HDGS INC.DL-,0001",
+  "link": "/de/aktie/paypal-aktie",
+  "check": "L&S 54.95 EUR vs Yahoo 59.64 USD / 1.0868 = 54.88 EUR"
+ },
+ "RBLX": {
+  "ok": true,
+  "id": 3381926,
+  "isin": "US7710491033",
+  "name": "ROBLOX CORP.CL.A DL-,0001",
+  "link": "/de/aktie/3381926",
+  "check": "L&S 52.50 EUR vs Yahoo 58.03 USD / 1.0868 = 53.40 EUR"
+ },
+ "SNAP": {
+  "ok": true,
+  "id": 358272,
+  "isin": "US83304A1060",
+  "name": "SNAP INC. CL.A DL-,00001",
+  "link": "/de/aktie/358272",
+  "check": "L&S 5.41 EUR vs Yahoo 5.94 USD / 1.0868 = 5.47 EUR"
+ },
+ "PINS": {
+  "ok": true,
+  "id": 3331378,
+  "isin": "US72352L1061",
+  "name": "PINTEREST INC.  DL-,00001",
+  "link": "/de/aktie/3331378",
+  "check": "L&S 19.60 EUR vs Yahoo 21.29 USD / 1.0868 = 19.59 EUR"
+ },
+ "SPOT": {
+  "ok": true,
+  "id": 601657,
+  "isin": "LU1778762911",
+  "name": "SPOTIFY TECH. S.A.  EUR 1",
+  "link": "/de/aktie/601657",
+  "check": "L&S 577.00 EUR vs Yahoo 625.15 USD / 1.0868 = 575.22 EUR"
+ },
+ "ROKU": {
+  "ok": false,
+  "name": "Roku Inc",
+  "reason": "bei L&S nicht gefunden oder Kurs passt nicht"
+ },
+ "DKNG": {
+  "ok": true,
+  "id": 1789860,
+  "isin": "US26142V1052",
+  "name": "DRAFTKINGS INC. A  -,0001",
+  "link": "/de/aktie/1789860",
+  "check": "L&S 16.23 EUR vs Yahoo 17.70 USD / 1.0868 = 16.29 EUR"
+ },
+ "MSTR": {
+  "ok": true,
+  "id": 338643,
+  "isin": "US5949724083",
+  "name": "STRATEGY     A NEW DL-001",
+  "link": "/de/aktie/338643",
+  "check": "L&S 77.56 EUR vs Yahoo 85.39 USD / 1.0868 = 78.57 EUR"
+ },
+ "MARA": {
+  "ok": true,
+  "id": 1392706,
+  "isin": "US5657881067",
+  "name": "MARA HOLDINGS",
+  "link": "/de/aktie/1392706",
+  "check": "L&S 5.59 EUR vs Yahoo 6.17 USD / 1.0868 = 5.68 EUR"
+ },
+ "RIOT": {
+  "ok": true,
+  "id": 1495788,
+  "isin": "US7672921050",
+  "name": "RIOT PLATFORMS    DL-,001",
+  "link": "/de/aktie/1495788",
+  "check": "L&S 17.91 EUR vs Yahoo 19.89 USD / 1.0868 = 18.30 EUR"
+ },
+ "RIVN": {
+  "ok": true,
+  "id": 3051106,
+  "isin": "US76954A1034",
+  "name": "RIVIAN AUTOMOT.A DL-,0001",
+  "link": "/de/aktie/3051106",
+  "check": "L&S 11.34 EUR vs Yahoo 12.46 USD / 1.0868 = 11.46 EUR"
+ },
+ "LCID": {
+  "ok": true,
+  "id": 3975277,
+  "isin": "US5494982029",
+  "name": "LUCID GROUP INC. NEW O.N.",
+  "link": "/de/aktie/3975277",
+  "check": "L&S 2.56 EUR vs Yahoo 2.83 USD / 1.0868 = 2.60 EUR"
+ },
+ "NIO": {
+  "ok": true,
+  "id": 800406,
+  "isin": "US62914V1061",
+  "name": "NIO INC.A S.ADR DL-,00025",
+  "link": "/de/aktie/800406",
+  "check": "L&S 2.40 EUR vs Yahoo 2.68 USD / 1.0868 = 2.47 EUR"
+ },
+ "XPEV": {
+  "ok": true,
+  "id": 2840845,
+  "isin": "US98422D1054",
+  "name": "XPENG INC. SP.ADS/2 CL.A",
+  "link": "/de/aktie/2840845",
+  "check": "L&S 7.71 EUR vs Yahoo 8.81 USD / 1.0866 = 8.11 EUR"
+ },
+ "LI": {
+  "ok": true,
+  "id": 1406342,
+  "isin": "US50202M1027",
+  "name": "LI AUTO INC.  (SP.ADR)/2",
+  "link": "/de/aktie/1406342",
+  "check": "L&S 10.85 EUR vs Yahoo 12.12 USD / 1.0868 = 11.15 EUR"
+ },
+ "BABA": {
+  "ok": true,
+  "id": 41783,
+  "isin": "US01609W1027",
+  "name": "ALIBABA GR.HLDG SP.ADR 8",
+  "link": "/de/aktie/alibaba-aktie",
+  "check": "L&S 81.45 EUR vs Yahoo 88.55 USD / 1.0868 = 81.48 EUR"
+ },
+ "JD": {
+  "ok": true,
+  "id": 41699,
+  "isin": "US47215P1066",
+  "name": "JD.COM SP.ADR A1 DL-00002",
+  "link": "/de/aktie/jd-com-aktie",
+  "check": "L&S 23.73 EUR vs Yahoo 26.07 USD / 1.0868 = 23.98 EUR"
+ },
+ "PDD": {
+  "ok": true,
+  "id": 714189,
+  "isin": "US7223041028",
+  "name": "PINDUODUO INC. SP.ADR/4",
+  "link": "/de/aktie/714189",
+  "check": "L&S 81.10 EUR vs Yahoo 88.69 USD / 1.0868 = 81.61 EUR"
+ },
+ "BIDU": {
+  "ok": true,
+  "id": 43007,
+  "isin": "US0567521085",
+  "name": "BAIDU A ADR DL-,000000625",
+  "link": "/de/aktie/baidu-com-aktie",
+  "check": "L&S 61.00 EUR vs Yahoo 65.47 USD / 1.0868 = 60.24 EUR"
+ },
+ "F": {
+  "ok": true,
+  "id": 42002,
+  "isin": "US3453708600",
+  "name": "FORD MOTOR",
+  "link": "/de/aktie/ford-motor-aktie",
+  "check": "L&S 11.32 EUR vs Yahoo 12.32 USD / 1.0868 = 11.34 EUR"
+ },
+ "GM": {
+  "ok": true,
+  "id": 42044,
+  "isin": "US37045V1008",
+  "name": "GENERAL MOTORS",
+  "link": "/de/aktie/general-motors-aktie",
+  "check": "L&S 79.00 EUR vs Yahoo 85.62 USD / 1.0868 = 78.78 EUR"
+ },
+ "DAL": {
+  "ok": true,
+  "id": 46175,
+  "isin": "US2473617023",
+  "name": "DELTA AIR LINES INC.",
+  "link": "/de/aktie/delta-airlines-aktie",
+  "check": "L&S 76.25 EUR vs Yahoo 83.23 USD / 1.0868 = 76.58 EUR"
+ },
+ "UAL": {
+  "ok": true,
+  "id": 51017,
+  "isin": "US9113121068",
+  "name": "UNITED PARCEL SE.B DL-01",
+  "link": "/de/aktie/united-parcel-b-aktie",
+  "check": "L&S 106.05 EUR vs Yahoo 107.18 USD / 1.0866 = 98.64 EUR"
+ },
+ "AAL": {
+  "ok": true,
+  "id": 49733,
+  "isin": "US02376R1023",
+  "name": "AMERICAN AIRLINES GRP",
+  "link": "/de/aktie/american-airlines-aktie",
+  "check": "L&S 11.56 EUR vs Yahoo 12.59 USD / 1.0868 = 11.58 EUR"
+ },
+ "CCL": {
+  "ok": true,
+  "id": 4692040,
+  "isin": "BMG2004J1036",
+  "name": "CARNIVAL CORP. LTD DL-,01",
+  "link": "/de/aktie/4692040",
+  "check": "L&S 27.34 EUR vs Yahoo 29.88 USD / 1.0868 = 27.49 EUR"
+ },
+ "RCL": {
+  "ok": true,
+  "id": 50186,
+  "isin": "LR0008862868",
+  "name": "ROYAL CARIB.CRUISES DL-01",
+  "link": "/de/aktie/royal-carib-aktie",
+  "check": "L&S 303.35 EUR vs Yahoo 331.20 USD / 1.0868 = 304.75 EUR"
+ },
+ "NCLH": {
+  "ok": true,
+  "id": 244599,
+  "isin": "BMG667211046",
+  "name": "NORWEGIAN CRUISE LINE HL.",
+  "link": "/de/aktie/norwegian-cruise-line-holdings-aktie",
+  "check": "L&S 17.39 EUR vs Yahoo 19.05 USD / 1.0868 = 17.53 EUR"
+ },
+ "JPM": {
+  "ok": true,
+  "id": 41756,
+  "isin": "US46625H1005",
+  "name": "JP MORGAN CH. DL 1",
+  "link": "/de/aktie/jp-morgan-ch-dl-1-aktie",
+  "check": "L&S 299.02 EUR vs Yahoo 324.11 USD / 1.0868 = 298.22 EUR"
+ },
+ "BAC": {
+  "ok": true,
+  "id": 42029,
+  "isin": "US0605051046",
+  "name": "BANKAMERICA",
+  "link": "/de/aktie/bankamerica-aktie",
+  "check": "L&S 44.81 EUR vs Yahoo 48.70 USD / 1.0868 = 44.81 EUR"
+ },
+ "WFC": {
+  "ok": true,
+  "id": 42017,
+  "isin": "US9497461015",
+  "name": "WELLS FARGO",
+  "link": "/de/aktie/wells-fargo-aktie",
+  "check": "L&S 75.55 EUR vs Yahoo 81.49 USD / 1.0868 = 74.98 EUR"
+ },
+ "GS": {
+  "ok": true,
+  "id": 44933,
+  "isin": "US38141G1040",
+  "name": "GOLDMAN SACHS",
+  "link": "/de/aktie/goldman-sachs-aktie",
+  "check": "L&S 775.90 EUR vs Yahoo 849.02 USD / 1.0868 = 781.21 EUR"
+ },
+ "MS": {
+  "ok": true,
+  "id": 41999,
+  "isin": "US6174464486",
+  "name": "MORGAN STANLEY",
+  "link": "/de/aktie/morgan-stanley-aktie",
+  "check": "L&S 160.70 EUR vs Yahoo 174.82 USD / 1.0868 = 160.86 EUR"
+ },
+ "SCHW": {
+  "ok": true,
+  "id": 59315,
+  "isin": "US8085131055",
+  "name": "CHARLES SCHWAB CORP",
+  "link": "/de/aktie/charles-schwab-aktie",
+  "check": "L&S 86.25 EUR vs Yahoo 93.50 USD / 1.0868 = 86.03 EUR"
+ },
+ "V": {
+  "ok": true,
+  "id": 46382,
+  "isin": "US92826C8394",
+  "name": "VISA",
+  "link": "/de/aktie/visa-aktie",
+  "check": "L&S 393.10 EUR vs Yahoo 424.97 USD / 1.0868 = 391.03 EUR"
+ },
+ "MA": {
+  "ok": true,
+  "id": 49796,
+  "isin": "US57636Q1040",
+  "name": "MASTERCARD INC.A DL-,0001",
+  "link": "/de/aktie/mastercard-aktie",
+  "check": "L&S 611.30 EUR vs Yahoo 661.42 USD / 1.0868 = 608.59 EUR"
+ },
+ "AXP": {
+  "ok": true,
+  "id": 43100,
+  "isin": "US0258161092",
+  "name": "AMER. EXPRESS DL -,20",
+  "link": "/de/aktie/amer-express-dl-20-aktie",
+  "check": "L&S 291.45 EUR vs Yahoo 314.51 USD / 1.0868 = 289.39 EUR"
+ },
+ "XOM": {
+  "ok": false,
+  "name": "ExxonMobil Holdings Corporation",
+  "reason": "bei L&S nicht gefunden oder Kurs passt nicht"
+ },
+ "CVX": {
+  "ok": true,
+  "id": 45695,
+  "isin": "US1667641005",
+  "name": "CHEVRON",
+  "link": "/de/aktie/chevron-aktie",
+  "check": "L&S 198.87 EUR vs Yahoo 213.61 USD / 1.0868 = 196.55 EUR"
+ },
+ "OXY": {
+  "ok": true,
+  "id": 43163,
+  "isin": "US6745991058",
+  "name": "OCCIDENTAL PET.    DL-,20",
+  "link": "/de/aktie/occidential-petroleum-aktie",
+  "check": "L&S 52.01 EUR vs Yahoo 55.86 USD / 1.0868 = 51.40 EUR"
+ },
+ "COP": {
+  "ok": true,
+  "id": 45398,
+  "isin": "US20825C1045",
+  "name": "CONOCOPHILLIPS",
+  "link": "/de/aktie/conocophillips-aktie",
+  "check": "L&S 130.28 EUR vs Yahoo 140.00 USD / 1.0868 = 128.82 EUR"
+ },
+ "SLB": {
+  "ok": true,
+  "id": 50024,
+  "isin": "AN8068571086",
+  "name": "SLB LTD.           DL-,01",
+  "link": "/de/aktie/schlumberger-aktie",
+  "check": "L&S 45.31 EUR vs Yahoo 49.58 USD / 1.0868 = 45.62 EUR"
+ },
+ "HAL": {
+  "ok": true,
+  "id": 46580,
+  "isin": "US4062161017",
+  "name": "HALLIBURTON CO",
+  "link": "/de/aktie/halliburton-co-aktie",
+  "check": "L&S 30.38 EUR vs Yahoo 32.96 USD / 1.0868 = 30.33 EUR"
+ },
+ "KO": {
+  "ok": true,
+  "id": 42563,
+  "isin": "US1912161007",
+  "name": "COCA-COLA CO. DL-,25",
+  "link": "/de/aktie/coca-cola-co-dl-25-aktie",
+  "check": "L&S 87.23 EUR vs Yahoo 93.98 USD / 1.0868 = 86.47 EUR"
+ },
+ "PEP": {
+  "ok": true,
+  "id": 58808,
+  "isin": "US7134481081",
+  "name": "PEPSICO INC.     DL-,0166",
+  "link": "/de/aktie/pepsico-aktie",
+  "check": "L&S 131.47 EUR vs Yahoo 141.28 USD / 1.0868 = 130.00 EUR"
+ },
+ "MCD": {
+  "ok": true,
+  "id": 42410,
+  "isin": "US5801351017",
+  "name": "MCDONALDS CORP.",
+  "link": "/de/aktie/mcdonalds-aktie",
+  "check": "L&S 252.25 EUR vs Yahoo 271.82 USD / 1.0868 = 250.11 EUR"
+ },
+ "SBUX": {
+  "ok": true,
+  "id": 41906,
+  "isin": "US8552441094",
+  "name": "STARBUCKS CORP.",
+  "link": "/de/aktie/starbucks-aktie",
+  "check": "L&S 101.31 EUR vs Yahoo 109.47 USD / 1.0868 = 100.73 EUR"
+ },
+ "NKE": {
+  "ok": true,
+  "id": 41918,
+  "isin": "US6541061031",
+  "name": "NIKE INC CL B",
+  "link": "/de/aktie/nike-cl-b-aktie",
+  "check": "L&S 32.57 EUR vs Yahoo 35.36 USD / 1.0868 = 32.54 EUR"
+ },
+ "DIS": {
+  "ok": true,
+  "id": 43844,
+  "isin": "US2546871060",
+  "name": "DISNEY (WALT) CO.",
+  "link": "/de/aktie/disney-walt-co-aktie",
+  "check": "L&S 121.23 EUR vs Yahoo 130.98 USD / 1.0868 = 120.52 EUR"
+ },
+ "WMT": {
+  "ok": true,
+  "id": 52763,
+  "isin": "US9311421039",
+  "name": "WAL-MART STRS DL-,10",
+  "link": "/de/aktie/wal-mart-strs-dl-10-aktie",
+  "check": "L&S 118.33 EUR vs Yahoo 127.35 USD / 1.0868 = 117.18 EUR"
+ },
+ "COST": {
+  "ok": true,
+  "id": 53213,
+  "isin": "US22160K1051",
+  "name": "COSTCO WHOLESALE  DL-,005",
+  "link": "/de/aktie/costco-aktie",
+  "check": "L&S 1001.00 EUR vs Yahoo 1077.06 USD / 1.0868 = 991.04 EUR"
+ },
+ "TGT": {
+  "ok": true,
+  "id": 46754,
+  "isin": "US87612E1064",
+  "name": "TARGET CORP.     DL-,0833",
+  "link": "/de/aktie/target-aktie",
+  "check": "L&S 158.00 EUR vs Yahoo 171.28 USD / 1.0868 = 157.60 EUR"
+ },
+ "HD": {
+  "ok": true,
+  "id": 47390,
+  "isin": "US4370761029",
+  "name": "HOME DEPOT INC. DL-,05",
+  "link": "/de/aktie/home-depot-dl-05-aktie",
+  "check": "L&S 327.85 EUR vs Yahoo 355.28 USD / 1.0868 = 326.90 EUR"
+ },
+ "LOW": {
+  "ok": true,
+  "id": 63398,
+  "isin": "US5486611073",
+  "name": "LOWE'S COS INC.    DL-,50",
+  "link": "/de/aktie/lowes-companies-aktie",
+  "check": "L&S 218.50 EUR vs Yahoo 236.70 USD / 1.0868 = 217.80 EUR"
+ },
+ "AMGN": {
+  "ok": true,
+  "id": 47003,
+  "isin": "US0311621009",
+  "name": "AMGEN INC.       DL-,0001",
+  "link": "/de/aktie/amgen-dl-0001-aktie",
+  "check": "L&S 433.70 EUR vs Yahoo 466.63 USD / 1.0868 = 429.36 EUR"
+ },
+ "PFE": {
+  "ok": true,
+  "id": 43226,
+  "isin": "US7170811035",
+  "name": "PFIZER INC. DL-,05",
+  "link": "/de/aktie/pfizer-inc.-dl-05-aktie",
+  "check": "L&S 26.16 EUR vs Yahoo 28.27 USD / 1.0868 = 26.01 EUR"
+ },
+ "MRK": {
+  "ok": true,
+  "id": 43436,
+  "isin": "US58933Y1055",
+  "name": "MERCK & CO",
+  "link": "/de/aktie/merck-co-aktie",
+  "check": "L&S 130.70 EUR vs Yahoo 141.10 USD / 1.0868 = 129.83 EUR"
+ },
+ "LLY": {
+  "ok": true,
+  "id": 45947,
+  "isin": "US5324571083",
+  "name": "ELI LILLY",
+  "link": "/de/aktie/eli-lilly-aktie",
+  "check": "L&S 1282.00 EUR vs Yahoo 1376.94 USD / 1.0868 = 1266.97 EUR"
+ },
+ "JNJ": {
+  "ok": true,
+  "id": 43358,
+  "isin": "US4781601046",
+  "name": "JOHNSON + JOHNSON",
+  "link": "/de/aktie/johnson-johnson-aktie",
+  "check": "L&S 246.50 EUR vs Yahoo 265.81 USD / 1.0868 = 244.58 EUR"
+ },
+ "ABBV": {
+  "ok": true,
+  "id": 46127,
+  "isin": "US00287Y1091",
+  "name": "ABBVIE INC.        DL-,01",
+  "link": "/de/aktie/abbvie-aktie",
+  "check": "L&S 263.90 EUR vs Yahoo 284.83 USD / 1.0868 = 262.08 EUR"
+ },
+ "UNH": {
+  "ok": true,
+  "id": 45920,
+  "isin": "US91324P1021",
+  "name": "UNITEDHEALTH GROUP DL-,01",
+  "link": "/de/aktie/unitedhealth-group-aktie",
+  "check": "L&S 325.10 EUR vs Yahoo 350.60 USD / 1.0868 = 322.60 EUR"
+ },
+ "CVS": {
+  "ok": true,
+  "id": 43730,
+  "isin": "US1266501006",
+  "name": "CVS HEALTH CORP.   DL-,01",
+  "link": "/de/aktie/cvs-health-aktie",
+  "check": "L&S 74.97 EUR vs Yahoo 81.00 USD / 1.0868 = 74.53 EUR"
+ },
+ "MRNA": {
+  "ok": true,
+  "id": 791776,
+  "isin": "US60770K1079",
+  "name": "MODERNA INC.     DL-,0001",
+  "link": "/de/aktie/791776",
+  "check": "L&S 218.82 EUR vs Yahoo 238.53 USD / 1.0868 = 219.48 EUR"
+ },
+ "BMY": {
+  "ok": true,
+  "id": 45476,
+  "isin": "US1101221083",
+  "name": "BRISTOL-MYERS SQUIBBDL-10",
+  "link": "/de/aktie/bristol-meyers-aktie",
+  "check": "L&S 57.20 EUR vs Yahoo 61.67 USD / 1.0868 = 56.74 EUR"
+ },
+ "GILD": {
+  "ok": true,
+  "id": 46349,
+  "isin": "US3755581036",
+  "name": "GILEAD SCIENCES   DL-,001",
+  "link": "/de/aktie/gilead-sciences-dl-001-aktie",
+  "check": "L&S 161.85 EUR vs Yahoo 174.36 USD / 1.0868 = 160.43 EUR"
+ },
+ "CAT": {
+  "ok": true,
+  "id": 49055,
+  "isin": "US1491231015",
+  "name": "CATERPILLAR INC. DL 1",
+  "link": "/de/aktie/caterpillar-dl-1-aktie",
+  "check": "L&S 536.60 EUR vs Yahoo 590.01 USD / 1.0868 = 542.89 EUR"
+ },
+ "DE": {
+  "ok": true,
+  "id": 42383,
+  "isin": "US2441991054",
+  "name": "DEERE CO.            DL 1",
+  "link": "/de/aktie/deere-co-aktie",
+  "check": "L&S 601.90 EUR vs Yahoo 653.14 USD / 1.0868 = 600.98 EUR"
+ },
+ "GE": {
+  "ok": true,
+  "id": 1503866,
+  "isin": "US3696043013",
+  "name": "GE AEROSPACE      DL -,06",
+  "link": "/de/aktie/1503866",
+  "check": "L&S 310.05 EUR vs Yahoo 337.01 USD / 1.0868 = 310.09 EUR"
+ },
+ "GEV": {
+  "ok": true,
+  "id": 3178710,
+  "isin": "US36828A1016",
+  "name": "GE VERNOVA INC.",
+  "link": "/de/aktie/3178710",
+  "check": "L&S 722.30 EUR vs Yahoo 802.72 USD / 1.0868 = 738.61 EUR"
+ },
+ "HON": {
+  "ok": true,
+  "id": 4873489,
+  "isin": "US4385162056",
+  "name": "HONEYWELL INTL NEW O.N.",
+  "link": "/de/aktie/4873489",
+  "check": "L&S 215.68 EUR vs Yahoo 233.86 USD / 1.0868 = 215.18 EUR"
+ },
+ "LMT": {
+  "ok": true,
+  "id": 42698,
+  "isin": "US5398301094",
+  "name": "LOCKHEED MARTIN    DL 1",
+  "link": "/de/aktie/lockheed-martin-aktie",
+  "check": "L&S 553.60 EUR vs Yahoo 599.25 USD / 1.0868 = 551.39 EUR"
+ },
+ "RTX": {
+  "ok": true,
+  "id": 1124527,
+  "isin": "US75513E1010",
+  "name": "RTX CORP.            -,01",
+  "link": "/de/aktie/1124527",
+  "check": "L&S 184.18 EUR vs Yahoo 200.21 USD / 1.0868 = 184.22 EUR"
+ },
+ "NOC": {
+  "ok": true,
+  "id": 60041,
+  "isin": "US6668071029",
+  "name": "NORTHROP GRUMMAN",
+  "link": "/de/aktie/northrop-grumman-aktie",
+  "check": "L&S 511.70 EUR vs Yahoo 554.95 USD / 1.0868 = 510.63 EUR"
+ },
+ "IBM": {
+  "ok": true,
+  "id": 42107,
+  "isin": "US4592001014",
+  "name": "INTL BUS. MACH.    DL-,20",
+  "link": "/de/aktie/intl-bus-mach-dl-20-aktie",
+  "check": "L&S 226.80 EUR vs Yahoo 246.54 USD / 1.0868 = 226.85 EUR"
+ },
+ "CSCO": {
+  "ok": true,
+  "id": 41777,
+  "isin": "US17275R1023",
+  "name": "CISCO SYSTEMS    DL-,001",
+  "link": "/de/aktie/cisco-systems-aktie",
+  "check": "L&S 93.00 EUR vs Yahoo 101.68 USD / 1.0868 = 93.56 EUR"
+ },
+ "DELL": {
+  "ok": true,
+  "id": 791773,
+  "isin": "US24703L2025",
+  "name": "DELL TECHS INC. C  DL-,01",
+  "link": "/de/aktie/791773",
+  "check": "L&S 310.43 EUR vs Yahoo 353.01 USD / 1.0866 = 324.88 EUR"
+ },
+ "HPQ": {
+  "ok": true,
+  "id": 174354,
+  "isin": "US40434L1052",
+  "name": "HP INC            DL -,01",
+  "link": "/de/aktie/hp-aktie",
+  "check": "L&S 28.10 EUR vs Yahoo 30.54 USD / 1.0868 = 28.10 EUR"
+ },
+ "HPE": {
+  "ok": true,
+  "id": 174366,
+  "isin": "US42824C1099",
+  "name": "HEWLETT PACKARD ENTERPRISE",
+  "link": "/de/aktie/hewlett-packard-enterprise-aktie",
+  "check": "L&S 41.74 EUR vs Yahoo 46.67 USD / 1.0868 = 42.94 EUR"
+ },
+ "ANET": {
+  "ok": true,
+  "id": 3467826,
+  "isin": "US0404132054",
+  "name": "ARISTA NET.INC. NEW O.N.",
+  "link": "/de/aktie/3467826",
+  "check": "L&S 175.72 EUR vs Yahoo 195.71 USD / 1.0868 = 180.08 EUR"
+ },
+ "VRT": {
+  "ok": true,
+  "id": 1702559,
+  "isin": "US92537N1081",
+  "name": "VERTIV HOL.CL A DL-,0001",
+  "link": "/de/aktie/1702559",
+  "check": "L&S 179.57 EUR vs Yahoo 202.65 USD / 1.0866 = 186.50 EUR"
+ },
+ "CELH": {
+  "ok": false,
+  "name": "Celsius Holdings, Inc.",
+  "reason": "bei L&S nicht gefunden oder Kurs passt nicht"
+ },
+ "ENPH": {
+  "ok": true,
+  "id": 42494,
+  "isin": "US29355A1079",
+  "name": "ENPHASE ENERGY",
+  "link": "/de/aktie/enphase-energy-aktie",
+  "check": "L&S 20.55 EUR vs Yahoo 22.61 USD / 1.0868 = 20.80 EUR"
+ },
+ "FSLR": {
+  "ok": true,
+  "id": 50897,
+  "isin": "US3364331070",
+  "name": "FIRST SOLAR INC. D -,001",
+  "link": "/de/aktie/first-solar-aktie",
+  "check": "L&S 142.50 EUR vs Yahoo 155.66 USD / 1.0868 = 143.23 EUR"
+ },
+ "PLUG": {
+  "ok": true,
+  "id": 41708,
+  "isin": "US72919P2020",
+  "name": "PLUG POWER INC. DL-,01",
+  "link": "/de/aktie/plug-power-aktie",
+  "check": "L&S 1.05 EUR vs Yahoo 1.15 USD / 1.0868 = 1.06 EUR"
+ },
+ "SOUN": {
+  "ok": false,
+  "name": "SoundHound AI, Inc.",
+  "reason": "bei L&S nicht gefunden oder Kurs passt nicht"
+ },
+ "IONQ": {
+  "ok": true,
+  "id": 3493695,
+  "isin": "US46222L1089",
+  "name": "IONQ INC. CL.A   DL-,0001",
+  "link": "/de/aktie/3493695",
+  "check": "L&S 24.77 EUR vs Yahoo 27.89 USD / 1.0868 = 25.66 EUR"
+ },
+ "RGTI": {
+  "ok": true,
+  "id": 3499663,
+  "isin": "US76655K1034",
+  "name": "RIGETTI COMPUTNG DL-,0001",
+  "link": "/de/aktie/3499663",
+  "check": "L&S 8.81 EUR vs Yahoo 9.92 USD / 1.0868 = 9.13 EUR"
+ },
+ "QBTS": {
+  "ok": true,
+  "id": 1875100,
+  "isin": "US26740W1099",
+  "name": "D-WAVE QUATUM    DL-,0001",
+  "link": "/de/aktie/1875100",
+  "check": "L&S 7.89 EUR vs Yahoo 8.80 USD / 1.0868 = 8.10 EUR"
+ },
+ "ASTS": {
+  "ok": true,
+  "id": 3537840,
+  "isin": "US00217D1000",
+  "name": "AST SPACEMOBIL.A DL-,0001",
+  "link": "/de/aktie/3537840",
+  "check": "L&S 26.27 EUR vs Yahoo 29.55 USD / 1.0868 = 27.19 EUR"
+ },
+ "RKLB": {
+  "ok": true,
+  "id": 3793845,
+  "isin": "US7731211089",
+  "name": "ROCKET LAB CORP. DL-,0001",
+  "link": "/de/aktie/3793845",
+  "check": "L&S 51.25 EUR vs Yahoo 58.19 USD / 1.0866 = 53.55 EUR"
+ },
+ "AFRM": {
+  "ok": true,
+  "id": 1348651,
+  "isin": "US00827B1061",
+  "name": "AFFIRM HLDGS A  DL-,00001",
+  "link": "/de/aktie/1348651",
+  "check": "L&S 59.72 EUR vs Yahoo 65.53 USD / 1.0868 = 60.30 EUR"
+ },
+ "UPST": {
+  "ok": true,
+  "id": 1525482,
+  "isin": "US91680M1071",
+  "name": "UPSTART HOLDINGS DL-,0001",
+  "link": "/de/aktie/1525482",
+  "check": "L&S 16.08 EUR vs Yahoo 17.57 USD / 1.0868 = 16.17 EUR"
+ },
+ "OKLO": {
+  "ok": false,
+  "name": "Oklo Inc.",
+  "reason": "bei L&S nicht gefunden oder Kurs passt nicht"
+ },
+ "SMR": {
+  "ok": false,
+  "name": "NuScale Power Corporation",
+  "reason": "bei L&S nicht gefunden oder Kurs passt nicht"
+ },
+ "NBIS": {
+  "ok": true,
+  "id": 55010,
+  "isin": "NL0009805522",
+  "name": "NEBIUS GROUP CL.A  DL-,01",
+  "link": "/de/aktie/yandex-com-aktie",
+  "check": "L&S 90.97 EUR vs Yahoo 103.64 USD / 1.0866 = 95.38 EUR"
+ },
+ "CRWV": {
+  "ok": true,
+  "id": 3776584,
+  "isin": "US21873S1087",
+  "name": "COREWEAVE INC. A DL-,0001",
+  "link": "/de/aktie/3776584",
+  "check": "L&S 44.91 EUR vs Yahoo 51.03 USD / 1.0866 = 46.96 EUR"
+ },
+ "APP": {
+  "ok": true,
+  "id": 1589215,
+  "isin": "US03831W1080",
+  "name": "APPLOVIN CORP.A  -,00003",
+  "link": "/de/aktie/1589215",
+  "check": "L&S 391.32 EUR vs Yahoo 427.82 USD / 1.0868 = 393.65 EUR"
+ },
+ "TTD": {
+  "ok": true,
+  "id": 513375,
+  "isin": "US88339J1051",
+  "name": "THE TRA.DESK A DL-,000001",
+  "link": "/de/aktie/513375",
+  "check": "L&S 13.66 EUR vs Yahoo 14.79 USD / 1.0868 = 13.61 EUR"
+ },
+ "ZM": {
+  "ok": true,
+  "id": 850354,
+  "isin": "US98980L1017",
+  "name": "ZOOM COMMUNIC. A DL -,001",
+  "link": "/de/aktie/850354",
+  "check": "L&S 82.42 EUR vs Yahoo 90.52 USD / 1.0868 = 83.29 EUR"
+ },
+ "DOCU": {
+  "ok": true,
+  "id": 752328,
+  "isin": "US2561631068",
+  "name": "DOCUSIGN INC    DL-,0001",
+  "link": "/de/aktie/752328",
+  "check": "L&S 71.95 EUR vs Yahoo 77.83 USD / 1.0868 = 71.61 EUR"
+ }
+}

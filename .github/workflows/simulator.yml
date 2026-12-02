@@ -1,0 +1,39 @@
+name: TR-Spielgeld-Simulator
+
+# Laeuft an US-Handelstagen. GitHub-Jobs duerfen max. 6 Stunden laufen, darum zwei Laeufe:
+# Lauf 1 startet frueh und wartet auf die Eroeffnung, Lauf 2 uebernimmt bis nach Boersenschluss.
+# Zeiten in UTC, passen fuer Sommer- und Winterzeit (der Simulator rechnet selbst in New-York-Zeit).
+on:
+  schedule:
+    - cron: "10 13 * * 1-5"
+    - cron: "55 18 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Laufzeit in Minuten (zum Testen z. B. 3)"
+        default: "350"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: simulator
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Git-Benutzer fuer die Stand-Commits
+        run: |
+          git config user.name "tr-simulator[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Simulator
+        env:
+          TZ: Europe/Berlin
+        run: python3 -I tr_sim.py run --cloud --max-minutes "${{ github.event.inputs.minutes || '350' }}"

@@ -1,0 +1,6 @@
+{
+ "startkapital_eur": 5000,
+ "risiko_pro_trade_prozent": 1.0,
+ "max_trades_pro_tag": 3,
+ "max_tagesverlust_prozent": 3.0
+}

@@ -1,0 +1,4 @@
+__pycache__/
+.DS_Store
+trader/tr_sim/news_state.json
+trader/tr_sim/*.tmp
