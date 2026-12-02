@@ -508,7 +508,7 @@
    "target": 404.45,
    "risk_eur": 26.75,
    "status": "open",
-   "last_bid": 399.35,
+   "last_bid": 399.6,
    "last_time": "",
    "stop_usd": 429.5,
    "target_usd": 438.44,
@@ -576,7 +576,7 @@
    "target": 175.95,
    "risk_eur": 49.55,
    "status": "open",
-   "last_bid": 172.0,
+   "last_bid": 171.8,
    "last_time": "",
    "stop_usd": 180.44,
    "target_usd": 190.76,
@@ -639,7 +639,7 @@
    "target": 225.12,
    "risk_eur": 49.97,
    "status": "open",
-   "last_bid": 217.95,
+   "last_bid": 218.0,
    "last_time": "",
    "stop_usd": 226.6,
    "target_usd": 243.94,
@@ -776,7 +776,7 @@
    "target": 321.45,
    "risk_eur": 30.82,
    "status": "open",
-   "last_bid": 316.45,
+   "last_bid": 316.1,
    "last_time": "",
    "stop_usd": 339.32,
    "target_usd": 347.84,
@@ -845,7 +845,7 @@
    "target": 94.93,
    "risk_eur": 21.5,
    "status": "open",
-   "last_bid": 93.86,
+   "last_bid": 93.87,
    "last_time": "",
    "stop_usd": 101.28,
    "target_usd": 102.9,
@@ -907,7 +907,7 @@
    "target": 173.11,
    "risk_eur": 42.7,
    "status": "open",
-   "last_bid": 168.08,
+   "last_bid": 168.28,
    "last_time": "",
    "stop_usd": 181.77,
    "target_usd": 187.8,
@@ -1020,6 +1020,7 @@
   }
  ],
  "log": [
+  "02.12. 20:21:28  Scan 14:20 NY: 72 Ausbrueche bisher, 0 neu",
   "02.12. 20:16:29  Scan 14:15 NY: 73 Ausbrueche bisher, 0 neu",
   "02.12. 20:11:29  Scan 14:10 NY: 73 Ausbrueche bisher, 0 neu",
   "02.12. 20:06:31  Scan 14:05 NY: 75 Ausbrueche bisher, 0 neu",
@@ -1138,11 +1139,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-02 14:19:30",
+ "clock_ny": "2026-12-02 14:25:03",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:15",
-  "hits": 73,
+  "at": "14:20",
+  "hits": 72,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -1329,8 +1330,8 @@
    "pf": null
   }
  },
- "now_de": "02.12.2026 20:20:02",
- "now_ny": "14:20:02",
+ "now_de": "02.12.2026 20:25:36",
+ "now_ny": "14:25:36",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
