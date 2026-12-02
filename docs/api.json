@@ -97,7 +97,7 @@
    "target": 396.51,
    "risk_eur": 30.62,
    "status": "open",
-   "last_bid": 390.15,
+   "last_bid": 390.8,
    "last_time": "",
    "stop_usd": 418.74,
    "target_usd": 429.06,
@@ -237,7 +237,7 @@
    "target": 88.85,
    "risk_eur": 21.32,
    "status": "open",
-   "last_bid": 88.07,
+   "last_bid": 87.99,
    "last_time": "",
    "stop_usd": 94.89,
    "target_usd": 96.39,
@@ -508,7 +508,7 @@
    "target": 404.45,
    "risk_eur": 26.75,
    "status": "open",
-   "last_bid": 398.15,
+   "last_bid": 398.35,
    "last_time": "",
    "stop_usd": 429.5,
    "target_usd": 438.44,
@@ -576,7 +576,7 @@
    "target": 175.95,
    "risk_eur": 49.55,
    "status": "open",
-   "last_bid": 171.2,
+   "last_bid": 171.0,
    "last_time": "",
    "stop_usd": 180.44,
    "target_usd": 190.76,
@@ -639,7 +639,7 @@
    "target": 225.12,
    "risk_eur": 49.97,
    "status": "open",
-   "last_bid": 214.3,
+   "last_bid": 214.5,
    "last_time": "",
    "stop_usd": 226.6,
    "target_usd": 243.94,
@@ -707,7 +707,7 @@
    "target": 249.4,
    "risk_eur": 48.4,
    "status": "open",
-   "last_bid": 237.4,
+   "last_bid": 237.75,
    "last_time": "",
    "stop_usd": 251.12,
    "target_usd": 269.96,
@@ -776,7 +776,7 @@
    "target": 321.45,
    "risk_eur": 30.82,
    "status": "open",
-   "last_bid": 315.4,
+   "last_bid": 315.95,
    "last_time": "",
    "stop_usd": 339.32,
    "target_usd": 347.84,
@@ -845,7 +845,7 @@
    "target": 94.93,
    "risk_eur": 21.5,
    "status": "open",
-   "last_bid": 93.73,
+   "last_bid": 93.77,
    "last_time": "",
    "stop_usd": 101.28,
    "target_usd": 102.9,
@@ -907,7 +907,7 @@
    "target": 173.11,
    "risk_eur": 42.7,
    "status": "open",
-   "last_bid": 169.34,
+   "last_bid": 169.24,
    "last_time": "",
    "stop_usd": 181.77,
    "target_usd": 187.8,
@@ -952,9 +952,76 @@
      "note": "schon 3 Trades heute"
     }
    }
+  },
+  {
+   "id": "20261202-DIS",
+   "day": "2026-12-02",
+   "symbol": "DIS",
+   "name": "DISNEY (WALT) CO.",
+   "isin": "US2546871060",
+   "ls_id": 43844,
+   "link": "/de/aktie/disney-walt-co-aktie",
+   "signal_at": "12:50 PM",
+   "signal_usd": 130.81,
+   "or_high": 130.8,
+   "or_low": 129.38,
+   "qty": 31,
+   "entry": 120.74,
+   "entry_time": "18:51:31",
+   "spread_entry": 0.12,
+   "stop": 120.08,
+   "target": 122.07,
+   "risk_eur": 22.46,
+   "status": "open",
+   "last_bid": 120.62,
+   "last_time": "",
+   "stop_usd": 130.09,
+   "target_usd": 132.25,
+   "forecast": {
+    "p_target": 0.0682,
+    "p_stop": 0.4053,
+    "p_neither": 0.5265,
+    "avg_r": -0.052,
+    "hist_triggered": 39,
+    "hist_target": 7,
+    "hist_stop": 12,
+    "hist_avg_r": 0.268,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 14 % (target first 6.8 % vs stop first 40.5 %)."
+   },
+   "news": {
+    "count": 4,
+    "tags": [
+     "earnings"
+    ],
+    "top": [
+     "Walt Disney vs. Netflix: Netflix Is Growing Faster, but Disney Is Cheaper. Which Stock Wins in 2027?",
+     "Disney Climbs 15.2% Year to Date: Should You Hold the Stock Now?",
+     "Walt Disney Shares Rise on Record Guests and Expanding Broadcasts"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "02.12. 18:51:31  KAUF 31 DIS zu 120.74 EUR (Brief), Stop 120.08, Ziel 122.07, Risiko 22.46 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 7 % / Stop 41 %, Ø -0.05 R",
+  "02.12. 18:51:29  Scan 12:50 NY: 81 Ausbrueche bisher, 1 neu",
   "02.12. 18:46:36  Scan 12:45 NY: 82 Ausbrueche bisher, 0 neu",
   "02.12. 18:41:42  KAUF 22 PLTR zu 169.40 EUR (Brief), Stop 167.55, Ziel 173.11, Risiko 42.70 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 6 % / Stop 36 %, Ø -0.02 R",
   "02.12. 18:41:39  KAUF 39 CSCO zu 93.93 EUR (Brief), Stop 93.43, Ziel 94.93, Risiko 21.50 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 23 % / Stop 49 %, Ø +0.09 R",
@@ -1054,12 +1121,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-02 12:46:56",
+ "clock_ny": "2026-12-02 12:52:23",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:45",
-  "hits": 82,
-  "fresh": 0,
+  "at": "12:50",
+  "hits": 81,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -1111,8 +1178,8 @@
    "realized": -7.28,
    "cash": 140.0,
    "invested": 352.72,
-   "equity": 491.28,
-   "return_pct": -1.74,
+   "equity": 490.96,
+   "return_pct": -1.81,
    "risk_eur": 4.93,
    "open": 1,
    "cfg": {
@@ -1141,8 +1208,8 @@
    "realized": -27.08,
    "cash": 107.41,
    "invested": 4865.51,
-   "equity": 4974.8,
-   "return_pct": -0.5,
+   "equity": 4973.39,
+   "return_pct": -0.53,
    "risk_eur": 49.73,
    "open": 2,
    "cfg": {
@@ -1171,8 +1238,8 @@
    "realized": -55.16,
    "cash": 7602.94,
    "invested": 2341.9,
-   "equity": 9942.84,
-   "return_pct": -0.57,
+   "equity": 9946.74,
+   "return_pct": -0.53,
    "risk_eur": 99.45,
    "open": 1,
    "cfg": {
@@ -1245,8 +1312,8 @@
    "pf": null
   }
  },
- "now_de": "02.12.2026 18:47:28",
- "now_ny": "12:47:28",
+ "now_de": "02.12.2026 18:52:56",
+ "now_ny": "12:52:56",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
