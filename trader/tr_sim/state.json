@@ -97,7 +97,7 @@
    "target": 396.51,
    "risk_eur": 30.62,
    "status": "open",
-   "last_bid": 390.4,
+   "last_bid": 391.2,
    "last_time": "",
    "stop_usd": 418.74,
    "target_usd": 429.06,
@@ -167,7 +167,7 @@
    "target": 83.55,
    "risk_eur": 41.6,
    "status": "open",
-   "last_bid": 81.4,
+   "last_bid": 81.8,
    "last_time": "",
    "stop_usd": 87.7,
    "target_usd": 90.55,
@@ -207,9 +207,80 @@
      "risk": 2.88
     }
    }
+  },
+  {
+   "id": "20261202-KO",
+   "day": "2026-12-02",
+   "symbol": "KO",
+   "name": "COCA-COLA CO. DL-,25",
+   "isin": "US1912161007",
+   "ls_id": 42563,
+   "link": "/de/aktie/coca-cola-co-dl-25-aktie",
+   "signal_at": "10:35 AM",
+   "signal_usd": 95.39,
+   "or_high": 95.35,
+   "or_low": 94.44,
+   "qty": 42,
+   "entry": 87.93,
+   "entry_time": "16:36:35",
+   "spread_entry": 0.09,
+   "stop": 87.47,
+   "target": 88.85,
+   "risk_eur": 21.32,
+   "status": "open",
+   "last_bid": 87.74,
+   "last_time": "",
+   "stop_usd": 94.89,
+   "target_usd": 96.39,
+   "forecast": {
+    "p_target": 0.1143,
+    "p_stop": 0.3701,
+    "p_neither": 0.5156,
+    "avg_r": 0.056,
+    "hist_triggered": 36,
+    "hist_target": 6,
+    "hist_stop": 17,
+    "hist_avg_r": -0.014,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 24 % (target first 11.4 % vs stop first 37.0 %)."
+   },
+   "news": {
+    "count": 18,
+    "tags": [
+     "capital",
+     "people"
+    ],
+    "top": [
+     "Warren Buffett dies at 96: What the greatest investor taught us",
+     "Warren Buffett Built a $158 Billion Fortune Following a Few Simple Rules. They Still Work Today.",
+     "Warren Buffett Dies at 96. Greg Abel Is Already Preparing to Exit Kraft Heinz"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 4,
+     "risk": 3.84
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 42,
+     "risk": 21.32
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "02.12. 16:36:35  KAUF 42 KO zu 87.93 EUR (Brief), Stop 87.47, Ziel 88.85, Risiko 21.32 EUR, 200 EUR: nein, 500 EUR: 4 Stk, 5.000 EUR: 42 Stk, 10.000 EUR: nein | Prognose: Ziel 11 % / Stop 37 %, Ø +0.06 R",
+  "02.12. 16:36:32  DOCU uebersprungen: Stop zu eng fuer den Spread (0.54 EUR Risiko, 0.30 EUR Spread)",
+  "02.12. 16:36:31  Scan 10:35 NY: 82 Ausbrueche bisher, 2 neu",
   "02.12. 16:31:17  Scan 10:30 NY: 80 Ausbrueche bisher, 0 neu",
   "02.12. 16:28:36  VERKAUF 22 ABNB zu 169.20 EUR (Stop): -27.08 EUR nach Gebuehren",
   "02.12. 16:26:19  KAUF 45 PDD zu 81.80 EUR (Brief), Stop 80.92, Ziel 83.55, Risiko 41.60 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: 1 Stk | Prognose: Ziel 5 % / Stop 26 %, Ø +0.06 R",
@@ -234,6 +305,12 @@
  "rejected": [
   {
    "day": "2026-12-02",
+   "symbol": "DOCU",
+   "at": "10:35 AM",
+   "reason": "Stop zu eng fuer den Spread (0.54 EUR Risiko, 0.30 EUR Spread)"
+  },
+  {
+   "day": "2026-12-02",
    "symbol": "PINS",
    "at": "10:15 AM",
    "reason": "Stop zu eng fuer den Spread (0.33 EUR Risiko, 0.20 EUR Spread)"
@@ -246,12 +323,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-02 10:34:13",
+ "clock_ny": "2026-12-02 10:39:15",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:30",
-  "hits": 80,
-  "fresh": 0,
+  "at": "10:35",
+  "hits": 82,
+  "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
