@@ -1178,7 +1178,7 @@
    "target": 453.67,
    "risk_eur": 45.16,
    "status": "open",
-   "last_bid": 434.5,
+   "last_bid": 435.05,
    "last_time": "",
    "stop_usd": 455.43,
    "target_usd": 490.41,
@@ -1248,7 +1248,7 @@
    "target": 19.79,
    "risk_eur": 49.7,
    "status": "open",
-   "last_bid": 19.05,
+   "last_bid": 19.218,
    "last_time": "",
    "stop_usd": 20.18,
    "target_usd": 21.32,
@@ -1313,7 +1313,7 @@
    "target": 20.26,
    "risk_eur": 45.47,
    "status": "open",
-   "last_bid": 19.6,
+   "last_bid": 19.8,
    "last_time": "",
    "stop_usd": 21.08,
    "target_usd": 21.83,
@@ -1377,7 +1377,7 @@
    "target": 52.02,
    "risk_eur": 49.73,
    "status": "open",
-   "last_bid": 49.805,
+   "last_bid": 50.15,
    "last_time": "",
    "stop_usd": 52.61,
    "target_usd": 56.21,
@@ -1515,7 +1515,7 @@
    "target": 166.58,
    "risk_eur": 48.9,
    "status": "open",
-   "last_bid": 159.86,
+   "last_bid": 160.92,
    "last_time": "",
    "stop_usd": 170.56,
    "target_usd": 181.51,
@@ -1584,7 +1584,7 @@
    "target": 265.24,
    "risk_eur": 47.43,
    "status": "open",
-   "last_bid": 253.35,
+   "last_bid": 252.9,
    "last_time": "",
    "stop_usd": 266.82,
    "target_usd": 287.97,
@@ -1653,7 +1653,7 @@
    "target": 296.87,
    "risk_eur": 49.46,
    "status": "open",
-   "last_bid": 281.95,
+   "last_bid": 281.55,
    "last_time": "",
    "stop_usd": 296.29,
    "target_usd": 322.03,
@@ -1784,7 +1784,7 @@
    "target": 369.62,
    "risk_eur": 48.3,
    "status": "open",
-   "last_bid": 350.2,
+   "last_bid": 349.9,
    "last_time": "",
    "stop_usd": 370.54,
    "target_usd": 400.66,
@@ -1853,7 +1853,7 @@
    "target": 197.03,
    "risk_eur": 36.39,
    "status": "open",
-   "last_bid": 193.12,
+   "last_bid": 193.58,
    "last_time": "",
    "stop_usd": 207.01,
    "target_usd": 212.89,
@@ -1898,9 +1898,212 @@
      "note": "schon 3 Trades heute"
     }
    }
+  },
+  {
+   "id": "20261203-MU",
+   "day": "2026-12-03",
+   "symbol": "MU",
+   "name": "MICRON TECHN. INC. DL-,10",
+   "isin": "US5951121038",
+   "ls_id": 52571,
+   "link": "/de/aktie/micron-techn-dl-10-aktie",
+   "signal_at": "10:55 AM",
+   "signal_usd": 757.52,
+   "or_high": 756.06,
+   "or_low": 737.89,
+   "qty": 4,
+   "entry": 701.1,
+   "entry_time": "16:56:38",
+   "spread_entry": 0.5,
+   "stop": 691.34,
+   "target": 720.63,
+   "risk_eur": 41.04,
+   "status": "open",
+   "last_bid": 700.6,
+   "last_time": "",
+   "stop_usd": 746.97,
+   "target_usd": 778.62,
+   "forecast": {
+    "p_target": 0.1998,
+    "p_stop": 0.5047,
+    "p_neither": 0.2955,
+    "avg_r": 0.034,
+    "hist_triggered": 30,
+    "hist_target": 7,
+    "hist_stop": 14,
+    "hist_avg_r": 0.021,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 20.0 % vs stop first 50.5 %)."
+   },
+   "news": {
+    "count": 20,
+    "tags": [
+     "analyst",
+     "earnings",
+     "people"
+    ],
+    "top": [
+     "Sandisk Soars 9% as Goldman Sachs Favors It Over Newly Upgraded Micron",
+     "Sandisk Sells Only NAND. Micron Leans on HBM. So Why Do the Two Stocks Trade in Lockstep?",
+     "Micron Could Be Sitting on One of the Biggest Opportunities in the AI Revolution"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261203-NVDA",
+   "day": "2026-12-03",
+   "symbol": "NVDA",
+   "name": "NVIDIA CORP.      DL-,001",
+   "isin": "US67066G1040",
+   "ls_id": 43763,
+   "link": "/de/aktie/nvidia-dl-01-aktie",
+   "signal_at": "10:55 AM",
+   "signal_usd": 150.05,
+   "or_high": 149.47,
+   "or_low": 146.18,
+   "qty": 23,
+   "entry": 139.04,
+   "entry_time": "16:56:42",
+   "spread_entry": 0.06,
+   "stop": 136.97,
+   "target": 143.17,
+   "risk_eur": 49.61,
+   "status": "open",
+   "last_bid": 138.98,
+   "last_time": "",
+   "stop_usd": 147.82,
+   "target_usd": 154.51,
+   "forecast": {
+    "p_target": 0.0494,
+    "p_stop": 0.4047,
+    "p_neither": 0.5459,
+    "avg_r": -0.152,
+    "hist_triggered": 29,
+    "hist_target": 1,
+    "hist_stop": 13,
+    "hist_avg_r": -0.228,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 11 % (target first 4.9 % vs stop first 40.5 %)."
+   },
+   "news": {
+    "count": 13,
+    "tags": [
+     "capital",
+     "people"
+    ],
+    "top": [
+     "Jensen Huang: 'It's important' that Nvidia partners with US to enforce export controls",
+     "Nvidia CEO Jensen Huang's Senate Testimony Kicks Off: Dan Ives Lays Out 5 Questions That Matter",
+     "Nvidia Slips As CEO Jensen Huang Appears Before Senate Committee"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261203-SHOP",
+   "day": "2026-12-03",
+   "symbol": "SHOP",
+   "name": "SHOPIFY A SUB.VTG",
+   "isin": "CA82509L1076",
+   "ls_id": 174831,
+   "link": "/de/aktie/shopify-aktie",
+   "signal_at": "10:55 AM",
+   "signal_usd": 140.49,
+   "or_high": 140.24,
+   "or_low": 137.53,
+   "qty": 28,
+   "entry": 130.08,
+   "entry_time": "16:56:45",
+   "spread_entry": 0.48,
+   "stop": 128.59,
+   "target": 133.06,
+   "risk_eur": 43.72,
+   "status": "open",
+   "last_bid": 129.6,
+   "last_time": "",
+   "stop_usd": 138.88,
+   "target_usd": 143.71,
+   "forecast": {
+    "p_target": 0.2465,
+    "p_stop": 0.4546,
+    "p_neither": 0.2989,
+    "avg_r": 0.189,
+    "hist_triggered": 37,
+    "hist_target": 5,
+    "hist_stop": 17,
+    "hist_avg_r": -0.152,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 35 % (target first 24.6 % vs stop first 45.5 %)."
+   },
+   "news": {
+    "count": 3,
+    "tags": [
+     "analyst",
+     "people"
+    ],
+    "top": [
+     "AI shopping agents are fueling a holiday shopping boom",
+     "Affirm Soars 10% in a Week as CEO Max Levchin Pushes Back on Credit Fears: “We Are Not Seeing Weakening”",
+     "Morgan Stanley just called out 5 software names to watch now"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "03.12. 16:56:45  KAUF 28 SHOP zu 130.08 EUR (Brief), Stop 128.59, Ziel 133.06, Risiko 43.72 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 25 % / Stop 45 %, Ø +0.19 R",
+  "03.12. 16:56:42  KAUF 23 NVDA zu 139.04 EUR (Brief), Stop 136.97, Ziel 143.17, Risiko 49.61 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 5 % / Stop 40 %, Ø -0.15 R",
+  "03.12. 16:56:38  KAUF 4 MU zu 701.10 EUR (Brief), Stop 691.34, Ziel 720.63, Risiko 41.04 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 20 % / Stop 50 %, Ø +0.03 R",
+  "03.12. 16:56:35  Scan 10:55 NY: 74 Ausbrueche bisher, 3 neu",
   "03.12. 16:51:44  KAUF 19 VRT zu 193.40 EUR (Brief), Stop 191.59, Ziel 197.03, Risiko 36.39 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 29 % / Stop 64 %, Ø -0.02 R",
   "03.12. 16:51:40  KAUF 5 NET zu 351.10 EUR (Brief), Stop 341.84, Ziel 369.62, Risiko 48.30 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 2 % / Stop 19 %, Ø +0.03 R",
   "03.12. 16:51:37  KAUF 17 ARM zu 168.00 EUR (Brief), Stop 165.19, Ziel 173.62, Risiko 49.77 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 20 % / Stop 47 %, Ø +0.06 R",
@@ -2095,11 +2298,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-03 10:50:29",
+ "clock_ny": "2026-12-03 10:55:25",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:50",
-  "hits": 71,
+  "at": "10:55",
+  "hits": 74,
   "fresh": 3,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
