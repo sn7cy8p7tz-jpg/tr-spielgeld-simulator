@@ -1178,7 +1178,7 @@
    "target": 453.67,
    "risk_eur": 45.16,
    "status": "open",
-   "last_bid": 427.15,
+   "last_bid": 428.0,
    "last_time": "",
    "stop_usd": 455.43,
    "target_usd": 490.41,
@@ -1612,7 +1612,7 @@
    "target": 265.24,
    "risk_eur": 47.43,
    "status": "open",
-   "last_bid": 250.9,
+   "last_bid": 251.45,
    "last_time": "",
    "stop_usd": 266.82,
    "target_usd": 287.97,
@@ -1681,7 +1681,7 @@
    "target": 296.87,
    "risk_eur": 49.46,
    "status": "open",
-   "last_bid": 278.95,
+   "last_bid": 279.8,
    "last_time": "",
    "stop_usd": 296.29,
    "target_usd": 322.03,
@@ -1812,7 +1812,7 @@
    "target": 369.62,
    "risk_eur": 48.3,
    "status": "open",
-   "last_bid": 349.1,
+   "last_bid": 349.9,
    "last_time": "",
    "stop_usd": 370.54,
    "target_usd": 400.66,
@@ -1952,7 +1952,7 @@
    "target": 720.63,
    "risk_eur": 41.04,
    "status": "open",
-   "last_bid": 705.8,
+   "last_bid": 706.1,
    "last_time": "",
    "stop_usd": 746.97,
    "target_usd": 778.62,
@@ -2019,7 +2019,7 @@
    "target": 143.17,
    "risk_eur": 49.61,
    "status": "open",
-   "last_bid": 138.34,
+   "last_bid": 138.32,
    "last_time": "",
    "stop_usd": 147.82,
    "target_usd": 154.51,
@@ -2085,7 +2085,7 @@
    "target": 133.06,
    "risk_eur": 43.72,
    "status": "open",
-   "last_bid": 130.3,
+   "last_bid": 130.04,
    "last_time": "",
    "stop_usd": 138.88,
    "target_usd": 143.71,
@@ -2133,6 +2133,7 @@
   }
  ],
  "log": [
+  "03.12. 21:21:42  Scan 15:20 NY: 81 Ausbrueche bisher, 1 neu",
   "03.12. 21:16:16  Scan 15:15 NY: 37 Ausbrueche bisher, 0 neu",
   "03.12. 21:11:48  Scan 15:10 NY: 79 Ausbrueche bisher, 0 neu",
   "03.12. 21:05:53  Scan 15:05 NY: 0 Ausbrueche bisher, 0 neu",
@@ -2331,8 +2332,7 @@
   "02.12. 10:44:31  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "02.12. 10:19:43  Simulator gestartet: 135 Aktien bei Trade Republic handelbar. Dashboard: http://localhost:8765",
   "02.12. 10:09:22  Simulator gestartet: 135 Aktien bei Trade Republic handelbar. Dashboard: http://localhost:8765",
-  "02.12. 10:04:35  Simulator gestartet: 135 Aktien bei Trade Republic handelbar. Dashboard: http://localhost:8765",
-  "02.12. 09:47:06  Simulator gestartet: 135 Aktien bei Trade Republic handelbar. Dashboard: http://localhost:8765"
+  "02.12. 10:04:35  Simulator gestartet: 135 Aktien bei Trade Republic handelbar. Dashboard: http://localhost:8765"
  ],
  "rejected": [
   {
@@ -2391,12 +2391,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-03 15:17:06",
+ "clock_ny": "2026-12-03 15:22:33",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:15",
-  "hits": 37,
-  "fresh": 0,
+  "at": "15:20",
+  "hits": 81,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
