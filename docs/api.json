@@ -1100,8 +1100,8 @@
    "stop": 152.94,
    "target": 156.55,
    "risk_eur": 30.8,
-   "status": "open",
-   "last_bid": 154.1,
+   "status": "closed",
+   "last_bid": 152.68,
    "last_time": "",
    "stop_usd": 165.24,
    "target_usd": 169.14,
@@ -1133,19 +1133,30 @@
     "500 EUR": {
      "in": true,
      "qty": 2,
-     "risk": 4.4
+     "risk": 4.4,
+     "pnl": -4.92,
+     "r": -1.12
     },
     "5.000 EUR": {
      "in": true,
      "qty": 24,
-     "risk": 30.8
+     "risk": 30.8,
+     "pnl": -37.04,
+     "r": -1.2
     },
     "10.000 EUR": {
      "in": true,
      "qty": 48,
-     "risk": 59.6
+     "risk": 59.6,
+     "pnl": -72.08,
+     "r": -1.21
     }
-   }
+   },
+   "exit": 152.68,
+   "exit_reason": "Stop",
+   "exit_time": "16:38:41",
+   "pnl": -37.04,
+   "r": -1.2
   },
   {
    "id": "20261203-PANW",
@@ -1167,7 +1178,7 @@
    "target": 453.67,
    "risk_eur": 45.16,
    "status": "open",
-   "last_bid": 435.45,
+   "last_bid": 435.4,
    "last_time": "",
    "stop_usd": 455.43,
    "target_usd": 490.41,
@@ -1237,7 +1248,7 @@
    "target": 19.79,
    "risk_eur": 49.7,
    "status": "open",
-   "last_bid": 19.104,
+   "last_bid": 18.944,
    "last_time": "",
    "stop_usd": 20.18,
    "target_usd": 21.32,
@@ -1281,9 +1292,219 @@
      "risk": 9.12
     }
    }
+  },
+  {
+   "id": "20261203-PINS",
+   "day": "2026-12-03",
+   "symbol": "PINS",
+   "name": "PINTEREST INC.  DL-,00001",
+   "isin": "US72352L1061",
+   "ls_id": 3331378,
+   "link": "/de/aktie/3331378",
+   "signal_at": "10:30 AM",
+   "signal_usd": 21.33,
+   "or_high": 21.3,
+   "or_low": 20.85,
+   "qty": 189,
+   "entry": 19.8,
+   "entry_time": "16:36:47",
+   "spread_entry": 0.1,
+   "stop": 19.57,
+   "target": 20.26,
+   "risk_eur": 45.47,
+   "status": "open",
+   "last_bid": 19.7,
+   "last_time": "",
+   "stop_usd": 21.08,
+   "target_usd": 21.83,
+   "forecast": {
+    "p_target": 0.2026,
+    "p_stop": 0.4935,
+    "p_neither": 0.3039,
+    "avg_r": 0.083,
+    "hist_triggered": 37,
+    "hist_target": 5,
+    "hist_stop": 11,
+    "hist_avg_r": 0.146,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 29 % (target first 20.3 % vs stop first 49.4 %)."
+   },
+   "news": {
+    "count": 1,
+    "tags": [
+     "deal"
+    ],
+    "top": [
+     "Pinterest Stock Is Up Big on Takeover Buzz. Here’s What We Know and Don’t Know."
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 2.23
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261203-CRWV",
+   "day": "2026-12-03",
+   "symbol": "CRWV",
+   "name": "COREWEAVE INC. A DL-,0001",
+   "isin": "US21873S1087",
+   "ls_id": 3776584,
+   "link": "/de/aktie/3776584",
+   "signal_at": "10:35 AM",
+   "signal_usd": 53.81,
+   "or_high": 53.68,
+   "or_low": 51.53,
+   "qty": 43,
+   "entry": 49.8,
+   "entry_time": "16:36:52",
+   "spread_entry": 0.09,
+   "stop": 48.69,
+   "target": 52.02,
+   "risk_eur": 49.73,
+   "status": "open",
+   "last_bid": 49.305,
+   "last_time": "",
+   "stop_usd": 52.61,
+   "target_usd": 56.21,
+   "forecast": {
+    "p_target": 0.181,
+    "p_stop": 0.5236,
+    "p_neither": 0.2954,
+    "avg_r": -0.019,
+    "hist_triggered": 32,
+    "hist_target": 6,
+    "hist_stop": 16,
+    "hist_avg_r": -0.126,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 26 % (target first 18.1 % vs stop first 52.4 %)."
+   },
+   "news": {
+    "count": 16,
+    "tags": [
+     "analyst",
+     "earnings",
+     "macro",
+     "people"
+    ],
+    "top": [
+     "CoreWeave (CRWV) Stock Trades At A Discount To AI Rivals",
+     "Is Core Scientific Spending Too Much?",
+     "Oracle’s Revenue “Has Been Flat for 15 Years” After Inflation, Says Ed Zitron. Now It’s Backing OpenAI"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261203-TSM",
+   "day": "2026-12-03",
+   "symbol": "TSM",
+   "name": "TAIWAN SEMICON.MANU.ADR/5",
+   "isin": "US8740391003",
+   "ls_id": 308950,
+   "link": "/de/aktie/308950",
+   "signal_at": "10:35 AM",
+   "signal_usd": 376.41,
+   "or_high": 376.23,
+   "or_low": 372.13,
+   "qty": 10,
+   "entry": 348.5,
+   "entry_time": "16:36:57",
+   "spread_entry": 1.0,
+   "stop": 346.44,
+   "target": 352.63,
+   "risk_eur": 22.6,
+   "status": "closed",
+   "last_bid": 346.0,
+   "last_time": "",
+   "stop_usd": 374.18,
+   "target_usd": 380.87,
+   "forecast": {
+    "p_target": 0.3019,
+    "p_stop": 0.6435,
+    "p_neither": 0.0546,
+    "avg_r": -0.012,
+    "hist_triggered": 33,
+    "hist_target": 3,
+    "hist_stop": 13,
+    "hist_avg_r": 0.003,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 32 % (target first 30.2 % vs stop first 64.3 %)."
+   },
+   "news": {
+    "count": 10,
+    "tags": [
+     "earnings"
+    ],
+    "top": [
+     "UBS Sees Full US-China Tech Decoupling As Unlikely Amid Nvidia AI Chip Scrutiny, Favors Select Tech Leaders",
+     "Buy 5 Big Data Behemoths to Strengthen Your Portfolio in December",
+     "Taiwan Semiconductor Just Dropped 24% to $371—Why I Can’t Stop Buying Before Wall Street Wakes Up"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   },
+   "exit": 346.0,
+   "exit_reason": "Stop",
+   "exit_time": "16:39:40",
+   "pnl": -27.0,
+   "r": -1.19
   }
  ],
  "log": [
+  "03.12. 16:39:40  VERKAUF 10 TSM zu 346.00 EUR (Stop): -27.00 EUR nach Gebuehren",
+  "03.12. 16:38:41  VERKAUF 24 QCOM zu 152.68 EUR (Stop): -37.04 EUR nach Gebuehren",
+  "03.12. 16:36:57  KAUF 10 TSM zu 348.50 EUR (Brief), Stop 346.44, Ziel 352.63, Risiko 22.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 30 % / Stop 64 %, Ø -0.01 R",
+  "03.12. 16:36:53  PDD uebersprungen: Stop zu eng fuer den Spread (0.46 EUR Risiko, 0.40 EUR Spread)",
+  "03.12. 16:36:52  KAUF 43 CRWV zu 49.80 EUR (Brief), Stop 48.69, Ziel 52.02, Risiko 49.73 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 18 % / Stop 52 %, Ø -0.02 R",
+  "03.12. 16:36:49  BIDU uebersprungen: Stop zu eng fuer den Spread (0.30 EUR Risiko, 0.20 EUR Spread)",
+  "03.12. 16:36:47  KAUF 189 PINS zu 19.80 EUR (Brief), Stop 19.57, Ziel 20.26, Risiko 45.47 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 20 % / Stop 49 %, Ø +0.08 R",
+  "03.12. 16:36:44  Scan 10:35 NY: 65 Ausbrueche bisher, 5 neu",
   "03.12. 16:31:49  KAUF 134 RIOT zu 19.09 EUR (Brief), Stop 18.73, Ziel 19.79, Risiko 49.70 EUR, 200 EUR: nein, 500 EUR: 8 Stk, 5.000 EUR: 20 Stk, 10.000 EUR: 20 Stk | Prognose: Ziel 27 % / Stop 56 %, Ø +0.06 R",
   "03.12. 16:31:45  PINS uebersprungen: Stop zu eng fuer den Spread (0.23 EUR Risiko, 0.20 EUR Spread)",
   "03.12. 16:31:44  KAUF 4 PANW zu 432.10 EUR (Brief), Stop 421.31, Ziel 453.67, Risiko 45.16 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 2 Stk, 10.000 EUR: 5 Stk | Prognose: Ziel 2 % / Stop 18 %, Ø +0.07 R",
@@ -1406,6 +1627,18 @@
  "rejected": [
   {
    "day": "2026-12-03",
+   "symbol": "PDD",
+   "at": "10:35 AM",
+   "reason": "Stop zu eng fuer den Spread (0.46 EUR Risiko, 0.40 EUR Spread)"
+  },
+  {
+   "day": "2026-12-03",
+   "symbol": "BIDU",
+   "at": "10:35 AM",
+   "reason": "Stop zu eng fuer den Spread (0.30 EUR Risiko, 0.20 EUR Spread)"
+  },
+  {
+   "day": "2026-12-03",
    "symbol": "PINS",
    "at": "10:30 AM",
    "reason": "Stop zu eng fuer den Spread (0.23 EUR Risiko, 0.20 EUR Spread)"
@@ -1442,25 +1675,25 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-03 10:34:56",
+ "clock_ny": "2026-12-03 10:40:00",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:30",
-  "hits": 61,
-  "fresh": 4,
+  "at": "10:35",
+  "hits": 65,
+  "fresh": 5,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 15,
+  "n": 17,
   "wins": 6,
-  "winrate": 40.0,
+  "winrate": 35.3,
   "targets": 0,
-  "stops": 7,
+  "stops": 9,
   "flat": 8,
-  "pnl": -146.85,
-  "fees": 30.0,
-  "avg_r": -0.4,
-  "pf": 0.43
+  "pnl": -210.89,
+  "fees": 34.0,
+  "avg_r": -0.49,
+  "pf": 0.34
  },
  "konten": [
   {
@@ -1496,12 +1729,12 @@
   {
    "name": "500 EUR",
    "start": 500.0,
-   "realized": -11.12,
-   "cash": 25.91,
-   "invested": 462.97,
-   "equity": 484.94,
-   "return_pct": -3.01,
-   "risk_eur": 4.89,
+   "realized": -16.04,
+   "cash": 309.47,
+   "invested": 174.49,
+   "equity": 478.72,
+   "return_pct": -4.26,
+   "risk_eur": 4.84,
    "open": 2,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
@@ -1511,28 +1744,28 @@
     "startkapital_eur": 500
    },
    "stats": {
-    "n": 3,
+    "n": 4,
     "wins": 0,
     "winrate": 0.0,
     "targets": 0,
-    "stops": 3,
+    "stops": 4,
     "flat": 0,
-    "pnl": -11.12,
-    "fees": 6.0,
-    "avg_r": -1.04,
+    "pnl": -16.04,
+    "fees": 8.0,
+    "avg_r": -1.06,
     "pf": 0.0
    }
   },
   {
    "name": "5.000 EUR",
    "start": 5000.0,
-   "realized": -46.5,
-   "cash": 5.22,
-   "invested": 4948.28,
-   "equity": 4953.6,
-   "return_pct": -0.93,
-   "risk_eur": 49.53,
-   "open": 3,
+   "realized": -83.54,
+   "cash": 3668.54,
+   "invested": 1247.92,
+   "equity": 4916.22,
+   "return_pct": -1.68,
+   "risk_eur": 49.16,
+   "open": 2,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -1541,28 +1774,28 @@
     "startkapital_eur": 5000
    },
    "stats": {
-    "n": 3,
+    "n": 4,
     "wins": 1,
-    "winrate": 33.3,
+    "winrate": 25.0,
     "targets": 0,
-    "stops": 2,
+    "stops": 3,
     "flat": 1,
-    "pnl": -46.5,
-    "fees": 6.0,
-    "avg_r": -0.67,
-    "pf": 0.04
+    "pnl": -83.54,
+    "fees": 8.0,
+    "avg_r": -0.8,
+    "pf": 0.02
    }
   },
   {
    "name": "10.000 EUR",
    "start": 10000.0,
-   "realized": -49.36,
-   "cash": 6.7,
-   "invested": 9943.94,
-   "equity": 9959.83,
-   "return_pct": -0.4,
-   "risk_eur": 99.51,
-   "open": 3,
+   "realized": -121.44,
+   "cash": 7334.34,
+   "invested": 2544.22,
+   "equity": 9888.22,
+   "return_pct": -1.12,
+   "risk_eur": 98.79,
+   "open": 2,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -1571,27 +1804,27 @@
     "startkapital_eur": 10000
    },
    "stats": {
-    "n": 3,
+    "n": 4,
     "wins": 1,
-    "winrate": 33.3,
+    "winrate": 25.0,
     "targets": 0,
-    "stops": 2,
+    "stops": 3,
     "flat": 1,
-    "pnl": -49.36,
-    "fees": 6.0,
-    "avg_r": -0.64,
-    "pf": 0.11
+    "pnl": -121.44,
+    "fees": 8.0,
+    "avg_r": -0.78,
+    "pf": 0.05
    }
   }
  ],
  "forecast_eval": {
-  "n": 15,
-  "pred_target": 11.8,
+  "n": 17,
+  "pred_target": 14.1,
   "real_target": 0.0,
-  "pred_stop": 37.7,
-  "real_stop": 46.7,
+  "pred_stop": 40.9,
+  "real_stop": 52.9,
   "pred_r": 0.01,
-  "real_r": -0.4,
+  "real_r": -0.49,
   "buckets": [
    {
     "range": "0–20 %",
@@ -1609,10 +1842,10 @@
    },
    {
     "range": "30–40 %",
-    "n": 1,
-    "pred": 31.7,
+    "n": 3,
+    "pred": 31.4,
     "real": 0.0,
-    "pnl": -27.08
+    "pnl": -91.12
    }
   ],
   "tm_pos": {
@@ -1628,20 +1861,20 @@
    "pf": 0.39
   },
   "tm_neg": {
-   "n": 5,
+   "n": 7,
    "wins": 3,
-   "winrate": 60.0,
+   "winrate": 42.9,
    "targets": 0,
-   "stops": 1,
+   "stops": 3,
    "flat": 4,
-   "pnl": -28.97,
-   "fees": 10.0,
-   "avg_r": -0.17,
-   "pf": 0.53
+   "pnl": -93.01,
+   "fees": 14.0,
+   "avg_r": -0.46,
+   "pf": 0.26
   }
  },
- "now_de": "03.12.2026 16:35:20",
- "now_ny": "10:35:20",
+ "now_de": "03.12.2026 16:40:26",
+ "now_ny": "10:40:26",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
