@@ -2177,6 +2177,7 @@
   }
  ],
  "log": [
+  "03.12. 22:05:11  Cloud-Lauf beendet.",
   "03.12. 21:55:28  VERKAUF 28 SHOP zu 129.42 EUR (Glattstellen 15:55 NY): -20.48 EUR nach Gebuehren",
   "03.12. 21:55:27  VERKAUF 23 NVDA zu 139.10 EUR (Glattstellen 15:55 NY): -0.62 EUR nach Gebuehren",
   "03.12. 21:55:26  VERKAUF 4 MU zu 695.60 EUR (Glattstellen 15:55 NY): -24.00 EUR nach Gebuehren",
@@ -2375,8 +2376,7 @@
   "02.12. 16:24:44  Kurs TSLA nicht lesbar: could not convert string to float: '-'",
   "02.12. 16:24:22  Kurs TSLA nicht lesbar: could not convert string to float: '-'",
   "02.12. 16:23:59  Kurs TSLA nicht lesbar: could not convert string to float: '-'",
-  "02.12. 16:21:24  PINS uebersprungen: Stop zu eng fuer den Spread (0.33 EUR Risiko, 0.20 EUR Spread)",
-  "02.12. 16:21:23  Scan 10:20 NY: 79 Ausbrueche bisher, 1 neu"
+  "02.12. 16:21:24  PINS uebersprungen: Stop zu eng fuer den Spread (0.33 EUR Risiko, 0.20 EUR Spread)"
  ],
  "rejected": [
   {
@@ -2435,8 +2435,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-03 16:03:30",
- "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
+ "clock_ny": "2026-12-03 16:04:51",
+ "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
  "last_scan": {
   "at": "15:30",
   "hits": 0,
@@ -2633,8 +2633,8 @@
    "pf": 1.39
   }
  },
- "now_de": "03.12.2026 22:03:50",
- "now_ny": "16:03:50",
+ "now_de": "03.12.2026 22:05:11",
+ "now_ny": "16:05:11",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
