@@ -1177,7 +1177,7 @@
    "stop": 421.31,
    "target": 453.67,
    "risk_eur": 45.16,
-   "status": "open",
+   "status": "closed",
    "last_bid": 428.55,
    "last_time": "",
    "stop_usd": 455.43,
@@ -1219,14 +1219,23 @@
     "5.000 EUR": {
      "in": true,
      "qty": 2,
-     "risk": 23.58
+     "risk": 23.58,
+     "pnl": -9.1,
+     "r": -0.39
     },
     "10.000 EUR": {
      "in": true,
      "qty": 5,
-     "risk": 55.95
+     "risk": 55.95,
+     "pnl": -19.75,
+     "r": -0.35
     }
-   }
+   },
+   "exit": 428.55,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:19",
+   "pnl": -16.2,
+   "r": -0.36
   },
   {
    "id": "20261203-RIOT",
@@ -1611,7 +1620,7 @@
    "stop": 245.76,
    "target": 265.24,
    "risk_eur": 47.43,
-   "status": "open",
+   "status": "closed",
    "last_bid": 250.5,
    "last_time": "",
    "stop_usd": 266.82,
@@ -1659,7 +1668,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 250.5,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:21",
+   "pnl": -14.25,
+   "r": -0.3
   },
   {
    "id": "20261203-ZS",
@@ -1680,8 +1694,8 @@
    "stop": 273.14,
    "target": 296.87,
    "risk_eur": 49.46,
-   "status": "open",
-   "last_bid": 278.75,
+   "status": "closed",
+   "last_bid": 279.3,
    "last_time": "",
    "stop_usd": 296.29,
    "target_usd": 322.03,
@@ -1727,7 +1741,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 279.3,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:22",
+   "pnl": -12.5,
+   "r": -0.25
   },
   {
    "id": "20261203-ARM",
@@ -1748,7 +1767,7 @@
    "stop": 165.19,
    "target": 173.62,
    "risk_eur": 49.77,
-   "status": "open",
+   "status": "closed",
    "last_bid": 169.0,
    "last_time": "",
    "stop_usd": 176.9,
@@ -1790,7 +1809,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 169.0,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:23",
+   "pnl": 15.0,
+   "r": 0.3
   },
   {
    "id": "20261203-NET",
@@ -1811,8 +1835,8 @@
    "stop": 341.84,
    "target": 369.62,
    "risk_eur": 48.3,
-   "status": "open",
-   "last_bid": 345.1,
+   "status": "closed",
+   "last_bid": 345.0,
    "last_time": "",
    "stop_usd": 370.54,
    "target_usd": 400.66,
@@ -1859,7 +1883,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 345.0,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:25",
+   "pnl": -32.5,
+   "r": -0.67
   },
   {
    "id": "20261203-VRT",
@@ -1951,8 +1980,8 @@
    "stop": 691.34,
    "target": 720.63,
    "risk_eur": 41.04,
-   "status": "open",
-   "last_bid": 698.8,
+   "status": "closed",
+   "last_bid": 695.6,
    "last_time": "",
    "stop_usd": 746.97,
    "target_usd": 778.62,
@@ -1997,7 +2026,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 695.6,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:26",
+   "pnl": -24.0,
+   "r": -0.58
   },
   {
    "id": "20261203-NVDA",
@@ -2018,7 +2052,7 @@
    "stop": 136.97,
    "target": 143.17,
    "risk_eur": 49.61,
-   "status": "open",
+   "status": "closed",
    "last_bid": 139.1,
    "last_time": "",
    "stop_usd": 147.82,
@@ -2063,7 +2097,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 139.1,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:27",
+   "pnl": -0.62,
+   "r": -0.01
   },
   {
    "id": "20261203-SHOP",
@@ -2084,7 +2123,7 @@
    "stop": 128.59,
    "target": 133.06,
    "risk_eur": 43.72,
-   "status": "open",
+   "status": "closed",
    "last_bid": 129.42,
    "last_time": "",
    "stop_usd": 138.88,
@@ -2129,10 +2168,23 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 129.42,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:28",
+   "pnl": -20.48,
+   "r": -0.47
   }
  ],
  "log": [
+  "03.12. 21:55:28  VERKAUF 28 SHOP zu 129.42 EUR (Glattstellen 15:55 NY): -20.48 EUR nach Gebuehren",
+  "03.12. 21:55:27  VERKAUF 23 NVDA zu 139.10 EUR (Glattstellen 15:55 NY): -0.62 EUR nach Gebuehren",
+  "03.12. 21:55:26  VERKAUF 4 MU zu 695.60 EUR (Glattstellen 15:55 NY): -24.00 EUR nach Gebuehren",
+  "03.12. 21:55:25  VERKAUF 5 NET zu 345.00 EUR (Glattstellen 15:55 NY): -32.50 EUR nach Gebuehren",
+  "03.12. 21:55:23  VERKAUF 17 ARM zu 169.00 EUR (Glattstellen 15:55 NY): +15.00 EUR nach Gebuehren",
+  "03.12. 21:55:22  VERKAUF 6 ZS zu 279.30 EUR (Glattstellen 15:55 NY): -12.50 EUR nach Gebuehren",
+  "03.12. 21:55:21  VERKAUF 7 CRWD zu 250.50 EUR (Glattstellen 15:55 NY): -14.25 EUR nach Gebuehren",
+  "03.12. 21:55:19  VERKAUF 4 PANW zu 428.55 EUR (Glattstellen 15:55 NY): -16.20 EUR nach Gebuehren",
   "03.12. 21:31:04  Scan 15:30 NY: 0 Ausbrueche bisher, 0 neu",
   "03.12. 21:26:30  Scan 15:25 NY: 67 Ausbrueche bisher, 1 neu",
   "03.12. 21:21:42  Scan 15:20 NY: 81 Ausbrueche bisher, 1 neu",
@@ -2324,15 +2376,7 @@
   "02.12. 16:24:22  Kurs TSLA nicht lesbar: could not convert string to float: '-'",
   "02.12. 16:23:59  Kurs TSLA nicht lesbar: could not convert string to float: '-'",
   "02.12. 16:21:24  PINS uebersprungen: Stop zu eng fuer den Spread (0.33 EUR Risiko, 0.20 EUR Spread)",
-  "02.12. 16:21:23  Scan 10:20 NY: 79 Ausbrueche bisher, 1 neu",
-  "02.12. 16:19:54  KAUF 9 TSLA zu 390.15 EUR (Brief), Stop 386.97, Ziel 396.51, Risiko 30.62 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 3 Stk, 10.000 EUR: 6 Stk | Prognose: Ziel 25 % / Stop 61 %, Ø -0.04 R",
-  "02.12. 16:19:51  PINS uebersprungen: Stop zu eng fuer den Spread (0.33 EUR Risiko, 0.20 EUR Spread)",
-  "02.12. 16:19:49  KAUF 22 ABNB zu 170.34 EUR (Brief), Stop 169.37, Ziel 172.27, Risiko 23.34 EUR, 200 EUR: nein, 500 EUR: 2 Stk, 5.000 EUR: 22 Stk, 10.000 EUR: 44 Stk | Prognose: Ziel 32 % / Stop 64 %, Ø +0.02 R",
-  "02.12. 16:19:46  Scan 10:15 NY: 79 Ausbrueche bisher, 3 neu",
-  "02.12. 16:19:01  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "02.12. 10:47:32  Cloud-Lauf beendet.",
-  "02.12. 10:44:31  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "02.12. 10:19:43  Simulator gestartet: 135 Aktien bei Trade Republic handelbar. Dashboard: http://localhost:8765"
+  "02.12. 16:21:23  Scan 10:20 NY: 79 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -2391,7 +2435,7 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-03 15:53:16",
+ "clock_ny": "2026-12-03 15:58:29",
  "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
  "last_scan": {
   "at": "15:30",
