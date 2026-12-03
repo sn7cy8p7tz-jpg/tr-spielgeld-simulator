@@ -1178,7 +1178,7 @@
    "target": 453.67,
    "risk_eur": 45.16,
    "status": "closed",
-   "last_bid": 428.55,
+   "last_bid": 426.75,
    "last_time": "",
    "stop_usd": 455.43,
    "target_usd": 490.41,
@@ -1220,22 +1220,22 @@
      "in": true,
      "qty": 2,
      "risk": 23.58,
-     "pnl": -9.1,
-     "r": -0.39
+     "pnl": -12.7,
+     "r": -0.54
     },
     "10.000 EUR": {
      "in": true,
      "qty": 5,
      "risk": 55.95,
-     "pnl": -19.75,
-     "r": -0.35
+     "pnl": -28.75,
+     "r": -0.51
     }
    },
-   "exit": 428.55,
+   "exit": 426.75,
    "exit_reason": "Glattstellen 15:55 NY",
-   "exit_time": "21:55:19",
-   "pnl": -16.2,
-   "r": -0.36
+   "exit_time": "22:05:23",
+   "pnl": -23.4,
+   "r": -0.52
   },
   {
    "id": "20261203-RIOT",
@@ -1621,7 +1621,7 @@
    "target": 265.24,
    "risk_eur": 47.43,
    "status": "closed",
-   "last_bid": 250.5,
+   "last_bid": 249.4,
    "last_time": "",
    "stop_usd": 266.82,
    "target_usd": 287.97,
@@ -1669,11 +1669,11 @@
      "note": "schon 3 Trades heute"
     }
    },
-   "exit": 250.5,
+   "exit": 249.4,
    "exit_reason": "Glattstellen 15:55 NY",
-   "exit_time": "21:55:21",
-   "pnl": -14.25,
-   "r": -0.3
+   "exit_time": "22:05:27",
+   "pnl": -21.95,
+   "r": -0.46
   },
   {
    "id": "20261203-ZS",
@@ -1695,7 +1695,7 @@
    "target": 296.87,
    "risk_eur": 49.46,
    "status": "closed",
-   "last_bid": 279.3,
+   "last_bid": 275.7,
    "last_time": "",
    "stop_usd": 296.29,
    "target_usd": 322.03,
@@ -1742,11 +1742,11 @@
      "note": "schon 3 Trades heute"
     }
    },
-   "exit": 279.3,
+   "exit": 275.7,
    "exit_reason": "Glattstellen 15:55 NY",
-   "exit_time": "21:55:22",
-   "pnl": -12.5,
-   "r": -0.25
+   "exit_time": "22:05:29",
+   "pnl": -34.1,
+   "r": -0.69
   },
   {
    "id": "20261203-ARM",
@@ -1812,7 +1812,7 @@
    },
    "exit": 169.0,
    "exit_reason": "Glattstellen 15:55 NY",
-   "exit_time": "21:55:23",
+   "exit_time": "22:05:30",
    "pnl": 15.0,
    "r": 0.3
   },
@@ -1836,7 +1836,7 @@
    "target": 369.62,
    "risk_eur": 48.3,
    "status": "closed",
-   "last_bid": 345.0,
+   "last_bid": 343.8,
    "last_time": "",
    "stop_usd": 370.54,
    "target_usd": 400.66,
@@ -1884,11 +1884,11 @@
      "note": "schon 3 Trades heute"
     }
    },
-   "exit": 345.0,
+   "exit": 343.8,
    "exit_reason": "Glattstellen 15:55 NY",
-   "exit_time": "21:55:25",
-   "pnl": -32.5,
-   "r": -0.67
+   "exit_time": "22:05:32",
+   "pnl": -38.5,
+   "r": -0.8
   },
   {
    "id": "20261203-VRT",
@@ -1981,7 +1981,7 @@
    "target": 720.63,
    "risk_eur": 41.04,
    "status": "closed",
-   "last_bid": 695.6,
+   "last_bid": 703.4,
    "last_time": "",
    "stop_usd": 746.97,
    "target_usd": 778.62,
@@ -2027,11 +2027,11 @@
      "note": "schon 3 Trades heute"
     }
    },
-   "exit": 695.6,
+   "exit": 703.4,
    "exit_reason": "Glattstellen 15:55 NY",
-   "exit_time": "21:55:26",
-   "pnl": -24.0,
-   "r": -0.58
+   "exit_time": "22:05:33",
+   "pnl": 7.2,
+   "r": 0.18
   },
   {
    "id": "20261203-NVDA",
@@ -2053,7 +2053,7 @@
    "target": 143.17,
    "risk_eur": 49.61,
    "status": "closed",
-   "last_bid": 139.1,
+   "last_bid": 138.94,
    "last_time": "",
    "stop_usd": 147.82,
    "target_usd": 154.51,
@@ -2098,11 +2098,11 @@
      "note": "schon 3 Trades heute"
     }
    },
-   "exit": 139.1,
+   "exit": 138.94,
    "exit_reason": "Glattstellen 15:55 NY",
-   "exit_time": "21:55:27",
-   "pnl": -0.62,
-   "r": -0.01
+   "exit_time": "22:05:35",
+   "pnl": -4.3,
+   "r": -0.09
   },
   {
    "id": "20261203-SHOP",
@@ -2124,7 +2124,7 @@
    "target": 133.06,
    "risk_eur": 43.72,
    "status": "closed",
-   "last_bid": 129.42,
+   "last_bid": 129.08,
    "last_time": "",
    "stop_usd": 138.88,
    "target_usd": 143.71,
@@ -2169,23 +2169,24 @@
      "note": "schon 3 Trades heute"
     }
    },
-   "exit": 129.42,
+   "exit": 129.08,
    "exit_reason": "Glattstellen 15:55 NY",
-   "exit_time": "21:55:28",
-   "pnl": -20.48,
-   "r": -0.47
+   "exit_time": "22:05:36",
+   "pnl": -30.0,
+   "r": -0.69
   }
  ],
  "log": [
-  "03.12. 22:05:11  Cloud-Lauf beendet.",
-  "03.12. 21:55:28  VERKAUF 28 SHOP zu 129.42 EUR (Glattstellen 15:55 NY): -20.48 EUR nach Gebuehren",
-  "03.12. 21:55:27  VERKAUF 23 NVDA zu 139.10 EUR (Glattstellen 15:55 NY): -0.62 EUR nach Gebuehren",
-  "03.12. 21:55:26  VERKAUF 4 MU zu 695.60 EUR (Glattstellen 15:55 NY): -24.00 EUR nach Gebuehren",
-  "03.12. 21:55:25  VERKAUF 5 NET zu 345.00 EUR (Glattstellen 15:55 NY): -32.50 EUR nach Gebuehren",
-  "03.12. 21:55:23  VERKAUF 17 ARM zu 169.00 EUR (Glattstellen 15:55 NY): +15.00 EUR nach Gebuehren",
-  "03.12. 21:55:22  VERKAUF 6 ZS zu 279.30 EUR (Glattstellen 15:55 NY): -12.50 EUR nach Gebuehren",
-  "03.12. 21:55:21  VERKAUF 7 CRWD zu 250.50 EUR (Glattstellen 15:55 NY): -14.25 EUR nach Gebuehren",
-  "03.12. 21:55:19  VERKAUF 4 PANW zu 428.55 EUR (Glattstellen 15:55 NY): -16.20 EUR nach Gebuehren",
+  "03.12. 22:05:37  Cloud-Lauf beendet.",
+  "03.12. 22:05:36  VERKAUF 28 SHOP zu 129.08 EUR (Glattstellen 15:55 NY): -30.00 EUR nach Gebuehren",
+  "03.12. 22:05:35  VERKAUF 23 NVDA zu 138.94 EUR (Glattstellen 15:55 NY): -4.30 EUR nach Gebuehren",
+  "03.12. 22:05:33  VERKAUF 4 MU zu 703.40 EUR (Glattstellen 15:55 NY): +7.20 EUR nach Gebuehren",
+  "03.12. 22:05:32  VERKAUF 5 NET zu 343.80 EUR (Glattstellen 15:55 NY): -38.50 EUR nach Gebuehren",
+  "03.12. 22:05:30  VERKAUF 17 ARM zu 169.00 EUR (Glattstellen 15:55 NY): +15.00 EUR nach Gebuehren",
+  "03.12. 22:05:29  VERKAUF 6 ZS zu 275.70 EUR (Glattstellen 15:55 NY): -34.10 EUR nach Gebuehren",
+  "03.12. 22:05:27  VERKAUF 7 CRWD zu 249.40 EUR (Glattstellen 15:55 NY): -21.95 EUR nach Gebuehren",
+  "03.12. 22:05:23  VERKAUF 4 PANW zu 426.75 EUR (Glattstellen 15:55 NY): -23.40 EUR nach Gebuehren",
+  "03.12. 22:05:22  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "03.12. 21:31:04  Scan 15:30 NY: 0 Ausbrueche bisher, 0 neu",
   "03.12. 21:26:30  Scan 15:25 NY: 67 Ausbrueche bisher, 1 neu",
   "03.12. 21:21:42  Scan 15:20 NY: 81 Ausbrueche bisher, 1 neu",
@@ -2375,8 +2376,7 @@
   "02.12. 16:26:16  Scan 10:25 NY: 80 Ausbrueche bisher, 1 neu",
   "02.12. 16:24:44  Kurs TSLA nicht lesbar: could not convert string to float: '-'",
   "02.12. 16:24:22  Kurs TSLA nicht lesbar: could not convert string to float: '-'",
-  "02.12. 16:23:59  Kurs TSLA nicht lesbar: could not convert string to float: '-'",
-  "02.12. 16:21:24  PINS uebersprungen: Stop zu eng fuer den Spread (0.33 EUR Risiko, 0.20 EUR Spread)"
+  "02.12. 16:23:59  Kurs TSLA nicht lesbar: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -2435,7 +2435,7 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-03 16:04:51",
+ "clock_ny": "2026-12-03 15:53:16",
  "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
  "last_scan": {
   "at": "15:30",
@@ -2445,15 +2445,15 @@
  },
  "stats_all": {
   "n": 30,
-  "wins": 10,
-  "winrate": 33.3,
+  "wins": 11,
+  "winrate": 36.7,
   "targets": 3,
   "stops": 11,
   "flat": 16,
-  "pnl": -100.36,
+  "pnl": -124.86,
   "fees": 60.0,
-  "avg_r": -0.21,
-  "pf": 0.81
+  "avg_r": -0.23,
+  "pf": 0.78
  },
  "konten": [
   {
@@ -2519,12 +2519,12 @@
   {
    "name": "5.000 EUR",
    "start": 5000.0,
-   "realized": -102.08,
-   "cash": 4897.92,
+   "realized": -105.68,
+   "cash": 4894.32,
    "invested": 0,
-   "equity": 4897.92,
-   "return_pct": -2.04,
-   "risk_eur": 48.98,
+   "equity": 4894.32,
+   "return_pct": -2.11,
+   "risk_eur": 48.94,
    "open": 0,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
@@ -2540,21 +2540,21 @@
     "targets": 0,
     "stops": 4,
     "flat": 2,
-    "pnl": -102.08,
+    "pnl": -105.68,
     "fees": 12.0,
-    "avg_r": -0.77,
+    "avg_r": -0.8,
     "pf": 0.02
    }
   },
   {
    "name": "10.000 EUR",
    "start": 10000.0,
-   "realized": -150.63,
-   "cash": 9849.37,
+   "realized": -159.63,
+   "cash": 9840.37,
    "invested": 0,
-   "equity": 9849.37,
-   "return_pct": -1.51,
-   "risk_eur": 98.49,
+   "equity": 9840.37,
+   "return_pct": -1.6,
+   "risk_eur": 98.4,
    "open": 0,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
@@ -2570,9 +2570,9 @@
     "targets": 0,
     "stops": 4,
     "flat": 2,
-    "pnl": -150.63,
+    "pnl": -159.63,
     "fees": 12.0,
-    "avg_r": -0.76,
+    "avg_r": -0.78,
     "pf": 0.04
    }
   }
@@ -2584,21 +2584,21 @@
   "pred_stop": 39.3,
   "real_stop": 36.7,
   "pred_r": 0.02,
-  "real_r": -0.21,
+  "real_r": -0.23,
   "buckets": [
    {
     "range": "0–20 %",
     "n": 19,
     "pred": 6.4,
     "real": 10.5,
-    "pnl": -14.64
+    "pnl": -29.62
    },
    {
     "range": "20–30 %",
     "n": 8,
     "pred": 24.7,
     "real": 12.5,
-    "pnl": 5.4
+    "pnl": -4.12
    },
    {
     "range": "30–40 %",
@@ -2610,15 +2610,15 @@
   ],
   "tm_pos": {
    "n": 19,
-   "wins": 5,
-   "winrate": 26.3,
+   "wins": 6,
+   "winrate": 31.6,
    "targets": 1,
    "stops": 7,
    "flat": 11,
-   "pnl": -163.26,
+   "pnl": -184.08,
    "fees": 38.0,
-   "avg_r": -0.32,
-   "pf": 0.55
+   "avg_r": -0.34,
+   "pf": 0.53
   },
   "tm_neg": {
    "n": 11,
@@ -2627,14 +2627,14 @@
    "targets": 2,
    "stops": 4,
    "flat": 5,
-   "pnl": 62.9,
+   "pnl": 59.22,
    "fees": 22.0,
-   "avg_r": -0.03,
-   "pf": 1.39
+   "avg_r": -0.04,
+   "pf": 1.35
   }
  },
- "now_de": "03.12.2026 22:05:11",
- "now_ny": "16:05:11",
+ "now_de": "03.12.2026 22:05:37",
+ "now_ny": "16:05:37",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
