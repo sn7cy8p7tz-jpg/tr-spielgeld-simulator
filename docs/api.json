@@ -1178,7 +1178,7 @@
    "target": 453.67,
    "risk_eur": 45.16,
    "status": "open",
-   "last_bid": 436.25,
+   "last_bid": 434.5,
    "last_time": "",
    "stop_usd": 455.43,
    "target_usd": 490.41,
@@ -1248,7 +1248,7 @@
    "target": 19.79,
    "risk_eur": 49.7,
    "status": "open",
-   "last_bid": 19.068,
+   "last_bid": 19.05,
    "last_time": "",
    "stop_usd": 20.18,
    "target_usd": 21.32,
@@ -1377,7 +1377,7 @@
    "target": 52.02,
    "risk_eur": 49.73,
    "status": "open",
-   "last_bid": 49.715,
+   "last_bid": 49.805,
    "last_time": "",
    "stop_usd": 52.61,
    "target_usd": 56.21,
@@ -1494,9 +1494,422 @@
    "exit_time": "16:39:40",
    "pnl": -27.0,
    "r": -1.19
+  },
+  {
+   "id": "20261203-CRM",
+   "day": "2026-12-03",
+   "symbol": "CRM",
+   "name": "SALESFORCE.COM    DL-,001",
+   "isin": "US79466L3024",
+   "ls_id": 43904,
+   "link": "/de/aktie/salesforce-aktie",
+   "signal_at": "10:40 AM",
+   "signal_usd": 174.21,
+   "or_high": 173.25,
+   "or_low": 167.88,
+   "qty": 14,
+   "entry": 159.88,
+   "entry_time": "16:46:37",
+   "spread_entry": 0.46,
+   "stop": 156.53,
+   "target": 166.58,
+   "risk_eur": 48.9,
+   "status": "open",
+   "last_bid": 159.86,
+   "last_time": "",
+   "stop_usd": 170.56,
+   "target_usd": 181.51,
+   "forecast": {
+    "p_target": 0.0016,
+    "p_stop": 0.1245,
+    "p_neither": 0.8739,
+    "avg_r": -0.058,
+    "hist_triggered": 28,
+    "hist_target": 0,
+    "hist_stop": 13,
+    "hist_avg_r": -0.38,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 1 % (target first 0.2 % vs stop first 12.4 %)."
+   },
+   "news": {
+    "count": 19,
+    "tags": [
+     "capital",
+     "deal",
+     "earnings",
+     "macro",
+     "people"
+    ],
+    "top": [
+     "Salesforce (CRM) Q3 2027 Earnings Call Transcript",
+     "Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
+     "Salesforce Cuts Its Share Count 14%, but Growth Is Cooling"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261203-CRWD",
+   "day": "2026-12-03",
+   "symbol": "CRWD",
+   "name": "CROWDSTRIKE HLD. DL-,0005",
+   "isin": "US22788C1053",
+   "ls_id": 886944,
+   "link": "/de/aktie/886944",
+   "signal_at": "10:40 AM",
+   "signal_usd": 273.87,
+   "or_high": 273.64,
+   "or_low": 260.0,
+   "qty": 7,
+   "entry": 252.25,
+   "entry_time": "16:46:40",
+   "spread_entry": 0.6,
+   "stop": 245.76,
+   "target": 265.24,
+   "risk_eur": 47.43,
+   "status": "open",
+   "last_bid": 253.35,
+   "last_time": "",
+   "stop_usd": 266.82,
+   "target_usd": 287.97,
+   "forecast": {
+    "p_target": 0.0203,
+    "p_stop": 0.1556,
+    "p_neither": 0.8241,
+    "avg_r": 0.128,
+    "hist_triggered": 33,
+    "hist_target": 6,
+    "hist_stop": 10,
+    "hist_avg_r": 0.241,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 12 % (target first 2.0 % vs stop first 15.6 %)."
+   },
+   "news": {
+    "count": 16,
+    "tags": [
+     "analyst",
+     "deal",
+     "earnings",
+     "macro",
+     "people"
+    ],
+    "top": [
+     "Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
+     "Anthropic Soars 6% on NSA Encryption Warning as Cloudflare CEO Says “Do Not Ignore This”",
+     "Bitcoin Slides and Cybersecurity Stocks Jump on Encryption Warning"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261203-ZS",
+   "day": "2026-12-03",
+   "symbol": "ZS",
+   "name": "ZSCALER INC.      DL-,001",
+   "isin": "US98980G1022",
+   "ls_id": 964132,
+   "link": "/de/aktie/964132",
+   "signal_at": "10:45 AM",
+   "signal_usd": 304.87,
+   "or_high": 304.47,
+   "or_low": 288.1,
+   "qty": 6,
+   "entry": 281.05,
+   "entry_time": "16:46:45",
+   "spread_entry": 0.95,
+   "stop": 273.14,
+   "target": 296.87,
+   "risk_eur": 49.46,
+   "status": "open",
+   "last_bid": 281.95,
+   "last_time": "",
+   "stop_usd": 296.29,
+   "target_usd": 322.03,
+   "forecast": {
+    "p_target": 0.0182,
+    "p_stop": 0.1242,
+    "p_neither": 0.8576,
+    "avg_r": 0.154,
+    "hist_triggered": 34,
+    "hist_target": 2,
+    "hist_stop": 5,
+    "hist_avg_r": 0.125,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 13 % (target first 1.8 % vs stop first 12.4 %)."
+   },
+   "news": {
+    "count": 8,
+    "tags": [
+     "capital",
+     "deal",
+     "earnings",
+     "people"
+    ],
+    "top": [
+     "Anthropic Soars 6% on NSA Encryption Warning as Cloudflare CEO Says “Do Not Ignore This”",
+     "Netskope Soars 30% on Beat-and-Raise Quarter: CEO Says It’s “Right at the Epicenter”",
+     "Software Defined Perimeter Market Report 2026 Forecasts Growth from $12.05 Billion (2025) to $47.17 Billion by 2030, Profiling Microsoft, Cisco, Palo Alto Networks, Zscaler, Cloudflare & Other Key Players"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261203-ARM",
+   "day": "2026-12-03",
+   "symbol": "ARM",
+   "name": "ARMSTRONG WLD IND. NEW",
+   "isin": "US04247X1028",
+   "ls_id": 176724,
+   "link": "/de/aktie/armstrong-world-industries-aktie",
+   "signal_at": "10:45 AM",
+   "signal_usd": 179.91,
+   "or_high": 179.68,
+   "or_low": 174.11,
+   "qty": 17,
+   "entry": 168.0,
+   "entry_time": "16:51:37",
+   "spread_entry": 1.0,
+   "stop": 165.19,
+   "target": 173.62,
+   "risk_eur": 49.77,
+   "status": "open",
+   "last_bid": 167.0,
+   "last_time": "",
+   "stop_usd": 176.9,
+   "target_usd": 185.93,
+   "forecast": {
+    "p_target": 0.203,
+    "p_stop": 0.4747,
+    "p_neither": 0.3223,
+    "avg_r": 0.064,
+    "hist_triggered": 29,
+    "hist_target": 6,
+    "hist_stop": 15,
+    "hist_avg_r": -0.095,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 30 % (target first 20.3 % vs stop first 47.5 %)."
+   },
+   "news": {
+    "count": 1,
+    "tags": [
+     "people"
+    ],
+    "top": [
+     "AWS CEO: Meta’s Muse Runs on “Tens of Millions of Graviton Cores.” Amazon Wins Either Way"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261203-NET",
+   "day": "2026-12-03",
+   "symbol": "NET",
+   "name": "CLOUDFLARE INC. A DL-,001",
+   "isin": "US18915M1071",
+   "ls_id": 1189460,
+   "link": "/de/aktie/1189460",
+   "signal_at": "10:50 AM",
+   "signal_usd": 380.58,
+   "or_high": 378.0,
+   "or_low": 363.09,
+   "qty": 5,
+   "entry": 351.1,
+   "entry_time": "16:51:40",
+   "spread_entry": 0.9,
+   "stop": 341.84,
+   "target": 369.62,
+   "risk_eur": 48.3,
+   "status": "open",
+   "last_bid": 350.2,
+   "last_time": "",
+   "stop_usd": 370.54,
+   "target_usd": 400.66,
+   "forecast": {
+    "p_target": 0.0201,
+    "p_stop": 0.1865,
+    "p_neither": 0.7934,
+    "avg_r": 0.033,
+    "hist_triggered": 31,
+    "hist_target": 7,
+    "hist_stop": 13,
+    "hist_avg_r": 0.131,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 10 % (target first 2.0 % vs stop first 18.6 %)."
+   },
+   "news": {
+    "count": 16,
+    "tags": [
+     "analyst",
+     "capital",
+     "earnings",
+     "macro",
+     "people"
+    ],
+    "top": [
+     "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
+     "Bitcoin is crashing, cybersecurity stocks are soaring, Jensen Huang is under fire — and Wall Street is getting spooked by a chilling warning",
+     "Strategy Sinks 14% as Bitcoin Plunges on Quantum Encryption Warning: Cloudflare CEO Says “No Longer a Drill”"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261203-VRT",
+   "day": "2026-12-03",
+   "symbol": "VRT",
+   "name": "VERTIV HOL.CL A DL-,0001",
+   "isin": "US92537N1081",
+   "ls_id": 1702559,
+   "link": "/de/aktie/1702559",
+   "signal_at": "10:50 AM",
+   "signal_usd": 208.97,
+   "or_high": 208.75,
+   "or_low": 205.27,
+   "qty": 19,
+   "entry": 193.4,
+   "entry_time": "16:51:44",
+   "spread_entry": 0.28,
+   "stop": 191.59,
+   "target": 197.03,
+   "risk_eur": 36.39,
+   "status": "open",
+   "last_bid": 193.12,
+   "last_time": "",
+   "stop_usd": 207.01,
+   "target_usd": 212.89,
+   "forecast": {
+    "p_target": 0.2928,
+    "p_stop": 0.6408,
+    "p_neither": 0.0664,
+    "avg_r": -0.021,
+    "hist_triggered": 32,
+    "hist_target": 4,
+    "hist_stop": 20,
+    "hist_avg_r": -0.3,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 31 % (target first 29.3 % vs stop first 64.1 %)."
+   },
+   "news": {
+    "count": 6,
+    "tags": [
+     "earnings",
+     "people"
+    ],
+    "top": [
+     "Is Vertiv Stock Still A Buy After Its Slide?",
+     "While Everyone’s Talking About Bloom Energy, Smart Money Is Watching Vertiv",
+     "Bloom Energy Is Up Over 120% This Year. Can It Keep Running?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "03.12. 16:51:44  KAUF 19 VRT zu 193.40 EUR (Brief), Stop 191.59, Ziel 197.03, Risiko 36.39 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 29 % / Stop 64 %, Ø -0.02 R",
+  "03.12. 16:51:40  KAUF 5 NET zu 351.10 EUR (Brief), Stop 341.84, Ziel 369.62, Risiko 48.30 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 2 % / Stop 19 %, Ø +0.03 R",
+  "03.12. 16:51:37  KAUF 17 ARM zu 168.00 EUR (Brief), Stop 165.19, Ziel 173.62, Risiko 49.77 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 20 % / Stop 47 %, Ø +0.06 R",
+  "03.12. 16:51:33  Scan 10:50 NY: 71 Ausbrueche bisher, 3 neu",
+  "03.12. 16:46:45  KAUF 6 ZS zu 281.05 EUR (Brief), Stop 273.14, Ziel 296.87, Risiko 49.46 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 2 % / Stop 12 %, Ø +0.15 R",
+  "03.12. 16:46:42  ARM uebersprungen: Stop zu eng fuer den Spread (2.83 EUR Risiko, 2.00 EUR Spread)",
+  "03.12. 16:46:40  KAUF 7 CRWD zu 252.25 EUR (Brief), Stop 245.76, Ziel 265.24, Risiko 47.43 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 2 % / Stop 16 %, Ø +0.13 R",
+  "03.12. 16:46:37  KAUF 14 CRM zu 159.88 EUR (Brief), Stop 156.53, Ziel 166.58, Risiko 48.90 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 0 % / Stop 12 %, Ø -0.06 R",
+  "03.12. 16:46:33  Scan 10:45 NY: 69 Ausbrueche bisher, 4 neu",
   "03.12. 16:40:57  Scan 10:40 NY: 28 Ausbrueche bisher, 0 neu",
   "03.12. 16:39:40  VERKAUF 10 TSM zu 346.00 EUR (Stop): -27.00 EUR nach Gebuehren",
   "03.12. 16:38:41  VERKAUF 24 QCOM zu 152.68 EUR (Stop): -37.04 EUR nach Gebuehren",
@@ -1628,6 +2041,12 @@
  "rejected": [
   {
    "day": "2026-12-03",
+   "symbol": "ARM",
+   "at": "10:45 AM",
+   "reason": "Stop zu eng fuer den Spread (2.83 EUR Risiko, 2.00 EUR Spread)"
+  },
+  {
+   "day": "2026-12-03",
    "symbol": "PDD",
    "at": "10:35 AM",
    "reason": "Stop zu eng fuer den Spread (0.46 EUR Risiko, 0.40 EUR Spread)"
@@ -1676,12 +2095,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-03 10:45:05",
+ "clock_ny": "2026-12-03 10:50:29",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:40",
-  "hits": 28,
-  "fresh": 0,
+  "at": "10:50",
+  "hits": 71,
+  "fresh": 3,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -1733,8 +2152,8 @@
    "realized": -16.04,
    "cash": 309.47,
    "invested": 174.49,
-   "equity": 479.62,
-   "return_pct": -4.08,
+   "equity": 479.47,
+   "return_pct": -4.11,
    "risk_eur": 4.84,
    "open": 2,
    "cfg": {
@@ -1763,8 +2182,8 @@
    "realized": -83.54,
    "cash": 3668.54,
    "invested": 1247.92,
-   "equity": 4920.4,
-   "return_pct": -1.59,
+   "equity": 4916.54,
+   "return_pct": -1.67,
    "risk_eur": 49.16,
    "open": 2,
    "cfg": {
@@ -1793,8 +2212,8 @@
    "realized": -121.44,
    "cash": 7334.34,
    "invested": 2544.22,
-   "equity": 9894.95,
-   "return_pct": -1.05,
+   "equity": 9885.84,
+   "return_pct": -1.14,
    "risk_eur": 98.79,
    "open": 2,
    "cfg": {
@@ -1874,8 +2293,8 @@
    "pf": 0.26
   }
  },
- "now_de": "03.12.2026 16:45:30",
- "now_ny": "10:45:30",
+ "now_de": "03.12.2026 16:52:04",
+ "now_ny": "10:52:04",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
