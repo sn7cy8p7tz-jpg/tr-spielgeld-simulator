@@ -1178,7 +1178,7 @@
    "target": 453.67,
    "risk_eur": 45.16,
    "status": "open",
-   "last_bid": 434.05,
+   "last_bid": 433.6,
    "last_time": "",
    "stop_usd": 455.43,
    "target_usd": 490.41,
@@ -1612,7 +1612,7 @@
    "target": 265.24,
    "risk_eur": 47.43,
    "status": "open",
-   "last_bid": 253.8,
+   "last_bid": 253.9,
    "last_time": "",
    "stop_usd": 266.82,
    "target_usd": 287.97,
@@ -1812,7 +1812,7 @@
    "target": 369.62,
    "risk_eur": 48.3,
    "status": "open",
-   "last_bid": 351.5,
+   "last_bid": 351.4,
    "last_time": "",
    "stop_usd": 370.54,
    "target_usd": 400.66,
@@ -1880,8 +1880,8 @@
    "stop": 191.59,
    "target": 197.03,
    "risk_eur": 36.39,
-   "status": "open",
-   "last_bid": 192.24,
+   "status": "closed",
+   "last_bid": 191.58,
    "last_time": "",
    "stop_usd": 207.01,
    "target_usd": 212.89,
@@ -1925,7 +1925,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 191.58,
+   "exit_reason": "Stop",
+   "exit_time": "19:58:45",
+   "pnl": -36.58,
+   "r": -1.01
   },
   {
    "id": "20261203-MU",
@@ -1947,7 +1952,7 @@
    "target": 720.63,
    "risk_eur": 41.04,
    "status": "open",
-   "last_bid": 702.5,
+   "last_bid": 700.2,
    "last_time": "",
    "stop_usd": 746.97,
    "target_usd": 778.62,
@@ -2014,7 +2019,7 @@
    "target": 143.17,
    "risk_eur": 49.61,
    "status": "open",
-   "last_bid": 138.82,
+   "last_bid": 138.54,
    "last_time": "",
    "stop_usd": 147.82,
    "target_usd": 154.51,
@@ -2080,7 +2085,7 @@
    "target": 133.06,
    "risk_eur": 43.72,
    "status": "open",
-   "last_bid": 129.84,
+   "last_bid": 129.28,
    "last_time": "",
    "stop_usd": 138.88,
    "target_usd": 143.71,
@@ -2128,6 +2133,8 @@
   }
  ],
  "log": [
+  "03.12. 20:01:45  Scan 14:00 NY: 83 Ausbrueche bisher, 0 neu",
+  "03.12. 19:58:45  VERKAUF 19 VRT zu 191.58 EUR (Stop): -36.58 EUR nach Gebuehren",
   "03.12. 19:56:39  Scan 13:55 NY: 83 Ausbrueche bisher, 0 neu",
   "03.12. 19:52:23  VERKAUF 14 CRM zu 166.68 EUR (Ziel): +93.20 EUR nach Gebuehren",
   "03.12. 19:52:01  Scan 13:50 NY: 83 Ausbrueche bisher, 0 neu",
@@ -2369,10 +2376,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-03 13:55:34",
+ "clock_ny": "2026-12-03 14:00:40",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:55",
+  "at": "14:00",
   "hits": 83,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
