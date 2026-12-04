@@ -2698,7 +2698,7 @@
    "target": 79.63,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 77.73,
+   "last_bid": 77.6,
    "last_time": "",
    "stop_usd": 82.97,
    "target_usd": 86.15,
@@ -3243,6 +3243,7 @@
   }
  ],
  "log": [
+  "04.12. 19:45:55  Scan 13:45 NY: 26 Ausbrueche bisher, 0 neu",
   "04.12. 19:41:12  Scan 13:40 NY: 33 Ausbrueche bisher, 1 neu",
   "04.12. 19:38:10  VERKAUF 81 HPQ zu 29.73 EUR (Stop): -49.79 EUR nach Gebuehren",
   "04.12. 19:37:48  VERKAUF 37 CSCO zu 99.89 EUR (Stop): -26.05 EUR nach Gebuehren",
@@ -3441,8 +3442,7 @@
   "02.12. 22:05:15  VERKAUF 9 TSLA zu 391.45 EUR (Glattstellen 15:55 NY): +9.70 EUR nach Gebuehren",
   "02.12. 22:05:14  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "02.12. 21:31:20  Scan 15:30 NY: 61 Ausbrueche bisher, 0 neu",
-  "02.12. 21:26:27  Scan 15:25 NY: 71 Ausbrueche bisher, 0 neu",
-  "02.12. 21:21:40  Scan 15:20 NY: 72 Ausbrueche bisher, 1 neu"
+  "02.12. 21:26:27  Scan 15:25 NY: 71 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -3531,12 +3531,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-04 13:44:45",
+ "clock_ny": "2026-12-04 13:49:49",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:40",
-  "hits": 33,
-  "fresh": 1,
+  "at": "13:45",
+  "hits": 26,
+  "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -3729,8 +3729,8 @@
    "pf": 0.5
   }
  },
- "now_de": "04.12.2026 19:45:06",
- "now_ny": "13:45:06",
+ "now_de": "04.12.2026 19:50:11",
+ "now_ny": "13:50:11",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
