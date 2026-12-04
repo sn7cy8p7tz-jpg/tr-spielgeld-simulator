@@ -2195,7 +2195,7 @@
    "target": 632.85,
    "risk_eur": 33.92,
    "status": "open",
-   "last_bid": 623.4,
+   "last_bid": 622.0,
    "last_time": "",
    "stop_usd": 667.31,
    "target_usd": 684.59,
@@ -2415,8 +2415,8 @@
    "stop": 139.65,
    "target": 144.31,
    "risk_eur": 42.3,
-   "status": "open",
-   "last_bid": 140.0,
+   "status": "closed",
+   "last_bid": 139.4,
    "last_time": "",
    "stop_usd": 151.01,
    "target_usd": 156.05,
@@ -2444,7 +2444,9 @@
     "500 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 3.55
+     "risk": 3.55,
+     "pnl": -3.8,
+     "r": -1.07
     },
     "5.000 EUR": {
      "in": false,
@@ -2454,7 +2456,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 139.4,
+   "exit_reason": "Stop",
+   "exit_time": "16:14:46",
+   "pnl": -48.8,
+   "r": -1.15
   },
   {
    "id": "20261204-HPQ",
@@ -2476,7 +2483,7 @@
    "target": 31.5,
    "risk_eur": 49.79,
    "status": "open",
-   "last_bid": 29.82,
+   "last_bid": 29.86,
    "last_time": "",
    "stop_usd": 32.12,
    "target_usd": 34.04,
@@ -2675,7 +2682,7 @@
    "target": 79.63,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 77.48,
+   "last_bid": 77.72,
    "last_time": "",
    "stop_usd": 82.97,
    "target_usd": 86.15,
@@ -2739,7 +2746,7 @@
    "target": 130.72,
    "risk_eur": 19.08,
    "status": "open",
-   "last_bid": 129.08,
+   "last_bid": 128.94,
    "last_time": "",
    "stop_usd": 139.52,
    "target_usd": 141.5,
@@ -2871,7 +2878,7 @@
    "target": 253.16,
    "risk_eur": 29.45,
    "status": "open",
-   "last_bid": 249.2,
+   "last_bid": 249.05,
    "last_time": "",
    "stop_usd": 267.95,
    "target_usd": 273.89,
@@ -2938,7 +2945,7 @@
    "target": 89.35,
    "risk_eur": 20.9,
    "status": "open",
-   "last_bid": 88.34,
+   "last_bid": 88.47,
    "last_time": "",
    "stop_usd": 95.2,
    "target_usd": 96.67,
@@ -3006,7 +3013,7 @@
    "target": 119.68,
    "risk_eur": 17.5,
    "status": "open",
-   "last_bid": 118.44,
+   "last_bid": 118.48,
    "last_time": "",
    "stop_usd": 127.66,
    "target_usd": 129.28,
@@ -3055,6 +3062,9 @@
   }
  ],
  "log": [
+  "04.12. 16:16:23  COST uebersprungen: Stop zu eng fuer den Spread (3.33 EUR Risiko, 2.80 EUR Spread)",
+  "04.12. 16:16:21  Scan 10:15 NY: 15 Ausbrueche bisher, 1 neu",
+  "04.12. 16:14:46  VERKAUF 26 FSLR zu 139.40 EUR (Stop): -48.80 EUR nach Gebuehren",
   "04.12. 16:11:05  KAUF 31 WMT zu 118.68 EUR (Brief), Stop 118.18, Ziel 119.68, Risiko 17.50 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 32 % / Stop 56 %, Ø +0.14 R",
   "04.12. 16:11:01  KAUF 42 KO zu 88.44 EUR (Brief), Stop 87.99, Ziel 89.35, Risiko 20.90 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 19 % / Stop 38 %, Ø +0.18 R",
   "04.12. 16:10:57  KAUF 15 JNJ zu 249.50 EUR (Brief), Stop 247.67, Ziel 253.16, Risiko 29.45 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 9 % / Stop 45 %, Ø -0.09 R",
@@ -3251,12 +3261,15 @@
   "02.12. 17:51:39  Scan 11:50 NY: 80 Ausbrueche bisher, 0 neu",
   "02.12. 17:49:34  VERKAUF 23 GILD zu 161.58 EUR (Stop): -26.84 EUR nach Gebuehren",
   "02.12. 17:46:20  Scan 11:45 NY: 67 Ausbrueche bisher, 0 neu",
-  "02.12. 17:41:29  Scan 11:40 NY: 81 Ausbrueche bisher, 0 neu",
-  "02.12. 17:36:35  PEP uebersprungen: Stop zu eng fuer den Spread (0.35 EUR Risiko, 0.18 EUR Spread)",
-  "02.12. 17:36:34  Scan 11:35 NY: 82 Ausbrueche bisher, 1 neu",
-  "02.12. 17:31:37  KAUF 9 V zu 398.95 EUR (Brief), Stop 396.20, Ziel 404.45, Risiko 26.75 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 3 % / Stop 25 %, Ø +0.01 R"
+  "02.12. 17:41:29  Scan 11:40 NY: 81 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
+  {
+   "day": "2026-12-04",
+   "symbol": "COST",
+   "at": "10:15 AM",
+   "reason": "Stop zu eng fuer den Spread (3.33 EUR Risiko, 2.80 EUR Spread)"
+  },
   {
    "day": "2026-12-04",
    "symbol": "BMY",
@@ -3331,25 +3344,25 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-04 10:12:31",
+ "clock_ny": "2026-12-04 10:17:46",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:10",
-  "hits": 11,
-  "fresh": 3,
+  "at": "10:15",
+  "hits": 15,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 34,
+  "n": 35,
   "wins": 11,
-  "winrate": 32.4,
+  "winrate": 31.4,
   "targets": 3,
-  "stops": 15,
+  "stops": 16,
   "flat": 16,
-  "pnl": -326.08,
-  "fees": 68.0,
-  "avg_r": -0.33,
-  "pf": 0.57
+  "pnl": -374.88,
+  "fees": 70.0,
+  "avg_r": -0.36,
+  "pf": 0.54
  },
  "konten": [
   {
@@ -3385,13 +3398,13 @@
   {
    "name": "500 EUR",
    "start": 500.0,
-   "realized": -27.42,
-   "cash": 208.1,
-   "invested": 264.48,
-   "equity": 465.38,
-   "return_pct": -6.92,
-   "risk_eur": 4.73,
-   "open": 2,
+   "realized": -31.22,
+   "cash": 346.5,
+   "invested": 122.28,
+   "equity": 464.94,
+   "return_pct": -7.01,
+   "risk_eur": 4.69,
+   "open": 1,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -3400,15 +3413,15 @@
     "startkapital_eur": 500
    },
    "stats": {
-    "n": 7,
+    "n": 8,
     "wins": 0,
     "winrate": 0.0,
     "targets": 1,
-    "stops": 6,
+    "stops": 7,
     "flat": 0,
-    "pnl": -27.42,
-    "fees": 14.0,
-    "avg_r": -1.0,
+    "pnl": -31.22,
+    "fees": 16.0,
+    "avg_r": -1.01,
     "pf": 0.0
    }
   },
@@ -3418,8 +3431,8 @@
    "realized": -124.28,
    "cash": 1763.72,
    "invested": 3112.0,
-   "equity": 4879.72,
-   "return_pct": -2.41,
+   "equity": 4872.72,
+   "return_pct": -2.55,
    "risk_eur": 48.76,
    "open": 1,
    "cfg": {
@@ -3448,8 +3461,8 @@
    "realized": -188.38,
    "cash": 2966.42,
    "invested": 6845.2,
-   "equity": 9822.82,
-   "return_pct": -1.77,
+   "equity": 9807.42,
+   "return_pct": -1.93,
    "risk_eur": 98.12,
    "open": 1,
    "cfg": {
@@ -3474,13 +3487,13 @@
   }
  ],
  "forecast_eval": {
-  "n": 34,
-  "pred_target": 14.7,
-  "real_target": 8.8,
-  "pred_stop": 41.5,
-  "real_stop": 44.1,
+  "n": 35,
+  "pred_target": 15.0,
+  "real_target": 8.6,
+  "pred_stop": 42.3,
+  "real_stop": 45.7,
   "pred_r": 0.01,
-  "real_r": -0.33,
+  "real_r": -0.36,
   "buckets": [
    {
     "range": "0–20 %",
@@ -3491,10 +3504,10 @@
    },
    {
     "range": "20–30 %",
-    "n": 11,
-    "pred": 24.6,
-    "real": 9.1,
-    "pnl": -155.37
+    "n": 12,
+    "pred": 24.5,
+    "real": 8.3,
+    "pnl": -204.17
    },
    {
     "range": "30–40 %",
@@ -3517,20 +3530,20 @@
    "pf": 0.42
   },
   "tm_neg": {
-   "n": 13,
+   "n": 14,
    "wins": 5,
-   "winrate": 38.5,
+   "winrate": 35.7,
    "targets": 2,
-   "stops": 6,
+   "stops": 7,
    "flat": 5,
-   "pnl": -35.53,
-   "fees": 26.0,
-   "avg_r": -0.21,
-   "pf": 0.86
+   "pnl": -84.33,
+   "fees": 28.0,
+   "avg_r": -0.28,
+   "pf": 0.73
   }
  },
- "now_de": "04.12.2026 16:13:03",
- "now_ny": "10:13:03",
+ "now_de": "04.12.2026 16:18:17",
+ "now_ny": "10:18:17",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
