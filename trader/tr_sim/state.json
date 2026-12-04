@@ -2177,6 +2177,7 @@
   }
  ],
  "log": [
+  "04.12. 15:21:38  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "03.12. 22:05:37  Cloud-Lauf beendet.",
   "03.12. 22:05:36  VERKAUF 28 SHOP zu 129.08 EUR (Glattstellen 15:55 NY): -30.00 EUR nach Gebuehren",
   "03.12. 22:05:35  VERKAUF 23 NVDA zu 138.94 EUR (Glattstellen 15:55 NY): -4.30 EUR nach Gebuehren",
@@ -2375,8 +2376,7 @@
   "02.12. 16:26:19  KAUF 45 PDD zu 81.80 EUR (Brief), Stop 80.92, Ziel 83.55, Risiko 41.60 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: 1 Stk | Prognose: Ziel 5 % / Stop 26 %, Ø +0.06 R",
   "02.12. 16:26:16  Scan 10:25 NY: 80 Ausbrueche bisher, 1 neu",
   "02.12. 16:24:44  Kurs TSLA nicht lesbar: could not convert string to float: '-'",
-  "02.12. 16:24:22  Kurs TSLA nicht lesbar: could not convert string to float: '-'",
-  "02.12. 16:23:59  Kurs TSLA nicht lesbar: could not convert string to float: '-'"
+  "02.12. 16:24:22  Kurs TSLA nicht lesbar: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -2435,8 +2435,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-03 15:53:16",
- "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
+ "clock_ny": "2026-12-04 09:26:20",
+ "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
  "last_scan": {
   "at": "15:30",
   "hits": 0,
