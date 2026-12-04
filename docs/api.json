@@ -2195,7 +2195,7 @@
    "target": 632.85,
    "risk_eur": 33.92,
    "status": "open",
-   "last_bid": 617.2,
+   "last_bid": 618.6,
    "last_time": "",
    "stop_usd": 667.31,
    "target_usd": 684.59,
@@ -2483,7 +2483,7 @@
    "target": 31.5,
    "risk_eur": 49.79,
    "status": "open",
-   "last_bid": 29.89,
+   "last_bid": 29.97,
    "last_time": "",
    "stop_usd": 32.12,
    "target_usd": 34.04,
@@ -2682,7 +2682,7 @@
    "target": 79.63,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 77.79,
+   "last_bid": 77.7,
    "last_time": "",
    "stop_usd": 82.97,
    "target_usd": 86.15,
@@ -2817,7 +2817,7 @@
    "target": 104.35,
    "risk_eur": 34.04,
    "status": "open",
-   "last_bid": 102.18,
+   "last_bid": 102.02,
    "last_time": "",
    "stop_usd": 110.08,
    "target_usd": 112.96,
@@ -3170,7 +3170,7 @@
    "target": 101.83,
    "risk_eur": 26.05,
    "status": "open",
-   "last_bid": 100.66,
+   "last_bid": 100.8,
    "last_time": "",
    "stop_usd": 108.1,
    "target_usd": 110.2,
@@ -3217,6 +3217,9 @@
   }
  ],
  "log": [
+  "04.12. 17:31:21  Scan 11:30 NY: 32 Ausbrueche bisher, 1 neu",
+  "04.12. 17:30:48  Kurs GM nicht lesbar: could not convert string to float: '-'",
+  "04.12. 17:30:21  Kurs GM nicht lesbar: could not convert string to float: '-'",
   "04.12. 17:26:20  Scan 11:25 NY: 32 Ausbrueche bisher, 2 neu",
   "04.12. 17:21:19  Scan 11:20 NY: 31 Ausbrueche bisher, 3 neu",
   "04.12. 17:20:48  VERKAUF 15 JNJ zu 247.65 EUR (Stop): -29.75 EUR nach Gebuehren",
@@ -3413,10 +3416,7 @@
   "02.12. 19:11:27  Scan 13:10 NY: 80 Ausbrueche bisher, 0 neu",
   "02.12. 19:06:25  Scan 13:05 NY: 81 Ausbrueche bisher, 0 neu",
   "02.12. 19:01:24  Scan 13:00 NY: 55 Ausbrueche bisher, 0 neu",
-  "02.12. 18:56:35  Scan 12:55 NY: 81 Ausbrueche bisher, 0 neu",
-  "02.12. 18:51:31  KAUF 31 DIS zu 120.74 EUR (Brief), Stop 120.08, Ziel 122.07, Risiko 22.46 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 7 % / Stop 41 %, Ø -0.05 R",
-  "02.12. 18:51:29  Scan 12:50 NY: 81 Ausbrueche bisher, 1 neu",
-  "02.12. 18:46:36  Scan 12:45 NY: 82 Ausbrueche bisher, 0 neu"
+  "02.12. 18:56:35  Scan 12:55 NY: 81 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -3505,12 +3505,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-04 11:28:01",
+ "clock_ny": "2026-12-04 11:33:29",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:25",
+  "at": "11:30",
   "hits": 32,
-  "fresh": 2,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -3562,8 +3562,8 @@
    "realized": -31.22,
    "cash": 346.5,
    "invested": 122.28,
-   "equity": 465.06,
-   "return_pct": -6.99,
+   "equity": 465.38,
+   "return_pct": -6.92,
    "risk_eur": 4.69,
    "open": 1,
    "cfg": {
@@ -3592,8 +3592,8 @@
    "realized": -124.28,
    "cash": 1763.72,
    "invested": 3112.0,
-   "equity": 4848.72,
-   "return_pct": -3.03,
+   "equity": 4855.72,
+   "return_pct": -2.89,
    "risk_eur": 48.76,
    "open": 1,
    "cfg": {
@@ -3622,8 +3622,8 @@
    "realized": -188.38,
    "cash": 2966.42,
    "invested": 6845.2,
-   "equity": 9754.62,
-   "return_pct": -2.45,
+   "equity": 9770.02,
+   "return_pct": -2.3,
    "risk_eur": 98.12,
    "open": 1,
    "cfg": {
@@ -3703,8 +3703,8 @@
    "pf": 0.66
   }
  },
- "now_de": "04.12.2026 17:28:28",
- "now_ny": "11:28:28",
+ "now_de": "04.12.2026 17:33:56",
+ "now_ny": "11:33:56",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
