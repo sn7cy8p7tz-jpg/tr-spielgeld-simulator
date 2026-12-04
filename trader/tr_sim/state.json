@@ -2195,7 +2195,7 @@
    "target": 632.85,
    "risk_eur": 33.92,
    "status": "open",
-   "last_bid": 622.0,
+   "last_bid": 624.4,
    "last_time": "",
    "stop_usd": 667.31,
    "target_usd": 684.59,
@@ -2483,7 +2483,7 @@
    "target": 31.5,
    "risk_eur": 49.79,
    "status": "open",
-   "last_bid": 29.86,
+   "last_bid": 29.88,
    "last_time": "",
    "stop_usd": 32.12,
    "target_usd": 34.04,
@@ -2682,7 +2682,7 @@
    "target": 79.63,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 77.72,
+   "last_bid": 78.12,
    "last_time": "",
    "stop_usd": 82.97,
    "target_usd": 86.15,
@@ -2746,7 +2746,7 @@
    "target": 130.72,
    "risk_eur": 19.08,
    "status": "open",
-   "last_bid": 128.94,
+   "last_bid": 129.0,
    "last_time": "",
    "stop_usd": 139.52,
    "target_usd": 141.5,
@@ -2812,7 +2812,7 @@
    "target": 104.35,
    "risk_eur": 34.04,
    "status": "open",
-   "last_bid": 102.58,
+   "last_bid": 102.68,
    "last_time": "",
    "stop_usd": 110.08,
    "target_usd": 112.96,
@@ -2878,7 +2878,7 @@
    "target": 253.16,
    "risk_eur": 29.45,
    "status": "open",
-   "last_bid": 249.05,
+   "last_bid": 249.75,
    "last_time": "",
    "stop_usd": 267.95,
    "target_usd": 273.89,
@@ -2945,7 +2945,7 @@
    "target": 89.35,
    "risk_eur": 20.9,
    "status": "open",
-   "last_bid": 88.47,
+   "last_bid": 88.45,
    "last_time": "",
    "stop_usd": 95.2,
    "target_usd": 96.67,
@@ -3013,7 +3013,7 @@
    "target": 119.68,
    "risk_eur": 17.5,
    "status": "open",
-   "last_bid": 118.48,
+   "last_bid": 118.62,
    "last_time": "",
    "stop_usd": 127.66,
    "target_usd": 129.28,
@@ -3059,9 +3059,143 @@
      "note": "schon 3 Trades heute"
     }
    }
+  },
+  {
+   "id": "20261204-AMGN",
+   "day": "2026-12-04",
+   "symbol": "AMGN",
+   "name": "AMGEN INC.       DL-,0001",
+   "isin": "US0311621009",
+   "ls_id": 47003,
+   "link": "/de/aktie/amgen-dl-0001-aktie",
+   "signal_at": "10:20 AM",
+   "signal_usd": 488.4,
+   "or_high": 487.79,
+   "or_low": 482.5,
+   "qty": 8,
+   "entry": 451.15,
+   "entry_time": "16:21:38",
+   "spread_entry": 0.75,
+   "stop": 448.14,
+   "target": 457.17,
+   "risk_eur": 26.08,
+   "status": "open",
+   "last_bid": 450.4,
+   "last_time": "",
+   "stop_usd": 485.14,
+   "target_usd": 494.92,
+   "forecast": {
+    "p_target": 0.1879,
+    "p_stop": 0.4957,
+    "p_neither": 0.3164,
+    "avg_r": 0.023,
+    "hist_triggered": 28,
+    "hist_target": 1,
+    "hist_stop": 8,
+    "hist_avg_r": 0.139,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 27 % (target first 18.8 % vs stop first 49.6 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [
+     "capital",
+     "legal"
+    ],
+    "top": [
+     "Three defensive stocks to hedge against market volatility: AMGN, PEP, and NEE",
+     "3 Great Dividend Stocks To Own In December 2026"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261204-CSCO",
+   "day": "2026-12-04",
+   "symbol": "CSCO",
+   "name": "CISCO SYSTEMS    DL-,001",
+   "isin": "US17275R1023",
+   "ls_id": 41777,
+   "link": "/de/aktie/cisco-systems-aktie",
+   "signal_at": "10:20 AM",
+   "signal_usd": 108.8,
+   "or_high": 108.57,
+   "or_low": 107.63,
+   "qty": 37,
+   "entry": 100.54,
+   "entry_time": "16:21:41",
+   "spread_entry": 0.16,
+   "stop": 99.89,
+   "target": 101.83,
+   "risk_eur": 26.05,
+   "status": "open",
+   "last_bid": 100.38,
+   "last_time": "",
+   "stop_usd": 108.1,
+   "target_usd": 110.2,
+   "forecast": {
+    "p_target": 0.257,
+    "p_stop": 0.6148,
+    "p_neither": 0.1282,
+    "avg_r": -0.044,
+    "hist_triggered": 35,
+    "hist_target": 9,
+    "hist_stop": 15,
+    "hist_avg_r": 0.065,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 29 % (target first 25.7 % vs stop first 61.5 %)."
+   },
+   "news": {
+    "count": 8,
+    "tags": [
+     "earnings"
+    ],
+    "top": [
+     "ALAB Jumps 21% in a Month: Should You Buy, Sell or Hold the Stock?",
+     "Cisco Systems (CSCO) Just Overtook the 50-Day Moving Average",
+     "Cisco Systems (CSCO) Recently Broke Out Above the 200-Day Moving Average"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "04.12. 16:21:41  KAUF 37 CSCO zu 100.54 EUR (Brief), Stop 99.89, Ziel 101.83, Risiko 26.05 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 26 % / Stop 61 %, Ø -0.04 R",
+  "04.12. 16:21:38  KAUF 8 AMGN zu 451.15 EUR (Brief), Stop 448.14, Ziel 457.17, Risiko 26.08 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 19 % / Stop 50 %, Ø +0.02 R",
+  "04.12. 16:21:34  COST uebersprungen: Stop zu eng fuer den Spread (3.34 EUR Risiko, 3.00 EUR Spread)",
+  "04.12. 16:21:33  Scan 10:20 NY: 22 Ausbrueche bisher, 8 neu",
   "04.12. 16:16:23  COST uebersprungen: Stop zu eng fuer den Spread (3.33 EUR Risiko, 2.80 EUR Spread)",
   "04.12. 16:16:21  Scan 10:15 NY: 15 Ausbrueche bisher, 1 neu",
   "04.12. 16:14:46  VERKAUF 26 FSLR zu 139.40 EUR (Stop): -48.80 EUR nach Gebuehren",
@@ -3257,13 +3391,15 @@
   "02.12. 18:11:28  Scan 12:10 NY: 80 Ausbrueche bisher, 1 neu",
   "02.12. 18:06:18  Scan 12:05 NY: 79 Ausbrueche bisher, 0 neu",
   "02.12. 18:01:33  Scan 12:00 NY: 78 Ausbrueche bisher, 0 neu",
-  "02.12. 17:56:23  Scan 11:55 NY: 80 Ausbrueche bisher, 0 neu",
-  "02.12. 17:51:39  Scan 11:50 NY: 80 Ausbrueche bisher, 0 neu",
-  "02.12. 17:49:34  VERKAUF 23 GILD zu 161.58 EUR (Stop): -26.84 EUR nach Gebuehren",
-  "02.12. 17:46:20  Scan 11:45 NY: 67 Ausbrueche bisher, 0 neu",
-  "02.12. 17:41:29  Scan 11:40 NY: 81 Ausbrueche bisher, 0 neu"
+  "02.12. 17:56:23  Scan 11:55 NY: 80 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
+  {
+   "day": "2026-12-04",
+   "symbol": "COST",
+   "at": "10:15 AM",
+   "reason": "Stop zu eng fuer den Spread (3.34 EUR Risiko, 3.00 EUR Spread)"
+  },
   {
    "day": "2026-12-04",
    "symbol": "COST",
@@ -3344,12 +3480,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-04 10:17:46",
+ "clock_ny": "2026-12-04 10:23:11",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:15",
-  "hits": 15,
-  "fresh": 1,
+  "at": "10:20",
+  "hits": 22,
+  "fresh": 8,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
