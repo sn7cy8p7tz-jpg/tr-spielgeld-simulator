@@ -2697,8 +2697,8 @@
    "stop": 76.69,
    "target": 79.63,
    "risk_eur": 49.04,
-   "status": "open",
-   "last_bid": 77.94,
+   "status": "closed",
+   "last_bid": 78.1,
    "last_time": "",
    "stop_usd": 82.97,
    "target_usd": 86.15,
@@ -2740,7 +2740,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 78.1,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:13",
+   "pnl": 18.64,
+   "r": 0.38
   },
   {
    "id": "20261204-PEP",
@@ -3243,6 +3248,7 @@
   }
  ],
  "log": [
+  "04.12. 21:55:13  VERKAUF 48 GM zu 78.10 EUR (Glattstellen 15:55 NY): +18.64 EUR nach Gebuehren",
   "04.12. 21:30:48  Scan 15:30 NY: 26 Ausbrueche bisher, 0 neu",
   "04.12. 21:25:52  Scan 15:25 NY: 33 Ausbrueche bisher, 0 neu",
   "04.12. 21:20:53  Scan 15:20 NY: 33 Ausbrueche bisher, 0 neu",
@@ -3441,8 +3447,7 @@
   "03.12. 16:36:53  PDD uebersprungen: Stop zu eng fuer den Spread (0.46 EUR Risiko, 0.40 EUR Spread)",
   "03.12. 16:36:52  KAUF 43 CRWV zu 49.80 EUR (Brief), Stop 48.69, Ziel 52.02, Risiko 49.73 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 18 % / Stop 52 %, Ø -0.02 R",
   "03.12. 16:36:49  BIDU uebersprungen: Stop zu eng fuer den Spread (0.30 EUR Risiko, 0.20 EUR Spread)",
-  "03.12. 16:36:47  KAUF 189 PINS zu 19.80 EUR (Brief), Stop 19.57, Ziel 20.26, Risiko 45.47 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 20 % / Stop 49 %, Ø +0.08 R",
-  "03.12. 16:36:44  Scan 10:35 NY: 65 Ausbrueche bisher, 5 neu"
+  "03.12. 16:36:47  KAUF 189 PINS zu 19.80 EUR (Brief), Stop 19.57, Ziel 20.26, Risiko 45.47 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 20 % / Stop 49 %, Ø +0.08 R"
  ],
  "rejected": [
   {
@@ -3531,7 +3536,7 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-04 15:53:46",
+ "clock_ny": "2026-12-04 15:58:53",
  "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
  "last_scan": {
   "at": "15:30",
