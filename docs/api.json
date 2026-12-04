@@ -2698,7 +2698,7 @@
    "target": 79.63,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 77.52,
+   "last_bid": 77.58,
    "last_time": "",
    "stop_usd": 82.97,
    "target_usd": 86.15,
@@ -3531,7 +3531,7 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-04 15:37:51",
+ "clock_ny": "2026-12-04 15:43:09",
  "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
  "last_scan": {
   "at": "15:30",
@@ -3729,8 +3729,8 @@
    "pf": 0.5
   }
  },
- "now_de": "04.12.2026 21:38:12",
- "now_ny": "15:38:12",
+ "now_de": "04.12.2026 21:43:30",
+ "now_ny": "15:43:30",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
