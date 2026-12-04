@@ -2435,7 +2435,7 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-04 09:31:21",
+ "clock_ny": "2026-12-04 09:36:23",
  "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
  "last_scan": {
   "at": "15:30",
@@ -2633,8 +2633,8 @@
    "pf": 1.35
   }
  },
- "now_de": "04.12.2026 15:31:41",
- "now_ny": "09:31:41",
+ "now_de": "04.12.2026 15:36:43",
+ "now_ny": "09:36:43",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
