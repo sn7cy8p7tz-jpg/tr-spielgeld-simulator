@@ -2492,7 +2492,7 @@
    "target": 31.5,
    "risk_eur": 49.79,
    "status": "open",
-   "last_bid": 29.87,
+   "last_bid": 29.9,
    "last_time": "",
    "stop_usd": 32.12,
    "target_usd": 34.04,
@@ -2691,7 +2691,7 @@
    "target": 79.63,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 77.7,
+   "last_bid": 77.6,
    "last_time": "",
    "stop_usd": 82.97,
    "target_usd": 86.15,
@@ -2825,8 +2825,8 @@
    "stop": 101.69,
    "target": 104.35,
    "risk_eur": 34.04,
-   "status": "open",
-   "last_bid": 101.76,
+   "status": "closed",
+   "last_bid": 101.68,
    "last_time": "",
    "stop_usd": 110.08,
    "target_usd": 112.96,
@@ -2870,7 +2870,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 101.68,
+   "exit_reason": "Stop",
+   "exit_time": "19:04:55",
+   "pnl": -34.4,
+   "r": -1.01
   },
   {
    "id": "20261204-JNJ",
@@ -3179,7 +3184,7 @@
    "target": 101.83,
    "risk_eur": 26.05,
    "status": "open",
-   "last_bid": 100.56,
+   "last_bid": 100.44,
    "last_time": "",
    "stop_usd": 108.1,
    "target_usd": 110.2,
@@ -3226,6 +3231,8 @@
   }
  ],
  "log": [
+  "04.12. 19:06:16  Scan 13:05 NY: 36 Ausbrueche bisher, 0 neu",
+  "04.12. 19:04:55  VERKAUF 36 SBUX zu 101.68 EUR (Stop): -34.40 EUR nach Gebuehren",
   "04.12. 19:01:05  Scan 13:00 NY: 30 Ausbrueche bisher, 0 neu",
   "04.12. 18:56:18  Scan 12:55 NY: 36 Ausbrueche bisher, 0 neu",
   "04.12. 18:51:04  Scan 12:50 NY: 36 Ausbrueche bisher, 0 neu",
@@ -3423,9 +3430,7 @@
   "02.12. 20:56:47  Scan 14:55 NY: 72 Ausbrueche bisher, 1 neu",
   "02.12. 20:51:12  Scan 14:50 NY: 62 Ausbrueche bisher, 1 neu",
   "02.12. 20:46:18  Scan 14:45 NY: 72 Ausbrueche bisher, 1 neu",
-  "02.12. 20:41:21  Scan 14:40 NY: 72 Ausbrueche bisher, 1 neu",
-  "02.12. 20:36:21  Scan 14:35 NY: 70 Ausbrueche bisher, 0 neu",
-  "02.12. 20:31:23  Scan 14:30 NY: 72 Ausbrueche bisher, 1 neu"
+  "02.12. 20:41:21  Scan 14:40 NY: 72 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -3514,11 +3519,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-04 13:02:43",
+ "clock_ny": "2026-12-04 13:07:49",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:00",
-  "hits": 30,
+  "at": "13:05",
+  "hits": 36,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
