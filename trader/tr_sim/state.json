@@ -2195,7 +2195,7 @@
    "target": 632.85,
    "risk_eur": 33.92,
    "status": "open",
-   "last_bid": 619.2,
+   "last_bid": 623.2,
    "last_time": "",
    "stop_usd": 667.31,
    "target_usd": 684.59,
@@ -2336,7 +2336,7 @@
    "target": 17.24,
    "risk_eur": 49.96,
    "status": "open",
-   "last_bid": 16.7,
+   "last_bid": 16.6,
    "last_time": "",
    "stop_usd": 17.92,
    "target_usd": 18.64,
@@ -2405,7 +2405,7 @@
    "target": 144.31,
    "risk_eur": 42.3,
    "status": "open",
-   "last_bid": 141.0,
+   "last_bid": 140.4,
    "last_time": "",
    "stop_usd": 151.01,
    "target_usd": 156.05,
@@ -2465,7 +2465,7 @@
    "target": 31.5,
    "risk_eur": 49.79,
    "status": "open",
-   "last_bid": 30.25,
+   "last_bid": 29.93,
    "last_time": "",
    "stop_usd": 32.12,
    "target_usd": 34.04,
@@ -2525,7 +2525,7 @@
    "target": 12.02,
    "risk_eur": 49.88,
    "status": "open",
-   "last_bid": 11.662,
+   "last_bid": 11.54,
    "last_time": "",
    "stop_usd": 12.46,
    "target_usd": 13.0,
@@ -2589,8 +2589,8 @@
    "stop": 84.45,
    "target": 88.11,
    "risk_eur": 49.58,
-   "status": "open",
-   "last_bid": 85.33,
+   "status": "closed",
+   "last_bid": 84.44,
    "last_time": "",
    "stop_usd": 91.28,
    "target_usd": 95.24,
@@ -2632,7 +2632,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 84.44,
+   "exit_reason": "Stop",
+   "exit_time": "16:07:09",
+   "pnl": -49.97,
+   "r": -1.01
   },
   {
    "id": "20261204-GM",
@@ -2654,7 +2659,7 @@
    "target": 79.63,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 77.28,
+   "last_bid": 77.34,
    "last_time": "",
    "stop_usd": 82.97,
    "target_usd": 86.15,
@@ -2697,9 +2702,146 @@
      "note": "schon 3 Trades heute"
     }
    }
+  },
+  {
+   "id": "20261204-PEP",
+   "day": "2026-12-04",
+   "symbol": "PEP",
+   "name": "PEPSICO INC.     DL-,0166",
+   "isin": "US7134481081",
+   "ls_id": 58808,
+   "link": "/de/aktie/pepsico-aktie",
+   "signal_at": "10:05 AM",
+   "signal_usd": 140.18,
+   "or_high": 139.92,
+   "or_low": 139.12,
+   "qty": 28,
+   "entry": 129.5,
+   "entry_time": "16:06:03",
+   "spread_entry": 0.18,
+   "stop": 128.89,
+   "target": 130.72,
+   "risk_eur": 19.08,
+   "status": "open",
+   "last_bid": 129.42,
+   "last_time": "",
+   "stop_usd": 139.52,
+   "target_usd": 141.5,
+   "forecast": {
+    "p_target": 0.2814,
+    "p_stop": 0.5505,
+    "p_neither": 0.1681,
+    "avg_r": 0.099,
+    "hist_triggered": 35,
+    "hist_target": 5,
+    "hist_stop": 19,
+    "hist_avg_r": -0.001,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 28.1 % vs stop first 55.0 %)."
+   },
+   "news": {
+    "count": 7,
+    "tags": [
+     "capital",
+     "deal"
+    ],
+    "top": [
+     "Three defensive stocks to hedge against market volatility: AMGN, PEP, and NEE",
+     "These 5 Dividend Kings Have Raised Their Payouts for a Combined 302 Years",
+     "Warren Buffett Backed Kraft Heinz and Kroger. Here’s How Much You’d Need to Earn $20,000 a Year"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261204-SBUX",
+   "day": "2026-12-04",
+   "symbol": "SBUX",
+   "name": "STARBUCKS CORP.",
+   "isin": "US8552441094",
+   "ls_id": 41906,
+   "link": "/de/aktie/starbucks-aktie",
+   "signal_at": "10:05 AM",
+   "signal_usd": 111.04,
+   "or_high": 110.84,
+   "or_low": 109.32,
+   "qty": 36,
+   "entry": 102.58,
+   "entry_time": "16:06:06",
+   "spread_entry": 0.22,
+   "stop": 101.69,
+   "target": 104.35,
+   "risk_eur": 34.04,
+   "status": "open",
+   "last_bid": 102.42,
+   "last_time": "",
+   "stop_usd": 110.08,
+   "target_usd": 112.96,
+   "forecast": {
+    "p_target": 0.1781,
+    "p_stop": 0.4694,
+    "p_neither": 0.3525,
+    "avg_r": 0.066,
+    "hist_triggered": 34,
+    "hist_target": 5,
+    "hist_stop": 8,
+    "hist_avg_r": 0.19,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 17.8 % vs stop first 46.9 %)."
+   },
+   "news": {
+    "count": 5,
+    "tags": [
+     "capital",
+     "people"
+    ],
+    "top": [
+     "Kraft Heinz vs. Starbucks: Which Stock Is a Better Buy for 2027?",
+     "Should One Gap Scare You About Starbucks Stock?",
+     "Starbucks Stock Yields 2.3%. Here's How Much $10,000 Invested Pays in 2027, Even Without Another Raise."
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "04.12. 16:07:09  VERKAUF 39 ZM zu 84.44 EUR (Stop): -49.97 EUR nach Gebuehren",
+  "04.12. 16:06:06  KAUF 36 SBUX zu 102.58 EUR (Brief), Stop 101.69, Ziel 104.35, Risiko 34.04 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 18 % / Stop 47 %, Ø +0.07 R",
+  "04.12. 16:06:03  KAUF 28 PEP zu 129.50 EUR (Brief), Stop 128.89, Ziel 130.72, Risiko 19.08 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 28 % / Stop 55 %, Ø +0.10 R",
+  "04.12. 16:05:59  BMY uebersprungen: Stop zu eng fuer den Spread (0.30 EUR Risiko, 0.19 EUR Spread)",
+  "04.12. 16:05:58  Scan 10:05 NY: 12 Ausbrueche bisher, 3 neu",
   "04.12. 16:01:07  KAUF 48 GM zu 77.67 EUR (Brief), Stop 76.69, Ziel 79.63, Risiko 49.04 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 6 % / Stop 41 %, Ø -0.10 R",
   "04.12. 16:01:03  LYFT uebersprungen: Stop zu eng fuer den Spread (0.13 EUR Risiko, 0.10 EUR Spread)",
   "04.12. 16:01:01  Scan 10:00 NY: 9 Ausbrueche bisher, 2 neu",
@@ -2894,14 +3036,15 @@
   "02.12. 17:31:30  Scan 11:30 NY: 82 Ausbrueche bisher, 3 neu",
   "02.12. 17:26:27  Scan 11:25 NY: 79 Ausbrueche bisher, 0 neu",
   "02.12. 17:21:27  KAUF 23 GILD zu 162.66 EUR (Brief), Stop 161.58, Ziel 164.82, Risiko 26.84 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 15 % / Stop 41 %, Ø +0.09 R",
-  "02.12. 17:21:24  Scan 11:20 NY: 80 Ausbrueche bisher, 1 neu",
-  "02.12. 17:16:34  Scan 11:15 NY: 79 Ausbrueche bisher, 0 neu",
-  "02.12. 17:11:18  Scan 11:10 NY: 80 Ausbrueche bisher, 0 neu",
-  "02.12. 17:06:27  Scan 11:05 NY: 81 Ausbrueche bisher, 0 neu",
-  "02.12. 17:01:36  Scan 11:00 NY: 81 Ausbrueche bisher, 0 neu",
-  "02.12. 17:00:49  Kurs KO nicht lesbar: could not convert string to float: '-'"
+  "02.12. 17:21:24  Scan 11:20 NY: 80 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
+  {
+   "day": "2026-12-04",
+   "symbol": "BMY",
+   "at": "10:05 AM",
+   "reason": "Stop zu eng fuer den Spread (0.30 EUR Risiko, 0.19 EUR Spread)"
+  },
   {
    "day": "2026-12-04",
    "symbol": "LYFT",
@@ -2970,12 +3113,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-04 10:01:57",
+ "clock_ny": "2026-12-04 10:07:01",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:00",
-  "hits": 9,
-  "fresh": 2,
+  "at": "10:05",
+  "hits": 12,
+  "fresh": 3,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
