@@ -2195,7 +2195,7 @@
    "target": 632.85,
    "risk_eur": 33.92,
    "status": "open",
-   "last_bid": 624.0,
+   "last_bid": 623.8,
    "last_time": "",
    "stop_usd": 667.31,
    "target_usd": 684.59,
@@ -2483,7 +2483,7 @@
    "target": 31.5,
    "risk_eur": 49.79,
    "status": "open",
-   "last_bid": 30.0,
+   "last_bid": 29.93,
    "last_time": "",
    "stop_usd": 32.12,
    "target_usd": 34.04,
@@ -2682,7 +2682,7 @@
    "target": 79.63,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 78.07,
+   "last_bid": 77.84,
    "last_time": "",
    "stop_usd": 82.97,
    "target_usd": 86.15,
@@ -2746,7 +2746,7 @@
    "target": 130.72,
    "risk_eur": 19.08,
    "status": "open",
-   "last_bid": 129.22,
+   "last_bid": 128.98,
    "last_time": "",
    "stop_usd": 139.52,
    "target_usd": 141.5,
@@ -2812,7 +2812,7 @@
    "target": 104.35,
    "risk_eur": 34.04,
    "status": "open",
-   "last_bid": 103.18,
+   "last_bid": 102.84,
    "last_time": "",
    "stop_usd": 110.08,
    "target_usd": 112.96,
@@ -2878,7 +2878,7 @@
    "target": 253.16,
    "risk_eur": 29.45,
    "status": "open",
-   "last_bid": 249.8,
+   "last_bid": 249.45,
    "last_time": "",
    "stop_usd": 267.95,
    "target_usd": 273.89,
@@ -3013,7 +3013,7 @@
    "target": 119.68,
    "risk_eur": 17.5,
    "status": "open",
-   "last_bid": 118.56,
+   "last_bid": 118.48,
    "last_time": "",
    "stop_usd": 127.66,
    "target_usd": 129.28,
@@ -3080,7 +3080,7 @@
    "target": 457.17,
    "risk_eur": 26.08,
    "status": "open",
-   "last_bid": 449.7,
+   "last_bid": 449.35,
    "last_time": "",
    "stop_usd": 485.14,
    "target_usd": 494.92,
@@ -3145,7 +3145,7 @@
    "target": 101.83,
    "risk_eur": 26.05,
    "status": "open",
-   "last_bid": 100.32,
+   "last_bid": 100.42,
    "last_time": "",
    "stop_usd": 108.1,
    "target_usd": 110.2,
@@ -3192,6 +3192,7 @@
   }
  ],
  "log": [
+  "04.12. 16:31:14  Scan 10:30 NY: 23 Ausbrueche bisher, 1 neu",
   "04.12. 16:26:12  Scan 10:25 NY: 23 Ausbrueche bisher, 6 neu",
   "04.12. 16:21:41  KAUF 37 CSCO zu 100.54 EUR (Brief), Stop 99.89, Ziel 101.83, Risiko 26.05 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 26 % / Stop 61 %, Ø -0.04 R",
   "04.12. 16:21:38  KAUF 8 AMGN zu 451.15 EUR (Brief), Stop 448.14, Ziel 457.17, Risiko 26.08 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 19 % / Stop 50 %, Ø +0.02 R",
@@ -3390,8 +3391,7 @@
   "02.12. 18:11:53  VERKAUF 45 PDD zu 80.80 EUR (Stop): -47.00 EUR nach Gebuehren",
   "02.12. 18:11:31  KAUF 15 DDOG zu 169.60 EUR (Brief), Stop 166.43, Ziel 175.95, Risiko 49.55 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 2 % / Stop 23 %, Ø -0.02 R",
   "02.12. 18:11:28  Scan 12:10 NY: 80 Ausbrueche bisher, 1 neu",
-  "02.12. 18:06:18  Scan 12:05 NY: 79 Ausbrueche bisher, 0 neu",
-  "02.12. 18:01:33  Scan 12:00 NY: 78 Ausbrueche bisher, 0 neu"
+  "02.12. 18:06:18  Scan 12:05 NY: 79 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -3480,12 +3480,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-04 10:28:15",
+ "clock_ny": "2026-12-04 10:33:50",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:25",
+  "at": "10:30",
   "hits": 23,
-  "fresh": 6,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
