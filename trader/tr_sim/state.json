@@ -2195,7 +2195,7 @@
    "target": 632.85,
    "risk_eur": 33.92,
    "status": "open",
-   "last_bid": 622.8,
+   "last_bid": 620.6,
    "last_time": "",
    "stop_usd": 667.31,
    "target_usd": 684.59,
@@ -2483,7 +2483,7 @@
    "target": 31.5,
    "risk_eur": 49.79,
    "status": "open",
-   "last_bid": 30.41,
+   "last_bid": 30.25,
    "last_time": "",
    "stop_usd": 32.12,
    "target_usd": 34.04,
@@ -2682,7 +2682,7 @@
    "target": 79.63,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 77.84,
+   "last_bid": 77.86,
    "last_time": "",
    "stop_usd": 82.97,
    "target_usd": 86.15,
@@ -2817,7 +2817,7 @@
    "target": 104.35,
    "risk_eur": 34.04,
    "status": "open",
-   "last_bid": 102.44,
+   "last_bid": 102.26,
    "last_time": "",
    "stop_usd": 110.08,
    "target_usd": 112.96,
@@ -2883,7 +2883,7 @@
    "target": 253.16,
    "risk_eur": 29.45,
    "status": "open",
-   "last_bid": 249.15,
+   "last_bid": 249.05,
    "last_time": "",
    "stop_usd": 267.95,
    "target_usd": 273.89,
@@ -2950,7 +2950,7 @@
    "target": 89.35,
    "risk_eur": 20.9,
    "status": "open",
-   "last_bid": 88.19,
+   "last_bid": 88.06,
    "last_time": "",
    "stop_usd": 95.2,
    "target_usd": 96.67,
@@ -3160,7 +3160,7 @@
    "target": 101.83,
    "risk_eur": 26.05,
    "status": "open",
-   "last_bid": 100.3,
+   "last_bid": 100.46,
    "last_time": "",
    "stop_usd": 108.1,
    "target_usd": 110.2,
@@ -3207,6 +3207,7 @@
   }
  ],
  "log": [
+  "04.12. 17:06:23  Scan 11:05 NY: 29 Ausbrueche bisher, 0 neu",
   "04.12. 17:01:26  Scan 11:00 NY: 27 Ausbrueche bisher, 0 neu",
   "04.12. 16:56:29  Scan 10:55 NY: 29 Ausbrueche bisher, 0 neu",
   "04.12. 16:51:30  Scan 10:50 NY: 29 Ausbrueche bisher, 1 neu",
@@ -3405,8 +3406,7 @@
   "02.12. 18:41:37  Scan 12:40 NY: 83 Ausbrueche bisher, 2 neu",
   "02.12. 18:36:34  KAUF 11 AVGO zu 316.20 EUR (Brief), Stop 313.58, Ziel 321.45, Risiko 30.82 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 10 % / Stop 52 %, Ø -0.18 R",
   "02.12. 18:36:31  Scan 12:35 NY: 80 Ausbrueche bisher, 1 neu",
-  "02.12. 18:31:41  Scan 12:30 NY: 80 Ausbrueche bisher, 0 neu",
-  "02.12. 18:30:25  VERKAUF 11 UNH zu 326.80 EUR (Stop): -39.40 EUR nach Gebuehren"
+  "02.12. 18:31:41  Scan 12:30 NY: 80 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -3495,11 +3495,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-04 11:00:48",
+ "clock_ny": "2026-12-04 11:06:43",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:00",
-  "hits": 27,
+  "at": "11:05",
+  "hits": 29,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
