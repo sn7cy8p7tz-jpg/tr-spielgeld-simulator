@@ -2492,7 +2492,7 @@
    "target": 31.5,
    "risk_eur": 49.79,
    "status": "open",
-   "last_bid": 29.98,
+   "last_bid": 29.99,
    "last_time": "",
    "stop_usd": 32.12,
    "target_usd": 34.04,
@@ -2691,7 +2691,7 @@
    "target": 79.63,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 77.79,
+   "last_bid": 77.87,
    "last_time": "",
    "stop_usd": 82.97,
    "target_usd": 86.15,
@@ -3184,7 +3184,7 @@
    "target": 101.83,
    "risk_eur": 26.05,
    "status": "open",
-   "last_bid": 100.48,
+   "last_bid": 100.36,
    "last_time": "",
    "stop_usd": 108.1,
    "target_usd": 110.2,
@@ -3231,6 +3231,7 @@
   }
  ],
  "log": [
+  "04.12. 19:16:05  Scan 13:15 NY: 35 Ausbrueche bisher, 0 neu",
   "04.12. 19:11:08  Scan 13:10 NY: 32 Ausbrueche bisher, 0 neu",
   "04.12. 19:06:16  Scan 13:05 NY: 36 Ausbrueche bisher, 0 neu",
   "04.12. 19:04:55  VERKAUF 36 SBUX zu 101.68 EUR (Stop): -34.40 EUR nach Gebuehren",
@@ -3429,8 +3430,7 @@
   "02.12. 21:06:21  Scan 15:05 NY: 71 Ausbrueche bisher, 0 neu",
   "02.12. 21:01:56  Scan 15:00 NY: 71 Ausbrueche bisher, 0 neu",
   "02.12. 20:56:47  Scan 14:55 NY: 72 Ausbrueche bisher, 1 neu",
-  "02.12. 20:51:12  Scan 14:50 NY: 62 Ausbrueche bisher, 1 neu",
-  "02.12. 20:46:18  Scan 14:45 NY: 72 Ausbrueche bisher, 1 neu"
+  "02.12. 20:51:12  Scan 14:50 NY: 62 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -3519,11 +3519,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-04 13:13:05",
+ "clock_ny": "2026-12-04 13:18:27",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:10",
-  "hits": 32,
+  "at": "13:15",
+  "hits": 35,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -3576,8 +3576,8 @@
    "realized": -31.22,
    "cash": 346.5,
    "invested": 122.28,
-   "equity": 465.42,
-   "return_pct": -6.92,
+   "equity": 465.46,
+   "return_pct": -6.91,
    "risk_eur": 4.69,
    "open": 1,
    "cfg": {
@@ -3717,8 +3717,8 @@
    "pf": 0.6
   }
  },
- "now_de": "04.12.2026 19:13:30",
- "now_ny": "13:13:30",
+ "now_de": "04.12.2026 19:18:51",
+ "now_ny": "13:18:51",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
