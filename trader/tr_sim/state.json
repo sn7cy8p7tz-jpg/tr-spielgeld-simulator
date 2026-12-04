@@ -2698,7 +2698,7 @@
    "target": 79.63,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 77.51,
+   "last_bid": 77.37,
    "last_time": "",
    "stop_usd": 82.97,
    "target_usd": 86.15,
@@ -3243,6 +3243,7 @@
   }
  ],
  "log": [
+  "04.12. 19:56:12  Scan 13:55 NY: 33 Ausbrueche bisher, 0 neu",
   "04.12. 19:51:04  Scan 13:50 NY: 33 Ausbrueche bisher, 0 neu",
   "04.12. 19:45:55  Scan 13:45 NY: 26 Ausbrueche bisher, 0 neu",
   "04.12. 19:41:12  Scan 13:40 NY: 33 Ausbrueche bisher, 1 neu",
@@ -3441,8 +3442,7 @@
   "02.12. 22:05:17  VERKAUF 9 V zu 398.40 EUR (Glattstellen 15:55 NY): -6.95 EUR nach Gebuehren",
   "02.12. 22:05:16  VERKAUF 6 SPOT zu 585.00 EUR (Glattstellen 15:55 NY): +4.00 EUR nach Gebuehren",
   "02.12. 22:05:15  VERKAUF 9 TSLA zu 391.45 EUR (Glattstellen 15:55 NY): +9.70 EUR nach Gebuehren",
-  "02.12. 22:05:14  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "02.12. 21:31:20  Scan 15:30 NY: 61 Ausbrueche bisher, 0 neu"
+  "02.12. 22:05:14  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar."
  ],
  "rejected": [
   {
@@ -3531,10 +3531,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-04 13:54:59",
+ "clock_ny": "2026-12-04 14:00:06",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:50",
+  "at": "13:55",
   "hits": 33,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
