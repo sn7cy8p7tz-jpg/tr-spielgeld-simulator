@@ -2195,7 +2195,7 @@
    "target": 632.85,
    "risk_eur": 33.92,
    "status": "open",
-   "last_bid": 620.2,
+   "last_bid": 620.0,
    "last_time": "",
    "stop_usd": 667.31,
    "target_usd": 684.59,
@@ -2240,9 +2240,401 @@
      "risk": 60.52
     }
    }
+  },
+  {
+   "id": "20261204-CAT",
+   "day": "2026-12-04",
+   "symbol": "CAT",
+   "name": "CATERPILLAR INC. DL 1",
+   "isin": "US1491231015",
+   "ls_id": 49055,
+   "link": "/de/aktie/caterpillar-dl-1-aktie",
+   "signal_at": "9:55 AM",
+   "signal_usd": 589.8,
+   "or_high": 589.79,
+   "or_low": 581.07,
+   "qty": 6,
+   "entry": 545.6,
+   "entry_time": "15:55:55",
+   "spread_entry": 1.6,
+   "stop": 541.56,
+   "target": 553.69,
+   "risk_eur": 26.24,
+   "status": "open",
+   "last_bid": 544.0,
+   "last_time": "",
+   "stop_usd": 585.43,
+   "target_usd": 598.54,
+   "forecast": {
+    "p_target": 0.2325,
+    "p_stop": 0.6993,
+    "p_neither": 0.0682,
+    "avg_r": -0.202,
+    "hist_triggered": 28,
+    "hist_target": 4,
+    "hist_stop": 12,
+    "hist_avg_r": -0.096,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 25 % (target first 23.2 % vs stop first 69.9 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [
+     "earnings"
+    ],
+    "top": [
+     "Can AI Demand Strengthen Caterpillar's Power & Energy Growth?",
+     "Wabtec Or Caterpillar: Which Order Book Do You Want?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "4.78 EUR Risiko reichen nicht fuer 1 Stueck (4.04 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 3,
+     "risk": 14.12
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 5,
+     "risk": 22.2
+    }
+   }
+  },
+  {
+   "id": "20261204-DKNG",
+   "day": "2026-12-04",
+   "symbol": "DKNG",
+   "name": "DRAFTKINGS INC. A  -,0001",
+   "isin": "US26142V1052",
+   "ls_id": 1789860,
+   "link": "/de/aktie/1789860",
+   "signal_at": "9:55 AM",
+   "signal_usd": 18.16,
+   "or_high": 18.07,
+   "or_low": 17.77,
+   "qty": 218,
+   "entry": 16.8,
+   "entry_time": "15:55:59",
+   "spread_entry": 0.05,
+   "stop": 16.58,
+   "target": 17.24,
+   "risk_eur": 49.96,
+   "status": "open",
+   "last_bid": 16.75,
+   "last_time": "",
+   "stop_usd": 17.92,
+   "target_usd": 18.64,
+   "forecast": {
+    "p_target": 0.2996,
+    "p_stop": 0.609,
+    "p_neither": 0.0914,
+    "avg_r": 0.042,
+    "hist_triggered": 32,
+    "hist_target": 6,
+    "hist_stop": 15,
+    "hist_avg_r": -0.012,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 33 % (target first 30.0 % vs stop first 60.9 %)."
+   },
+   "news": {
+    "count": 7,
+    "tags": [
+     "earnings",
+     "legal"
+    ],
+    "top": [
+     "DraftKings (DKNG) Is Considered a Good Investment by Brokers: Is That True?",
+     "Investors Heavily Search DraftKings Inc. (DKNG): Here is What You Need to Know",
+     "California’s Kalshi Suit Is Bad News for Coinbase. Here’s the Number That Matters"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 12,
+     "risk": 4.64
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 8,
+     "risk": 3.76
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 15,
+     "risk": 5.3
+    }
+   }
+  },
+  {
+   "id": "20261204-FSLR",
+   "day": "2026-12-04",
+   "symbol": "FSLR",
+   "name": "FIRST SOLAR INC. D -,001",
+   "isin": "US3364331070",
+   "ls_id": 50897,
+   "link": "/de/aktie/first-solar-aktie",
+   "signal_at": "9:55 AM",
+   "signal_usd": 152.69,
+   "or_high": 152.52,
+   "or_low": 149.5,
+   "qty": 26,
+   "entry": 141.2,
+   "entry_time": "15:56:03",
+   "spread_entry": 0.6,
+   "stop": 139.65,
+   "target": 144.31,
+   "risk_eur": 42.3,
+   "status": "open",
+   "last_bid": 140.6,
+   "last_time": "",
+   "stop_usd": 151.01,
+   "target_usd": 156.05,
+   "forecast": {
+    "p_target": 0.2315,
+    "p_stop": 0.6995,
+    "p_neither": 0.069,
+    "avg_r": -0.212,
+    "hist_triggered": 33,
+    "hist_target": 2,
+    "hist_stop": 16,
+    "hist_avg_r": -0.277,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 25 % (target first 23.2 % vs stop first 70.0 %)."
+   },
+   "news": {
+    "count": 0,
+    "tags": [],
+    "top": []
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 3.55
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261204-HPQ",
+   "day": "2026-12-04",
+   "symbol": "HPQ",
+   "name": "HP INC            DL -,01",
+   "isin": "US40434L1052",
+   "ls_id": 174354,
+   "link": "/de/aktie/hp-aktie",
+   "signal_at": "9:55 AM",
+   "signal_usd": 32.76,
+   "or_high": 32.74,
+   "or_low": 31.5,
+   "qty": 81,
+   "entry": 30.32,
+   "entry_time": "15:56:06",
+   "spread_entry": 0.13,
+   "stop": 29.73,
+   "target": 31.5,
+   "risk_eur": 49.79,
+   "status": "open",
+   "last_bid": 30.19,
+   "last_time": "",
+   "stop_usd": 32.12,
+   "target_usd": 34.04,
+   "forecast": {
+    "p_target": 0.0593,
+    "p_stop": 0.3604,
+    "p_neither": 0.5803,
+    "avg_r": -0.045,
+    "hist_triggered": 31,
+    "hist_target": 5,
+    "hist_stop": 11,
+    "hist_avg_r": -0.098,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 14 % (target first 5.9 % vs stop first 36.0 %)."
+   },
+   "news": {
+    "count": 0,
+    "tags": [],
+    "top": []
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 4,
+     "risk": 4.36
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261204-RIVN",
+   "day": "2026-12-04",
+   "symbol": "RIVN",
+   "name": "RIVIAN AUTOMOT.A DL-,0001",
+   "isin": "US76954A1034",
+   "ls_id": 3051106,
+   "link": "/de/aktie/3051106",
+   "signal_at": "9:55 AM",
+   "signal_usd": 12.64,
+   "or_high": 12.63,
+   "or_low": 12.29,
+   "qty": 285,
+   "entry": 11.688,
+   "entry_time": "15:56:12",
+   "spread_entry": 0.036,
+   "stop": 11.52,
+   "target": 12.02,
+   "risk_eur": 49.88,
+   "status": "open",
+   "last_bid": 11.652,
+   "last_time": "",
+   "stop_usd": 12.46,
+   "target_usd": 13.0,
+   "forecast": {
+    "p_target": 0.2045,
+    "p_stop": 0.5694,
+    "p_neither": 0.2261,
+    "avg_r": -0.074,
+    "hist_triggered": 31,
+    "hist_target": 4,
+    "hist_stop": 17,
+    "hist_avg_r": -0.199,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 26 % (target first 20.4 % vs stop first 56.9 %)."
+   },
+   "news": {
+    "count": 4,
+    "tags": [
+     "analyst"
+    ],
+    "top": [
+     "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls",
+     "What Can Make Rivian Stock A Buy?",
+     "Rivian’s R2 SUV Demand Drives Morgan Stanley Upgrade – Analyst Raises FY2027 R2 Delivery Estimate By 50%"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261204-ZM",
+   "day": "2026-12-04",
+   "symbol": "ZM",
+   "name": "ZOOM COMMUNIC. A DL -,001",
+   "isin": "US98980L1017",
+   "ls_id": 850354,
+   "link": "/de/aktie/850354",
+   "signal_at": "9:55 AM",
+   "signal_usd": 92.6,
+   "or_high": 92.58,
+   "or_low": 89.97,
+   "qty": 39,
+   "entry": 85.67,
+   "entry_time": "15:56:16",
+   "spread_entry": 0.42,
+   "stop": 84.45,
+   "target": 88.11,
+   "risk_eur": 49.58,
+   "status": "open",
+   "last_bid": 85.25,
+   "last_time": "",
+   "stop_usd": 91.28,
+   "target_usd": 95.24,
+   "forecast": {
+    "p_target": 0.1409,
+    "p_stop": 0.4408,
+    "p_neither": 0.4183,
+    "avg_r": 0.006,
+    "hist_triggered": 33,
+    "hist_target": 2,
+    "hist_stop": 8,
+    "hist_avg_r": 0.205,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 24 % (target first 14.1 % vs stop first 44.1 %)."
+   },
+   "news": {
+    "count": 1,
+    "tags": [
+     "earnings",
+     "legal"
+    ],
+    "top": [
+     "Zoom Stock Looks Cheap. Should You Buy At $91?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "04.12. 15:56:16  KAUF 39 ZM zu 85.67 EUR (Brief), Stop 84.45, Ziel 88.11, Risiko 49.58 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 14 % / Stop 44 %, Ø +0.01 R",
+  "04.12. 15:56:12  KAUF 285 RIVN zu 11.69 EUR (Brief), Stop 11.52, Ziel 12.02, Risiko 49.88 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 20 % / Stop 57 %, Ø -0.07 R",
+  "04.12. 15:56:08  LYFT uebersprungen: Stop zu eng fuer den Spread (0.13 EUR Risiko, 0.15 EUR Spread)",
+  "04.12. 15:56:06  KAUF 81 HPQ zu 30.32 EUR (Brief), Stop 29.73, Ziel 31.50, Risiko 49.79 EUR, 200 EUR: nein, 500 EUR: 4 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 6 % / Stop 36 %, Ø -0.04 R",
+  "04.12. 15:56:03  KAUF 26 FSLR zu 141.20 EUR (Brief), Stop 139.65, Ziel 144.31, Risiko 42.30 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 23 % / Stop 70 %, Ø -0.21 R",
+  "04.12. 15:55:59  KAUF 218 DKNG zu 16.80 EUR (Brief), Stop 16.58, Ziel 17.24, Risiko 49.96 EUR, 200 EUR: nein, 500 EUR: 12 Stk, 5.000 EUR: 8 Stk, 10.000 EUR: 15 Stk | Prognose: Ziel 30 % / Stop 61 %, Ø +0.04 R",
+  "04.12. 15:55:55  KAUF 6 CAT zu 545.60 EUR (Brief), Stop 541.56, Ziel 553.69, Risiko 26.24 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 3 Stk, 10.000 EUR: 5 Stk | Prognose: Ziel 23 % / Stop 70 %, Ø -0.20 R",
+  "04.12. 15:55:52  Scan 09:55 NY: 8 Ausbrueche bisher, 7 neu",
   "04.12. 15:50:36  KAUF 6 DE zu 622.20 EUR (Brief), Stop 616.88, Ziel 632.85, Risiko 33.92 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 5 Stk, 10.000 EUR: 11 Stk | Prognose: Ziel 23 % / Stop 59 %, Ø -0.04 R",
   "04.12. 15:50:33  Scan 09:50 NY: 1 Ausbrueche bisher, 1 neu",
   "04.12. 15:21:38  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
@@ -2434,17 +2826,15 @@
   "02.12. 16:56:20  Scan 10:55 NY: 81 Ausbrueche bisher, 0 neu",
   "02.12. 16:51:30  Scan 10:50 NY: 81 Ausbrueche bisher, 0 neu",
   "02.12. 16:46:40  KAUF 11 UNH zu 330.20 EUR (Brief), Stop 326.98, Ziel 336.64, Risiko 37.42 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 10 % / Stop 38 %, Ø +0.05 R",
-  "02.12. 16:46:37  Scan 10:45 NY: 83 Ausbrueche bisher, 1 neu",
-  "02.12. 16:41:10  Scan 10:40 NY: 71 Ausbrueche bisher, 0 neu",
-  "02.12. 16:36:35  KAUF 42 KO zu 87.93 EUR (Brief), Stop 87.47, Ziel 88.85, Risiko 21.32 EUR, 200 EUR: nein, 500 EUR: 4 Stk, 5.000 EUR: 42 Stk, 10.000 EUR: nein | Prognose: Ziel 11 % / Stop 37 %, Ø +0.06 R",
-  "02.12. 16:36:32  DOCU uebersprungen: Stop zu eng fuer den Spread (0.54 EUR Risiko, 0.30 EUR Spread)",
-  "02.12. 16:36:31  Scan 10:35 NY: 82 Ausbrueche bisher, 2 neu",
-  "02.12. 16:31:17  Scan 10:30 NY: 80 Ausbrueche bisher, 0 neu",
-  "02.12. 16:28:36  VERKAUF 22 ABNB zu 169.20 EUR (Stop): -27.08 EUR nach Gebuehren",
-  "02.12. 16:26:19  KAUF 45 PDD zu 81.80 EUR (Brief), Stop 80.92, Ziel 83.55, Risiko 41.60 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: 1 Stk | Prognose: Ziel 5 % / Stop 26 %, Ø +0.06 R",
-  "02.12. 16:26:16  Scan 10:25 NY: 80 Ausbrueche bisher, 1 neu"
+  "02.12. 16:46:37  Scan 10:45 NY: 83 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
+  {
+   "day": "2026-12-04",
+   "symbol": "LYFT",
+   "at": "9:55 AM",
+   "reason": "Stop zu eng fuer den Spread (0.13 EUR Risiko, 0.15 EUR Spread)"
+  },
   {
    "day": "2026-12-03",
    "symbol": "ARM",
@@ -2501,12 +2891,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-04 09:51:40",
+ "clock_ny": "2026-12-04 09:56:36",
  "status": "Handel offen",
  "last_scan": {
-  "at": "09:50",
-  "hits": 1,
-  "fresh": 1,
+  "at": "09:55",
+  "hits": 8,
+  "fresh": 7,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -2556,12 +2946,12 @@
    "name": "500 EUR",
    "start": 500.0,
    "realized": -22.42,
-   "cash": 477.58,
-   "invested": 0,
-   "equity": 477.58,
-   "return_pct": -4.48,
+   "cash": 10.5,
+   "invested": 467.08,
+   "equity": 469.86,
+   "return_pct": -6.03,
    "risk_eur": 4.78,
-   "open": 0,
+   "open": 3,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -2586,12 +2976,12 @@
    "name": "5.000 EUR",
    "start": 5000.0,
    "realized": -105.68,
-   "cash": 1782.32,
-   "invested": 3112.0,
-   "equity": 4882.32,
-   "return_pct": -2.35,
+   "cash": 9.12,
+   "invested": 4885.2,
+   "equity": 4872.12,
+   "return_pct": -2.56,
    "risk_eur": 48.94,
-   "open": 1,
+   "open": 3,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -2616,12 +3006,12 @@
    "name": "10.000 EUR",
    "start": 10000.0,
    "realized": -159.63,
-   "cash": 2995.17,
-   "invested": 6845.2,
-   "equity": 9816.37,
-   "return_pct": -1.84,
+   "cash": 13.17,
+   "invested": 9827.2,
+   "equity": 9801.42,
+   "return_pct": -1.99,
    "risk_eur": 98.4,
-   "open": 1,
+   "open": 3,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -2699,8 +3089,8 @@
    "pf": 1.35
   }
  },
- "now_de": "04.12.2026 15:52:01",
- "now_ny": "09:52:01",
+ "now_de": "04.12.2026 15:57:06",
+ "now_ny": "09:57:06",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
