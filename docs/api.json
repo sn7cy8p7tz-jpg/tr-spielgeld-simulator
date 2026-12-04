@@ -2483,7 +2483,7 @@
    "target": 31.5,
    "risk_eur": 49.79,
    "status": "open",
-   "last_bid": 30.07,
+   "last_bid": 30.22,
    "last_time": "",
    "stop_usd": 32.12,
    "target_usd": 34.04,
@@ -2682,7 +2682,7 @@
    "target": 79.63,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 77.88,
+   "last_bid": 77.96,
    "last_time": "",
    "stop_usd": 82.97,
    "target_usd": 86.15,
@@ -2745,8 +2745,8 @@
    "stop": 128.89,
    "target": 130.72,
    "risk_eur": 19.08,
-   "status": "open",
-   "last_bid": 128.94,
+   "status": "closed",
+   "last_bid": 128.88,
    "last_time": "",
    "stop_usd": 139.52,
    "target_usd": 141.5,
@@ -2790,7 +2790,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 128.88,
+   "exit_reason": "Stop",
+   "exit_time": "16:41:43",
+   "pnl": -19.36,
+   "r": -1.01
   },
   {
    "id": "20261204-SBUX",
@@ -2945,7 +2950,7 @@
    "target": 89.35,
    "risk_eur": 20.9,
    "status": "open",
-   "last_bid": 88.51,
+   "last_bid": 88.41,
    "last_time": "",
    "stop_usd": 95.2,
    "target_usd": 96.67,
@@ -3013,7 +3018,7 @@
    "target": 119.68,
    "risk_eur": 17.5,
    "status": "open",
-   "last_bid": 118.4,
+   "last_bid": 118.32,
    "last_time": "",
    "stop_usd": 127.66,
    "target_usd": 129.28,
@@ -3080,7 +3085,7 @@
    "target": 457.17,
    "risk_eur": 26.08,
    "status": "open",
-   "last_bid": 449.05,
+   "last_bid": 449.15,
    "last_time": "",
    "stop_usd": 485.14,
    "target_usd": 494.92,
@@ -3145,7 +3150,7 @@
    "target": 101.83,
    "risk_eur": 26.05,
    "status": "open",
-   "last_bid": 100.56,
+   "last_bid": 100.8,
    "last_time": "",
    "stop_usd": 108.1,
    "target_usd": 110.2,
@@ -3192,6 +3197,8 @@
   }
  ],
  "log": [
+  "04.12. 16:41:43  VERKAUF 28 PEP zu 128.88 EUR (Stop): -19.36 EUR nach Gebuehren",
+  "04.12. 16:41:17  Scan 10:40 NY: 28 Ausbrueche bisher, 4 neu",
   "04.12. 16:36:16  Scan 10:35 NY: 25 Ausbrueche bisher, 2 neu",
   "04.12. 16:31:14  Scan 10:30 NY: 23 Ausbrueche bisher, 1 neu",
   "04.12. 16:26:12  Scan 10:25 NY: 23 Ausbrueche bisher, 6 neu",
@@ -3389,9 +3396,7 @@
   "02.12. 18:26:35  Scan 12:25 NY: 80 Ausbrueche bisher, 2 neu",
   "02.12. 18:21:25  Scan 12:20 NY: 79 Ausbrueche bisher, 0 neu",
   "02.12. 18:16:15  Scan 12:15 NY: 79 Ausbrueche bisher, 0 neu",
-  "02.12. 18:11:53  VERKAUF 45 PDD zu 80.80 EUR (Stop): -47.00 EUR nach Gebuehren",
-  "02.12. 18:11:31  KAUF 15 DDOG zu 169.60 EUR (Brief), Stop 166.43, Ziel 175.95, Risiko 49.55 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 2 % / Stop 23 %, Ø -0.02 R",
-  "02.12. 18:11:28  Scan 12:10 NY: 80 Ausbrueche bisher, 1 neu"
+  "02.12. 18:11:53  VERKAUF 45 PDD zu 80.80 EUR (Stop): -47.00 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -3480,25 +3485,25 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-04 10:38:52",
+ "clock_ny": "2026-12-04 10:44:23",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:35",
-  "hits": 25,
-  "fresh": 2,
+  "at": "10:40",
+  "hits": 28,
+  "fresh": 4,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 35,
+  "n": 36,
   "wins": 11,
-  "winrate": 31.4,
+  "winrate": 30.6,
   "targets": 3,
-  "stops": 16,
+  "stops": 17,
   "flat": 16,
-  "pnl": -374.88,
-  "fees": 70.0,
-  "avg_r": -0.36,
-  "pf": 0.54
+  "pnl": -394.24,
+  "fees": 72.0,
+  "avg_r": -0.38,
+  "pf": 0.53
  },
  "konten": [
   {
@@ -3537,8 +3542,8 @@
    "realized": -31.22,
    "cash": 346.5,
    "invested": 122.28,
-   "equity": 465.78,
-   "return_pct": -6.84,
+   "equity": 466.38,
+   "return_pct": -6.72,
    "risk_eur": 4.69,
    "open": 1,
    "cfg": {
@@ -3623,13 +3628,13 @@
   }
  ],
  "forecast_eval": {
-  "n": 35,
-  "pred_target": 15.0,
-  "real_target": 8.6,
-  "pred_stop": 42.3,
-  "real_stop": 45.7,
+  "n": 36,
+  "pred_target": 15.3,
+  "real_target": 8.3,
+  "pred_stop": 42.7,
+  "real_stop": 47.2,
   "pred_r": 0.01,
-  "real_r": -0.36,
+  "real_r": -0.38,
   "buckets": [
    {
     "range": "0–20 %",
@@ -3640,10 +3645,10 @@
    },
    {
     "range": "20–30 %",
-    "n": 12,
-    "pred": 24.5,
-    "real": 8.3,
-    "pnl": -204.17
+    "n": 13,
+    "pred": 24.8,
+    "real": 7.7,
+    "pnl": -223.53
    },
    {
     "range": "30–40 %",
@@ -3654,16 +3659,16 @@
    }
   ],
   "tm_pos": {
-   "n": 21,
+   "n": 22,
    "wins": 6,
-   "winrate": 28.6,
+   "winrate": 27.3,
    "targets": 1,
-   "stops": 9,
+   "stops": 10,
    "flat": 11,
-   "pnl": -290.55,
-   "fees": 42.0,
-   "avg_r": -0.41,
-   "pf": 0.42
+   "pnl": -309.91,
+   "fees": 44.0,
+   "avg_r": -0.44,
+   "pf": 0.4
   },
   "tm_neg": {
    "n": 14,
@@ -3678,8 +3683,8 @@
    "pf": 0.73
   }
  },
- "now_de": "04.12.2026 16:39:27",
- "now_ny": "10:39:27",
+ "now_de": "04.12.2026 16:44:56",
+ "now_ny": "10:44:56",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
