@@ -2195,7 +2195,7 @@
    "target": 632.85,
    "risk_eur": 33.92,
    "status": "open",
-   "last_bid": 623.2,
+   "last_bid": 623.4,
    "last_time": "",
    "stop_usd": 667.31,
    "target_usd": 684.59,
@@ -2335,8 +2335,8 @@
    "stop": 16.58,
    "target": 17.24,
    "risk_eur": 49.96,
-   "status": "open",
-   "last_bid": 16.6,
+   "status": "closed",
+   "last_bid": 16.55,
    "last_time": "",
    "stop_usd": 17.92,
    "target_usd": 18.64,
@@ -2371,19 +2371,30 @@
     "500 EUR": {
      "in": true,
      "qty": 12,
-     "risk": 4.64
+     "risk": 4.64,
+     "pnl": -5.0,
+     "r": -1.08
     },
     "5.000 EUR": {
      "in": true,
      "qty": 8,
-     "risk": 3.76
+     "risk": 3.76,
+     "pnl": -4.0,
+     "r": -1.06
     },
     "10.000 EUR": {
      "in": true,
      "qty": 15,
-     "risk": 5.3
+     "risk": 5.3,
+     "pnl": -5.75,
+     "r": -1.08
     }
-   }
+   },
+   "exit": 16.55,
+   "exit_reason": "Stop",
+   "exit_time": "16:07:38",
+   "pnl": -56.5,
+   "r": -1.13
   },
   {
    "id": "20261204-FSLR",
@@ -2405,7 +2416,7 @@
    "target": 144.31,
    "risk_eur": 42.3,
    "status": "open",
-   "last_bid": 140.4,
+   "last_bid": 140.0,
    "last_time": "",
    "stop_usd": 151.01,
    "target_usd": 156.05,
@@ -2465,7 +2476,7 @@
    "target": 31.5,
    "risk_eur": 49.79,
    "status": "open",
-   "last_bid": 29.93,
+   "last_bid": 29.82,
    "last_time": "",
    "stop_usd": 32.12,
    "target_usd": 34.04,
@@ -2524,8 +2535,8 @@
    "stop": 11.52,
    "target": 12.02,
    "risk_eur": 49.88,
-   "status": "open",
-   "last_bid": 11.54,
+   "status": "closed",
+   "last_bid": 11.458,
    "last_time": "",
    "stop_usd": 12.46,
    "target_usd": 13.0,
@@ -2568,7 +2579,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 11.458,
+   "exit_reason": "Stop",
+   "exit_time": "16:07:42",
+   "pnl": -67.55,
+   "r": -1.35
   },
   {
    "id": "20261204-ZM",
@@ -2659,7 +2675,7 @@
    "target": 79.63,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 77.34,
+   "last_bid": 77.48,
    "last_time": "",
    "stop_usd": 82.97,
    "target_usd": 86.15,
@@ -2723,7 +2739,7 @@
    "target": 130.72,
    "risk_eur": 19.08,
    "status": "open",
-   "last_bid": 129.42,
+   "last_bid": 129.08,
    "last_time": "",
    "stop_usd": 139.52,
    "target_usd": 141.5,
@@ -2789,7 +2805,7 @@
    "target": 104.35,
    "risk_eur": 34.04,
    "status": "open",
-   "last_bid": 102.42,
+   "last_bid": 102.58,
    "last_time": "",
    "stop_usd": 110.08,
    "target_usd": 112.96,
@@ -2834,9 +2850,217 @@
      "note": "schon 3 Trades heute"
     }
    }
+  },
+  {
+   "id": "20261204-JNJ",
+   "day": "2026-12-04",
+   "symbol": "JNJ",
+   "name": "JOHNSON + JOHNSON",
+   "isin": "US4781601046",
+   "ls_id": 43358,
+   "link": "/de/aktie/johnson-johnson-aktie",
+   "signal_at": "10:10 AM",
+   "signal_usd": 269.93,
+   "or_high": 269.9,
+   "or_low": 266.0,
+   "qty": 15,
+   "entry": 249.5,
+   "entry_time": "16:10:57",
+   "spread_entry": 0.25,
+   "stop": 247.67,
+   "target": 253.16,
+   "risk_eur": 29.45,
+   "status": "open",
+   "last_bid": 249.2,
+   "last_time": "",
+   "stop_usd": 267.95,
+   "target_usd": 273.89,
+   "forecast": {
+    "p_target": 0.0904,
+    "p_stop": 0.4549,
+    "p_neither": 0.4547,
+    "avg_r": -0.089,
+    "hist_triggered": 31,
+    "hist_target": 3,
+    "hist_stop": 12,
+    "hist_avg_r": 0.105,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 17 % (target first 9.0 % vs stop first 45.5 %)."
+   },
+   "news": {
+    "count": 5,
+    "tags": [
+     "capital",
+     "people",
+     "regulatory"
+    ],
+    "top": [
+     "Forget Chasing 8% Yields. These 5 Dividend Stocks Offer Something Different",
+     "These 5 Dividend Kings Have Raised Their Payouts for a Combined 302 Years",
+     "Can Medtronic's Spyral+ FDA Approval Accelerate Hypertension Growth?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261204-KO",
+   "day": "2026-12-04",
+   "symbol": "KO",
+   "name": "COCA-COLA CO. DL-,25",
+   "isin": "US1912161007",
+   "ls_id": 42563,
+   "link": "/de/aktie/coca-cola-co-dl-25-aktie",
+   "signal_at": "10:10 AM",
+   "signal_usd": 95.69,
+   "or_high": 95.6,
+   "or_low": 94.81,
+   "qty": 42,
+   "entry": 88.44,
+   "entry_time": "16:11:01",
+   "spread_entry": 0.07,
+   "stop": 87.99,
+   "target": 89.35,
+   "risk_eur": 20.9,
+   "status": "open",
+   "last_bid": 88.34,
+   "last_time": "",
+   "stop_usd": 95.2,
+   "target_usd": 96.67,
+   "forecast": {
+    "p_target": 0.1897,
+    "p_stop": 0.3804,
+    "p_neither": 0.4299,
+    "avg_r": 0.181,
+    "hist_triggered": 38,
+    "hist_target": 6,
+    "hist_stop": 18,
+    "hist_avg_r": -0.012,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 33 % (target first 19.0 % vs stop first 38.0 %)."
+   },
+   "news": {
+    "count": 9,
+    "tags": [
+     "analyst",
+     "capital",
+     "deal",
+     "legal"
+    ],
+    "top": [
+     "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls",
+     "What Will Decide Coca-Cola Stock Over The Next Six Months?",
+     "General Electric (GE) Stock Is Facing A Michael Burry Short Bet"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261204-WMT",
+   "day": "2026-12-04",
+   "symbol": "WMT",
+   "name": "WAL-MART STRS DL-,10",
+   "isin": "US9311421039",
+   "ls_id": 52763,
+   "link": "/de/aktie/wal-mart-strs-dl-10-aktie",
+   "signal_at": "10:10 AM",
+   "signal_usd": 128.2,
+   "or_high": 128.13,
+   "or_low": 127.19,
+   "qty": 31,
+   "entry": 118.68,
+   "entry_time": "16:11:05",
+   "spread_entry": 0.24,
+   "stop": 118.18,
+   "target": 119.68,
+   "risk_eur": 17.5,
+   "status": "open",
+   "last_bid": 118.44,
+   "last_time": "",
+   "stop_usd": 127.66,
+   "target_usd": 129.28,
+   "forecast": {
+    "p_target": 0.3245,
+    "p_stop": 0.563,
+    "p_neither": 0.1125,
+    "avg_r": 0.144,
+    "hist_triggered": 36,
+    "hist_target": 6,
+    "hist_stop": 14,
+    "hist_avg_r": 0.168,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 37 % (target first 32.5 % vs stop first 56.3 %)."
+   },
+   "news": {
+    "count": 9,
+    "tags": [
+     "legal",
+     "macro",
+     "people"
+    ],
+    "top": [
+     "Influencers are changing holiday marketing: What advertisers need to know",
+     "General Mills takes Cheerios into RTD protein shakes",
+     "Kraft Heinz vs. Starbucks: Which Stock Is a Better Buy for 2027?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "04.12. 16:11:05  KAUF 31 WMT zu 118.68 EUR (Brief), Stop 118.18, Ziel 119.68, Risiko 17.50 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 32 % / Stop 56 %, Ø +0.14 R",
+  "04.12. 16:11:01  KAUF 42 KO zu 88.44 EUR (Brief), Stop 87.99, Ziel 89.35, Risiko 20.90 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 19 % / Stop 38 %, Ø +0.18 R",
+  "04.12. 16:10:57  KAUF 15 JNJ zu 249.50 EUR (Brief), Stop 247.67, Ziel 253.16, Risiko 29.45 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 9 % / Stop 45 %, Ø -0.09 R",
+  "04.12. 16:10:54  Scan 10:10 NY: 11 Ausbrueche bisher, 3 neu",
+  "04.12. 16:07:42  VERKAUF 285 RIVN zu 11.46 EUR (Stop): -67.55 EUR nach Gebuehren",
+  "04.12. 16:07:38  VERKAUF 218 DKNG zu 16.55 EUR (Stop): -56.50 EUR nach Gebuehren",
   "04.12. 16:07:09  VERKAUF 39 ZM zu 84.44 EUR (Stop): -49.97 EUR nach Gebuehren",
   "04.12. 16:06:06  KAUF 36 SBUX zu 102.58 EUR (Brief), Stop 101.69, Ziel 104.35, Risiko 34.04 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 18 % / Stop 47 %, Ø +0.07 R",
   "04.12. 16:06:03  KAUF 28 PEP zu 129.50 EUR (Brief), Stop 128.89, Ziel 130.72, Risiko 19.08 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 28 % / Stop 55 %, Ø +0.10 R",
@@ -3030,13 +3254,7 @@
   "02.12. 17:41:29  Scan 11:40 NY: 81 Ausbrueche bisher, 0 neu",
   "02.12. 17:36:35  PEP uebersprungen: Stop zu eng fuer den Spread (0.35 EUR Risiko, 0.18 EUR Spread)",
   "02.12. 17:36:34  Scan 11:35 NY: 82 Ausbrueche bisher, 1 neu",
-  "02.12. 17:31:37  KAUF 9 V zu 398.95 EUR (Brief), Stop 396.20, Ziel 404.45, Risiko 26.75 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 3 % / Stop 25 %, Ø +0.01 R",
-  "02.12. 17:31:34  KAUF 6 SPOT zu 584.00 EUR (Brief), Stop 580.39, Ziel 591.22, Risiko 23.66 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 28 % / Stop 58 %, Ø +0.05 R",
-  "02.12. 17:31:31  PEP uebersprungen: Stop zu eng fuer den Spread (0.35 EUR Risiko, 0.22 EUR Spread)",
-  "02.12. 17:31:30  Scan 11:30 NY: 82 Ausbrueche bisher, 3 neu",
-  "02.12. 17:26:27  Scan 11:25 NY: 79 Ausbrueche bisher, 0 neu",
-  "02.12. 17:21:27  KAUF 23 GILD zu 162.66 EUR (Brief), Stop 161.58, Ziel 164.82, Risiko 26.84 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 15 % / Stop 41 %, Ø +0.09 R",
-  "02.12. 17:21:24  Scan 11:20 NY: 80 Ausbrueche bisher, 1 neu"
+  "02.12. 17:31:37  KAUF 9 V zu 398.95 EUR (Brief), Stop 396.20, Ziel 404.45, Risiko 26.75 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 3 % / Stop 25 %, Ø +0.01 R"
  ],
  "rejected": [
   {
@@ -3113,11 +3331,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-04 10:07:01",
+ "clock_ny": "2026-12-04 10:12:31",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:05",
-  "hits": 12,
+  "at": "10:10",
+  "hits": 11,
   "fresh": 3,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
