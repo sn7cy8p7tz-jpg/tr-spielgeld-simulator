@@ -3341,7 +3341,7 @@
    "target": 180.22,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 176.82,
+   "last_bid": 176.68,
    "last_time": "",
    "stop_usd": 187.95,
    "target_usd": 195.57,
@@ -4262,6 +4262,7 @@
   }
  ],
  "log": [
+  "07.12. 19:41:08  Scan 13:40 NY: 36 Ausbrueche bisher, 1 neu",
   "07.12. 19:35:50  Scan 13:35 NY: 6 Ausbrueche bisher, 0 neu",
   "07.12. 19:31:23  Scan 13:30 NY: 36 Ausbrueche bisher, 0 neu",
   "07.12. 19:26:06  Scan 13:25 NY: 22 Ausbrueche bisher, 0 neu",
@@ -4460,8 +4461,7 @@
   "03.12. 22:05:27  VERKAUF 7 CRWD zu 249.40 EUR (Glattstellen 15:55 NY): -21.95 EUR nach Gebuehren",
   "03.12. 22:05:23  VERKAUF 4 PANW zu 426.75 EUR (Glattstellen 15:55 NY): -23.40 EUR nach Gebuehren",
   "03.12. 22:05:22  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "03.12. 21:31:04  Scan 15:30 NY: 0 Ausbrueche bisher, 0 neu",
-  "03.12. 21:26:30  Scan 15:25 NY: 67 Ausbrueche bisher, 1 neu"
+  "03.12. 21:31:04  Scan 15:30 NY: 0 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -4562,12 +4562,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-07 13:36:53",
+ "clock_ny": "2026-12-07 13:42:11",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:35",
-  "hits": 6,
-  "fresh": 0,
+  "at": "13:40",
+  "hits": 36,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -4619,8 +4619,8 @@
    "realized": -44.07,
    "cash": 279.39,
    "invested": 176.54,
-   "equity": 455.21,
-   "return_pct": -8.96,
+   "equity": 455.07,
+   "return_pct": -8.99,
    "risk_eur": 4.56,
    "open": 1,
    "cfg": {
@@ -4649,8 +4649,8 @@
    "realized": -200.54,
    "cash": 3569.68,
    "invested": 1229.78,
-   "equity": 4806.42,
-   "return_pct": -3.87,
+   "equity": 4805.44,
+   "return_pct": -3.89,
    "risk_eur": 47.99,
    "open": 1,
    "cfg": {
@@ -4679,8 +4679,8 @@
    "realized": -343.03,
    "cash": 7198.41,
    "invested": 2458.56,
-   "equity": 9672.89,
-   "return_pct": -3.27,
+   "equity": 9670.93,
+   "return_pct": -3.29,
    "risk_eur": 96.57,
    "open": 1,
    "cfg": {
@@ -4760,8 +4760,8 @@
    "pf": 0.42
   }
  },
- "now_de": "07.12.2026 19:37:14",
- "now_ny": "13:37:14",
+ "now_de": "07.12.2026 19:42:32",
+ "now_ny": "13:42:32",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
