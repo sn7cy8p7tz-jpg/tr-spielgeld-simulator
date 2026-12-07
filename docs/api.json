@@ -3245,9 +3245,332 @@
    "exit_time": "19:37:48",
    "pnl": -26.05,
    "r": -1.0
+  },
+  {
+   "id": "20261207-AFRM",
+   "day": "2026-12-07",
+   "symbol": "AFRM",
+   "name": "AFFIRM HLDGS A  DL-,00001",
+   "isin": "US00827B1061",
+   "ls_id": 1348651,
+   "link": "/de/aktie/1348651",
+   "signal_at": "9:50 AM",
+   "signal_usd": 63.08,
+   "or_high": 63.06,
+   "or_low": 61.52,
+   "qty": 64,
+   "entry": 58.29,
+   "entry_time": "15:51:03",
+   "spread_entry": 0.28,
+   "stop": 57.56,
+   "target": 59.75,
+   "risk_eur": 48.72,
+   "status": "open",
+   "last_bid": 58.31,
+   "last_time": "",
+   "stop_usd": 62.29,
+   "target_usd": 64.66,
+   "forecast": {
+    "p_target": 0.2351,
+    "p_stop": 0.6712,
+    "p_neither": 0.0937,
+    "avg_r": -0.153,
+    "hist_triggered": 30,
+    "hist_target": 4,
+    "hist_stop": 13,
+    "hist_avg_r": -0.166,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 26 % (target first 23.5 % vs stop first 67.1 %)."
+   },
+   "news": {
+    "count": 1,
+    "tags": [],
+    "top": [
+     "U.S. Shoppers Spent a Record $15.6 Billion Online on Cyber Monday"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 3,
+     "risk": 4.19
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 62,
+     "risk": 47.26
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 125,
+     "risk": 93.25
+    }
+   }
+  },
+  {
+   "id": "20261207-ANET",
+   "day": "2026-12-07",
+   "symbol": "ANET",
+   "name": "ARISTA NET.INC. NEW O.N.",
+   "isin": "US0404132054",
+   "ls_id": 3467826,
+   "link": "/de/aktie/3467826",
+   "signal_at": "9:50 AM",
+   "signal_usd": 190.49,
+   "or_high": 189.58,
+   "or_low": 186.32,
+   "qty": 20,
+   "entry": 175.54,
+   "entry_time": "15:51:07",
+   "spread_entry": 0.68,
+   "stop": 173.2,
+   "target": 180.22,
+   "risk_eur": 48.8,
+   "status": "open",
+   "last_bid": 175.28,
+   "last_time": "",
+   "stop_usd": 187.95,
+   "target_usd": 195.57,
+   "forecast": {
+    "p_target": 0.1949,
+    "p_stop": 0.619,
+    "p_neither": 0.1861,
+    "avg_r": -0.136,
+    "hist_triggered": 27,
+    "hist_target": 4,
+    "hist_stop": 12,
+    "hist_avg_r": -0.134,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 24 % (target first 19.5 % vs stop first 61.9 %)."
+   },
+   "news": {
+    "count": 1,
+    "tags": [
+     "earnings"
+    ],
+    "top": [
+     "Ciena Stock Ahead of Q4 Earnings: Should You Buy, Hold or Sell?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 4.34
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 7,
+     "risk": 18.38
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 14,
+     "risk": 34.76
+    }
+   }
+  },
+  {
+   "id": "20261207-DOCU",
+   "day": "2026-12-07",
+   "symbol": "DOCU",
+   "name": "DOCUSIGN INC    DL-,0001",
+   "isin": "US2561631068",
+   "ls_id": 752328,
+   "link": "/de/aktie/752328",
+   "signal_at": "9:50 AM",
+   "signal_usd": 92.85,
+   "or_high": 92.49,
+   "or_low": 88.29,
+   "qty": 21,
+   "entry": 85.7,
+   "entry_time": "15:51:11",
+   "spread_entry": 0.5,
+   "stop": 83.43,
+   "target": 90.24,
+   "risk_eur": 49.67,
+   "status": "open",
+   "last_bid": 85.2,
+   "last_time": "",
+   "stop_usd": 90.39,
+   "target_usd": 97.77,
+   "forecast": {
+    "p_target": 0.0086,
+    "p_stop": 0.1602,
+    "p_neither": 0.8312,
+    "avg_r": 0.047,
+    "hist_triggered": 39,
+    "hist_target": 0,
+    "hist_stop": 4,
+    "hist_avg_r": -0.022,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 5 % (target first 0.9 % vs stop first 16.0 %)."
+   },
+   "news": {
+    "count": 3,
+    "tags": [
+     "macro"
+    ],
+    "top": [
+     "1 Glorious Growth Stock to Buy Heading Into 2027",
+     "Zacks Investment Ideas feature highlights: Docusign",
+     "Workday Stock And Other Cash Rich Software Names If The Fed Pauses"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 4.27
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (1.96 EUR frei, 1 Stueck kostet 85.70 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (4.41 EUR frei, 1 Stueck kostet 85.70 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261207-HPQ",
+   "day": "2026-12-07",
+   "symbol": "HPQ",
+   "name": "HP INC            DL -,01",
+   "isin": "US40434L1052",
+   "ls_id": 174354,
+   "link": "/de/aktie/hp-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 32.63,
+   "or_high": 32.52,
+   "or_low": 31.64,
+   "qty": 94,
+   "entry": 30.16,
+   "entry_time": "15:51:15",
+   "spread_entry": 0.14,
+   "stop": 29.65,
+   "target": 31.18,
+   "risk_eur": 49.94,
+   "status": "open",
+   "last_bid": 29.98,
+   "last_time": "",
+   "stop_usd": 32.08,
+   "target_usd": 33.73,
+   "forecast": {
+    "p_target": 0.1041,
+    "p_stop": 0.4462,
+    "p_neither": 0.4497,
+    "avg_r": -0.073,
+    "hist_triggered": 31,
+    "hist_target": 5,
+    "hist_stop": 12,
+    "hist_avg_r": -0.153,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 19 % (target first 10.4 % vs stop first 44.6 %)."
+   },
+   "news": {
+    "count": 0,
+    "tags": [],
+    "top": []
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (1.96 EUR frei, 1 Stueck kostet 30.16 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (4.41 EUR frei, 1 Stueck kostet 30.16 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261207-MA",
+   "day": "2026-12-07",
+   "symbol": "MA",
+   "name": "MASTERCARD INC.A DL-,0001",
+   "isin": "US57636Q1040",
+   "ls_id": 49796,
+   "link": "/de/aktie/mastercard-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 679.0,
+   "or_high": 678.99,
+   "or_low": 674.49,
+   "qty": 5,
+   "entry": 625.4,
+   "entry_time": "15:51:19",
+   "spread_entry": 0.8,
+   "stop": 623.32,
+   "target": 629.56,
+   "risk_eur": 12.4,
+   "status": "open",
+   "last_bid": 624.8,
+   "last_time": "",
+   "stop_usd": 676.74,
+   "target_usd": 683.52,
+   "forecast": {
+    "p_target": 0.3345,
+    "p_stop": 0.6416,
+    "p_neither": 0.0239,
+    "avg_r": 0.039,
+    "hist_triggered": 32,
+    "hist_target": 8,
+    "hist_stop": 14,
+    "hist_avg_r": 0.05,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 33.5 % vs stop first 64.2 %)."
+   },
+   "news": {
+    "count": 1,
+    "tags": [],
+    "top": [
+     "Is Your Debit Card Safe From Fraud? Thieves Charged $30K to Dave Ramsey's Wife's Card. He Lost $0"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (1.96 EUR frei, 1 Stueck kostet 625.40 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (4.41 EUR frei, 1 Stueck kostet 625.40 EUR)"
+    }
+   }
   }
  ],
  "log": [
+  "07.12. 15:51:21  ZM uebersprungen: Stop zu eng fuer den Spread (1.02 EUR Risiko, 0.57 EUR Spread)",
+  "07.12. 15:51:19  KAUF 5 MA zu 625.40 EUR (Brief), Stop 623.32, Ziel 629.56, Risiko 12.40 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 33 % / Stop 64 %, Ø +0.04 R",
+  "07.12. 15:51:15  KAUF 94 HPQ zu 30.16 EUR (Brief), Stop 29.65, Ziel 31.18, Risiko 49.94 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 10 % / Stop 45 %, Ø -0.07 R",
+  "07.12. 15:51:11  KAUF 21 DOCU zu 85.70 EUR (Brief), Stop 83.43, Ziel 90.24, Risiko 49.67 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 1 % / Stop 16 %, Ø +0.05 R",
+  "07.12. 15:51:07  KAUF 20 ANET zu 175.54 EUR (Brief), Stop 173.20, Ziel 180.22, Risiko 48.80 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: 7 Stk, 10.000 EUR: 14 Stk | Prognose: Ziel 19 % / Stop 62 %, Ø -0.14 R",
+  "07.12. 15:51:03  KAUF 64 AFRM zu 58.29 EUR (Brief), Stop 57.56, Ziel 59.75, Risiko 48.72 EUR, 200 EUR: nein, 500 EUR: 3 Stk, 5.000 EUR: 62 Stk, 10.000 EUR: 125 Stk | Prognose: Ziel 24 % / Stop 67 %, Ø -0.15 R",
+  "07.12. 15:50:59  Scan 09:50 NY: 6 Ausbrueche bisher, 6 neu",
   "07.12. 15:30:13  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "04.12. 22:05:16  Cloud-Lauf beendet.",
   "04.12. 21:55:13  VERKAUF 48 GM zu 78.10 EUR (Glattstellen 15:55 NY): +18.64 EUR nach Gebuehren",
@@ -3440,16 +3763,15 @@
   "03.12. 16:46:45  KAUF 6 ZS zu 281.05 EUR (Brief), Stop 273.14, Ziel 296.87, Risiko 49.46 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 2 % / Stop 12 %, Ø +0.15 R",
   "03.12. 16:46:42  ARM uebersprungen: Stop zu eng fuer den Spread (2.83 EUR Risiko, 2.00 EUR Spread)",
   "03.12. 16:46:40  KAUF 7 CRWD zu 252.25 EUR (Brief), Stop 245.76, Ziel 265.24, Risiko 47.43 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 2 % / Stop 16 %, Ø +0.13 R",
-  "03.12. 16:46:37  KAUF 14 CRM zu 159.88 EUR (Brief), Stop 156.53, Ziel 166.58, Risiko 48.90 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 0 % / Stop 12 %, Ø -0.06 R",
-  "03.12. 16:46:33  Scan 10:45 NY: 69 Ausbrueche bisher, 4 neu",
-  "03.12. 16:40:57  Scan 10:40 NY: 28 Ausbrueche bisher, 0 neu",
-  "03.12. 16:39:40  VERKAUF 10 TSM zu 346.00 EUR (Stop): -27.00 EUR nach Gebuehren",
-  "03.12. 16:38:41  VERKAUF 24 QCOM zu 152.68 EUR (Stop): -37.04 EUR nach Gebuehren",
-  "03.12. 16:36:57  KAUF 10 TSM zu 348.50 EUR (Brief), Stop 346.44, Ziel 352.63, Risiko 22.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 30 % / Stop 64 %, Ø -0.01 R",
-  "03.12. 16:36:53  PDD uebersprungen: Stop zu eng fuer den Spread (0.46 EUR Risiko, 0.40 EUR Spread)",
-  "03.12. 16:36:52  KAUF 43 CRWV zu 49.80 EUR (Brief), Stop 48.69, Ziel 52.02, Risiko 49.73 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 18 % / Stop 52 %, Ø -0.02 R"
+  "03.12. 16:46:37  KAUF 14 CRM zu 159.88 EUR (Brief), Stop 156.53, Ziel 166.58, Risiko 48.90 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 0 % / Stop 12 %, Ø -0.06 R"
  ],
  "rejected": [
+  {
+   "day": "2026-12-07",
+   "symbol": "ZM",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (1.02 EUR Risiko, 0.57 EUR Spread)"
+  },
   {
    "day": "2026-12-04",
    "symbol": "COST",
@@ -3536,12 +3858,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-07 09:50:01",
+ "clock_ny": "2026-12-07 09:55:15",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:30",
-  "hits": 26,
-  "fresh": 0,
+  "at": "09:50",
+  "hits": 6,
+  "fresh": 6,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -3591,12 +3913,12 @@
    "name": "500 EUR",
    "start": 500.0,
    "realized": -35.58,
-   "cash": 464.42,
-   "invested": 0,
-   "equity": 464.42,
-   "return_pct": -7.12,
+   "cash": 25.31,
+   "invested": 439.11,
+   "equity": 457.72,
+   "return_pct": -8.46,
    "risk_eur": 4.64,
-   "open": 0,
+   "open": 3,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -3621,12 +3943,12 @@
    "name": "5.000 EUR",
    "start": 5000.0,
    "realized": -153.28,
-   "cash": 4846.72,
-   "invested": 0,
-   "equity": 4846.72,
-   "return_pct": -3.07,
+   "cash": 1.96,
+   "invested": 4844.76,
+   "equity": 4842.14,
+   "return_pct": -3.16,
    "risk_eur": 48.47,
-   "open": 0,
+   "open": 2,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -3651,12 +3973,12 @@
    "name": "10.000 EUR",
    "start": 10000.0,
    "realized": -249.78,
-   "cash": 9750.22,
-   "invested": 0,
-   "equity": 9750.22,
-   "return_pct": -2.5,
+   "cash": 4.41,
+   "invested": 9745.81,
+   "equity": 9745.08,
+   "return_pct": -2.55,
    "risk_eur": 97.5,
-   "open": 0,
+   "open": 2,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -3734,8 +4056,8 @@
    "pf": 0.54
   }
  },
- "now_de": "07.12.2026 15:50:21",
- "now_ny": "09:50:21",
+ "now_de": "07.12.2026 15:55:42",
+ "now_ny": "09:55:42",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
