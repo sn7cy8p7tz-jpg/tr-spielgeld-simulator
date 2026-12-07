@@ -3266,7 +3266,7 @@
    "target": 59.75,
    "risk_eur": 48.72,
    "status": "open",
-   "last_bid": 57.7,
+   "last_bid": 57.67,
    "last_time": "",
    "stop_usd": 62.29,
    "target_usd": 64.66,
@@ -3330,7 +3330,7 @@
    "target": 180.22,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 175.3,
+   "last_bid": 175.8,
    "last_time": "",
    "stop_usd": 187.95,
    "target_usd": 195.57,
@@ -3599,7 +3599,7 @@
    "target": 174.9,
    "risk_eur": 40.64,
    "status": "open",
-   "last_bid": 171.12,
+   "last_bid": 171.48,
    "last_time": "",
    "stop_usd": 182.97,
    "target_usd": 188.94,
@@ -4241,6 +4241,7 @@
   }
  ],
  "log": [
+  "07.12. 17:46:29  Scan 11:45 NY: 40 Ausbrueche bisher, 0 neu",
   "07.12. 17:41:06  Scan 11:40 NY: 26 Ausbrueche bisher, 0 neu",
   "07.12. 17:36:24  Scan 11:35 NY: 39 Ausbrueche bisher, 0 neu",
   "07.12. 17:33:32  VERKAUF 11 SHOP zu 139.40 EUR (Stop): -48.86 EUR nach Gebuehren",
@@ -4439,8 +4440,7 @@
   "03.12. 19:46:40  Scan 13:45 NY: 84 Ausbrueche bisher, 0 neu",
   "03.12. 19:41:17  Scan 13:40 NY: 51 Ausbrueche bisher, 1 neu",
   "03.12. 19:36:51  Scan 13:35 NY: 84 Ausbrueche bisher, 1 neu",
-  "03.12. 19:32:58  VERKAUF 134 RIOT zu 18.71 EUR (Stop): -51.85 EUR nach Gebuehren",
-  "03.12. 19:32:02  Scan 13:30 NY: 81 Ausbrueche bisher, 0 neu"
+  "03.12. 19:32:58  VERKAUF 134 RIOT zu 18.71 EUR (Stop): -51.85 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -4541,11 +4541,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-07 11:40:33",
+ "clock_ny": "2026-12-07 11:45:42",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:40",
-  "hits": 26,
+  "at": "11:45",
+  "hits": 40,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
