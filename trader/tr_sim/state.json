@@ -3341,7 +3341,7 @@
    "target": 180.22,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 175.08,
+   "last_bid": 175.62,
    "last_time": "",
    "stop_usd": 187.95,
    "target_usd": 195.57,
@@ -3610,7 +3610,7 @@
    "target": 174.9,
    "risk_eur": 40.64,
    "status": "open",
-   "last_bid": 171.2,
+   "last_bid": 171.16,
    "last_time": "",
    "stop_usd": 182.97,
    "target_usd": 188.94,
@@ -4257,6 +4257,7 @@
   }
  ],
  "log": [
+  "07.12. 18:06:16  Scan 12:05 NY: 33 Ausbrueche bisher, 0 neu",
   "07.12. 18:01:29  VERKAUF 37 XYZ zu 71.85 EUR (Stop): -50.10 EUR nach Gebuehren",
   "07.12. 18:01:05  Scan 12:00 NY: 19 Ausbrueche bisher, 0 neu",
   "07.12. 18:00:15  VERKAUF 64 AFRM zu 57.56 EUR (Stop): -48.72 EUR nach Gebuehren",
@@ -4455,8 +4456,7 @@
   "03.12. 20:06:21  Scan 14:05 NY: 44 Ausbrueche bisher, 0 neu",
   "03.12. 20:01:45  Scan 14:00 NY: 83 Ausbrueche bisher, 0 neu",
   "03.12. 19:58:45  VERKAUF 19 VRT zu 191.58 EUR (Stop): -36.58 EUR nach Gebuehren",
-  "03.12. 19:56:39  Scan 13:55 NY: 83 Ausbrueche bisher, 0 neu",
-  "03.12. 19:52:23  VERKAUF 14 CRM zu 166.68 EUR (Ziel): +93.20 EUR nach Gebuehren"
+  "03.12. 19:56:39  Scan 13:55 NY: 83 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -4557,11 +4557,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-07 12:02:12",
+ "clock_ny": "2026-12-07 12:07:21",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:00",
-  "hits": 19,
+  "at": "12:05",
+  "hits": 33,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
