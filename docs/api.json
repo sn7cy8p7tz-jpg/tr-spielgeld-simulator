@@ -3341,7 +3341,7 @@
    "target": 180.22,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 174.9,
+   "last_bid": 174.86,
    "last_time": "",
    "stop_usd": 187.95,
    "target_usd": 195.57,
@@ -4262,6 +4262,9 @@
   }
  ],
  "log": [
+  "07.12. 21:26:12  Scan 15:25 NY: 33 Ausbrueche bisher, 0 neu",
+  "07.12. 21:25:20  Scan 15:20 NY: 34 Ausbrueche bisher, 0 neu",
+  "07.12. 21:24:47  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "07.12. 21:20:14  Cloud-Lauf beendet.",
   "07.12. 21:16:18  Scan 15:15 NY: 34 Ausbrueche bisher, 0 neu",
   "07.12. 21:11:05  Scan 15:10 NY: 34 Ausbrueche bisher, 0 neu",
@@ -4458,10 +4461,7 @@
   "04.12. 16:05:58  Scan 10:05 NY: 12 Ausbrueche bisher, 3 neu",
   "04.12. 16:01:07  KAUF 48 GM zu 77.67 EUR (Brief), Stop 76.69, Ziel 79.63, Risiko 49.04 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 6 % / Stop 41 %, Ø -0.10 R",
   "04.12. 16:01:03  LYFT uebersprungen: Stop zu eng fuer den Spread (0.13 EUR Risiko, 0.10 EUR Spread)",
-  "04.12. 16:01:01  Scan 10:00 NY: 9 Ausbrueche bisher, 2 neu",
-  "04.12. 16:00:08  VERKAUF 6 CAT zu 541.40 EUR (Stop): -27.20 EUR nach Gebuehren",
-  "04.12. 15:56:16  KAUF 39 ZM zu 85.67 EUR (Brief), Stop 84.45, Ziel 88.11, Risiko 49.58 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 14 % / Stop 44 %, Ø +0.01 R",
-  "04.12. 15:56:12  KAUF 285 RIVN zu 11.69 EUR (Brief), Stop 11.52, Ziel 12.02, Risiko 49.88 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 20 % / Stop 57 %, Ø -0.07 R"
+  "04.12. 16:01:01  Scan 10:00 NY: 9 Ausbrueche bisher, 2 neu"
  ],
  "rejected": [
   {
@@ -4562,11 +4562,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-07 15:19:52",
- "status": "Cloud-Lauf pausiert, der naechste Lauf uebernimmt",
+ "clock_ny": "2026-12-07 15:29:44",
+ "status": "Handel offen",
  "last_scan": {
-  "at": "15:15",
-  "hits": 34,
+  "at": "15:25",
+  "hits": 33,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -4619,8 +4619,8 @@
    "realized": -44.07,
    "cash": 279.39,
    "invested": 176.54,
-   "equity": 453.29,
-   "return_pct": -9.34,
+   "equity": 453.25,
+   "return_pct": -9.35,
    "risk_eur": 4.56,
    "open": 1,
    "cfg": {
@@ -4649,8 +4649,8 @@
    "realized": -200.54,
    "cash": 3569.68,
    "invested": 1229.78,
-   "equity": 4792.98,
-   "return_pct": -4.14,
+   "equity": 4792.7,
+   "return_pct": -4.15,
    "risk_eur": 47.99,
    "open": 1,
    "cfg": {
@@ -4679,8 +4679,8 @@
    "realized": -343.03,
    "cash": 7198.41,
    "invested": 2458.56,
-   "equity": 9646.01,
-   "return_pct": -3.54,
+   "equity": 9645.45,
+   "return_pct": -3.55,
    "risk_eur": 96.57,
    "open": 1,
    "cfg": {
@@ -4760,8 +4760,8 @@
    "pf": 0.42
   }
  },
- "now_de": "07.12.2026 21:24:47",
- "now_ny": "15:24:47",
+ "now_de": "07.12.2026 21:30:05",
+ "now_ny": "15:30:05",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
