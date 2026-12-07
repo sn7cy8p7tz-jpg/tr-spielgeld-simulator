@@ -3265,8 +3265,8 @@
    "stop": 57.56,
    "target": 59.75,
    "risk_eur": 48.72,
-   "status": "open",
-   "last_bid": 57.76,
+   "status": "closed",
+   "last_bid": 57.56,
    "last_time": "",
    "stop_usd": 62.29,
    "target_usd": 64.66,
@@ -3296,19 +3296,30 @@
     "500 EUR": {
      "in": true,
      "qty": 3,
-     "risk": 4.19
+     "risk": 4.19,
+     "pnl": -4.19,
+     "r": -1.0
     },
     "5.000 EUR": {
      "in": true,
      "qty": 62,
-     "risk": 47.26
+     "risk": 47.26,
+     "pnl": -47.26,
+     "r": -1.0
     },
     "10.000 EUR": {
      "in": true,
      "qty": 125,
-     "risk": 93.25
+     "risk": 93.25,
+     "pnl": -93.25,
+     "r": -1.0
     }
-   }
+   },
+   "exit": 57.56,
+   "exit_reason": "Stop",
+   "exit_time": "18:00:15",
+   "pnl": -48.72,
+   "r": -1.0
   },
   {
    "id": "20261207-ANET",
@@ -3330,7 +3341,7 @@
    "target": 180.22,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 176.12,
+   "last_bid": 175.08,
    "last_time": "",
    "stop_usd": 187.95,
    "target_usd": 195.57,
@@ -3599,7 +3610,7 @@
    "target": 174.9,
    "risk_eur": 40.64,
    "status": "open",
-   "last_bid": 171.84,
+   "last_bid": 171.2,
    "last_time": "",
    "stop_usd": 182.97,
    "target_usd": 188.94,
@@ -4199,8 +4210,8 @@
    "stop": 71.88,
    "target": 75.68,
    "risk_eur": 48.99,
-   "status": "open",
-   "last_bid": 72.35,
+   "status": "closed",
+   "last_bid": 71.85,
    "last_time": "",
    "stop_usd": 77.75,
    "target_usd": 81.86,
@@ -4237,10 +4248,18 @@
      "in": false,
      "note": "nicht genug freies Geld (4.41 EUR frei, 1 Stueck kostet 73.15 EUR)"
     }
-   }
+   },
+   "exit": 71.85,
+   "exit_reason": "Stop",
+   "exit_time": "18:01:29",
+   "pnl": -50.1,
+   "r": -1.02
   }
  ],
  "log": [
+  "07.12. 18:01:29  VERKAUF 37 XYZ zu 71.85 EUR (Stop): -50.10 EUR nach Gebuehren",
+  "07.12. 18:01:05  Scan 12:00 NY: 19 Ausbrueche bisher, 0 neu",
+  "07.12. 18:00:15  VERKAUF 64 AFRM zu 57.56 EUR (Stop): -48.72 EUR nach Gebuehren",
   "07.12. 17:56:30  Scan 11:55 NY: 40 Ausbrueche bisher, 0 neu",
   "07.12. 17:51:06  Scan 11:50 NY: 19 Ausbrueche bisher, 0 neu",
   "07.12. 17:46:29  Scan 11:45 NY: 40 Ausbrueche bisher, 0 neu",
@@ -4437,10 +4456,7 @@
   "03.12. 20:01:45  Scan 14:00 NY: 83 Ausbrueche bisher, 0 neu",
   "03.12. 19:58:45  VERKAUF 19 VRT zu 191.58 EUR (Stop): -36.58 EUR nach Gebuehren",
   "03.12. 19:56:39  Scan 13:55 NY: 83 Ausbrueche bisher, 0 neu",
-  "03.12. 19:52:23  VERKAUF 14 CRM zu 166.68 EUR (Ziel): +93.20 EUR nach Gebuehren",
-  "03.12. 19:52:01  Scan 13:50 NY: 83 Ausbrueche bisher, 0 neu",
-  "03.12. 19:46:40  Scan 13:45 NY: 84 Ausbrueche bisher, 0 neu",
-  "03.12. 19:41:17  Scan 13:40 NY: 51 Ausbrueche bisher, 1 neu"
+  "03.12. 19:52:23  VERKAUF 14 CRM zu 166.68 EUR (Ziel): +93.20 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -4541,11 +4557,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-07 11:56:50",
+ "clock_ny": "2026-12-07 12:02:12",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:55",
-  "hits": 40,
+  "at": "12:00",
+  "hits": 19,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
