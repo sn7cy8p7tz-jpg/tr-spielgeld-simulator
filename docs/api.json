@@ -3341,7 +3341,7 @@
    "target": 180.22,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 175.76,
+   "last_bid": 175.54,
    "last_time": "",
    "stop_usd": 187.95,
    "target_usd": 195.57,
@@ -3609,8 +3609,8 @@
    "stop": 169.38,
    "target": 174.9,
    "risk_eur": 40.64,
-   "status": "open",
-   "last_bid": 169.6,
+   "status": "closed",
+   "last_bid": 169.3,
    "last_time": "",
    "stop_usd": 182.97,
    "target_usd": 188.94,
@@ -3649,7 +3649,12 @@
      "in": false,
      "note": "nicht genug freies Geld (4.41 EUR frei, 1 Stueck kostet 171.22 EUR)"
     }
-   }
+   },
+   "exit": 169.3,
+   "exit_reason": "Stop",
+   "exit_time": "18:33:54",
+   "pnl": -42.32,
+   "r": -1.04
   },
   {
    "id": "20261207-ADBE",
@@ -4257,6 +4262,8 @@
   }
  ],
  "log": [
+  "07.12. 18:36:21  Scan 12:35 NY: 38 Ausbrueche bisher, 0 neu",
+  "07.12. 18:33:54  VERKAUF 21 ABNB zu 169.30 EUR (Stop): -42.32 EUR nach Gebuehren",
   "07.12. 18:31:14  Scan 12:30 NY: 35 Ausbrueche bisher, 0 neu",
   "07.12. 18:26:03  Scan 12:25 NY: 22 Ausbrueche bisher, 0 neu",
   "07.12. 18:21:30  Scan 12:20 NY: 38 Ausbrueche bisher, 0 neu",
@@ -4454,9 +4461,7 @@
   "03.12. 20:41:26  Scan 14:40 NY: 68 Ausbrueche bisher, 0 neu",
   "03.12. 20:36:08  Scan 14:35 NY: 19 Ausbrueche bisher, 0 neu",
   "03.12. 20:31:49  Scan 14:30 NY: 78 Ausbrueche bisher, 0 neu",
-  "03.12. 20:26:54  Scan 14:25 NY: 80 Ausbrueche bisher, 1 neu",
-  "03.12. 20:21:56  Scan 14:20 NY: 83 Ausbrueche bisher, 0 neu",
-  "03.12. 20:16:27  Scan 14:15 NY: 44 Ausbrueche bisher, 0 neu"
+  "03.12. 20:26:54  Scan 14:25 NY: 80 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -4557,25 +4562,25 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-07 12:33:27",
+ "clock_ny": "2026-12-07 12:38:50",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:30",
-  "hits": 35,
+  "at": "12:35",
+  "hits": 38,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 58,
+  "n": 59,
   "wins": 13,
-  "winrate": 22.4,
+  "winrate": 22.0,
   "targets": 4,
-  "stops": 37,
+  "stops": 38,
   "flat": 17,
-  "pnl": -1021.96,
-  "fees": 116.0,
-  "avg_r": -0.56,
-  "pf": 0.35
+  "pnl": -1064.28,
+  "fees": 118.0,
+  "avg_r": -0.57,
+  "pf": 0.34
  },
  "konten": [
   {
@@ -4614,8 +4619,8 @@
    "realized": -44.07,
    "cash": 279.39,
    "invested": 176.54,
-   "equity": 454.15,
-   "return_pct": -9.17,
+   "equity": 453.93,
+   "return_pct": -9.21,
    "risk_eur": 4.56,
    "open": 1,
    "cfg": {
@@ -4644,8 +4649,8 @@
    "realized": -200.54,
    "cash": 3569.68,
    "invested": 1229.78,
-   "equity": 4799.0,
-   "return_pct": -4.02,
+   "equity": 4797.46,
+   "return_pct": -4.05,
    "risk_eur": 47.99,
    "open": 1,
    "cfg": {
@@ -4674,8 +4679,8 @@
    "realized": -343.03,
    "cash": 7198.41,
    "invested": 2458.56,
-   "equity": 9658.05,
-   "return_pct": -3.42,
+   "equity": 9654.97,
+   "return_pct": -3.45,
    "risk_eur": 96.57,
    "open": 1,
    "cfg": {
@@ -4700,20 +4705,20 @@
   }
  ],
  "forecast_eval": {
-  "n": 58,
+  "n": 59,
   "pred_target": 15.8,
-  "real_target": 6.9,
-  "pred_stop": 44.9,
-  "real_stop": 63.8,
-  "pred_r": -0.0,
-  "real_r": -0.56,
+  "real_target": 6.8,
+  "pred_stop": 45.0,
+  "real_stop": 64.4,
+  "pred_r": -0.01,
+  "real_r": -0.57,
   "buckets": [
    {
     "range": "0–20 %",
-    "n": 34,
-    "pred": 8.3,
-    "real": 8.8,
-    "pnl": -458.57
+    "n": 35,
+    "pred": 8.5,
+    "real": 8.6,
+    "pnl": -500.89
    },
    {
     "range": "20–30 %",
@@ -4743,20 +4748,20 @@
    "pf": 0.26
   },
   "tm_neg": {
-   "n": 27,
+   "n": 28,
    "wins": 7,
-   "winrate": 25.9,
+   "winrate": 25.0,
    "targets": 3,
-   "stops": 18,
+   "stops": 19,
    "flat": 6,
-   "pnl": -418.43,
-   "fees": 54.0,
-   "avg_r": -0.49,
-   "pf": 0.45
+   "pnl": -460.75,
+   "fees": 56.0,
+   "avg_r": -0.51,
+   "pf": 0.42
   }
  },
- "now_de": "07.12.2026 18:33:50",
- "now_ny": "12:33:50",
+ "now_de": "07.12.2026 18:39:11",
+ "now_ny": "12:39:11",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
