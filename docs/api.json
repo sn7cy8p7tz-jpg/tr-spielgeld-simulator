@@ -3341,7 +3341,7 @@
    "target": 180.22,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 174.84,
+   "last_bid": 174.56,
    "last_time": "",
    "stop_usd": 187.95,
    "target_usd": 195.57,
@@ -4262,6 +4262,7 @@
   }
  ],
  "log": [
+  "07.12. 20:46:01  Scan 14:45 NY: 28 Ausbrueche bisher, 0 neu",
   "07.12. 20:41:14  Scan 14:40 NY: 32 Ausbrueche bisher, 0 neu",
   "07.12. 20:36:18  Scan 14:35 NY: 35 Ausbrueche bisher, 0 neu",
   "07.12. 20:31:03  Scan 14:30 NY: 36 Ausbrueche bisher, 0 neu",
@@ -4460,8 +4461,7 @@
   "04.12. 15:55:59  KAUF 218 DKNG zu 16.80 EUR (Brief), Stop 16.58, Ziel 17.24, Risiko 49.96 EUR, 200 EUR: nein, 500 EUR: 12 Stk, 5.000 EUR: 8 Stk, 10.000 EUR: 15 Stk | Prognose: Ziel 30 % / Stop 61 %, Ø +0.04 R",
   "04.12. 15:55:55  KAUF 6 CAT zu 545.60 EUR (Brief), Stop 541.56, Ziel 553.69, Risiko 26.24 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 3 Stk, 10.000 EUR: 5 Stk | Prognose: Ziel 23 % / Stop 70 %, Ø -0.20 R",
   "04.12. 15:55:52  Scan 09:55 NY: 8 Ausbrueche bisher, 7 neu",
-  "04.12. 15:50:36  KAUF 6 DE zu 622.20 EUR (Brief), Stop 616.88, Ziel 632.85, Risiko 33.92 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 5 Stk, 10.000 EUR: 11 Stk | Prognose: Ziel 23 % / Stop 59 %, Ø -0.04 R",
-  "04.12. 15:50:33  Scan 09:50 NY: 1 Ausbrueche bisher, 1 neu"
+  "04.12. 15:50:36  KAUF 6 DE zu 622.20 EUR (Brief), Stop 616.88, Ziel 632.85, Risiko 33.92 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 5 Stk, 10.000 EUR: 11 Stk | Prognose: Ziel 23 % / Stop 59 %, Ø -0.04 R"
  ],
  "rejected": [
   {
@@ -4562,11 +4562,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-07 14:44:46",
+ "clock_ny": "2026-12-07 14:49:54",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:40",
-  "hits": 32,
+  "at": "14:45",
+  "hits": 28,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -4619,8 +4619,8 @@
    "realized": -44.07,
    "cash": 279.39,
    "invested": 176.54,
-   "equity": 453.23,
-   "return_pct": -9.35,
+   "equity": 452.95,
+   "return_pct": -9.41,
    "risk_eur": 4.56,
    "open": 1,
    "cfg": {
@@ -4649,8 +4649,8 @@
    "realized": -200.54,
    "cash": 3569.68,
    "invested": 1229.78,
-   "equity": 4792.56,
-   "return_pct": -4.15,
+   "equity": 4790.6,
+   "return_pct": -4.19,
    "risk_eur": 47.99,
    "open": 1,
    "cfg": {
@@ -4679,8 +4679,8 @@
    "realized": -343.03,
    "cash": 7198.41,
    "invested": 2458.56,
-   "equity": 9645.17,
-   "return_pct": -3.55,
+   "equity": 9641.25,
+   "return_pct": -3.59,
    "risk_eur": 96.57,
    "open": 1,
    "cfg": {
@@ -4760,8 +4760,8 @@
    "pf": 0.42
   }
  },
- "now_de": "07.12.2026 20:45:08",
- "now_ny": "14:45:08",
+ "now_de": "07.12.2026 20:50:16",
+ "now_ny": "14:50:16",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
