@@ -3341,7 +3341,7 @@
    "target": 180.22,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 176.1,
+   "last_bid": 176.04,
    "last_time": "",
    "stop_usd": 187.95,
    "target_usd": 195.57,
@@ -4262,6 +4262,7 @@
   }
  ],
  "log": [
+  "07.12. 19:56:01  Scan 13:55 NY: 33 Ausbrueche bisher, 0 neu",
   "07.12. 19:51:12  Scan 13:50 NY: 28 Ausbrueche bisher, 0 neu",
   "07.12. 19:46:24  Scan 13:45 NY: 36 Ausbrueche bisher, 0 neu",
   "07.12. 19:41:08  Scan 13:40 NY: 36 Ausbrueche bisher, 1 neu",
@@ -4460,8 +4461,7 @@
   "03.12. 22:05:32  VERKAUF 5 NET zu 343.80 EUR (Glattstellen 15:55 NY): -38.50 EUR nach Gebuehren",
   "03.12. 22:05:30  VERKAUF 17 ARM zu 169.00 EUR (Glattstellen 15:55 NY): +15.00 EUR nach Gebuehren",
   "03.12. 22:05:29  VERKAUF 6 ZS zu 275.70 EUR (Glattstellen 15:55 NY): -34.10 EUR nach Gebuehren",
-  "03.12. 22:05:27  VERKAUF 7 CRWD zu 249.40 EUR (Glattstellen 15:55 NY): -21.95 EUR nach Gebuehren",
-  "03.12. 22:05:23  VERKAUF 4 PANW zu 426.75 EUR (Glattstellen 15:55 NY): -23.40 EUR nach Gebuehren"
+  "03.12. 22:05:27  VERKAUF 7 CRWD zu 249.40 EUR (Glattstellen 15:55 NY): -21.95 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -4562,11 +4562,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-07 13:52:35",
+ "clock_ny": "2026-12-07 13:57:47",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:50",
-  "hits": 28,
+  "at": "13:55",
+  "hits": 33,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
