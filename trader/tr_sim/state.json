@@ -3341,7 +3341,7 @@
    "target": 180.22,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 175.54,
+   "last_bid": 175.86,
    "last_time": "",
    "stop_usd": 187.95,
    "target_usd": 195.57,
@@ -4262,6 +4262,7 @@
   }
  ],
  "log": [
+  "07.12. 18:46:22  Scan 12:45 NY: 37 Ausbrueche bisher, 0 neu",
   "07.12. 18:40:43  Scan 12:40 NY: 0 Ausbrueche bisher, 0 neu",
   "07.12. 18:36:21  Scan 12:35 NY: 38 Ausbrueche bisher, 0 neu",
   "07.12. 18:33:54  VERKAUF 21 ABNB zu 169.30 EUR (Stop): -42.32 EUR nach Gebuehren",
@@ -4460,8 +4461,7 @@
   "03.12. 20:51:34  Scan 14:50 NY: 54 Ausbrueche bisher, 1 neu",
   "03.12. 20:46:55  Scan 14:45 NY: 83 Ausbrueche bisher, 1 neu",
   "03.12. 20:41:26  Scan 14:40 NY: 68 Ausbrueche bisher, 0 neu",
-  "03.12. 20:36:08  Scan 14:35 NY: 19 Ausbrueche bisher, 0 neu",
-  "03.12. 20:31:49  Scan 14:30 NY: 78 Ausbrueche bisher, 0 neu"
+  "03.12. 20:36:08  Scan 14:35 NY: 19 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -4562,11 +4562,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-07 12:43:54",
+ "clock_ny": "2026-12-07 12:49:12",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:40",
-  "hits": 0,
+  "at": "12:45",
+  "hits": 37,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
