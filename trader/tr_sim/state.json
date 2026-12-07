@@ -3341,7 +3341,7 @@
    "target": 180.22,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 176.18,
+   "last_bid": 176.28,
    "last_time": "",
    "stop_usd": 187.95,
    "target_usd": 195.57,
@@ -4262,6 +4262,7 @@
   }
  ],
  "log": [
+  "07.12. 20:06:01  Scan 14:05 NY: 22 Ausbrueche bisher, 0 neu",
   "07.12. 20:01:20  Scan 14:00 NY: 36 Ausbrueche bisher, 0 neu",
   "07.12. 19:56:01  Scan 13:55 NY: 33 Ausbrueche bisher, 0 neu",
   "07.12. 19:51:12  Scan 13:50 NY: 28 Ausbrueche bisher, 0 neu",
@@ -4460,8 +4461,7 @@
   "03.12. 22:05:35  VERKAUF 23 NVDA zu 138.94 EUR (Glattstellen 15:55 NY): -4.30 EUR nach Gebuehren",
   "03.12. 22:05:33  VERKAUF 4 MU zu 703.40 EUR (Glattstellen 15:55 NY): +7.20 EUR nach Gebuehren",
   "03.12. 22:05:32  VERKAUF 5 NET zu 343.80 EUR (Glattstellen 15:55 NY): -38.50 EUR nach Gebuehren",
-  "03.12. 22:05:30  VERKAUF 17 ARM zu 169.00 EUR (Glattstellen 15:55 NY): +15.00 EUR nach Gebuehren",
-  "03.12. 22:05:29  VERKAUF 6 ZS zu 275.70 EUR (Glattstellen 15:55 NY): -34.10 EUR nach Gebuehren"
+  "03.12. 22:05:30  VERKAUF 17 ARM zu 169.00 EUR (Glattstellen 15:55 NY): +15.00 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -4562,11 +4562,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-07 14:03:05",
+ "clock_ny": "2026-12-07 14:08:08",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:00",
-  "hits": 36,
+  "at": "14:05",
+  "hits": 22,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
