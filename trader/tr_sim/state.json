@@ -3266,7 +3266,7 @@
    "target": 59.75,
    "risk_eur": 48.72,
    "status": "open",
-   "last_bid": 57.62,
+   "last_bid": 57.76,
    "last_time": "",
    "stop_usd": 62.29,
    "target_usd": 64.66,
@@ -3330,7 +3330,7 @@
    "target": 180.22,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 175.9,
+   "last_bid": 176.12,
    "last_time": "",
    "stop_usd": 187.95,
    "target_usd": 195.57,
@@ -3599,7 +3599,7 @@
    "target": 174.9,
    "risk_eur": 40.64,
    "status": "open",
-   "last_bid": 171.58,
+   "last_bid": 171.84,
    "last_time": "",
    "stop_usd": 182.97,
    "target_usd": 188.94,
@@ -4200,7 +4200,7 @@
    "target": 75.68,
    "risk_eur": 48.99,
    "status": "open",
-   "last_bid": 72.2,
+   "last_bid": 72.35,
    "last_time": "",
    "stop_usd": 77.75,
    "target_usd": 81.86,
@@ -4241,6 +4241,7 @@
   }
  ],
  "log": [
+  "07.12. 17:56:30  Scan 11:55 NY: 40 Ausbrueche bisher, 0 neu",
   "07.12. 17:51:06  Scan 11:50 NY: 19 Ausbrueche bisher, 0 neu",
   "07.12. 17:46:29  Scan 11:45 NY: 40 Ausbrueche bisher, 0 neu",
   "07.12. 17:41:06  Scan 11:40 NY: 26 Ausbrueche bisher, 0 neu",
@@ -4439,8 +4440,7 @@
   "03.12. 19:52:23  VERKAUF 14 CRM zu 166.68 EUR (Ziel): +93.20 EUR nach Gebuehren",
   "03.12. 19:52:01  Scan 13:50 NY: 83 Ausbrueche bisher, 0 neu",
   "03.12. 19:46:40  Scan 13:45 NY: 84 Ausbrueche bisher, 0 neu",
-  "03.12. 19:41:17  Scan 13:40 NY: 51 Ausbrueche bisher, 1 neu",
-  "03.12. 19:36:51  Scan 13:35 NY: 84 Ausbrueche bisher, 1 neu"
+  "03.12. 19:41:17  Scan 13:40 NY: 51 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -4541,11 +4541,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-07 11:51:26",
+ "clock_ny": "2026-12-07 11:56:50",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:50",
-  "hits": 19,
+  "at": "11:55",
+  "hits": 40,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
