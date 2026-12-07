@@ -3266,7 +3266,7 @@
    "target": 59.75,
    "risk_eur": 48.72,
    "status": "open",
-   "last_bid": 58.32,
+   "last_bid": 58.4,
    "last_time": "",
    "stop_usd": 62.29,
    "target_usd": 64.66,
@@ -3330,7 +3330,7 @@
    "target": 180.22,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 177.78,
+   "last_bid": 177.08,
    "last_time": "",
    "stop_usd": 187.95,
    "target_usd": 195.57,
@@ -3396,7 +3396,7 @@
    "target": 90.24,
    "risk_eur": 49.67,
    "status": "open",
-   "last_bid": 84.1,
+   "last_bid": 84.5,
    "last_time": "",
    "stop_usd": 90.39,
    "target_usd": 97.77,
@@ -3526,7 +3526,7 @@
    "target": 629.56,
    "risk_eur": 12.4,
    "status": "open",
-   "last_bid": 627.0,
+   "last_bid": 626.6,
    "last_time": "",
    "stop_usd": 676.74,
    "target_usd": 683.52,
@@ -3587,7 +3587,7 @@
    "target": 174.9,
    "risk_eur": 40.64,
    "status": "open",
-   "last_bid": 170.94,
+   "last_bid": 170.86,
    "last_time": "",
    "stop_usd": 182.97,
    "target_usd": 188.94,
@@ -3787,7 +3787,7 @@
    "target": 90.29,
    "risk_eur": 48.98,
    "status": "open",
-   "last_bid": 88.76,
+   "last_bid": 88.32,
    "last_time": "",
    "stop_usd": 91.91,
    "target_usd": 97.55,
@@ -3988,7 +3988,7 @@
    "target": 152.17,
    "risk_eur": 48.75,
    "status": "open",
-   "last_bid": 141.9,
+   "last_bid": 142.12,
    "last_time": "",
    "stop_usd": 151.04,
    "target_usd": 164.87,
@@ -4214,6 +4214,7 @@
   }
  ],
  "log": [
+  "07.12. 16:31:20  Scan 10:30 NY: 35 Ausbrueche bisher, 3 neu",
   "07.12. 16:26:48  Scan 10:25 NY: 36 Ausbrueche bisher, 6 neu",
   "07.12. 16:21:41  Scan 10:20 NY: 33 Ausbrueche bisher, 5 neu",
   "07.12. 16:16:05  Scan 10:15 NY: 15 Ausbrueche bisher, 2 neu",
@@ -4412,8 +4413,7 @@
   "03.12. 18:01:38  Scan 12:00 NY: 74 Ausbrueche bisher, 0 neu",
   "03.12. 17:57:11  Scan 11:55 NY: 85 Ausbrueche bisher, 1 neu",
   "03.12. 17:52:02  Scan 11:50 NY: 85 Ausbrueche bisher, 3 neu",
-  "03.12. 17:46:52  Scan 11:45 NY: 83 Ausbrueche bisher, 2 neu",
-  "03.12. 17:45:41  VERKAUF 43 CRWV zu 52.17 EUR (Ziel): +99.91 EUR nach Gebuehren"
+  "03.12. 17:46:52  Scan 11:45 NY: 83 Ausbrueche bisher, 2 neu"
  ],
  "rejected": [
   {
@@ -4514,12 +4514,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-07 10:27:08",
+ "clock_ny": "2026-12-07 10:32:12",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:25",
-  "hits": 36,
-  "fresh": 6,
+  "at": "10:30",
+  "hits": 35,
+  "fresh": 3,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -4571,8 +4571,8 @@
    "realized": -35.58,
    "cash": 25.31,
    "invested": 439.11,
-   "equity": 459.15,
-   "return_pct": -8.17,
+   "equity": 459.09,
+   "return_pct": -8.18,
    "risk_eur": 4.64,
    "open": 3,
    "cfg": {
@@ -4601,7 +4601,7 @@
    "realized": -153.28,
    "cash": 1.96,
    "invested": 4844.76,
-   "equity": 4860.26,
+   "equity": 4860.32,
    "return_pct": -2.79,
    "risk_eur": 48.47,
    "open": 2,
@@ -4631,8 +4631,8 @@
    "realized": -249.78,
    "cash": 4.41,
    "invested": 9745.81,
-   "equity": 9781.33,
-   "return_pct": -2.19,
+   "equity": 9781.53,
+   "return_pct": -2.18,
    "risk_eur": 97.5,
    "open": 2,
    "cfg": {
@@ -4712,8 +4712,8 @@
    "pf": 0.37
   }
  },
- "now_de": "07.12.2026 16:27:40",
- "now_ny": "10:27:40",
+ "now_de": "07.12.2026 16:32:46",
+ "now_ny": "10:32:46",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
