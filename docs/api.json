@@ -3341,7 +3341,7 @@
    "target": 180.22,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 176.44,
+   "last_bid": 176.28,
    "last_time": "",
    "stop_usd": 187.95,
    "target_usd": 195.57,
@@ -4262,6 +4262,7 @@
   }
  ],
  "log": [
+  "07.12. 19:26:06  Scan 13:25 NY: 22 Ausbrueche bisher, 0 neu",
   "07.12. 19:21:25  Scan 13:20 NY: 35 Ausbrueche bisher, 0 neu",
   "07.12. 19:15:46  Scan 13:15 NY: 16 Ausbrueche bisher, 1 neu",
   "07.12. 19:11:11  Scan 13:10 NY: 24 Ausbrueche bisher, 1 neu",
@@ -4460,8 +4461,7 @@
   "03.12. 21:31:04  Scan 15:30 NY: 0 Ausbrueche bisher, 0 neu",
   "03.12. 21:26:30  Scan 15:25 NY: 67 Ausbrueche bisher, 1 neu",
   "03.12. 21:21:42  Scan 15:20 NY: 81 Ausbrueche bisher, 1 neu",
-  "03.12. 21:16:16  Scan 15:15 NY: 37 Ausbrueche bisher, 0 neu",
-  "03.12. 21:11:48  Scan 15:10 NY: 79 Ausbrueche bisher, 0 neu"
+  "03.12. 21:16:16  Scan 15:15 NY: 37 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -4562,11 +4562,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-07 13:20:46",
+ "clock_ny": "2026-12-07 13:26:26",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:20",
-  "hits": 35,
+  "at": "13:25",
+  "hits": 22,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -4619,8 +4619,8 @@
    "realized": -44.07,
    "cash": 279.39,
    "invested": 176.54,
-   "equity": 454.83,
-   "return_pct": -9.03,
+   "equity": 454.67,
+   "return_pct": -9.07,
    "risk_eur": 4.56,
    "open": 1,
    "cfg": {
@@ -4649,8 +4649,8 @@
    "realized": -200.54,
    "cash": 3569.68,
    "invested": 1229.78,
-   "equity": 4803.76,
-   "return_pct": -3.92,
+   "equity": 4802.64,
+   "return_pct": -3.95,
    "risk_eur": 47.99,
    "open": 1,
    "cfg": {
@@ -4679,8 +4679,8 @@
    "realized": -343.03,
    "cash": 7198.41,
    "invested": 2458.56,
-   "equity": 9667.57,
-   "return_pct": -3.32,
+   "equity": 9665.33,
+   "return_pct": -3.35,
    "risk_eur": 96.57,
    "open": 1,
    "cfg": {
@@ -4760,8 +4760,8 @@
    "pf": 0.42
   }
  },
- "now_de": "07.12.2026 19:21:45",
- "now_ny": "13:21:45",
+ "now_de": "07.12.2026 19:26:47",
+ "now_ny": "13:26:47",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
