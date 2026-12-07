@@ -3266,7 +3266,7 @@
    "target": 59.75,
    "risk_eur": 48.72,
    "status": "open",
-   "last_bid": 58.12,
+   "last_bid": 57.98,
    "last_time": "",
    "stop_usd": 62.29,
    "target_usd": 64.66,
@@ -3330,7 +3330,7 @@
    "target": 180.22,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 175.68,
+   "last_bid": 175.76,
    "last_time": "",
    "stop_usd": 187.95,
    "target_usd": 195.57,
@@ -3599,7 +3599,7 @@
    "target": 174.9,
    "risk_eur": 40.64,
    "status": "open",
-   "last_bid": 171.1,
+   "last_bid": 170.98,
    "last_time": "",
    "stop_usd": 182.97,
    "target_usd": 188.94,
@@ -3799,7 +3799,7 @@
    "target": 90.29,
    "risk_eur": 48.98,
    "status": "open",
-   "last_bid": 89.15,
+   "last_bid": 89.2,
    "last_time": "",
    "stop_usd": 91.91,
    "target_usd": 97.55,
@@ -4000,7 +4000,7 @@
    "target": 152.17,
    "risk_eur": 48.75,
    "status": "open",
-   "last_bid": 142.42,
+   "last_bid": 142.46,
    "last_time": "",
    "stop_usd": 151.04,
    "target_usd": 164.87,
@@ -4190,7 +4190,7 @@
    "target": 75.68,
    "risk_eur": 48.99,
    "status": "open",
-   "last_bid": 72.35,
+   "last_bid": 72.3,
    "last_time": "",
    "stop_usd": 77.75,
    "target_usd": 81.86,
@@ -4231,6 +4231,7 @@
   }
  ],
  "log": [
+  "07.12. 17:11:16  Scan 11:10 NY: 26 Ausbrueche bisher, 0 neu",
   "07.12. 17:06:33  Scan 11:05 NY: 40 Ausbrueche bisher, 0 neu",
   "07.12. 17:02:02  Kurs COIN nicht lesbar: could not convert string to float: '-'",
   "07.12. 17:01:35  Kurs COIN nicht lesbar: could not convert string to float: '-'",
@@ -4429,8 +4430,7 @@
   "03.12. 19:06:51  Scan 13:05 NY: 82 Ausbrueche bisher, 1 neu",
   "03.12. 19:01:58  Scan 13:00 NY: 87 Ausbrueche bisher, 1 neu",
   "03.12. 18:56:59  Scan 12:55 NY: 85 Ausbrueche bisher, 1 neu",
-  "03.12. 18:52:02  Scan 12:50 NY: 86 Ausbrueche bisher, 1 neu",
-  "03.12. 18:45:55  Scan 12:45 NY: 0 Ausbrueche bisher, 0 neu"
+  "03.12. 18:52:02  Scan 12:50 NY: 86 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -4531,11 +4531,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-07 11:08:46",
+ "clock_ny": "2026-12-07 11:13:57",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:05",
-  "hits": 40,
+  "at": "11:10",
+  "hits": 26,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
