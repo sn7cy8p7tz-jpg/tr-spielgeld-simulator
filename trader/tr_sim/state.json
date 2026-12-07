@@ -3266,7 +3266,7 @@
    "target": 59.75,
    "risk_eur": 48.72,
    "status": "open",
-   "last_bid": 58.29,
+   "last_bid": 58.16,
    "last_time": "",
    "stop_usd": 62.29,
    "target_usd": 64.66,
@@ -3330,7 +3330,7 @@
    "target": 180.22,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 175.8,
+   "last_bid": 175.46,
    "last_time": "",
    "stop_usd": 187.95,
    "target_usd": 195.57,
@@ -3395,8 +3395,8 @@
    "stop": 83.43,
    "target": 90.24,
    "risk_eur": 49.67,
-   "status": "open",
-   "last_bid": 83.8,
+   "status": "closed",
+   "last_bid": 83.4,
    "last_time": "",
    "stop_usd": 90.39,
    "target_usd": 97.77,
@@ -3430,7 +3430,9 @@
     "500 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 4.27
+     "risk": 4.27,
+     "pnl": -4.3,
+     "r": -1.01
     },
     "5.000 EUR": {
      "in": false,
@@ -3440,7 +3442,12 @@
      "in": false,
      "note": "nicht genug freies Geld (4.41 EUR frei, 1 Stueck kostet 85.70 EUR)"
     }
-   }
+   },
+   "exit": 83.4,
+   "exit_reason": "Stop",
+   "exit_time": "17:00:30",
+   "pnl": -50.3,
+   "r": -1.01
   },
   {
    "id": "20261207-HPQ",
@@ -3592,7 +3599,7 @@
    "target": 174.9,
    "risk_eur": 40.64,
    "status": "open",
-   "last_bid": 170.44,
+   "last_bid": 170.48,
    "last_time": "",
    "stop_usd": 182.97,
    "target_usd": 188.94,
@@ -3792,7 +3799,7 @@
    "target": 90.29,
    "risk_eur": 48.98,
    "status": "open",
-   "last_bid": 89.63,
+   "last_bid": 89.56,
    "last_time": "",
    "stop_usd": 91.91,
    "target_usd": 97.55,
@@ -3993,7 +4000,7 @@
    "target": 152.17,
    "risk_eur": 48.75,
    "status": "open",
-   "last_bid": 142.72,
+   "last_bid": 142.06,
    "last_time": "",
    "stop_usd": 151.04,
    "target_usd": 164.87,
@@ -4183,7 +4190,7 @@
    "target": 75.68,
    "risk_eur": 48.99,
    "status": "open",
-   "last_bid": 72.5,
+   "last_bid": 72.3,
    "last_time": "",
    "stop_usd": 77.75,
    "target_usd": 81.86,
@@ -4224,6 +4231,11 @@
   }
  ],
  "log": [
+  "07.12. 17:02:02  Kurs COIN nicht lesbar: could not convert string to float: '-'",
+  "07.12. 17:01:35  Kurs COIN nicht lesbar: could not convert string to float: '-'",
+  "07.12. 17:01:09  Scan 11:00 NY: 33 Ausbrueche bisher, 0 neu",
+  "07.12. 17:00:33  Kurs COIN nicht lesbar: could not convert string to float: '-'",
+  "07.12. 17:00:30  VERKAUF 21 DOCU zu 83.40 EUR (Stop): -50.30 EUR nach Gebuehren",
   "07.12. 16:56:38  Scan 10:55 NY: 40 Ausbrueche bisher, 0 neu",
   "07.12. 16:51:29  Scan 10:50 NY: 40 Ausbrueche bisher, 0 neu",
   "07.12. 16:50:41  VERKAUF 5 MA zu 622.60 EUR (Stop): -16.00 EUR nach Gebuehren",
@@ -4418,12 +4430,7 @@
   "03.12. 18:56:59  Scan 12:55 NY: 85 Ausbrueche bisher, 1 neu",
   "03.12. 18:52:02  Scan 12:50 NY: 86 Ausbrueche bisher, 1 neu",
   "03.12. 18:45:55  Scan 12:45 NY: 0 Ausbrueche bisher, 0 neu",
-  "03.12. 18:41:50  Scan 12:40 NY: 86 Ausbrueche bisher, 0 neu",
-  "03.12. 18:36:18  Scan 12:35 NY: 41 Ausbrueche bisher, 0 neu",
-  "03.12. 18:31:48  Scan 12:30 NY: 75 Ausbrueche bisher, 1 neu",
-  "03.12. 18:26:54  Scan 12:25 NY: 86 Ausbrueche bisher, 2 neu",
-  "03.12. 18:21:57  Scan 12:20 NY: 74 Ausbrueche bisher, 2 neu",
-  "03.12. 18:17:05  Scan 12:15 NY: 86 Ausbrueche bisher, 2 neu"
+  "03.12. 18:41:50  Scan 12:40 NY: 86 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -4524,11 +4531,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-07 10:57:57",
+ "clock_ny": "2026-12-07 11:03:21",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:55",
-  "hits": 40,
+  "at": "11:00",
+  "hits": 33,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
