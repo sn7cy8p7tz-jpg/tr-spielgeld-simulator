@@ -4270,9 +4270,1014 @@
    "exit_time": "18:01:29",
    "pnl": -50.1,
    "r": -1.02
+  },
+  {
+   "id": "20261208-ABNB",
+   "day": "2026-12-08",
+   "symbol": "ABNB",
+   "name": "AIRBNB INC.     DL-,01",
+   "isin": "US0090661010",
+   "ls_id": 1302916,
+   "link": "/de/aktie/1302916",
+   "signal_at": "9:50 AM",
+   "signal_usd": 186.57,
+   "or_high": 186.21,
+   "or_low": 183.57,
+   "qty": 21,
+   "entry": 172.26,
+   "entry_time": "15:50:48",
+   "spread_entry": 0.52,
+   "stop": 170.71,
+   "target": 175.36,
+   "risk_eur": 34.55,
+   "status": "open",
+   "last_bid": 172.22,
+   "last_time": "",
+   "stop_usd": 184.89,
+   "target_usd": 189.93,
+   "forecast": {
+    "p_target": 0.226,
+    "p_stop": 0.5696,
+    "p_neither": 0.2044,
+    "avg_r": -0.037,
+    "hist_triggered": 31,
+    "hist_target": 3,
+    "hist_stop": 11,
+    "hist_avg_r": -0.126,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 22.6 % vs stop first 57.0 %)."
+   },
+   "news": {
+    "count": 1,
+    "tags": [
+     "people"
+    ],
+    "top": [
+     "Musk Pitches Tesla Owners Renting Out Their Cars Like “Uber and Airbnb.” Hertz Should Pay Attention"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 3.55
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 20,
+     "risk": 33.0
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 42,
+     "risk": 67.1
+    }
+   }
+  },
+  {
+   "id": "20261208-ADBE",
+   "day": "2026-12-08",
+   "symbol": "ADBE",
+   "name": "ADOBE INC.",
+   "isin": "US00724F1012",
+   "ls_id": 44597,
+   "link": "/de/aktie/adobe-systems-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 220.24,
+   "or_high": 219.96,
+   "or_low": 214.0,
+   "qty": 15,
+   "entry": 203.05,
+   "entry_time": "15:50:51",
+   "spread_entry": 0.55,
+   "stop": 200.04,
+   "target": 209.06,
+   "risk_eur": 47.15,
+   "status": "open",
+   "last_bid": 203.0,
+   "last_time": "",
+   "stop_usd": 216.98,
+   "target_usd": 226.76,
+   "forecast": {
+    "p_target": 0.0477,
+    "p_stop": 0.4132,
+    "p_neither": 0.5391,
+    "avg_r": -0.145,
+    "hist_triggered": 35,
+    "hist_target": 1,
+    "hist_stop": 15,
+    "hist_avg_r": -0.397,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 10 % (target first 4.8 % vs stop first 41.3 %)."
+   },
+   "news": {
+    "count": 4,
+    "tags": [
+     "earnings"
+    ],
+    "top": [
+     "Adobe’s 38% Year-to-Date Disaster: An Opportunity for 160% Returns Says This Wall Street Analyst",
+     "Adobe Stopped Selling Boxed Software and the Stock Dipped. Then It Became One of the Best Moves in Tech.",
+     "Adobe Stock Is Headed for Its First 3-Year Losing Streak Since Its 1986 IPO. History Says What Followed Its 2-Year Slumps."
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "4.54 EUR Risiko reichen nicht fuer 1 Stueck (3.01 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 6,
+     "risk": 20.06
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 11,
+     "risk": 35.11
+    }
+   }
+  },
+  {
+   "id": "20261208-AMZN",
+   "day": "2026-12-08",
+   "symbol": "AMZN",
+   "name": "AMAZON.COM INC.    DL-,01",
+   "isin": "US0231351067",
+   "ls_id": 41786,
+   "link": "/de/aktie/amazon-com-dl-01-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 261.12,
+   "or_high": 260.34,
+   "or_low": 255.66,
+   "qty": 15,
+   "entry": 240.65,
+   "entry_time": "15:50:55",
+   "spread_entry": 0.25,
+   "stop": 237.77,
+   "target": 246.4,
+   "risk_eur": 45.2,
+   "status": "open",
+   "last_bid": 240.55,
+   "last_time": "",
+   "stop_usd": 258.0,
+   "target_usd": 267.36,
+   "forecast": {
+    "p_target": 0.0718,
+    "p_stop": 0.4284,
+    "p_neither": 0.4998,
+    "avg_r": -0.107,
+    "hist_triggered": 36,
+    "hist_target": 8,
+    "hist_stop": 22,
+    "hist_avg_r": -0.11,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 14 % (target first 7.2 % vs stop first 42.8 %)."
+   },
+   "news": {
+    "count": 19,
+    "tags": [
+     "capital",
+     "deal",
+     "earnings",
+     "macro"
+    ],
+    "top": [
+     "Stock Market Today: Dow Rises As Fed Meeting Starts; Tesla Continues To Sell Off (Live Coverage)",
+     "Healthcare Virtual Assistants Market Forecast to Grow from $659.7 Million (2025) to $5.2 Billion by 2032, Profiling Amazon, Microsoft, ADA Digital Health, Infermedica & 11 Other Key Players",
+     "Prediction: 2028 Could Be a Huge Year for This Magnificent 7 Stock"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "4.54 EUR Risiko reichen nicht fuer 1 Stueck (2.88 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (132.66 EUR frei, 1 Stueck kostet 240.65 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (185.90 EUR frei, 1 Stueck kostet 240.65 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261208-ANET",
+   "day": "2026-12-08",
+   "symbol": "ANET",
+   "name": "ARISTA NET.INC. NEW O.N.",
+   "isin": "US0404132054",
+   "ls_id": 3467826,
+   "link": "/de/aktie/3467826",
+   "signal_at": "9:50 AM",
+   "signal_usd": 197.2,
+   "or_high": 196.04,
+   "or_low": 192.72,
+   "qty": 18,
+   "entry": 181.86,
+   "entry_time": "15:50:58",
+   "spread_entry": 0.44,
+   "stop": 179.26,
+   "target": 187.06,
+   "risk_eur": 48.8,
+   "status": "open",
+   "last_bid": 181.56,
+   "last_time": "",
+   "stop_usd": 194.38,
+   "target_usd": 202.84,
+   "forecast": {
+    "p_target": 0.1729,
+    "p_stop": 0.5895,
+    "p_neither": 0.2376,
+    "avg_r": -0.123,
+    "hist_triggered": 27,
+    "hist_target": 4,
+    "hist_stop": 11,
+    "hist_avg_r": -0.089,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 23 % (target first 17.3 % vs stop first 59.0 %)."
+   },
+   "news": {
+    "count": 4,
+    "tags": [
+     "capital",
+     "earnings",
+     "people"
+    ],
+    "top": [
+     "Arista Stock: Insiders Dumped $325 Million of Shares in a Single Day",
+     "Data Center Interconnect Platform Market Forecast to Grow from $12.99 Billion (2026) to $24.76 Billion by 2032, Profiling Arista Networks, Ciena, Cisco Systems, Nokia & 27 Other Key Players",
+     "Data Center Networking Market Forecast to Grow from $55.64 Billion (2026) to $136.50 Billion by 2032, Profiling Arista Networks, Cisco Systems, NVIDIA & 21 Other Key Players"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "4.54 EUR Risiko reichen nicht fuer 1 Stueck (2.60 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (132.66 EUR frei, 1 Stueck kostet 181.86 EUR)"
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 4.6
+    }
+   }
+  },
+  {
+   "id": "20261208-CRM",
+   "day": "2026-12-08",
+   "symbol": "CRM",
+   "name": "SALESFORCE.COM    DL-,001",
+   "isin": "US79466L3024",
+   "ls_id": 43904,
+   "link": "/de/aktie/salesforce-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 185.33,
+   "or_high": 184.96,
+   "or_low": 181.03,
+   "qty": 21,
+   "entry": 170.76,
+   "entry_time": "15:51:01",
+   "spread_entry": 0.4,
+   "stop": 168.61,
+   "target": 175.05,
+   "risk_eur": 47.15,
+   "status": "open",
+   "last_bid": 170.94,
+   "last_time": "",
+   "stop_usd": 183.0,
+   "target_usd": 189.99,
+   "forecast": {
+    "p_target": 0.1098,
+    "p_stop": 0.547,
+    "p_neither": 0.3432,
+    "avg_r": -0.194,
+    "hist_triggered": 26,
+    "hist_target": 2,
+    "hist_stop": 13,
+    "hist_avg_r": -0.248,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 17 % (target first 11.0 % vs stop first 54.7 %)."
+   },
+   "news": {
+    "count": 14,
+    "tags": [
+     "capital",
+     "earnings"
+    ],
+    "top": [
+     "AI in Customer Service Market Forecast to Grow from $14.20 Billion (2026) to $79.52 Billion by 2036, Profiling Salesforce, NICE, Genesys, Zendesk & 12 Other Key Players",
+     "Agentic AI Tools Market Forecast to Grow from $15.27 Billion (2026) to $65.92 Billion by 2030, Profiling Amazon Web Services, Microsoft, Salesforce, NVIDIA & 22 Other Key Players",
+     "SmallBusinessLoans Launches Alto, an AI Agent Powered by Salesforce, to Modernize Small Business Marketplace Experiences"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 4.15
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (132.66 EUR frei, 1 Stueck kostet 170.76 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261208-CRWD",
+   "day": "2026-12-08",
+   "symbol": "CRWD",
+   "name": "CROWDSTRIKE HLD. DL-,0005",
+   "isin": "US22788C1053",
+   "ls_id": 886944,
+   "link": "/de/aktie/886944",
+   "signal_at": "9:50 AM",
+   "signal_usd": 261.34,
+   "or_high": 258.21,
+   "or_low": 246.73,
+   "qty": 5,
+   "entry": 241.35,
+   "entry_time": "15:51:04",
+   "spread_entry": 0.35,
+   "stop": 233.16,
+   "target": 257.73,
+   "risk_eur": 42.95,
+   "status": "open",
+   "last_bid": 241.35,
+   "last_time": "",
+   "stop_usd": 252.47,
+   "target_usd": 279.08,
+   "forecast": {
+    "p_target": 0.0216,
+    "p_stop": 0.1752,
+    "p_neither": 0.8032,
+    "avg_r": 0.1,
+    "hist_triggered": 31,
+    "hist_target": 5,
+    "hist_stop": 9,
+    "hist_avg_r": 0.235,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 11 % (target first 2.2 % vs stop first 17.5 %)."
+   },
+   "news": {
+    "count": 13,
+    "tags": [
+     "analyst",
+     "capital",
+     "deal",
+     "earnings",
+     "macro",
+     "risk"
+    ],
+    "top": [
+     "Jim Cramer’s Club Just Took Profits on CrowdStrike Stock for a 186% Gain",
+     "Palo Alto Networks Stock And 2 Cybersecurity Picks For Rising AI Security Spending",
+     "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "4.54 EUR Risiko reichen nicht fuer 1 Stueck (8.19 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (132.66 EUR frei, 1 Stueck kostet 241.35 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261208-CSCO",
+   "day": "2026-12-08",
+   "symbol": "CSCO",
+   "name": "CISCO SYSTEMS    DL-,001",
+   "isin": "US17275R1023",
+   "ls_id": 41777,
+   "link": "/de/aktie/cisco-systems-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 115.11,
+   "or_high": 114.34,
+   "or_low": 111.7,
+   "qty": 24,
+   "entry": 106.44,
+   "entry_time": "15:51:07",
+   "spread_entry": 0.16,
+   "stop": 104.51,
+   "target": 110.31,
+   "risk_eur": 48.32,
+   "status": "open",
+   "last_bid": 106.02,
+   "last_time": "",
+   "stop_usd": 113.02,
+   "target_usd": 119.29,
+   "forecast": {
+    "p_target": 0.0104,
+    "p_stop": 0.2343,
+    "p_neither": 0.7553,
+    "avg_r": -0.065,
+    "hist_triggered": 35,
+    "hist_target": 0,
+    "hist_stop": 5,
+    "hist_avg_r": 0.017,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 4 % (target first 1.0 % vs stop first 23.4 %)."
+   },
+   "news": {
+    "count": 9,
+    "tags": [
+     "capital",
+     "earnings",
+     "people"
+    ],
+    "top": [
+     "O-RAN Near-Real-Time RAN Intelligent Controllers Market Forecast to Grow from $6.7 Billion (2025) to $128.8 Billion by 2032, Profiling Cisco, Ericsson, Mavenir, Nokia & 17 Other Key Players",
+     "AI-Driven Network Operations Market Forecast to Grow from $19.37 Billion (2026) to $42.08 Billion by 2030, Profiling Cisco, Broadcom, IBM, Huawei & 16 Other Key Players",
+     "Singulr Commits to 100% Partner-led Model, Appoints Dave Yow as Head of Channels and Alliances"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 3.93
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 3.93
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261208-DDOG",
+   "day": "2026-12-08",
+   "symbol": "DDOG",
+   "name": "DATADOG INC.  A DL-,00001",
+   "isin": "US23804L1035",
+   "ls_id": 1187399,
+   "link": "/de/aktie/1187399",
+   "signal_at": "9:50 AM",
+   "signal_usd": 188.73,
+   "or_high": 182.06,
+   "or_low": 175.43,
+   "qty": 5,
+   "entry": 175.2,
+   "entry_time": "15:51:10",
+   "spread_entry": 1.2,
+   "stop": 165.94,
+   "target": 193.73,
+   "risk_eur": 48.3,
+   "status": "open",
+   "last_bid": 175.8,
+   "last_time": "",
+   "stop_usd": 178.75,
+   "target_usd": 208.69,
+   "forecast": {
+    "p_target": 0.0001,
+    "p_stop": 0.0581,
+    "p_neither": 0.9418,
+    "avg_r": -0.037,
+    "hist_triggered": 31,
+    "hist_target": 0,
+    "hist_stop": 0,
+    "hist_avg_r": -0.014,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 0 % (target first 0.0 % vs stop first 5.8 %)."
+   },
+   "news": {
+    "count": 0,
+    "tags": [],
+    "top": []
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261208-DKNG",
+   "day": "2026-12-08",
+   "symbol": "DKNG",
+   "name": "DRAFTKINGS INC. A  -,0001",
+   "isin": "US26142V1052",
+   "ls_id": 1789860,
+   "link": "/de/aktie/1789860",
+   "signal_at": "9:50 AM",
+   "signal_usd": 17.68,
+   "or_high": 17.61,
+   "or_low": 17.25,
+   "qty": 208,
+   "entry": 16.3,
+   "entry_time": "15:51:13",
+   "spread_entry": 0.05,
+   "stop": 16.07,
+   "target": 16.76,
+   "risk_eur": 49.84,
+   "status": "open",
+   "last_bid": 16.25,
+   "last_time": "",
+   "stop_usd": 17.43,
+   "target_usd": 18.18,
+   "forecast": {
+    "p_target": 0.2883,
+    "p_stop": 0.6058,
+    "p_neither": 0.1059,
+    "avg_r": 0.022,
+    "hist_triggered": 33,
+    "hist_target": 5,
+    "hist_stop": 17,
+    "hist_avg_r": -0.133,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 32 % (target first 28.8 % vs stop first 60.6 %)."
+   },
+   "news": {
+    "count": 3,
+    "tags": [],
+    "top": [
+     "Record 195M Trades Executed and Cleared by Connamara Technologies' EP3® in November 2026",
+     "Paycom Software and DraftKings have been highlighted as Zacks Bull and Bear of the Day",
+     "Bear of the Day: DraftKings (DKNG)"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261208-DOCU",
+   "day": "2026-12-08",
+   "symbol": "DOCU",
+   "name": "DOCUSIGN INC    DL-,0001",
+   "isin": "US2561631068",
+   "ls_id": 752328,
+   "link": "/de/aktie/752328",
+   "signal_at": "9:50 AM",
+   "signal_usd": 90.74,
+   "or_high": 89.79,
+   "or_low": 87.08,
+   "qty": 22,
+   "entry": 83.9,
+   "entry_time": "15:51:16",
+   "spread_entry": 0.5,
+   "stop": 81.77,
+   "target": 88.15,
+   "risk_eur": 48.86,
+   "status": "open",
+   "last_bid": 83.5,
+   "last_time": "",
+   "stop_usd": 88.44,
+   "target_usd": 95.34,
+   "forecast": {
+    "p_target": 0.0112,
+    "p_stop": 0.1984,
+    "p_neither": 0.7904,
+    "avg_r": -0.001,
+    "hist_triggered": 39,
+    "hist_target": 0,
+    "hist_stop": 7,
+    "hist_avg_r": -0.078,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 5 % (target first 1.1 % vs stop first 19.8 %)."
+   },
+   "news": {
+    "count": 0,
+    "tags": [],
+    "top": []
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261208-IBM",
+   "day": "2026-12-08",
+   "symbol": "IBM",
+   "name": "INTL BUS. MACH.    DL-,20",
+   "isin": "US4592001014",
+   "ls_id": 42107,
+   "link": "/de/aktie/intl-bus-mach-dl-20-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 277.55,
+   "or_high": 274.57,
+   "or_low": 267.64,
+   "qty": 8,
+   "entry": 256.6,
+   "entry_time": "15:51:19",
+   "spread_entry": 0.3,
+   "stop": 250.65,
+   "target": 268.51,
+   "risk_eur": 49.6,
+   "status": "open",
+   "last_bid": 256.3,
+   "last_time": "",
+   "stop_usd": 271.11,
+   "target_usd": 290.43,
+   "forecast": {
+    "p_target": 0.0013,
+    "p_stop": 0.1204,
+    "p_neither": 0.8783,
+    "avg_r": -0.034,
+    "hist_triggered": 33,
+    "hist_target": 0,
+    "hist_stop": 2,
+    "hist_avg_r": 0.019,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 1 % (target first 0.1 % vs stop first 12.0 %)."
+   },
+   "news": {
+    "count": 9,
+    "tags": [
+     "capital",
+     "deal",
+     "earnings",
+     "risk"
+    ],
+    "top": [
+     "Citizen Services AI Market Forecast to Grow from $13.3 Billion (2024) to $102.3 Billion by 2030, Profiling Accenture, IBM, Microsoft, Nvidia, ServiceNow & 70 Other Key Players",
+     "Natural Language Generation (NLG) Market Forecast to Grow from $508 Million (2025) to $1.3 Billion by 2032, Profiling Arria NLG, Automated Insights, AWS, IBM & 16 Other Key Players",
+     "AI in Corporate Training Market Forecast to Grow from $4.5 Billion (2026) to $8.01 Billion by 2030, Profiling Google, Microsoft, Amazon Web Services, IBM & 23 Other Key Players"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261208-IONQ",
+   "day": "2026-12-08",
+   "symbol": "IONQ",
+   "name": "IONQ INC. CL.A   DL-,0001",
+   "isin": "US46222L1089",
+   "ls_id": 3493695,
+   "link": "/de/aktie/3493695",
+   "signal_at": "9:50 AM",
+   "signal_usd": 30.62,
+   "or_high": 30.52,
+   "or_low": 28.91,
+   "qty": 56,
+   "entry": 28.55,
+   "entry_time": "15:51:22",
+   "spread_entry": 0.08,
+   "stop": 27.7,
+   "target": 30.25,
+   "risk_eur": 49.6,
+   "status": "open",
+   "last_bid": 28.59,
+   "last_time": "",
+   "stop_usd": 29.71,
+   "target_usd": 32.44,
+   "forecast": {
+    "p_target": 0.1048,
+    "p_stop": 0.4496,
+    "p_neither": 0.4456,
+    "avg_r": -0.069,
+    "hist_triggered": 24,
+    "hist_target": 7,
+    "hist_stop": 9,
+    "hist_avg_r": 0.337,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 19 % (target first 10.5 % vs stop first 45.0 %)."
+   },
+   "news": {
+    "count": 3,
+    "tags": [
+     "deal"
+    ],
+    "top": [
+     "If Losses Keep Widening, What Happens To Your IonQ Stock?",
+     "Rigetti Soars 22% in a Week, D-Wave Up 21%, on an Encryption Scare: “No Longer a Drill”",
+     "IONQ Stock Rises Overnight After Winning Notch Compute’s Utah Quantum Investment: Retail Says ‘Powerhouse In Making’"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261208-MSFT",
+   "day": "2026-12-08",
+   "symbol": "MSFT",
+   "name": "MICROSOFT    DL-,00000625",
+   "isin": "US5949181045",
+   "ls_id": 42026,
+   "link": "/de/aktie/microsoft-dl-001-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 474.02,
+   "or_high": 473.16,
+   "or_low": 460.69,
+   "qty": 7,
+   "entry": 437.75,
+   "entry_time": "15:51:25",
+   "spread_entry": 0.3,
+   "stop": 431.2,
+   "target": 450.85,
+   "risk_eur": 47.85,
+   "status": "open",
+   "last_bid": 437.3,
+   "last_time": "",
+   "stop_usd": 466.93,
+   "target_usd": 488.2,
+   "forecast": {
+    "p_target": 0.0162,
+    "p_stop": 0.2934,
+    "p_neither": 0.6904,
+    "avg_r": -0.146,
+    "hist_triggered": 30,
+    "hist_target": 0,
+    "hist_stop": 4,
+    "hist_avg_r": -0.092,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 5 % (target first 1.6 % vs stop first 29.3 %)."
+   },
+   "news": {
+    "count": 19,
+    "tags": [
+     "capital",
+     "earnings"
+    ],
+    "top": [
+     "Citizen Services AI Market Forecast to Grow from $13.3 Billion (2024) to $102.3 Billion by 2030, Profiling Accenture, IBM, Microsoft, Nvidia, ServiceNow & 70 Other Key Players",
+     "Healthcare Virtual Assistants Market Forecast to Grow from $659.7 Million (2025) to $5.2 Billion by 2032, Profiling Amazon, Microsoft, ADA Digital Health, Infermedica & 11 Other Key Players",
+     "Amazon and Microsoft face a major new challenge to their lucrative cloud businesses"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261208-NET",
+   "day": "2026-12-08",
+   "symbol": "NET",
+   "name": "CLOUDFLARE INC. A DL-,001",
+   "isin": "US18915M1071",
+   "ls_id": 1189460,
+   "link": "/de/aktie/1189460",
+   "signal_at": "9:50 AM",
+   "signal_usd": 383.19,
+   "or_high": 377.68,
+   "or_low": 362.31,
+   "qty": 3,
+   "entry": 355.5,
+   "entry_time": "15:51:31",
+   "spread_entry": 1.0,
+   "stop": 343.26,
+   "target": 379.97,
+   "risk_eur": 38.72,
+   "status": "open",
+   "last_bid": 354.0,
+   "last_time": "",
+   "stop_usd": 370.0,
+   "target_usd": 409.57,
+   "forecast": {
+    "p_target": 0.0232,
+    "p_stop": 0.2165,
+    "p_neither": 0.7603,
+    "avg_r": 0.019,
+    "hist_triggered": 30,
+    "hist_target": 0,
+    "hist_stop": 3,
+    "hist_avg_r": 0.023,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 10 % (target first 2.3 % vs stop first 21.6 %)."
+   },
+   "news": {
+    "count": 4,
+    "tags": [
+     "analyst",
+     "earnings",
+     "people"
+    ],
+    "top": [
+     "Mizuho Raises Its Cloudflare Target to $415 on the Post-Quantum Push. Is It Still Too Low?",
+     "Cloudflare CEO Thinks Something Other Than Quantum Could Break Bitcoin",
+     "Jamie Dimon Compares AI Labs’ Cyber Defense to a “Fire Extinguisher From the Arsonists.” JPMorgan Faces the Bill"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261208-NFLX",
+   "day": "2026-12-08",
+   "symbol": "NFLX",
+   "name": "NETFLIX INC.      DL-,001",
+   "isin": "US64110L1061",
+   "ls_id": 41939,
+   "link": "/de/aktie/netflix-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 60.23,
+   "or_high": 60.2,
+   "or_low": 58.89,
+   "qty": 67,
+   "entry": 55.66,
+   "entry_time": "15:51:33",
+   "spread_entry": 0.1,
+   "stop": 55.03,
+   "target": 56.92,
+   "risk_eur": 44.21,
+   "status": "open",
+   "last_bid": 55.57,
+   "last_time": "",
+   "stop_usd": 59.55,
+   "target_usd": 61.59,
+   "forecast": {
+    "p_target": 0.0558,
+    "p_stop": 0.4657,
+    "p_neither": 0.4785,
+    "avg_r": -0.206,
+    "hist_triggered": 22,
+    "hist_target": 0,
+    "hist_stop": 6,
+    "hist_avg_r": 0.121,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 11 % (target first 5.6 % vs stop first 46.6 %)."
+   },
+   "news": {
+    "count": 5,
+    "tags": [
+     "earnings",
+     "people"
+    ],
+    "top": [
+     "Netflix CEO Has a Bullish Message for Stock Investors",
+     "The Best 3 Subscription Stocks to Buy and Hold Through 2030",
+     "3 Undervalued Stocks To Watch In December 2026"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "08.12. 15:51:33  KAUF 67 NFLX zu 55.66 EUR (Brief), Stop 55.03, Ziel 56.92, Risiko 44.21 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 6 % / Stop 47 %, Ø -0.21 R",
+  "08.12. 15:51:31  KAUF 3 NET zu 355.50 EUR (Brief), Stop 343.26, Ziel 379.97, Risiko 38.72 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 2 % / Stop 22 %, Ø +0.02 R",
+  "08.12. 15:51:25  KAUF 7 MSFT zu 437.75 EUR (Brief), Stop 431.20, Ziel 450.85, Risiko 47.85 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 2 % / Stop 29 %, Ø -0.15 R",
+  "08.12. 15:51:22  KAUF 56 IONQ zu 28.55 EUR (Brief), Stop 27.70, Ziel 30.25, Risiko 49.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 10 % / Stop 45 %, Ø -0.07 R",
+  "08.12. 15:51:19  KAUF 8 IBM zu 256.60 EUR (Brief), Stop 250.65, Ziel 268.51, Risiko 49.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 0 % / Stop 12 %, Ø -0.03 R",
+  "08.12. 15:51:16  KAUF 22 DOCU zu 83.90 EUR (Brief), Stop 81.77, Ziel 88.15, Risiko 48.86 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 1 % / Stop 20 %, Ø -0.00 R",
+  "08.12. 15:51:13  KAUF 208 DKNG zu 16.30 EUR (Brief), Stop 16.07, Ziel 16.76, Risiko 49.84 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 29 % / Stop 61 %, Ø +0.02 R",
+  "08.12. 15:51:10  KAUF 5 DDOG zu 175.20 EUR (Brief), Stop 165.94, Ziel 193.73, Risiko 48.30 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 0 % / Stop 6 %, Ø -0.04 R",
+  "08.12. 15:51:07  KAUF 24 CSCO zu 106.44 EUR (Brief), Stop 104.51, Ziel 110.31, Risiko 48.32 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: 1 Stk, 10.000 EUR: nein | Prognose: Ziel 1 % / Stop 23 %, Ø -0.07 R",
+  "08.12. 15:51:04  KAUF 5 CRWD zu 241.35 EUR (Brief), Stop 233.16, Ziel 257.73, Risiko 42.95 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 2 % / Stop 18 %, Ø +0.10 R",
+  "08.12. 15:51:01  KAUF 21 CRM zu 170.76 EUR (Brief), Stop 168.61, Ziel 175.05, Risiko 47.15 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 11 % / Stop 55 %, Ø -0.19 R",
+  "08.12. 15:50:58  KAUF 18 ANET zu 181.86 EUR (Brief), Stop 179.26, Ziel 187.06, Risiko 48.80 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: 1 Stk | Prognose: Ziel 17 % / Stop 59 %, Ø -0.12 R",
+  "08.12. 15:50:55  KAUF 15 AMZN zu 240.65 EUR (Brief), Stop 237.77, Ziel 246.40, Risiko 45.20 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 7 % / Stop 43 %, Ø -0.11 R",
+  "08.12. 15:50:52  AFRM uebersprungen: Stop zu eng fuer den Spread (0.53 EUR Risiko, 0.30 EUR Spread)",
+  "08.12. 15:50:51  KAUF 15 ADBE zu 203.05 EUR (Brief), Stop 200.04, Ziel 209.06, Risiko 47.15 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 6 Stk, 10.000 EUR: 11 Stk | Prognose: Ziel 5 % / Stop 41 %, Ø -0.14 R",
+  "08.12. 15:50:48  KAUF 21 ABNB zu 172.26 EUR (Brief), Stop 170.71, Ziel 175.36, Risiko 34.55 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: 20 Stk, 10.000 EUR: 42 Stk | Prognose: Ziel 23 % / Stop 57 %, Ø -0.04 R",
+  "08.12. 15:50:45  Scan 09:50 NY: 26 Ausbrueche bisher, 26 neu",
   "08.12. 15:21:58  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "07.12. 22:05:16  Cloud-Lauf beendet.",
   "07.12. 21:55:12  VERKAUF 20 ANET zu 175.64 EUR (Glattstellen 15:55 NY): -0.00 EUR nach Gebuehren",
@@ -4455,26 +5460,15 @@
   "04.12. 16:41:17  Scan 10:40 NY: 28 Ausbrueche bisher, 4 neu",
   "04.12. 16:36:16  Scan 10:35 NY: 25 Ausbrueche bisher, 2 neu",
   "04.12. 16:31:14  Scan 10:30 NY: 23 Ausbrueche bisher, 1 neu",
-  "04.12. 16:26:12  Scan 10:25 NY: 23 Ausbrueche bisher, 6 neu",
-  "04.12. 16:21:41  KAUF 37 CSCO zu 100.54 EUR (Brief), Stop 99.89, Ziel 101.83, Risiko 26.05 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 26 % / Stop 61 %, Ø -0.04 R",
-  "04.12. 16:21:38  KAUF 8 AMGN zu 451.15 EUR (Brief), Stop 448.14, Ziel 457.17, Risiko 26.08 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 19 % / Stop 50 %, Ø +0.02 R",
-  "04.12. 16:21:34  COST uebersprungen: Stop zu eng fuer den Spread (3.34 EUR Risiko, 3.00 EUR Spread)",
-  "04.12. 16:21:33  Scan 10:20 NY: 22 Ausbrueche bisher, 8 neu",
-  "04.12. 16:16:23  COST uebersprungen: Stop zu eng fuer den Spread (3.33 EUR Risiko, 2.80 EUR Spread)",
-  "04.12. 16:16:21  Scan 10:15 NY: 15 Ausbrueche bisher, 1 neu",
-  "04.12. 16:14:46  VERKAUF 26 FSLR zu 139.40 EUR (Stop): -48.80 EUR nach Gebuehren",
-  "04.12. 16:11:05  KAUF 31 WMT zu 118.68 EUR (Brief), Stop 118.18, Ziel 119.68, Risiko 17.50 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 32 % / Stop 56 %, Ø +0.14 R",
-  "04.12. 16:11:01  KAUF 42 KO zu 88.44 EUR (Brief), Stop 87.99, Ziel 89.35, Risiko 20.90 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 19 % / Stop 38 %, Ø +0.18 R",
-  "04.12. 16:10:57  KAUF 15 JNJ zu 249.50 EUR (Brief), Stop 247.67, Ziel 253.16, Risiko 29.45 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 9 % / Stop 45 %, Ø -0.09 R",
-  "04.12. 16:10:54  Scan 10:10 NY: 11 Ausbrueche bisher, 3 neu",
-  "04.12. 16:07:42  VERKAUF 285 RIVN zu 11.46 EUR (Stop): -67.55 EUR nach Gebuehren",
-  "04.12. 16:07:38  VERKAUF 218 DKNG zu 16.55 EUR (Stop): -56.50 EUR nach Gebuehren",
-  "04.12. 16:07:09  VERKAUF 39 ZM zu 84.44 EUR (Stop): -49.97 EUR nach Gebuehren",
-  "04.12. 16:06:06  KAUF 36 SBUX zu 102.58 EUR (Brief), Stop 101.69, Ziel 104.35, Risiko 34.04 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 18 % / Stop 47 %, Ø +0.07 R",
-  "04.12. 16:06:03  KAUF 28 PEP zu 129.50 EUR (Brief), Stop 128.89, Ziel 130.72, Risiko 19.08 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 28 % / Stop 55 %, Ø +0.10 R",
-  "04.12. 16:05:59  BMY uebersprungen: Stop zu eng fuer den Spread (0.30 EUR Risiko, 0.19 EUR Spread)"
+  "04.12. 16:26:12  Scan 10:25 NY: 23 Ausbrueche bisher, 6 neu"
  ],
  "rejected": [
+  {
+   "day": "2026-12-08",
+   "symbol": "AFRM",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (0.53 EUR Risiko, 0.30 EUR Spread)"
+  },
   {
    "day": "2026-12-07",
    "symbol": "ZM",
@@ -4573,12 +5567,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-08 09:46:46",
- "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
+ "clock_ny": "2026-12-08 09:51:54",
+ "status": "Handel offen",
  "last_scan": {
-  "at": "15:30",
-  "hits": 8,
-  "fresh": 0,
+  "at": "09:50",
+  "hits": 26,
+  "fresh": 26,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
