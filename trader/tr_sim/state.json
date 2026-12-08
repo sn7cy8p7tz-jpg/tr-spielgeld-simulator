@@ -4290,8 +4290,8 @@
    "stop": 170.71,
    "target": 175.36,
    "risk_eur": 34.55,
-   "status": "open",
-   "last_bid": 171.64,
+   "status": "closed",
+   "last_bid": 170.7,
    "last_time": "",
    "stop_usd": 184.89,
    "target_usd": 189.93,
@@ -4323,19 +4323,30 @@
     "500 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 3.55
+     "risk": 3.55,
+     "pnl": -3.56,
+     "r": -1.0
     },
     "5.000 EUR": {
      "in": true,
      "qty": 20,
-     "risk": 33.0
+     "risk": 33.0,
+     "pnl": -33.2,
+     "r": -1.01
     },
     "10.000 EUR": {
      "in": true,
      "qty": 42,
-     "risk": 67.1
+     "risk": 67.1,
+     "pnl": -67.52,
+     "r": -1.01
     }
-   }
+   },
+   "exit": 170.7,
+   "exit_reason": "Stop",
+   "exit_time": "16:04:57",
+   "pnl": -34.76,
+   "r": -1.01
   },
   {
    "id": "20261208-ADBE",
@@ -4357,7 +4368,7 @@
    "target": 209.06,
    "risk_eur": 47.15,
    "status": "open",
-   "last_bid": 203.3,
+   "last_bid": 201.3,
    "last_time": "",
    "stop_usd": 216.98,
    "target_usd": 226.76,
@@ -4572,7 +4583,7 @@
    "target": 175.05,
    "risk_eur": 47.15,
    "status": "open",
-   "last_bid": 170.66,
+   "last_bid": 168.68,
    "last_time": "",
    "stop_usd": 183.0,
    "target_usd": 189.99,
@@ -4639,7 +4650,7 @@
    "target": 257.73,
    "risk_eur": 42.95,
    "status": "open",
-   "last_bid": 238.9,
+   "last_bid": 237.35,
    "last_time": "",
    "stop_usd": 252.47,
    "target_usd": 279.08,
@@ -4709,7 +4720,7 @@
    "target": 110.31,
    "risk_eur": 48.32,
    "status": "open",
-   "last_bid": 105.9,
+   "last_bid": 105.22,
    "last_time": "",
    "stop_usd": 113.02,
    "target_usd": 119.29,
@@ -4778,7 +4789,7 @@
    "target": 193.73,
    "risk_eur": 48.3,
    "status": "open",
-   "last_bid": 177.4,
+   "last_bid": 176.4,
    "last_time": "",
    "stop_usd": 178.75,
    "target_usd": 208.69,
@@ -4837,7 +4848,7 @@
    "target": 16.76,
    "risk_eur": 49.84,
    "status": "open",
-   "last_bid": 16.15,
+   "last_bid": 16.2,
    "last_time": "",
    "stop_usd": 17.43,
    "target_usd": 18.18,
@@ -4900,7 +4911,7 @@
    "target": 88.15,
    "risk_eur": 48.86,
    "status": "open",
-   "last_bid": 83.7,
+   "last_bid": 82.9,
    "last_time": "",
    "stop_usd": 88.44,
    "target_usd": 95.34,
@@ -4959,7 +4970,7 @@
    "target": 268.51,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 255.35,
+   "last_bid": 253.85,
    "last_time": "",
    "stop_usd": 271.11,
    "target_usd": 290.43,
@@ -5027,7 +5038,7 @@
    "target": 30.25,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 27.865,
+   "last_bid": 28.19,
    "last_time": "",
    "stop_usd": 29.71,
    "target_usd": 32.44,
@@ -5092,7 +5103,7 @@
    "target": 450.85,
    "risk_eur": 47.85,
    "status": "open",
-   "last_bid": 434.95,
+   "last_bid": 433.2,
    "last_time": "",
    "stop_usd": 466.93,
    "target_usd": 488.2,
@@ -5158,7 +5169,7 @@
    "target": 379.97,
    "risk_eur": 38.72,
    "status": "open",
-   "last_bid": 350.2,
+   "last_bid": 346.5,
    "last_time": "",
    "stop_usd": 370.0,
    "target_usd": 409.57,
@@ -5225,7 +5236,7 @@
    "target": 56.92,
    "risk_eur": 44.21,
    "status": "open",
-   "last_bid": 55.55,
+   "last_bid": 55.34,
    "last_time": "",
    "stop_usd": 59.55,
    "target_usd": 61.59,
@@ -5273,6 +5284,8 @@
   }
  ],
  "log": [
+  "08.12. 16:06:10  Scan 10:05 NY: 38 Ausbrueche bisher, 4 neu",
+  "08.12. 16:04:57  VERKAUF 21 ABNB zu 170.70 EUR (Stop): -34.76 EUR nach Gebuehren",
   "08.12. 16:01:37  Scan 10:00 NY: 36 Ausbrueche bisher, 10 neu",
   "08.12. 16:00:58  VERKAUF 15 AMZN zu 237.55 EUR (Stop): -48.50 EUR nach Gebuehren",
   "08.12. 15:57:58  VERKAUF 18 ANET zu 179.16 EUR (Stop): -50.60 EUR nach Gebuehren",
@@ -5470,9 +5483,7 @@
   "04.12. 16:56:29  Scan 10:55 NY: 29 Ausbrueche bisher, 0 neu",
   "04.12. 16:51:30  Scan 10:50 NY: 29 Ausbrueche bisher, 1 neu",
   "04.12. 16:50:31  VERKAUF 31 WMT zu 118.18 EUR (Stop): -17.50 EUR nach Gebuehren",
-  "04.12. 16:48:24  VERKAUF 8 AMGN zu 448.00 EUR (Stop): -27.20 EUR nach Gebuehren",
-  "04.12. 16:46:15  Scan 10:45 NY: 29 Ausbrueche bisher, 3 neu",
-  "04.12. 16:41:43  VERKAUF 28 PEP zu 128.88 EUR (Stop): -19.36 EUR nach Gebuehren"
+  "04.12. 16:48:24  VERKAUF 8 AMGN zu 448.00 EUR (Stop): -27.20 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -5579,12 +5590,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-08 10:02:32",
+ "clock_ny": "2026-12-08 10:07:38",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:00",
-  "hits": 36,
-  "fresh": 10,
+  "at": "10:05",
+  "hits": 38,
+  "fresh": 4,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
