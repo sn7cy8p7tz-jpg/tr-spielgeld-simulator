@@ -4368,7 +4368,7 @@
    "target": 209.06,
    "risk_eur": 47.15,
    "status": "open",
-   "last_bid": 202.05,
+   "last_bid": 201.55,
    "last_time": "",
    "stop_usd": 216.98,
    "target_usd": 226.76,
@@ -4657,7 +4657,7 @@
    "target": 257.73,
    "risk_eur": 42.95,
    "status": "open",
-   "last_bid": 239.9,
+   "last_bid": 238.25,
    "last_time": "",
    "stop_usd": 252.47,
    "target_usd": 279.08,
@@ -4727,7 +4727,7 @@
    "target": 110.31,
    "risk_eur": 48.32,
    "status": "open",
-   "last_bid": 105.6,
+   "last_bid": 106.2,
    "last_time": "",
    "stop_usd": 113.02,
    "target_usd": 119.29,
@@ -4796,7 +4796,7 @@
    "target": 193.73,
    "risk_eur": 48.3,
    "status": "open",
-   "last_bid": 175.8,
+   "last_bid": 176.4,
    "last_time": "",
    "stop_usd": 178.75,
    "target_usd": 208.69,
@@ -4918,7 +4918,7 @@
    "target": 88.15,
    "risk_eur": 48.86,
    "status": "open",
-   "last_bid": 82.5,
+   "last_bid": 82.3,
    "last_time": "",
    "stop_usd": 88.44,
    "target_usd": 95.34,
@@ -4977,7 +4977,7 @@
    "target": 268.51,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 254.05,
+   "last_bid": 254.0,
    "last_time": "",
    "stop_usd": 271.11,
    "target_usd": 290.43,
@@ -5045,7 +5045,7 @@
    "target": 30.25,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 28.475,
+   "last_bid": 28.73,
    "last_time": "",
    "stop_usd": 29.71,
    "target_usd": 32.44,
@@ -5181,7 +5181,7 @@
    "target": 379.97,
    "risk_eur": 38.72,
    "status": "open",
-   "last_bid": 349.7,
+   "last_bid": 347.5,
    "last_time": "",
    "stop_usd": 370.0,
    "target_usd": 409.57,
@@ -5301,6 +5301,7 @@
   }
  ],
  "log": [
+  "08.12. 16:31:19  Scan 10:30 NY: 48 Ausbrueche bisher, 2 neu",
   "08.12. 16:26:16  Scan 10:25 NY: 48 Ausbrueche bisher, 5 neu",
   "08.12. 16:21:13  Scan 10:20 NY: 45 Ausbrueche bisher, 6 neu",
   "08.12. 16:19:36  Kurs ADBE nicht lesbar: could not convert string to float: '-'",
@@ -5499,8 +5500,7 @@
   "04.12. 17:30:48  Kurs GM nicht lesbar: could not convert string to float: '-'",
   "04.12. 17:30:21  Kurs GM nicht lesbar: could not convert string to float: '-'",
   "04.12. 17:26:20  Scan 11:25 NY: 32 Ausbrueche bisher, 2 neu",
-  "04.12. 17:21:19  Scan 11:20 NY: 31 Ausbrueche bisher, 3 neu",
-  "04.12. 17:20:48  VERKAUF 15 JNJ zu 247.65 EUR (Stop): -29.75 EUR nach Gebuehren"
+  "04.12. 17:21:19  Scan 11:20 NY: 31 Ausbrueche bisher, 3 neu"
  ],
  "rejected": [
   {
@@ -5607,12 +5607,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-08 10:29:08",
+ "clock_ny": "2026-12-08 10:34:11",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:25",
+  "at": "10:30",
   "hits": 48,
-  "fresh": 5,
+  "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
