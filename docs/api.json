@@ -4657,7 +4657,7 @@
    "target": 257.73,
    "risk_eur": 42.95,
    "status": "open",
-   "last_bid": 233.75,
+   "last_bid": 234.75,
    "last_time": "",
    "stop_usd": 252.47,
    "target_usd": 279.08,
@@ -4727,7 +4727,7 @@
    "target": 110.31,
    "risk_eur": 48.32,
    "status": "open",
-   "last_bid": 107.62,
+   "last_bid": 107.7,
    "last_time": "",
    "stop_usd": 113.02,
    "target_usd": 119.29,
@@ -4987,7 +4987,7 @@
    "target": 268.51,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 262.95,
+   "last_bid": 262.6,
    "last_time": "",
    "stop_usd": 271.11,
    "target_usd": 290.43,
@@ -5055,7 +5055,7 @@
    "target": 30.25,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 28.765,
+   "last_bid": 28.74,
    "last_time": "",
    "stop_usd": 29.71,
    "target_usd": 32.44,
@@ -5191,7 +5191,7 @@
    "target": 379.97,
    "risk_eur": 38.72,
    "status": "open",
-   "last_bid": 346.8,
+   "last_bid": 347.6,
    "last_time": "",
    "stop_usd": 370.0,
    "target_usd": 409.57,
@@ -5311,6 +5311,7 @@
   }
  ],
  "log": [
+  "08.12. 21:21:22  Scan 15:20 NY: 41 Ausbrueche bisher, 0 neu",
   "08.12. 21:16:33  Scan 15:15 NY: 50 Ausbrueche bisher, 2 neu",
   "08.12. 21:13:09  Scan 15:10 NY: 48 Ausbrueche bisher, 1 neu",
   "08.12. 21:12:22  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
@@ -5509,8 +5510,7 @@
   "07.12. 15:56:24  Scan 09:55 NY: 16 Ausbrueche bisher, 11 neu",
   "07.12. 15:51:21  ZM uebersprungen: Stop zu eng fuer den Spread (1.02 EUR Risiko, 0.57 EUR Spread)",
   "07.12. 15:51:19  KAUF 5 MA zu 625.40 EUR (Brief), Stop 623.32, Ziel 629.56, Risiko 12.40 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 33 % / Stop 64 %, Ø +0.04 R",
-  "07.12. 15:51:15  KAUF 94 HPQ zu 30.16 EUR (Brief), Stop 29.65, Ziel 31.18, Risiko 49.94 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 10 % / Stop 45 %, Ø -0.07 R",
-  "07.12. 15:51:11  KAUF 21 DOCU zu 85.70 EUR (Brief), Stop 83.43, Ziel 90.24, Risiko 49.67 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 1 % / Stop 16 %, Ø +0.05 R"
+  "07.12. 15:51:15  KAUF 94 HPQ zu 30.16 EUR (Brief), Stop 29.65, Ziel 31.18, Risiko 49.94 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 10 % / Stop 45 %, Ø -0.07 R"
  ],
  "rejected": [
   {
@@ -5617,12 +5617,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-08 15:17:22",
+ "clock_ny": "2026-12-08 15:22:40",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:15",
-  "hits": 50,
-  "fresh": 2,
+  "at": "15:20",
+  "hits": 41,
+  "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -5674,8 +5674,8 @@
    "realized": -53.69,
    "cash": 338.87,
    "invested": 107.44,
-   "equity": 445.49,
-   "return_pct": -10.9,
+   "equity": 445.57,
+   "return_pct": -10.89,
    "risk_eur": 4.46,
    "open": 1,
    "cfg": {
@@ -5704,7 +5704,7 @@
    "realized": -235.04,
    "cash": 3438.22,
    "invested": 1326.74,
-   "equity": 4760.94,
+   "equity": 4761.02,
    "return_pct": -4.78,
    "risk_eur": 47.65,
    "open": 2,
@@ -5815,8 +5815,8 @@
    "pf": 0.3
   }
  },
- "now_de": "08.12.2026 21:17:51",
- "now_ny": "15:17:51",
+ "now_de": "08.12.2026 21:23:09",
+ "now_ny": "15:23:09",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
