@@ -4367,7 +4367,7 @@
    "stop": 200.04,
    "target": 209.06,
    "risk_eur": 47.15,
-   "status": "open",
+   "status": "closed",
    "last_bid": 202.35,
    "last_time": "",
    "stop_usd": 216.98,
@@ -4406,14 +4406,23 @@
     "5.000 EUR": {
      "in": true,
      "qty": 6,
-     "risk": 20.06
+     "risk": 20.06,
+     "pnl": -6.2,
+     "r": -0.31
     },
     "10.000 EUR": {
      "in": true,
      "qty": 11,
-     "risk": 35.11
+     "risk": 35.11,
+     "pnl": -9.7,
+     "r": -0.28
     }
-   }
+   },
+   "exit": 202.35,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:10",
+   "pnl": -12.5,
+   "r": -0.27
   },
   {
    "id": "20261208-AMZN",
@@ -4656,7 +4665,7 @@
    "stop": 233.16,
    "target": 257.73,
    "risk_eur": 42.95,
-   "status": "open",
+   "status": "closed",
    "last_bid": 235.9,
    "last_time": "",
    "stop_usd": 252.47,
@@ -4705,7 +4714,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 235.9,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:11",
+   "pnl": -29.25,
+   "r": -0.68
   },
   {
    "id": "20261208-CSCO",
@@ -4726,7 +4740,7 @@
    "stop": 104.51,
    "target": 110.31,
    "risk_eur": 48.32,
-   "status": "open",
+   "status": "closed",
    "last_bid": 108.04,
    "last_time": "",
    "stop_usd": 113.02,
@@ -4763,18 +4777,27 @@
     "500 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 3.93
+     "risk": 3.93,
+     "pnl": -0.4,
+     "r": -0.1
     },
     "5.000 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 3.93
+     "risk": 3.93,
+     "pnl": -0.4,
+     "r": -0.1
     },
     "10.000 EUR": {
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 108.04,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:12",
+   "pnl": 36.4,
+   "r": 0.75
   },
   {
    "id": "20261208-DDOG",
@@ -4795,7 +4818,7 @@
    "stop": 165.94,
    "target": 193.73,
    "risk_eur": 48.3,
-   "status": "open",
+   "status": "closed",
    "last_bid": 173.6,
    "last_time": "",
    "stop_usd": 178.75,
@@ -4833,7 +4856,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 173.6,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:14",
+   "pnl": -10.0,
+   "r": -0.21
   },
   {
    "id": "20261208-DKNG",
@@ -4986,7 +5014,7 @@
    "stop": 250.65,
    "target": 268.51,
    "risk_eur": 49.6,
-   "status": "open",
+   "status": "closed",
    "last_bid": 262.65,
    "last_time": "",
    "stop_usd": 271.11,
@@ -5033,7 +5061,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 262.65,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:15",
+   "pnl": 46.4,
+   "r": 0.94
   },
   {
    "id": "20261208-IONQ",
@@ -5054,7 +5087,7 @@
    "stop": 27.7,
    "target": 30.25,
    "risk_eur": 49.6,
-   "status": "open",
+   "status": "closed",
    "last_bid": 28.515,
    "last_time": "",
    "stop_usd": 29.71,
@@ -5098,7 +5131,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 28.515,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:16",
+   "pnl": -3.96,
+   "r": -0.08
   },
   {
    "id": "20261208-MSFT",
@@ -5190,7 +5228,7 @@
    "stop": 343.26,
    "target": 379.97,
    "risk_eur": 38.72,
-   "status": "open",
+   "status": "closed",
    "last_bid": 347.4,
    "last_time": "",
    "stop_usd": 370.0,
@@ -5236,7 +5274,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 347.4,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:17",
+   "pnl": -26.3,
+   "r": -0.68
   },
   {
    "id": "20261208-NFLX",
@@ -5311,6 +5354,13 @@
   }
  ],
  "log": [
+  "08.12. 21:55:17  VERKAUF 3 NET zu 347.40 EUR (Glattstellen 15:55 NY): -26.30 EUR nach Gebuehren",
+  "08.12. 21:55:16  VERKAUF 56 IONQ zu 28.52 EUR (Glattstellen 15:55 NY): -3.96 EUR nach Gebuehren",
+  "08.12. 21:55:15  VERKAUF 8 IBM zu 262.65 EUR (Glattstellen 15:55 NY): +46.40 EUR nach Gebuehren",
+  "08.12. 21:55:14  VERKAUF 5 DDOG zu 173.60 EUR (Glattstellen 15:55 NY): -10.00 EUR nach Gebuehren",
+  "08.12. 21:55:12  VERKAUF 24 CSCO zu 108.04 EUR (Glattstellen 15:55 NY): +36.40 EUR nach Gebuehren",
+  "08.12. 21:55:11  VERKAUF 5 CRWD zu 235.90 EUR (Glattstellen 15:55 NY): -29.25 EUR nach Gebuehren",
+  "08.12. 21:55:10  VERKAUF 15 ADBE zu 202.35 EUR (Glattstellen 15:55 NY): -12.50 EUR nach Gebuehren",
   "08.12. 21:31:10  Scan 15:30 NY: 49 Ausbrueche bisher, 0 neu",
   "08.12. 21:26:14  Scan 15:25 NY: 50 Ausbrueche bisher, 0 neu",
   "08.12. 21:21:22  Scan 15:20 NY: 41 Ausbrueche bisher, 0 neu",
@@ -5503,14 +5553,7 @@
   "07.12. 15:56:58  KAUF 6 SPOT zu 598.00 EUR (Brief), Stop 591.04, Ziel 611.92, Risiko 43.76 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 20 % / Stop 43 %, Ø +0.15 R",
   "07.12. 15:56:54  KAUF 11 SHOP zu 143.66 EUR (Brief), Stop 139.41, Ziel 152.17, Risiko 48.75 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 2 % / Stop 20 %, Ø +0.02 R",
   "07.12. 15:56:50  KAUF 44 SCHW zu 84.28 EUR (Brief), Stop 83.75, Ziel 85.33, Risiko 25.32 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 18 % / Stop 65 %, Ø -0.21 R",
-  "07.12. 15:56:45  KAUF 69 PYPL zu 54.21 EUR (Brief), Stop 53.83, Ziel 54.97, Risiko 28.22 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 30 % / Stop 53 %, Ø +0.14 R",
-  "07.12. 15:56:41  KAUF 27 COIN zu 86.81 EUR (Brief), Stop 85.07, Ziel 90.29, Risiko 48.98 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 12 % / Stop 57 %, Ø -0.21 R",
-  "07.12. 15:56:37  KAUF 8 AMGN zu 449.10 EUR (Brief), Stop 446.44, Ziel 454.41, Risiko 23.28 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 25 % / Stop 62 %, Ø -0.05 R",
-  "07.12. 15:56:33  KAUF 14 ADBE zu 209.35 EUR (Brief), Stop 205.94, Ziel 216.16, Risiko 49.74 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 3 % / Stop 33 %, Ø -0.10 R",
-  "07.12. 15:56:29  KAUF 21 ABNB zu 171.22 EUR (Brief), Stop 169.38, Ziel 174.90, Risiko 40.64 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 15 % / Stop 50 %, Ø -0.07 R",
-  "07.12. 15:56:25  ZM uebersprungen: Stop zu eng fuer den Spread (1.02 EUR Risiko, 0.69 EUR Spread)",
-  "07.12. 15:56:24  Scan 09:55 NY: 16 Ausbrueche bisher, 11 neu",
-  "07.12. 15:51:21  ZM uebersprungen: Stop zu eng fuer den Spread (1.02 EUR Risiko, 0.57 EUR Spread)"
+  "07.12. 15:56:45  KAUF 69 PYPL zu 54.21 EUR (Brief), Stop 53.83, Ziel 54.97, Risiko 28.22 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 30 % / Stop 53 %, Ø +0.14 R"
  ],
  "rejected": [
   {
@@ -5617,7 +5660,7 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-08 15:54:39",
+ "clock_ny": "2026-12-08 15:59:58",
  "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
  "last_scan": {
   "at": "15:30",
