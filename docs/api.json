@@ -4368,7 +4368,7 @@
    "target": 209.06,
    "risk_eur": 47.15,
    "status": "open",
-   "last_bid": 202.55,
+   "last_bid": 202.6,
    "last_time": "",
    "stop_usd": 216.98,
    "target_usd": 226.76,
@@ -4657,7 +4657,7 @@
    "target": 257.73,
    "risk_eur": 42.95,
    "status": "open",
-   "last_bid": 234.1,
+   "last_bid": 233.4,
    "last_time": "",
    "stop_usd": 252.47,
    "target_usd": 279.08,
@@ -4727,7 +4727,7 @@
    "target": 110.31,
    "risk_eur": 48.32,
    "status": "open",
-   "last_bid": 107.58,
+   "last_bid": 107.56,
    "last_time": "",
    "stop_usd": 113.02,
    "target_usd": 119.29,
@@ -4987,7 +4987,7 @@
    "target": 268.51,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 262.0,
+   "last_bid": 262.1,
    "last_time": "",
    "stop_usd": 271.11,
    "target_usd": 290.43,
@@ -5055,7 +5055,7 @@
    "target": 30.25,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 28.7,
+   "last_bid": 28.715,
    "last_time": "",
    "stop_usd": 29.71,
    "target_usd": 32.44,
@@ -5191,7 +5191,7 @@
    "target": 379.97,
    "risk_eur": 38.72,
    "status": "open",
-   "last_bid": 346.5,
+   "last_bid": 345.9,
    "last_time": "",
    "stop_usd": 370.0,
    "target_usd": 409.57,
@@ -5311,6 +5311,7 @@
   }
  ],
  "log": [
+  "08.12. 20:46:26  Scan 14:45 NY: 50 Ausbrueche bisher, 1 neu",
   "08.12. 20:41:17  Scan 14:40 NY: 51 Ausbrueche bisher, 1 neu",
   "08.12. 20:36:06  Scan 14:35 NY: 51 Ausbrueche bisher, 0 neu",
   "08.12. 20:31:24  Scan 14:30 NY: 51 Ausbrueche bisher, 1 neu",
@@ -5509,8 +5510,7 @@
   "07.12. 15:51:11  KAUF 21 DOCU zu 85.70 EUR (Brief), Stop 83.43, Ziel 90.24, Risiko 49.67 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 1 % / Stop 16 %, Ø +0.05 R",
   "07.12. 15:51:07  KAUF 20 ANET zu 175.54 EUR (Brief), Stop 173.20, Ziel 180.22, Risiko 48.80 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: 7 Stk, 10.000 EUR: 14 Stk | Prognose: Ziel 19 % / Stop 62 %, Ø -0.14 R",
   "07.12. 15:51:03  KAUF 64 AFRM zu 58.29 EUR (Brief), Stop 57.56, Ziel 59.75, Risiko 48.72 EUR, 200 EUR: nein, 500 EUR: 3 Stk, 5.000 EUR: 62 Stk, 10.000 EUR: 125 Stk | Prognose: Ziel 24 % / Stop 67 %, Ø -0.15 R",
-  "07.12. 15:50:59  Scan 09:50 NY: 6 Ausbrueche bisher, 6 neu",
-  "07.12. 15:30:13  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar."
+  "07.12. 15:50:59  Scan 09:50 NY: 6 Ausbrueche bisher, 6 neu"
  ],
  "rejected": [
   {
@@ -5617,11 +5617,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-08 14:44:24",
+ "clock_ny": "2026-12-08 14:49:33",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:40",
-  "hits": 51,
+  "at": "14:45",
+  "hits": 50,
   "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -5674,7 +5674,7 @@
    "realized": -53.69,
    "cash": 338.87,
    "invested": 107.44,
-   "equity": 445.45,
+   "equity": 445.43,
    "return_pct": -10.91,
    "risk_eur": 4.46,
    "open": 1,
@@ -5704,8 +5704,8 @@
    "realized": -235.04,
    "cash": 3438.22,
    "invested": 1326.74,
-   "equity": 4759.1,
-   "return_pct": -4.82,
+   "equity": 4759.38,
+   "return_pct": -4.81,
    "risk_eur": 47.65,
    "open": 2,
    "cfg": {
@@ -5734,7 +5734,7 @@
    "realized": -415.85,
    "cash": 7349.6,
    "invested": 2234.55,
-   "equity": 9576.65,
+   "equity": 9577.2,
    "return_pct": -4.23,
    "risk_eur": 95.84,
    "open": 1,
@@ -5815,8 +5815,8 @@
    "pf": 0.3
   }
  },
- "now_de": "08.12.2026 20:44:53",
- "now_ny": "14:44:53",
+ "now_de": "08.12.2026 20:50:02",
+ "now_ny": "14:50:02",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
