@@ -4368,7 +4368,7 @@
    "target": 209.06,
    "risk_eur": 47.15,
    "status": "open",
-   "last_bid": 202.95,
+   "last_bid": 202.85,
    "last_time": "",
    "stop_usd": 216.98,
    "target_usd": 226.76,
@@ -4656,8 +4656,8 @@
    "stop": 233.16,
    "target": 257.73,
    "risk_eur": 42.95,
-   "status": "closed",
-   "last_bid": 233.1,
+   "status": "open",
+   "last_bid": 233.75,
    "last_time": "",
    "stop_usd": 252.47,
    "target_usd": 279.08,
@@ -4705,12 +4705,7 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   },
-   "exit": 233.1,
-   "exit_reason": "Stop",
-   "exit_time": "20:50:33",
-   "pnl": -43.25,
-   "r": -1.01
+   }
   },
   {
    "id": "20261208-CSCO",
@@ -4732,7 +4727,7 @@
    "target": 110.31,
    "risk_eur": 48.32,
    "status": "open",
-   "last_bid": 107.68,
+   "last_bid": 107.62,
    "last_time": "",
    "stop_usd": 113.02,
    "target_usd": 119.29,
@@ -4801,7 +4796,7 @@
    "target": 193.73,
    "risk_eur": 48.3,
    "status": "open",
-   "last_bid": 173.2,
+   "last_bid": 173.6,
    "last_time": "",
    "stop_usd": 178.75,
    "target_usd": 208.69,
@@ -4992,7 +4987,7 @@
    "target": 268.51,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 262.35,
+   "last_bid": 262.95,
    "last_time": "",
    "stop_usd": 271.11,
    "target_usd": 290.43,
@@ -5060,7 +5055,7 @@
    "target": 30.25,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 28.725,
+   "last_bid": 28.765,
    "last_time": "",
    "stop_usd": 29.71,
    "target_usd": 32.44,
@@ -5196,7 +5191,7 @@
    "target": 379.97,
    "risk_eur": 38.72,
    "status": "open",
-   "last_bid": 346.1,
+   "last_bid": 346.8,
    "last_time": "",
    "stop_usd": 370.0,
    "target_usd": 409.57,
@@ -5316,13 +5311,9 @@
   }
  ],
  "log": [
-  "08.12. 21:12:13  Cloud-Lauf beendet.",
-  "08.12. 21:11:26  Scan 15:10 NY: 49 Ausbrueche bisher, 1 neu",
-  "08.12. 21:06:00  Scan 15:05 NY: 48 Ausbrueche bisher, 1 neu",
-  "08.12. 21:01:03  Scan 15:00 NY: 49 Ausbrueche bisher, 1 neu",
-  "08.12. 20:56:06  Scan 14:55 NY: 50 Ausbrueche bisher, 1 neu",
-  "08.12. 20:51:07  Scan 14:50 NY: 50 Ausbrueche bisher, 1 neu",
-  "08.12. 20:50:33  VERKAUF 5 CRWD zu 233.10 EUR (Stop): -43.25 EUR nach Gebuehren",
+  "08.12. 21:16:33  Scan 15:15 NY: 50 Ausbrueche bisher, 2 neu",
+  "08.12. 21:13:09  Scan 15:10 NY: 48 Ausbrueche bisher, 1 neu",
+  "08.12. 21:12:22  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "08.12. 20:46:26  Scan 14:45 NY: 50 Ausbrueche bisher, 1 neu",
   "08.12. 20:41:17  Scan 14:40 NY: 51 Ausbrueche bisher, 1 neu",
   "08.12. 20:36:06  Scan 14:35 NY: 51 Ausbrueche bisher, 0 neu",
@@ -5515,7 +5506,11 @@
   "07.12. 15:56:33  KAUF 14 ADBE zu 209.35 EUR (Brief), Stop 205.94, Ziel 216.16, Risiko 49.74 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 3 % / Stop 33 %, Ø -0.10 R",
   "07.12. 15:56:29  KAUF 21 ABNB zu 171.22 EUR (Brief), Stop 169.38, Ziel 174.90, Risiko 40.64 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 15 % / Stop 50 %, Ø -0.07 R",
   "07.12. 15:56:25  ZM uebersprungen: Stop zu eng fuer den Spread (1.02 EUR Risiko, 0.69 EUR Spread)",
-  "07.12. 15:56:24  Scan 09:55 NY: 16 Ausbrueche bisher, 11 neu"
+  "07.12. 15:56:24  Scan 09:55 NY: 16 Ausbrueche bisher, 11 neu",
+  "07.12. 15:51:21  ZM uebersprungen: Stop zu eng fuer den Spread (1.02 EUR Risiko, 0.57 EUR Spread)",
+  "07.12. 15:51:19  KAUF 5 MA zu 625.40 EUR (Brief), Stop 623.32, Ziel 629.56, Risiko 12.40 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 33 % / Stop 64 %, Ø +0.04 R",
+  "07.12. 15:51:15  KAUF 94 HPQ zu 30.16 EUR (Brief), Stop 29.65, Ziel 31.18, Risiko 49.94 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 10 % / Stop 45 %, Ø -0.07 R",
+  "07.12. 15:51:11  KAUF 21 DOCU zu 85.70 EUR (Brief), Stop 83.43, Ziel 90.24, Risiko 49.67 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 1 % / Stop 16 %, Ø +0.05 R"
  ],
  "rejected": [
   {
@@ -5622,24 +5617,24 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-08 15:11:46",
- "status": "Cloud-Lauf pausiert, der naechste Lauf uebernimmt",
+ "clock_ny": "2026-12-08 15:17:22",
+ "status": "Handel offen",
  "last_scan": {
-  "at": "15:10",
-  "hits": 49,
-  "fresh": 1,
+  "at": "15:15",
+  "hits": 50,
+  "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 69,
+  "n": 68,
   "wins": 13,
-  "winrate": 18.8,
+  "winrate": 19.1,
   "targets": 4,
-  "stops": 47,
+  "stops": 46,
   "flat": 18,
-  "pnl": -1489.76,
-  "fees": 138.0,
-  "avg_r": -0.62,
+  "pnl": -1446.51,
+  "fees": 136.0,
+  "avg_r": -0.61,
   "pf": 0.27
  },
  "konten": [
@@ -5679,8 +5674,8 @@
    "realized": -53.69,
    "cash": 338.87,
    "invested": 107.44,
-   "equity": 445.55,
-   "return_pct": -10.89,
+   "equity": 445.49,
+   "return_pct": -10.9,
    "risk_eur": 4.46,
    "open": 1,
    "cfg": {
@@ -5709,8 +5704,8 @@
    "realized": -235.04,
    "cash": 3438.22,
    "invested": 1326.74,
-   "equity": 4761.6,
-   "return_pct": -4.77,
+   "equity": 4760.94,
+   "return_pct": -4.78,
    "risk_eur": 47.65,
    "open": 2,
    "cfg": {
@@ -5739,8 +5734,8 @@
    "realized": -415.85,
    "cash": 7349.6,
    "invested": 2234.55,
-   "equity": 9581.05,
-   "return_pct": -4.19,
+   "equity": 9579.95,
+   "return_pct": -4.2,
    "risk_eur": 95.84,
    "open": 1,
    "cfg": {
@@ -5765,20 +5760,20 @@
   }
  ],
  "forecast_eval": {
-  "n": 69,
-  "pred_target": 15.2,
-  "real_target": 5.8,
-  "pred_stop": 45.0,
-  "real_stop": 68.1,
+  "n": 68,
+  "pred_target": 15.4,
+  "real_target": 5.9,
+  "pred_stop": 45.4,
+  "real_stop": 67.6,
   "pred_r": -0.02,
-  "real_r": -0.62,
+  "real_r": -0.61,
   "buckets": [
    {
     "range": "0–20 %",
-    "n": 43,
-    "pred": 8.4,
-    "real": 7.0,
-    "pnl": -837.61
+    "n": 42,
+    "pred": 8.6,
+    "real": 7.1,
+    "pnl": -794.36
    },
    {
     "range": "20–30 %",
@@ -5796,16 +5791,16 @@
    }
   ],
   "tm_pos": {
-   "n": 33,
+   "n": 32,
    "wins": 6,
-   "winrate": 18.2,
+   "winrate": 18.8,
    "targets": 1,
-   "stops": 21,
+   "stops": 20,
    "flat": 11,
-   "pnl": -700.78,
-   "fees": 66.0,
-   "avg_r": -0.64,
-   "pf": 0.23
+   "pnl": -657.53,
+   "fees": 64.0,
+   "avg_r": -0.63,
+   "pf": 0.24
   },
   "tm_neg": {
    "n": 36,
@@ -5820,8 +5815,8 @@
    "pf": 0.3
   }
  },
- "now_de": "08.12.2026 21:12:22",
- "now_ny": "15:12:22",
+ "now_de": "08.12.2026 21:17:51",
+ "now_ny": "15:17:51",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
