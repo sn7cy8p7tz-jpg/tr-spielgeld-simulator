@@ -4368,7 +4368,7 @@
    "target": 209.06,
    "risk_eur": 47.15,
    "status": "open",
-   "last_bid": 202.35,
+   "last_bid": 202.25,
    "last_time": "",
    "stop_usd": 216.98,
    "target_usd": 226.76,
@@ -4657,7 +4657,7 @@
    "target": 257.73,
    "risk_eur": 42.95,
    "status": "open",
-   "last_bid": 235.35,
+   "last_bid": 234.45,
    "last_time": "",
    "stop_usd": 252.47,
    "target_usd": 279.08,
@@ -4796,7 +4796,7 @@
    "target": 193.73,
    "risk_eur": 48.3,
    "status": "open",
-   "last_bid": 173.2,
+   "last_bid": 173.0,
    "last_time": "",
    "stop_usd": 178.75,
    "target_usd": 208.69,
@@ -4987,7 +4987,7 @@
    "target": 268.51,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 261.2,
+   "last_bid": 261.6,
    "last_time": "",
    "stop_usd": 271.11,
    "target_usd": 290.43,
@@ -5055,7 +5055,7 @@
    "target": 30.25,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 28.715,
+   "last_bid": 28.78,
    "last_time": "",
    "stop_usd": 29.71,
    "target_usd": 32.44,
@@ -5191,7 +5191,7 @@
    "target": 379.97,
    "risk_eur": 38.72,
    "status": "open",
-   "last_bid": 346.1,
+   "last_bid": 344.7,
    "last_time": "",
    "stop_usd": 370.0,
    "target_usd": 409.57,
@@ -5311,6 +5311,7 @@
   }
  ],
  "log": [
+  "08.12. 20:31:24  Scan 14:30 NY: 51 Ausbrueche bisher, 1 neu",
   "08.12. 20:26:14  Scan 14:25 NY: 52 Ausbrueche bisher, 1 neu",
   "08.12. 20:21:04  Scan 14:20 NY: 51 Ausbrueche bisher, 0 neu",
   "08.12. 20:16:09  Scan 14:15 NY: 51 Ausbrueche bisher, 1 neu",
@@ -5509,8 +5510,7 @@
   "07.12. 15:50:59  Scan 09:50 NY: 6 Ausbrueche bisher, 6 neu",
   "07.12. 15:30:13  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "04.12. 22:05:16  Cloud-Lauf beendet.",
-  "04.12. 21:55:13  VERKAUF 48 GM zu 78.10 EUR (Glattstellen 15:55 NY): +18.64 EUR nach Gebuehren",
-  "04.12. 21:30:48  Scan 15:30 NY: 26 Ausbrueche bisher, 0 neu"
+  "04.12. 21:55:13  VERKAUF 48 GM zu 78.10 EUR (Glattstellen 15:55 NY): +18.64 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -5617,11 +5617,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-08 14:28:53",
+ "clock_ny": "2026-12-08 14:34:04",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:25",
-  "hits": 52,
+  "at": "14:30",
+  "hits": 51,
   "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -5704,8 +5704,8 @@
    "realized": -235.04,
    "cash": 3438.22,
    "invested": 1326.74,
-   "equity": 4757.8,
-   "return_pct": -4.84,
+   "equity": 4757.2,
+   "return_pct": -4.86,
    "risk_eur": 47.65,
    "open": 2,
    "cfg": {
@@ -5734,8 +5734,8 @@
    "realized": -415.85,
    "cash": 7349.6,
    "invested": 2234.55,
-   "equity": 9574.45,
-   "return_pct": -4.26,
+   "equity": 9573.35,
+   "return_pct": -4.27,
    "risk_eur": 95.84,
    "open": 1,
    "cfg": {
@@ -5815,8 +5815,8 @@
    "pf": 0.3
   }
  },
- "now_de": "08.12.2026 20:29:20",
- "now_ny": "14:29:20",
+ "now_de": "08.12.2026 20:34:32",
+ "now_ny": "14:34:32",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
