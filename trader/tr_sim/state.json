@@ -4273,6 +4273,7 @@
   }
  ],
  "log": [
+  "08.12. 15:21:58  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "07.12. 22:05:16  Cloud-Lauf beendet.",
   "07.12. 21:55:12  VERKAUF 20 ANET zu 175.64 EUR (Glattstellen 15:55 NY): -0.00 EUR nach Gebuehren",
   "07.12. 21:30:40  Scan 15:30 NY: 8 Ausbrueche bisher, 0 neu",
@@ -4471,8 +4472,7 @@
   "04.12. 16:07:09  VERKAUF 39 ZM zu 84.44 EUR (Stop): -49.97 EUR nach Gebuehren",
   "04.12. 16:06:06  KAUF 36 SBUX zu 102.58 EUR (Brief), Stop 101.69, Ziel 104.35, Risiko 34.04 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 18 % / Stop 47 %, Ø +0.07 R",
   "04.12. 16:06:03  KAUF 28 PEP zu 129.50 EUR (Brief), Stop 128.89, Ziel 130.72, Risiko 19.08 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 28 % / Stop 55 %, Ø +0.10 R",
-  "04.12. 16:05:59  BMY uebersprungen: Stop zu eng fuer den Spread (0.30 EUR Risiko, 0.19 EUR Spread)",
-  "04.12. 16:05:58  Scan 10:05 NY: 12 Ausbrueche bisher, 3 neu"
+  "04.12. 16:05:59  BMY uebersprungen: Stop zu eng fuer den Spread (0.30 EUR Risiko, 0.19 EUR Spread)"
  ],
  "rejected": [
   {
@@ -4573,8 +4573,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-07 16:04:56",
- "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
+ "clock_ny": "2026-12-08 09:26:40",
+ "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
  "last_scan": {
   "at": "15:30",
   "hits": 8,
