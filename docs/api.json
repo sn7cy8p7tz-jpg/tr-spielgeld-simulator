@@ -5351,9 +5351,1004 @@
    "exit_time": "16:15:09",
    "pnl": -44.21,
    "r": -1.0
+  },
+  {
+   "id": "20261209-AAL",
+   "day": "2026-12-09",
+   "symbol": "AAL",
+   "name": "AMERICAN AIRLINES GRP",
+   "isin": "US02376R1023",
+   "ls_id": 49733,
+   "link": "/de/aktie/american-airlines-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 11.77,
+   "or_high": 11.67,
+   "or_low": 11.48,
+   "qty": 255,
+   "entry": 10.828,
+   "entry_time": "15:59:05",
+   "spread_entry": 0.046,
+   "stop": 10.64,
+   "target": 11.2,
+   "risk_eur": 49.94,
+   "status": "open",
+   "last_bid": 10.784,
+   "last_time": "",
+   "stop_usd": 11.57,
+   "target_usd": 12.17,
+   "forecast": {
+    "p_target": 0.072,
+    "p_stop": 0.4437,
+    "p_neither": 0.4843,
+    "avg_r": -0.123,
+    "hist_triggered": 31,
+    "hist_target": 6,
+    "hist_stop": 13,
+    "hist_avg_r": 0.055,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 14 % (target first 7.2 % vs stop first 44.4 %)."
+   },
+   "news": {
+    "count": 0,
+    "tags": [],
+    "top": []
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 13,
+     "risk": 4.44
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 242,
+     "risk": 47.5
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 498,
+     "risk": 95.62
+    }
+   }
+  },
+  {
+   "id": "20261209-AMGN",
+   "day": "2026-12-09",
+   "symbol": "AMGN",
+   "name": "AMGEN INC.       DL-,0001",
+   "isin": "US0311621009",
+   "ls_id": 47003,
+   "link": "/de/aktie/amgen-dl-0001-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 486.36,
+   "or_high": 485.07,
+   "or_low": 477.0,
+   "qty": 8,
+   "entry": 446.2,
+   "entry_time": "15:59:12",
+   "spread_entry": 0.95,
+   "stop": 441.31,
+   "target": 455.98,
+   "risk_eur": 41.12,
+   "status": "open",
+   "last_bid": 445.35,
+   "last_time": "",
+   "stop_usd": 481.03,
+   "target_usd": 497.02,
+   "forecast": {
+    "p_target": 0.0686,
+    "p_stop": 0.3761,
+    "p_neither": 0.5553,
+    "avg_r": -0.028,
+    "hist_triggered": 31,
+    "hist_target": 1,
+    "hist_stop": 11,
+    "hist_avg_r": 0.028,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 15 % (target first 6.9 % vs stop first 37.6 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [
+     "capital"
+    ],
+    "top": [
+     "6 Dow Giants Quietly Turn October Breakouts Into Solid Gains",
+     "AMGEN ANNOUNCES 2027 FIRST QUARTER DIVIDEND"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "4.46 EUR Risiko reichen nicht fuer 1 Stueck (4.89 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 4,
+     "risk": 21.56
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 9,
+     "risk": 46.01
+    }
+   }
+  },
+  {
+   "id": "20261209-AXP",
+   "day": "2026-12-09",
+   "symbol": "AXP",
+   "name": "AMER. EXPRESS DL -,20",
+   "isin": "US0258161092",
+   "ls_id": 43100,
+   "link": "/de/aktie/amer-express-dl-20-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 316.04,
+   "or_high": 315.68,
+   "or_low": 310.72,
+   "qty": 12,
+   "entry": 290.7,
+   "entry_time": "15:59:15",
+   "spread_entry": 1.0,
+   "stop": 288.09,
+   "target": 295.92,
+   "risk_eur": 33.32,
+   "status": "open",
+   "last_bid": 289.6,
+   "last_time": "",
+   "stop_usd": 313.2,
+   "target_usd": 321.72,
+   "forecast": {
+    "p_target": 0.0799,
+    "p_stop": 0.455,
+    "p_neither": 0.4651,
+    "avg_r": -0.116,
+    "hist_triggered": 28,
+    "hist_target": 1,
+    "hist_stop": 6,
+    "hist_avg_r": 0.055,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 15 % (target first 8.0 % vs stop first 45.5 %)."
+   },
+   "news": {
+    "count": 5,
+    "tags": [
+     "capital",
+     "earnings",
+     "people"
+    ],
+    "top": [
+     "American Express Introduces AI-Powered Experiences that Make Travel and Dining Discovery More Personal",
+     "Trilogy Metals Reports Copper Equivalent Grades of Up to 8.17% at Alaska Arctic Project",
+     "American Express CEO Targets Mid-Teens EPS Growth in 2027 Despite Headwinds"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "4.46 EUR Risiko reichen nicht fuer 1 Stueck (2.61 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 4.61
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (164.31 EUR frei, 1 Stueck kostet 290.70 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261209-BMY",
+   "day": "2026-12-09",
+   "symbol": "BMY",
+   "name": "BRISTOL-MYERS SQUIBBDL-10",
+   "isin": "US1101221083",
+   "ls_id": 45476,
+   "link": "/de/aktie/bristol-meyers-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 63.29,
+   "or_high": 62.93,
+   "or_low": 61.77,
+   "qty": 55,
+   "entry": 57.94,
+   "entry_time": "15:59:19",
+   "spread_entry": 0.17,
+   "stop": 57.08,
+   "target": 59.66,
+   "risk_eur": 49.3,
+   "status": "open",
+   "last_bid": 57.56,
+   "last_time": "",
+   "stop_usd": 62.35,
+   "target_usd": 65.17,
+   "forecast": {
+    "p_target": 0.0149,
+    "p_stop": 0.2854,
+    "p_neither": 0.6997,
+    "avg_r": -0.08,
+    "hist_triggered": 29,
+    "hist_target": 6,
+    "hist_stop": 15,
+    "hist_avg_r": 0.072,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 5 % (target first 1.5 % vs stop first 28.5 %)."
+   },
+   "news": {
+    "count": 4,
+    "tags": [],
+    "top": [
+     "BMS partners with Medra on AI and robotics for therapeutic discovery",
+     "Retirees Are Flocking to This $65 Pharma Stock for Steady Income",
+     "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners."
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 2,
+     "risk": 3.72
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 2,
+     "risk": 3.72
+    }
+   }
+  },
+  {
+   "id": "20261209-COIN",
+   "day": "2026-12-09",
+   "symbol": "COIN",
+   "name": "COINBASE GLB.CL.A -,00001",
+   "isin": "US19260Q1076",
+   "ls_id": 1423488,
+   "link": "/de/aktie/1423488",
+   "signal_at": "9:50 AM",
+   "signal_usd": 108.81,
+   "or_high": 107.79,
+   "or_low": 103.46,
+   "qty": 16,
+   "entry": 101.06,
+   "entry_time": "15:59:23",
+   "spread_entry": 0.28,
+   "stop": 98.1,
+   "target": 106.99,
+   "risk_eur": 49.36,
+   "status": "open",
+   "last_bid": 101.44,
+   "last_time": "",
+   "stop_usd": 105.62,
+   "target_usd": 115.19,
+   "forecast": {
+    "p_target": 0.0395,
+    "p_stop": 0.369,
+    "p_neither": 0.5915,
+    "avg_r": -0.142,
+    "hist_triggered": 32,
+    "hist_target": 7,
+    "hist_stop": 17,
+    "hist_avg_r": -0.106,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 10 % (target first 4.0 % vs stop first 36.9 %)."
+   },
+   "news": {
+    "count": 7,
+    "tags": [
+     "people"
+    ],
+    "top": [
+     "Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
+     "Coinbase Tokenized Stocks Hit $10 Billion In Trading Volumes",
+     "Brian Armstrong’s Coinbase Stake Has Lost $4.6 Billion Since Last December. His Votes Slipped Below Half"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "4.46 EUR Risiko reichen nicht fuer 1 Stueck (2.96 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261209-CVS",
+   "day": "2026-12-09",
+   "symbol": "CVS",
+   "name": "CVS HEALTH CORP.   DL-,01",
+   "isin": "US1266501006",
+   "ls_id": 43730,
+   "link": "/de/aktie/cvs-health-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 83.72,
+   "or_high": 83.62,
+   "or_low": 82.26,
+   "qty": 48,
+   "entry": 77.6,
+   "entry_time": "15:59:26",
+   "spread_entry": 0.32,
+   "stop": 76.88,
+   "target": 79.05,
+   "risk_eur": 36.56,
+   "status": "open",
+   "last_bid": 77.38,
+   "last_time": "",
+   "stop_usd": 82.94,
+   "target_usd": 85.28,
+   "forecast": {
+    "p_target": 0.1443,
+    "p_stop": 0.532,
+    "p_neither": 0.3237,
+    "avg_r": -0.106,
+    "hist_triggered": 23,
+    "hist_target": 7,
+    "hist_stop": 6,
+    "hist_avg_r": 0.452,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 21 % (target first 14.4 % vs stop first 53.2 %)."
+   },
+   "news": {
+    "count": 3,
+    "tags": [
+     "people"
+    ],
+    "top": [
+     "Heart to Home Meals Taps Former CVS Health Leader Scott Thompson to Lead Healthcare Partnerships and Accelerate Growth",
+     "CVS Health Corporation (CVS) Is a Trending Stock: Facts to Know Before Betting on It",
+     "Here's How CVS Aims to Use AI-Backed Health100 After the Planned Split"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 2,
+     "risk": 3.44
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261209-DAL",
+   "day": "2026-12-09",
+   "symbol": "DAL",
+   "name": "DELTA AIR LINES INC.",
+   "isin": "US2473617023",
+   "ls_id": 46175,
+   "link": "/de/aktie/delta-airlines-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 80.59,
+   "or_high": 80.05,
+   "or_low": 78.97,
+   "qty": 48,
+   "entry": 74.59,
+   "entry_time": "15:59:30",
+   "spread_entry": 0.27,
+   "stop": 73.59,
+   "target": 76.59,
+   "risk_eur": 50.0,
+   "status": "open",
+   "last_bid": 74.27,
+   "last_time": "",
+   "stop_usd": 79.51,
+   "target_usd": 82.75,
+   "forecast": {
+    "p_target": 0.0913,
+    "p_stop": 0.4539,
+    "p_neither": 0.4548,
+    "avg_r": -0.067,
+    "hist_triggered": 29,
+    "hist_target": 3,
+    "hist_stop": 14,
+    "hist_avg_r": -0.029,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 17 % (target first 9.1 % vs stop first 45.4 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [
+     "macro"
+    ],
+    "top": [
+     "Could AI Add 2 Million Jobs By 2028?",
+     "Delta returns to Singapore as it tries to close a $4 billion gap with United in Asia"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261209-ENPH",
+   "day": "2026-12-09",
+   "symbol": "ENPH",
+   "name": "ENPHASE ENERGY",
+   "isin": "US29355A1079",
+   "ls_id": 42494,
+   "link": "/de/aktie/enphase-energy-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 21.17,
+   "or_high": 21.15,
+   "or_low": 20.59,
+   "qty": 173,
+   "entry": 19.416,
+   "entry_time": "15:59:34",
+   "spread_entry": 0.132,
+   "stop": 19.14,
+   "target": 19.97,
+   "risk_eur": 49.75,
+   "status": "open",
+   "last_bid": 19.196,
+   "last_time": "",
+   "stop_usd": 20.87,
+   "target_usd": 21.77,
+   "forecast": {
+    "p_target": 0.2737,
+    "p_stop": 0.6511,
+    "p_neither": 0.0752,
+    "avg_r": -0.063,
+    "hist_triggered": 35,
+    "hist_target": 5,
+    "hist_stop": 15,
+    "hist_avg_r": -0.015,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 30 % (target first 27.4 % vs stop first 65.1 %)."
+   },
+   "news": {
+    "count": 1,
+    "tags": [
+     "analyst"
+    ],
+    "top": [
+     "Enphase Energy Makes Battery Upgrades Simpler in the Netherlands"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261209-FSLR",
+   "day": "2026-12-09",
+   "symbol": "FSLR",
+   "name": "FIRST SOLAR INC. D -,001",
+   "isin": "US3364331070",
+   "ls_id": 50897,
+   "link": "/de/aktie/first-solar-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 149.25,
+   "or_high": 148.9,
+   "or_low": 143.56,
+   "qty": 17,
+   "entry": 137.8,
+   "entry_time": "15:59:38",
+   "spread_entry": 1.2,
+   "stop": 135.01,
+   "target": 143.38,
+   "risk_eur": 49.43,
+   "status": "open",
+   "last_bid": 137.0,
+   "last_time": "",
+   "stop_usd": 146.23,
+   "target_usd": 155.29,
+   "forecast": {
+    "p_target": 0.0913,
+    "p_stop": 0.4788,
+    "p_neither": 0.4299,
+    "avg_r": -0.144,
+    "hist_triggered": 32,
+    "hist_target": 0,
+    "hist_stop": 9,
+    "hist_avg_r": -0.214,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 16 % (target first 9.1 % vs stop first 47.9 %)."
+   },
+   "news": {
+    "count": 1,
+    "tags": [],
+    "top": [
+     "Can T1 Energy's Manufacturing Expansion Drive Its Next Phase of Growth?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261209-GE",
+   "day": "2026-12-09",
+   "symbol": "GE",
+   "name": "GE AEROSPACE      DL -,06",
+   "isin": "US3696043013",
+   "ls_id": 1503866,
+   "link": "/de/aktie/1503866",
+   "signal_at": "9:50 AM",
+   "signal_usd": 343.55,
+   "or_high": 343.5,
+   "or_low": 335.42,
+   "qty": 11,
+   "entry": 315.35,
+   "entry_time": "15:59:41",
+   "spread_entry": 0.6,
+   "stop": 311.6,
+   "target": 322.86,
+   "risk_eur": 43.25,
+   "status": "open",
+   "last_bid": 314.6,
+   "last_time": "",
+   "stop_usd": 339.46,
+   "target_usd": 351.73,
+   "forecast": {
+    "p_target": 0.1212,
+    "p_stop": 0.395,
+    "p_neither": 0.4838,
+    "avg_r": 0.066,
+    "hist_triggered": 33,
+    "hist_target": 8,
+    "hist_stop": 13,
+    "hist_avg_r": 0.277,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 23 % (target first 12.1 % vs stop first 39.5 %)."
+   },
+   "news": {
+    "count": 8,
+    "tags": [
+     "analyst",
+     "macro",
+     "people"
+    ],
+    "top": [
+     "Uber downgraded, SpaceX initiated: Wall Street's top analyst calls",
+     "Strength in Defense & Propulsion Drives GE: Can the Momentum Sustain?",
+     "Is General Electric (GE) Reasonable On Cash Flow After Engine Wins?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261209-GILD",
+   "day": "2026-12-09",
+   "symbol": "GILD",
+   "name": "GILEAD SCIENCES   DL-,001",
+   "isin": "US3755581036",
+   "ls_id": 46349,
+   "link": "/de/aktie/gilead-sciences-dl-001-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 172.61,
+   "or_high": 172.06,
+   "or_low": 169.8,
+   "qty": 23,
+   "entry": 158.34,
+   "entry_time": "15:59:45",
+   "spread_entry": 0.36,
+   "stop": 156.8,
+   "target": 161.42,
+   "risk_eur": 37.42,
+   "status": "open",
+   "last_bid": 158.12,
+   "last_time": "",
+   "stop_usd": 170.93,
+   "target_usd": 175.97,
+   "forecast": {
+    "p_target": 0.1165,
+    "p_stop": 0.4739,
+    "p_neither": 0.4096,
+    "avg_r": -0.068,
+    "hist_triggered": 30,
+    "hist_target": 1,
+    "hist_stop": 11,
+    "hist_avg_r": -0.001,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 20 % (target first 11.7 % vs stop first 47.4 %)."
+   },
+   "news": {
+    "count": 0,
+    "tags": [],
+    "top": []
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261209-GS",
+   "day": "2026-12-09",
+   "symbol": "GS",
+   "name": "GOLDMAN SACHS",
+   "isin": "US38141G1040",
+   "ls_id": 44933,
+   "link": "/de/aktie/goldman-sachs-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 820.11,
+   "or_high": 819.25,
+   "or_low": 803.05,
+   "qty": 4,
+   "entry": 755.2,
+   "entry_time": "15:59:50",
+   "spread_entry": 1.6,
+   "stop": 746.95,
+   "target": 771.7,
+   "risk_eur": 35.0,
+   "status": "open",
+   "last_bid": 753.0,
+   "last_time": "",
+   "stop_usd": 811.15,
+   "target_usd": 838.03,
+   "forecast": {
+    "p_target": 0.1027,
+    "p_stop": 0.5363,
+    "p_neither": 0.361,
+    "avg_r": -0.179,
+    "hist_triggered": 31,
+    "hist_target": 1,
+    "hist_stop": 12,
+    "hist_avg_r": -0.206,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 16 % (target first 10.3 % vs stop first 53.6 %)."
+   },
+   "news": {
+    "count": 4,
+    "tags": [
+     "analyst",
+     "earnings",
+     "macro"
+    ],
+    "top": [
+     "Lululemon Stock Slides To April 2018 Levels After Q3 Results: Goldman Sachs Sees Limited Recovery Visibility",
+     "Goldman Sachs names 18 lagging stocks to buy heading into 2027",
+     "Goldman flags 2 U.K. homebuilder stocks as policy support sets stage for recovery"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261209-HOOD",
+   "day": "2026-12-09",
+   "symbol": "HOOD",
+   "name": "ROBINH.MKTS CL.A DL-,0001",
+   "isin": "US7707001027",
+   "ls_id": 1626099,
+   "link": "/de/aktie/1626099",
+   "signal_at": "9:50 AM",
+   "signal_usd": 72.51,
+   "or_high": 72.07,
+   "or_low": 70.92,
+   "qty": 51,
+   "entry": 66.71,
+   "entry_time": "15:59:56",
+   "spread_entry": 0.12,
+   "stop": 65.78,
+   "target": 68.57,
+   "risk_eur": 49.43,
+   "status": "open",
+   "last_bid": 66.75,
+   "last_time": "",
+   "stop_usd": 71.5,
+   "target_usd": 74.53,
+   "forecast": {
+    "p_target": 0.2164,
+    "p_stop": 0.6336,
+    "p_neither": 0.15,
+    "avg_r": -0.13,
+    "hist_triggered": 30,
+    "hist_target": 5,
+    "hist_stop": 13,
+    "hist_avg_r": -0.072,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 25 % (target first 21.6 % vs stop first 63.4 %)."
+   },
+   "news": {
+    "count": 7,
+    "tags": [
+     "macro"
+    ],
+    "top": [
+     "Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
+     "3 Brokerage Stocks for 2027 to Watch as Market Volatility Rises",
+     "Markets Go Seven Days a Week Starting December 11 in Historic Shift"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261209-IBM",
+   "day": "2026-12-09",
+   "symbol": "IBM",
+   "name": "INTL BUS. MACH.    DL-,20",
+   "isin": "US4592001014",
+   "ls_id": 42107,
+   "link": "/de/aktie/intl-bus-mach-dl-20-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 289.43,
+   "or_high": 289.39,
+   "or_low": 283.27,
+   "qty": 14,
+   "entry": 266.5,
+   "entry_time": "15:59:59",
+   "spread_entry": 0.45,
+   "stop": 263.65,
+   "target": 272.21,
+   "risk_eur": 41.9,
+   "status": "open",
+   "last_bid": 265.7,
+   "last_time": "",
+   "stop_usd": 286.33,
+   "target_usd": 295.63,
+   "forecast": {
+    "p_target": 0.1476,
+    "p_stop": 0.4866,
+    "p_neither": 0.3658,
+    "avg_r": -0.029,
+    "hist_triggered": 33,
+    "hist_target": 8,
+    "hist_stop": 15,
+    "hist_avg_r": 0.153,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 23 % (target first 14.8 % vs stop first 48.7 %)."
+   },
+   "news": {
+    "count": 16,
+    "tags": [
+     "analyst",
+     "capital",
+     "earnings",
+     "macro",
+     "people"
+    ],
+    "top": [
+     "AI in Tourism - Global Strategic Business Report 2026: Capitalize on a 5.5X Surge to US$19.7 Billion by 2032 as Amazon Web Services, Microsoft, NVIDIA and IBM Battle for Share",
+     "AI in Telemedicine Market Forecast to Grow from $24.9 Billion (2025) to $109.4 Billion by 2032, Profiling Amazon Web Services, Google, IBM, Philips & 6 Other Key Players",
+     "Healthcare Smart Contracts Market Forecast to Grow from $2.8 Billion (2025) to $11.3 Billion by 2032, Profiling IBM, Microsoft, burstIQ, Medicalchain, Hedera Hashgraph & 5 Other Key Players"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261209-LLY",
+   "day": "2026-12-09",
+   "symbol": "LLY",
+   "name": "ELI LILLY",
+   "isin": "US5324571083",
+   "ls_id": 45947,
+   "link": "/de/aktie/eli-lilly-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 1426.9,
+   "or_high": 1422.61,
+   "or_low": 1406.72,
+   "qty": 2,
+   "entry": 1303.8,
+   "entry_time": "16:00:03",
+   "spread_entry": 2.4,
+   "stop": 1292.62,
+   "target": 1326.17,
+   "risk_eur": 24.36,
+   "status": "open",
+   "last_bid": 1301.4,
+   "last_time": "",
+   "stop_usd": 1414.66,
+   "target_usd": 1451.38,
+   "forecast": {
+    "p_target": 0.1751,
+    "p_stop": 0.605,
+    "p_neither": 0.2199,
+    "avg_r": -0.158,
+    "hist_triggered": 32,
+    "hist_target": 2,
+    "hist_stop": 14,
+    "hist_avg_r": -0.232,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 22 % (target first 17.5 % vs stop first 60.5 %)."
+   },
+   "news": {
+    "count": 8,
+    "tags": [
+     "analyst",
+     "earnings"
+    ],
+    "top": [
+     "The GLP-1 Boom Is Bigger Than Weight Loss. These Industries Are Getting Pulled Into the Market.",
+     "These 7 Stocks Are Analyst Favorites For Magnificent Earnings Growth; Garmin Sees Momentum",
+     "Is Lilly Stock Paying You Enough For The Swings?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "09.12. 16:02:06  Scan 10:00 NY: 64 Ausbrueche bisher, 23 neu",
+  "09.12. 16:00:03  KAUF 2 LLY zu 1303.80 EUR (Brief), Stop 1292.62, Ziel 1326.17, Risiko 24.36 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 18 % / Stop 60 %, Ø -0.16 R",
+  "09.12. 15:59:59  KAUF 14 IBM zu 266.50 EUR (Brief), Stop 263.65, Ziel 272.21, Risiko 41.90 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 15 % / Stop 49 %, Ø -0.03 R",
+  "09.12. 15:59:56  KAUF 51 HOOD zu 66.71 EUR (Brief), Stop 65.78, Ziel 68.57, Risiko 49.43 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 22 % / Stop 63 %, Ø -0.13 R",
+  "09.12. 15:59:52  HON uebersprungen: Stop zu eng fuer den Spread (1.73 EUR Risiko, 0.95 EUR Spread)",
+  "09.12. 15:59:50  KAUF 4 GS zu 755.20 EUR (Brief), Stop 746.95, Ziel 771.70, Risiko 35.00 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 10 % / Stop 54 %, Ø -0.18 R",
+  "09.12. 15:59:47  GM uebersprungen: Stop zu eng fuer den Spread (0.53 EUR Risiko, 0.28 EUR Spread)",
+  "09.12. 15:59:45  KAUF 23 GILD zu 158.34 EUR (Brief), Stop 156.80, Ziel 161.42, Risiko 37.42 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 12 % / Stop 47 %, Ø -0.07 R",
+  "09.12. 15:59:41  KAUF 11 GE zu 315.35 EUR (Brief), Stop 311.60, Ziel 322.86, Risiko 43.25 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 12 % / Stop 40 %, Ø +0.07 R",
+  "09.12. 15:59:38  KAUF 17 FSLR zu 137.80 EUR (Brief), Stop 135.01, Ziel 143.38, Risiko 49.43 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 9 % / Stop 48 %, Ø -0.14 R",
+  "09.12. 15:59:34  KAUF 173 ENPH zu 19.42 EUR (Brief), Stop 19.14, Ziel 19.97, Risiko 49.75 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 65 %, Ø -0.06 R",
+  "09.12. 15:59:30  KAUF 48 DAL zu 74.59 EUR (Brief), Stop 73.59, Ziel 76.59, Risiko 50.00 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 9 % / Stop 45 %, Ø -0.07 R",
+  "09.12. 15:59:26  KAUF 48 CVS zu 77.60 EUR (Brief), Stop 76.88, Ziel 79.05, Risiko 36.56 EUR, 200 EUR: nein, 500 EUR: 2 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 14 % / Stop 53 %, Ø -0.11 R",
+  "09.12. 15:59:23  KAUF 16 COIN zu 101.06 EUR (Brief), Stop 98.10, Ziel 106.99, Risiko 49.36 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 4 % / Stop 37 %, Ø -0.14 R",
+  "09.12. 15:59:19  KAUF 55 BMY zu 57.94 EUR (Brief), Stop 57.08, Ziel 59.66, Risiko 49.30 EUR, 200 EUR: nein, 500 EUR: 2 Stk, 5.000 EUR: nein, 10.000 EUR: 2 Stk | Prognose: Ziel 1 % / Stop 29 %, Ø -0.08 R",
+  "09.12. 15:59:15  KAUF 12 AXP zu 290.70 EUR (Brief), Stop 288.09, Ziel 295.92, Risiko 33.32 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 1 Stk, 10.000 EUR: nein | Prognose: Ziel 8 % / Stop 46 %, Ø -0.12 R",
+  "09.12. 15:59:12  KAUF 8 AMGN zu 446.20 EUR (Brief), Stop 441.31, Ziel 455.98, Risiko 41.12 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 4 Stk, 10.000 EUR: 9 Stk | Prognose: Ziel 7 % / Stop 38 %, Ø -0.03 R",
+  "09.12. 15:59:08  AFRM uebersprungen: Stop zu eng fuer den Spread (0.47 EUR Risiko, 0.26 EUR Spread)",
+  "09.12. 15:59:06  ABBV uebersprungen: Stop zu eng fuer den Spread (1.97 EUR Risiko, 1.30 EUR Spread)",
+  "09.12. 15:59:05  KAUF 255 AAL zu 10.83 EUR (Brief), Stop 10.64, Ziel 11.20, Risiko 49.94 EUR, 200 EUR: nein, 500 EUR: 13 Stk, 5.000 EUR: 242 Stk, 10.000 EUR: 498 Stk | Prognose: Ziel 7 % / Stop 44 %, Ø -0.12 R",
+  "09.12. 15:59:01  Scan 09:55 NY: 60 Ausbrueche bisher, 60 neu",
+  "09.12. 15:58:25  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "08.12. 22:05:01  Cloud-Lauf beendet.",
   "08.12. 21:55:17  VERKAUF 3 NET zu 347.40 EUR (Glattstellen 15:55 NY): -26.30 EUR nach Gebuehren",
   "08.12. 21:55:16  VERKAUF 56 IONQ zu 28.52 EUR (Glattstellen 15:55 NY): -3.96 EUR nach Gebuehren",
@@ -5531,31 +6526,33 @@
   "07.12. 17:00:30  VERKAUF 21 DOCU zu 83.40 EUR (Stop): -50.30 EUR nach Gebuehren",
   "07.12. 16:56:38  Scan 10:55 NY: 40 Ausbrueche bisher, 0 neu",
   "07.12. 16:51:29  Scan 10:50 NY: 40 Ausbrueche bisher, 0 neu",
-  "07.12. 16:50:41  VERKAUF 5 MA zu 622.60 EUR (Stop): -16.00 EUR nach Gebuehren",
-  "07.12. 16:46:02  Scan 10:45 NY: 14 Ausbrueche bisher, 1 neu",
-  "07.12. 16:41:31  Scan 10:40 NY: 40 Ausbrueche bisher, 4 neu",
-  "07.12. 16:40:16  VERKAUF 6 SPOT zu 591.00 EUR (Stop): -44.00 EUR nach Gebuehren",
-  "07.12. 16:36:26  Scan 10:35 NY: 38 Ausbrueche bisher, 2 neu",
-  "07.12. 16:31:20  Scan 10:30 NY: 35 Ausbrueche bisher, 3 neu",
-  "07.12. 16:26:48  Scan 10:25 NY: 36 Ausbrueche bisher, 6 neu",
-  "07.12. 16:21:41  Scan 10:20 NY: 33 Ausbrueche bisher, 5 neu",
-  "07.12. 16:16:05  Scan 10:15 NY: 15 Ausbrueche bisher, 2 neu",
-  "07.12. 16:11:19  Scan 10:10 NY: 28 Ausbrueche bisher, 8 neu",
-  "07.12. 16:09:31  VERKAUF 14 ADBE zu 205.65 EUR (Stop): -53.80 EUR nach Gebuehren",
-  "07.12. 16:06:44  Scan 10:05 NY: 25 Ausbrueche bisher, 9 neu",
-  "07.12. 16:06:01  VERKAUF 69 PYPL zu 53.77 EUR (Stop): -32.36 EUR nach Gebuehren",
-  "07.12. 16:05:19  VERKAUF 94 HPQ zu 29.61 EUR (Stop): -53.70 EUR nach Gebuehren",
-  "07.12. 16:03:33  VERKAUF 8 AMGN zu 445.60 EUR (Stop): -30.00 EUR nach Gebuehren",
-  "07.12. 16:01:46  Scan 10:00 NY: 20 Ausbrueche bisher, 4 neu",
-  "07.12. 16:00:27  VERKAUF 44 SCHW zu 83.74 EUR (Stop): -25.76 EUR nach Gebuehren",
-  "07.12. 15:59:50  VERKAUF 237 UPST zu 15.59 EUR (Stop): -43.71 EUR nach Gebuehren",
-  "07.12. 15:57:07  KAUF 37 XYZ zu 73.15 EUR (Brief), Stop 71.88, Ziel 75.68, Risiko 48.99 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 4 % / Stop 40 %, Ø -0.16 R",
-  "07.12. 15:57:03  KAUF 237 UPST zu 15.77 EUR (Brief), Stop 15.60, Ziel 16.10, Risiko 41.34 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 25 % / Stop 71 %, Ø -0.19 R",
-  "07.12. 15:56:58  KAUF 6 SPOT zu 598.00 EUR (Brief), Stop 591.04, Ziel 611.92, Risiko 43.76 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 20 % / Stop 43 %, Ø +0.15 R",
-  "07.12. 15:56:54  KAUF 11 SHOP zu 143.66 EUR (Brief), Stop 139.41, Ziel 152.17, Risiko 48.75 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 2 % / Stop 20 %, Ø +0.02 R",
-  "07.12. 15:56:50  KAUF 44 SCHW zu 84.28 EUR (Brief), Stop 83.75, Ziel 85.33, Risiko 25.32 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 18 % / Stop 65 %, Ø -0.21 R"
+  "07.12. 16:50:41  VERKAUF 5 MA zu 622.60 EUR (Stop): -16.00 EUR nach Gebuehren"
  ],
  "rejected": [
+  {
+   "day": "2026-12-09",
+   "symbol": "HON",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (1.73 EUR Risiko, 0.95 EUR Spread)"
+  },
+  {
+   "day": "2026-12-09",
+   "symbol": "GM",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (0.53 EUR Risiko, 0.28 EUR Spread)"
+  },
+  {
+   "day": "2026-12-09",
+   "symbol": "AFRM",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (0.47 EUR Risiko, 0.26 EUR Spread)"
+  },
+  {
+   "day": "2026-12-09",
+   "symbol": "ABBV",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (1.97 EUR Risiko, 1.30 EUR Spread)"
+  },
   {
    "day": "2026-12-08",
    "symbol": "AFRM",
@@ -5660,12 +6657,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-08 16:04:41",
- "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
+ "clock_ny": "2026-12-09 10:03:08",
+ "status": "Handel offen",
  "last_scan": {
-  "at": "15:30",
-  "hits": 49,
-  "fresh": 0,
+  "at": "10:00",
+  "hits": 64,
+  "fresh": 23,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -5715,12 +6712,12 @@
    "name": "500 EUR",
    "start": 500.0,
    "realized": -54.09,
-   "cash": 445.91,
-   "invested": 0,
-   "equity": 445.91,
-   "return_pct": -10.82,
+   "cash": 31.07,
+   "invested": 414.84,
+   "equity": 438.14,
+   "return_pct": -12.37,
    "risk_eur": 4.46,
-   "open": 0,
+   "open": 3,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -5745,12 +6742,12 @@
    "name": "5.000 EUR",
    "start": 5000.0,
    "realized": -241.64,
-   "cash": 4758.36,
-   "invested": 0,
-   "equity": 4758.36,
-   "return_pct": -4.83,
+   "cash": 59.48,
+   "invested": 4698.88,
+   "equity": 4737.21,
+   "return_pct": -5.26,
    "risk_eur": 47.58,
-   "open": 0,
+   "open": 3,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -5775,12 +6772,12 @@
    "name": "10.000 EUR",
    "start": 10000.0,
    "realized": -425.55,
-   "cash": 9574.45,
-   "invested": 0,
-   "equity": 9574.45,
-   "return_pct": -4.26,
+   "cash": 47.43,
+   "invested": 9527.02,
+   "equity": 9538.13,
+   "return_pct": -4.62,
    "risk_eur": 95.74,
-   "open": 0,
+   "open": 3,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -5858,8 +6855,8 @@
    "pf": 0.36
   }
  },
- "now_de": "09.12.2026 15:58:25",
- "now_ny": "09:58:25",
+ "now_de": "09.12.2026 16:03:50",
+ "now_ny": "10:03:50",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
