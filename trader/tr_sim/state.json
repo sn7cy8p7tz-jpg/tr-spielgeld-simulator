@@ -5372,7 +5372,7 @@
    "target": 11.2,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 10.958,
+   "last_bid": 10.984,
    "last_time": "",
    "stop_usd": 11.57,
    "target_usd": 12.17,
@@ -5434,7 +5434,7 @@
    "target": 455.98,
    "risk_eur": 41.12,
    "status": "open",
-   "last_bid": 444.05,
+   "last_bid": 442.5,
    "last_time": "",
    "stop_usd": 481.03,
    "target_usd": 497.02,
@@ -5575,7 +5575,7 @@
    "target": 59.66,
    "risk_eur": 49.3,
    "status": "open",
-   "last_bid": 57.35,
+   "last_bid": 57.36,
    "last_time": "",
    "stop_usd": 62.35,
    "target_usd": 65.17,
@@ -5640,7 +5640,7 @@
    "target": 106.99,
    "risk_eur": 49.36,
    "status": "open",
-   "last_bid": 101.26,
+   "last_bid": 101.08,
    "last_time": "",
    "stop_usd": 105.62,
    "target_usd": 115.19,
@@ -5778,7 +5778,7 @@
    "target": 76.59,
    "risk_eur": 50.0,
    "status": "open",
-   "last_bid": 75.13,
+   "last_bid": 75.19,
    "last_time": "",
    "stop_usd": 79.51,
    "target_usd": 82.75,
@@ -5976,7 +5976,7 @@
    "target": 322.86,
    "risk_eur": 43.25,
    "status": "open",
-   "last_bid": 317.5,
+   "last_bid": 317.85,
    "last_time": "",
    "stop_usd": 339.46,
    "target_usd": 351.73,
@@ -6043,7 +6043,7 @@
    "target": 161.42,
    "risk_eur": 37.42,
    "status": "open",
-   "last_bid": 158.42,
+   "last_bid": 157.98,
    "last_time": "",
    "stop_usd": 170.93,
    "target_usd": 175.97,
@@ -6174,7 +6174,7 @@
    "target": 68.57,
    "risk_eur": 49.43,
    "status": "open",
-   "last_bid": 66.81,
+   "last_bid": 66.48,
    "last_time": "",
    "stop_usd": 71.5,
    "target_usd": 74.53,
@@ -6238,8 +6238,8 @@
    "stop": 263.65,
    "target": 272.21,
    "risk_eur": 41.9,
-   "status": "open",
-   "last_bid": 264.7,
+   "status": "closed",
+   "last_bid": 263.15,
    "last_time": "",
    "stop_usd": 286.33,
    "target_usd": 295.63,
@@ -6286,7 +6286,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 263.15,
+   "exit_reason": "Stop",
+   "exit_time": "16:27:48",
+   "pnl": -48.9,
+   "r": -1.17
   },
   {
    "id": "20261209-LLY",
@@ -6308,7 +6313,7 @@
    "target": 1326.17,
    "risk_eur": 24.36,
    "status": "open",
-   "last_bid": 1305.4,
+   "last_bid": 1303.8,
    "last_time": "",
    "stop_usd": 1414.66,
    "target_usd": 1451.38,
@@ -6356,6 +6361,12 @@
   }
  ],
  "log": [
+  "09.12. 16:29:51  Kurs AAL nicht lesbar: could not convert string to float: '-'",
+  "09.12. 16:29:18  Kurs AAL nicht lesbar: could not convert string to float: '-'",
+  "09.12. 16:28:45  Kurs AAL nicht lesbar: could not convert string to float: '-'",
+  "09.12. 16:28:11  Kurs AAL nicht lesbar: could not convert string to float: '-'",
+  "09.12. 16:27:48  VERKAUF 14 IBM zu 263.15 EUR (Stop): -48.90 EUR nach Gebuehren",
+  "09.12. 16:26:40  Scan 10:25 NY: 76 Ausbrueche bisher, 1 neu",
   "09.12. 16:24:40  VERKAUF 48 CVS zu 76.84 EUR (Stop): -38.48 EUR nach Gebuehren",
   "09.12. 16:23:22  VERKAUF 12 AXP zu 288.00 EUR (Stop): -34.40 EUR nach Gebuehren",
   "09.12. 16:21:43  Scan 10:20 NY: 76 Ausbrueche bisher, 4 neu",
@@ -6549,13 +6560,7 @@
   "07.12. 17:46:29  Scan 11:45 NY: 40 Ausbrueche bisher, 0 neu",
   "07.12. 17:41:06  Scan 11:40 NY: 26 Ausbrueche bisher, 0 neu",
   "07.12. 17:36:24  Scan 11:35 NY: 39 Ausbrueche bisher, 0 neu",
-  "07.12. 17:33:32  VERKAUF 11 SHOP zu 139.40 EUR (Stop): -48.86 EUR nach Gebuehren",
-  "07.12. 17:30:53  Scan 11:30 NY: 12 Ausbrueche bisher, 0 neu",
-  "07.12. 17:26:36  Scan 11:25 NY: 40 Ausbrueche bisher, 0 neu",
-  "07.12. 17:21:23  Scan 11:20 NY: 29 Ausbrueche bisher, 0 neu",
-  "07.12. 17:19:00  VERKAUF 27 COIN zu 90.33 EUR (Ziel): +93.04 EUR nach Gebuehren",
-  "07.12. 17:16:42  Scan 11:15 NY: 40 Ausbrueche bisher, 0 neu",
-  "07.12. 17:11:16  Scan 11:10 NY: 26 Ausbrueche bisher, 0 neu"
+  "07.12. 17:33:32  VERKAUF 11 SHOP zu 139.40 EUR (Stop): -48.86 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -6686,12 +6691,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-09 10:25:09",
+ "clock_ny": "2026-12-09 10:30:23",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:20",
+  "at": "10:25",
   "hits": 76,
-  "fresh": 4,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
