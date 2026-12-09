@@ -6420,6 +6420,7 @@
   }
  ],
  "log": [
+  "09.12. 22:05:14  Cloud-Lauf beendet.",
   "09.12. 21:55:11  VERKAUF 2 LLY zu 1297.40 EUR (Glattstellen 15:55 NY): -14.80 EUR nach Gebuehren",
   "09.12. 21:55:09  VERKAUF 11 GE zu 316.65 EUR (Glattstellen 15:55 NY): +12.30 EUR nach Gebuehren",
   "09.12. 21:55:08  VERKAUF 48 DAL zu 75.10 EUR (Glattstellen 15:55 NY): +22.48 EUR nach Gebuehren",
@@ -6618,8 +6619,7 @@
   "08.12. 16:31:19  Scan 10:30 NY: 48 Ausbrueche bisher, 2 neu",
   "08.12. 16:26:16  Scan 10:25 NY: 48 Ausbrueche bisher, 5 neu",
   "08.12. 16:21:13  Scan 10:20 NY: 45 Ausbrueche bisher, 6 neu",
-  "08.12. 16:19:36  Kurs ADBE nicht lesbar: could not convert string to float: '-'",
-  "08.12. 16:19:06  Kurs ADBE nicht lesbar: could not convert string to float: '-'"
+  "08.12. 16:19:36  Kurs ADBE nicht lesbar: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -6750,8 +6750,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-09 16:04:12",
- "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
+ "clock_ny": "2026-12-09 16:04:54",
+ "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
  "last_scan": {
   "at": "14:55",
   "hits": 69,
@@ -6948,8 +6948,8 @@
    "pf": 0.3
   }
  },
- "now_de": "09.12.2026 22:04:32",
- "now_ny": "16:04:32",
+ "now_de": "09.12.2026 22:05:14",
+ "now_ny": "16:05:14",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
