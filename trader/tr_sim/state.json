@@ -5372,7 +5372,7 @@
    "target": 11.2,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 10.9,
+   "last_bid": 10.906,
    "last_time": "",
    "stop_usd": 11.57,
    "target_usd": 12.17,
@@ -5792,7 +5792,7 @@
    "target": 76.59,
    "risk_eur": 50.0,
    "status": "open",
-   "last_bid": 74.09,
+   "last_bid": 74.14,
    "last_time": "",
    "stop_usd": 79.51,
    "target_usd": 82.75,
@@ -5990,7 +5990,7 @@
    "target": 322.86,
    "risk_eur": 43.25,
    "status": "open",
-   "last_bid": 317.2,
+   "last_bid": 316.9,
    "last_time": "",
    "stop_usd": 339.46,
    "target_usd": 351.73,
@@ -6057,7 +6057,7 @@
    "target": 161.42,
    "risk_eur": 37.42,
    "status": "open",
-   "last_bid": 157.92,
+   "last_bid": 157.74,
    "last_time": "",
    "stop_usd": 170.93,
    "target_usd": 175.97,
@@ -6332,7 +6332,7 @@
    "target": 1326.17,
    "risk_eur": 24.36,
    "status": "open",
-   "last_bid": 1301.2,
+   "last_bid": 1301.0,
    "last_time": "",
    "stop_usd": 1414.66,
    "target_usd": 1451.38,
@@ -6380,6 +6380,7 @@
   }
  ],
  "log": [
+  "09.12. 18:51:31  Scan 12:50 NY: 76 Ausbrueche bisher, 2 neu",
   "09.12. 18:46:32  Scan 12:45 NY: 75 Ausbrueche bisher, 1 neu",
   "09.12. 18:41:32  Scan 12:40 NY: 74 Ausbrueche bisher, 0 neu",
   "09.12. 18:36:32  Scan 12:35 NY: 75 Ausbrueche bisher, 0 neu",
@@ -6578,8 +6579,7 @@
   "08.12. 15:21:58  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "07.12. 22:05:16  Cloud-Lauf beendet.",
   "07.12. 21:55:12  VERKAUF 20 ANET zu 175.64 EUR (Glattstellen 15:55 NY): -0.00 EUR nach Gebuehren",
-  "07.12. 21:30:40  Scan 15:30 NY: 8 Ausbrueche bisher, 0 neu",
-  "07.12. 21:26:12  Scan 15:25 NY: 33 Ausbrueche bisher, 0 neu"
+  "07.12. 21:30:40  Scan 15:30 NY: 8 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -6710,12 +6710,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-09 12:48:47",
+ "clock_ny": "2026-12-09 12:54:15",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:45",
-  "hits": 75,
-  "fresh": 1,
+  "at": "12:50",
+  "hits": 76,
+  "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
