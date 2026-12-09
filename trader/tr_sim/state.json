@@ -5372,7 +5372,7 @@
    "target": 11.2,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 10.89,
+   "last_bid": 10.906,
    "last_time": "",
    "stop_usd": 11.57,
    "target_usd": 12.17,
@@ -5434,7 +5434,7 @@
    "target": 455.98,
    "risk_eur": 41.12,
    "status": "open",
-   "last_bid": 442.45,
+   "last_bid": 442.85,
    "last_time": "",
    "stop_usd": 481.03,
    "target_usd": 497.02,
@@ -6057,7 +6057,7 @@
    "target": 161.42,
    "risk_eur": 37.42,
    "status": "open",
-   "last_bid": 157.86,
+   "last_bid": 158.0,
    "last_time": "",
    "stop_usd": 170.93,
    "target_usd": 175.97,
@@ -6332,7 +6332,7 @@
    "target": 1326.17,
    "risk_eur": 24.36,
    "status": "open",
-   "last_bid": 1301.0,
+   "last_bid": 1301.4,
    "last_time": "",
    "stop_usd": 1414.66,
    "target_usd": 1451.38,
@@ -6380,6 +6380,7 @@
   }
  ],
  "log": [
+  "09.12. 18:41:32  Scan 12:40 NY: 74 Ausbrueche bisher, 0 neu",
   "09.12. 18:36:32  Scan 12:35 NY: 75 Ausbrueche bisher, 0 neu",
   "09.12. 18:35:46  VERKAUF 16 COIN zu 98.06 EUR (Stop): -50.00 EUR nach Gebuehren",
   "09.12. 18:31:19  Scan 12:30 NY: 62 Ausbrueche bisher, 0 neu",
@@ -6578,8 +6579,7 @@
   "07.12. 21:55:12  VERKAUF 20 ANET zu 175.64 EUR (Glattstellen 15:55 NY): -0.00 EUR nach Gebuehren",
   "07.12. 21:30:40  Scan 15:30 NY: 8 Ausbrueche bisher, 0 neu",
   "07.12. 21:26:12  Scan 15:25 NY: 33 Ausbrueche bisher, 0 neu",
-  "07.12. 21:25:20  Scan 15:20 NY: 34 Ausbrueche bisher, 0 neu",
-  "07.12. 21:24:47  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar."
+  "07.12. 21:25:20  Scan 15:20 NY: 34 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -6710,11 +6710,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-09 12:37:50",
+ "clock_ny": "2026-12-09 12:43:18",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:35",
-  "hits": 75,
+  "at": "12:40",
+  "hits": 74,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
