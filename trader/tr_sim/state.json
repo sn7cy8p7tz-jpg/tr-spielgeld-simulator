@@ -5372,7 +5372,7 @@
    "target": 11.2,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 10.87,
+   "last_bid": 10.834,
    "last_time": "",
    "stop_usd": 11.57,
    "target_usd": 12.17,
@@ -5434,7 +5434,7 @@
    "target": 455.98,
    "risk_eur": 41.12,
    "status": "open",
-   "last_bid": 442.05,
+   "last_bid": 441.4,
    "last_time": "",
    "stop_usd": 481.03,
    "target_usd": 497.02,
@@ -5792,7 +5792,7 @@
    "target": 76.59,
    "risk_eur": 50.0,
    "status": "open",
-   "last_bid": 74.25,
+   "last_bid": 73.94,
    "last_time": "",
    "stop_usd": 79.51,
    "target_usd": 82.75,
@@ -5990,7 +5990,7 @@
    "target": 322.86,
    "risk_eur": 43.25,
    "status": "open",
-   "last_bid": 314.55,
+   "last_bid": 314.85,
    "last_time": "",
    "stop_usd": 339.46,
    "target_usd": 351.73,
@@ -6057,7 +6057,7 @@
    "target": 161.42,
    "risk_eur": 37.42,
    "status": "open",
-   "last_bid": 157.06,
+   "last_bid": 157.2,
    "last_time": "",
    "stop_usd": 170.93,
    "target_usd": 175.97,
@@ -6332,7 +6332,7 @@
    "target": 1326.17,
    "risk_eur": 24.36,
    "status": "open",
-   "last_bid": 1297.2,
+   "last_bid": 1298.0,
    "last_time": "",
    "stop_usd": 1414.66,
    "target_usd": 1451.38,
@@ -6380,6 +6380,7 @@
   }
  ],
  "log": [
+  "09.12. 20:46:12  Scan 14:45 NY: 70 Ausbrueche bisher, 0 neu",
   "09.12. 20:41:14  Scan 14:40 NY: 70 Ausbrueche bisher, 0 neu",
   "09.12. 20:36:39  Scan 14:35 NY: 70 Ausbrueche bisher, 0 neu",
   "09.12. 20:31:12  Scan 14:30 NY: 70 Ausbrueche bisher, 0 neu",
@@ -6578,8 +6579,7 @@
   "08.12. 16:06:10  Scan 10:05 NY: 38 Ausbrueche bisher, 4 neu",
   "08.12. 16:04:57  VERKAUF 21 ABNB zu 170.70 EUR (Stop): -34.76 EUR nach Gebuehren",
   "08.12. 16:01:37  Scan 10:00 NY: 36 Ausbrueche bisher, 10 neu",
-  "08.12. 16:00:58  VERKAUF 15 AMZN zu 237.55 EUR (Stop): -48.50 EUR nach Gebuehren",
-  "08.12. 15:57:58  VERKAUF 18 ANET zu 179.16 EUR (Stop): -50.60 EUR nach Gebuehren"
+  "08.12. 16:00:58  VERKAUF 15 AMZN zu 237.55 EUR (Stop): -48.50 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -6710,10 +6710,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-09 14:43:30",
+ "clock_ny": "2026-12-09 14:48:34",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:40",
+  "at": "14:45",
   "hits": 70,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
