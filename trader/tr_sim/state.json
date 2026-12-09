@@ -5372,7 +5372,7 @@
    "target": 11.2,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 10.964,
+   "last_bid": 10.934,
    "last_time": "",
    "stop_usd": 11.57,
    "target_usd": 12.17,
@@ -5434,7 +5434,7 @@
    "target": 455.98,
    "risk_eur": 41.12,
    "status": "open",
-   "last_bid": 443.35,
+   "last_bid": 443.1,
    "last_time": "",
    "stop_usd": 481.03,
    "target_usd": 497.02,
@@ -5792,7 +5792,7 @@
    "target": 76.59,
    "risk_eur": 50.0,
    "status": "open",
-   "last_bid": 74.43,
+   "last_bid": 74.31,
    "last_time": "",
    "stop_usd": 79.51,
    "target_usd": 82.75,
@@ -5990,7 +5990,7 @@
    "target": 322.86,
    "risk_eur": 43.25,
    "status": "open",
-   "last_bid": 315.9,
+   "last_bid": 315.0,
    "last_time": "",
    "stop_usd": 339.46,
    "target_usd": 351.73,
@@ -6332,7 +6332,7 @@
    "target": 1326.17,
    "risk_eur": 24.36,
    "status": "open",
-   "last_bid": 1299.2,
+   "last_bid": 1300.6,
    "last_time": "",
    "stop_usd": 1414.66,
    "target_usd": 1451.38,
@@ -6380,6 +6380,7 @@
   }
  ],
  "log": [
+  "09.12. 20:01:31  Scan 14:00 NY: 72 Ausbrueche bisher, 0 neu",
   "09.12. 19:56:34  Scan 13:55 NY: 72 Ausbrueche bisher, 0 neu",
   "09.12. 19:51:37  Scan 13:50 NY: 71 Ausbrueche bisher, 0 neu",
   "09.12. 19:46:12  Scan 13:45 NY: 72 Ausbrueche bisher, 0 neu",
@@ -6578,8 +6579,7 @@
   "08.12. 15:51:22  KAUF 56 IONQ zu 28.55 EUR (Brief), Stop 27.70, Ziel 30.25, Risiko 49.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 10 % / Stop 45 %, Ø -0.07 R",
   "08.12. 15:51:19  KAUF 8 IBM zu 256.60 EUR (Brief), Stop 250.65, Ziel 268.51, Risiko 49.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 0 % / Stop 12 %, Ø -0.03 R",
   "08.12. 15:51:16  KAUF 22 DOCU zu 83.90 EUR (Brief), Stop 81.77, Ziel 88.15, Risiko 48.86 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 1 % / Stop 20 %, Ø -0.00 R",
-  "08.12. 15:51:13  KAUF 208 DKNG zu 16.30 EUR (Brief), Stop 16.07, Ziel 16.76, Risiko 49.84 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 29 % / Stop 61 %, Ø +0.02 R",
-  "08.12. 15:51:10  KAUF 5 DDOG zu 175.20 EUR (Brief), Stop 165.94, Ziel 193.73, Risiko 48.30 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 0 % / Stop 6 %, Ø -0.04 R"
+  "08.12. 15:51:13  KAUF 208 DKNG zu 16.30 EUR (Brief), Stop 16.07, Ziel 16.76, Risiko 49.84 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 29 % / Stop 61 %, Ø +0.02 R"
  ],
  "rejected": [
   {
@@ -6710,10 +6710,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-09 13:59:45",
+ "clock_ny": "2026-12-09 14:05:13",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:55",
+  "at": "14:00",
   "hits": 72,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
