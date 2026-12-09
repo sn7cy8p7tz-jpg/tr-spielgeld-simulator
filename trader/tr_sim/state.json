@@ -5372,7 +5372,7 @@
    "target": 11.2,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 10.984,
+   "last_bid": 10.942,
    "last_time": "",
    "stop_usd": 11.57,
    "target_usd": 12.17,
@@ -5434,7 +5434,7 @@
    "target": 455.98,
    "risk_eur": 41.12,
    "status": "open",
-   "last_bid": 442.5,
+   "last_bid": 443.1,
    "last_time": "",
    "stop_usd": 481.03,
    "target_usd": 497.02,
@@ -5574,8 +5574,8 @@
    "stop": 57.08,
    "target": 59.66,
    "risk_eur": 49.3,
-   "status": "open",
-   "last_bid": 57.36,
+   "status": "closed",
+   "last_bid": 57.07,
    "last_time": "",
    "stop_usd": 62.35,
    "target_usd": 65.17,
@@ -5607,7 +5607,9 @@
     "500 EUR": {
      "in": true,
      "qty": 2,
-     "risk": 3.72
+     "risk": 3.72,
+     "pnl": -3.74,
+     "r": -1.01
     },
     "5.000 EUR": {
      "in": false,
@@ -5616,9 +5618,16 @@
     "10.000 EUR": {
      "in": true,
      "qty": 2,
-     "risk": 3.72
+     "risk": 3.72,
+     "pnl": -3.74,
+     "r": -1.01
     }
-   }
+   },
+   "exit": 57.07,
+   "exit_reason": "Stop",
+   "exit_time": "16:33:25",
+   "pnl": -49.85,
+   "r": -1.01
   },
   {
    "id": "20261209-COIN",
@@ -5640,7 +5649,7 @@
    "target": 106.99,
    "risk_eur": 49.36,
    "status": "open",
-   "last_bid": 101.08,
+   "last_bid": 100.52,
    "last_time": "",
    "stop_usd": 105.62,
    "target_usd": 115.19,
@@ -5778,7 +5787,7 @@
    "target": 76.59,
    "risk_eur": 50.0,
    "status": "open",
-   "last_bid": 75.19,
+   "last_bid": 74.8,
    "last_time": "",
    "stop_usd": 79.51,
    "target_usd": 82.75,
@@ -5976,7 +5985,7 @@
    "target": 322.86,
    "risk_eur": 43.25,
    "status": "open",
-   "last_bid": 317.85,
+   "last_bid": 317.05,
    "last_time": "",
    "stop_usd": 339.46,
    "target_usd": 351.73,
@@ -6174,7 +6183,7 @@
    "target": 68.57,
    "risk_eur": 49.43,
    "status": "open",
-   "last_bid": 66.48,
+   "last_bid": 66.59,
    "last_time": "",
    "stop_usd": 71.5,
    "target_usd": 74.53,
@@ -6361,6 +6370,9 @@
   }
  ],
  "log": [
+  "09.12. 16:36:25  Scan 10:35 NY: 79 Ausbrueche bisher, 2 neu",
+  "09.12. 16:33:25  VERKAUF 55 BMY zu 57.07 EUR (Stop): -49.85 EUR nach Gebuehren",
+  "09.12. 16:31:54  Scan 10:30 NY: 79 Ausbrueche bisher, 2 neu",
   "09.12. 16:29:51  Kurs AAL nicht lesbar: could not convert string to float: '-'",
   "09.12. 16:29:18  Kurs AAL nicht lesbar: could not convert string to float: '-'",
   "09.12. 16:28:45  Kurs AAL nicht lesbar: could not convert string to float: '-'",
@@ -6557,10 +6569,7 @@
   "07.12. 18:00:15  VERKAUF 64 AFRM zu 57.56 EUR (Stop): -48.72 EUR nach Gebuehren",
   "07.12. 17:56:30  Scan 11:55 NY: 40 Ausbrueche bisher, 0 neu",
   "07.12. 17:51:06  Scan 11:50 NY: 19 Ausbrueche bisher, 0 neu",
-  "07.12. 17:46:29  Scan 11:45 NY: 40 Ausbrueche bisher, 0 neu",
-  "07.12. 17:41:06  Scan 11:40 NY: 26 Ausbrueche bisher, 0 neu",
-  "07.12. 17:36:24  Scan 11:35 NY: 39 Ausbrueche bisher, 0 neu",
-  "07.12. 17:33:32  VERKAUF 11 SHOP zu 139.40 EUR (Stop): -48.86 EUR nach Gebuehren"
+  "07.12. 17:46:29  Scan 11:45 NY: 40 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -6691,12 +6700,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-09 10:30:23",
+ "clock_ny": "2026-12-09 10:35:31",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:25",
-  "hits": 76,
-  "fresh": 1,
+  "at": "10:35",
+  "hits": 79,
+  "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
