@@ -5372,7 +5372,7 @@
    "target": 11.2,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 10.882,
+   "last_bid": 10.892,
    "last_time": "",
    "stop_usd": 11.57,
    "target_usd": 12.17,
@@ -5434,7 +5434,7 @@
    "target": 455.98,
    "risk_eur": 41.12,
    "status": "open",
-   "last_bid": 443.1,
+   "last_bid": 442.85,
    "last_time": "",
    "stop_usd": 481.03,
    "target_usd": 497.02,
@@ -5792,7 +5792,7 @@
    "target": 76.59,
    "risk_eur": 50.0,
    "status": "open",
-   "last_bid": 74.03,
+   "last_bid": 73.99,
    "last_time": "",
    "stop_usd": 79.51,
    "target_usd": 82.75,
@@ -5990,7 +5990,7 @@
    "target": 322.86,
    "risk_eur": 43.25,
    "status": "open",
-   "last_bid": 316.55,
+   "last_bid": 316.65,
    "last_time": "",
    "stop_usd": 339.46,
    "target_usd": 351.73,
@@ -6057,7 +6057,7 @@
    "target": 161.42,
    "risk_eur": 37.42,
    "status": "open",
-   "last_bid": 157.92,
+   "last_bid": 157.74,
    "last_time": "",
    "stop_usd": 170.93,
    "target_usd": 175.97,
@@ -6332,7 +6332,7 @@
    "target": 1326.17,
    "risk_eur": 24.36,
    "status": "open",
-   "last_bid": 1300.8,
+   "last_bid": 1299.0,
    "last_time": "",
    "stop_usd": 1414.66,
    "target_usd": 1451.38,
@@ -6380,6 +6380,8 @@
   }
  ],
  "log": [
+  "09.12. 19:11:26  Scan 13:10 NY: 76 Ausbrueche bisher, 0 neu",
+  "09.12. 19:06:29  Scan 13:05 NY: 76 Ausbrueche bisher, 0 neu",
   "09.12. 19:01:30  Scan 13:00 NY: 76 Ausbrueche bisher, 0 neu",
   "09.12. 18:56:31  Scan 12:55 NY: 76 Ausbrueche bisher, 1 neu",
   "09.12. 18:51:31  Scan 12:50 NY: 76 Ausbrueche bisher, 2 neu",
@@ -6577,9 +6579,7 @@
   "08.12. 15:50:52  AFRM uebersprungen: Stop zu eng fuer den Spread (0.53 EUR Risiko, 0.30 EUR Spread)",
   "08.12. 15:50:51  KAUF 15 ADBE zu 203.05 EUR (Brief), Stop 200.04, Ziel 209.06, Risiko 47.15 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 6 Stk, 10.000 EUR: 11 Stk | Prognose: Ziel 5 % / Stop 41 %, Ø -0.14 R",
   "08.12. 15:50:48  KAUF 21 ABNB zu 172.26 EUR (Brief), Stop 170.71, Ziel 175.36, Risiko 34.55 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: 20 Stk, 10.000 EUR: 42 Stk | Prognose: Ziel 23 % / Stop 57 %, Ø -0.04 R",
-  "08.12. 15:50:45  Scan 09:50 NY: 26 Ausbrueche bisher, 26 neu",
-  "08.12. 15:21:58  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "07.12. 22:05:16  Cloud-Lauf beendet."
+  "08.12. 15:50:45  Scan 09:50 NY: 26 Ausbrueche bisher, 26 neu"
  ],
  "rejected": [
   {
@@ -6710,10 +6710,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-09 13:05:11",
+ "clock_ny": "2026-12-09 13:10:38",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:00",
+  "at": "13:10",
   "hits": 76,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
