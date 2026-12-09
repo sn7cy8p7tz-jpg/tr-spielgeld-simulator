@@ -5372,7 +5372,7 @@
    "target": 11.2,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 10.792,
+   "last_bid": 10.844,
    "last_time": "",
    "stop_usd": 11.57,
    "target_usd": 12.17,
@@ -5434,7 +5434,7 @@
    "target": 455.98,
    "risk_eur": 41.12,
    "status": "open",
-   "last_bid": 442.65,
+   "last_bid": 442.4,
    "last_time": "",
    "stop_usd": 481.03,
    "target_usd": 497.02,
@@ -5649,7 +5649,7 @@
    "target": 106.99,
    "risk_eur": 49.36,
    "status": "open",
-   "last_bid": 99.65,
+   "last_bid": 99.62,
    "last_time": "",
    "stop_usd": 105.62,
    "target_usd": 115.19,
@@ -5787,7 +5787,7 @@
    "target": 76.59,
    "risk_eur": 50.0,
    "status": "open",
-   "last_bid": 74.07,
+   "last_bid": 74.08,
    "last_time": "",
    "stop_usd": 79.51,
    "target_usd": 82.75,
@@ -5985,7 +5985,7 @@
    "target": 322.86,
    "risk_eur": 43.25,
    "status": "open",
-   "last_bid": 315.75,
+   "last_bid": 316.1,
    "last_time": "",
    "stop_usd": 339.46,
    "target_usd": 351.73,
@@ -6052,7 +6052,7 @@
    "target": 161.42,
    "risk_eur": 37.42,
    "status": "open",
-   "last_bid": 157.92,
+   "last_bid": 157.78,
    "last_time": "",
    "stop_usd": 170.93,
    "target_usd": 175.97,
@@ -6327,7 +6327,7 @@
    "target": 1326.17,
    "risk_eur": 24.36,
    "status": "open",
-   "last_bid": 1299.6,
+   "last_bid": 1297.8,
    "last_time": "",
    "stop_usd": 1414.66,
    "target_usd": 1451.38,
@@ -6375,6 +6375,7 @@
   }
  ],
  "log": [
+  "09.12. 17:31:32  Scan 11:30 NY: 80 Ausbrueche bisher, 0 neu",
   "09.12. 17:28:14  VERKAUF 51 HOOD zu 65.76 EUR (Stop): -50.45 EUR nach Gebuehren",
   "09.12. 17:26:40  Scan 11:25 NY: 80 Ausbrueche bisher, 0 neu",
   "09.12. 17:21:38  Scan 11:20 NY: 80 Ausbrueche bisher, 0 neu",
@@ -6573,8 +6574,7 @@
   "07.12. 18:46:22  Scan 12:45 NY: 37 Ausbrueche bisher, 0 neu",
   "07.12. 18:40:43  Scan 12:40 NY: 0 Ausbrueche bisher, 0 neu",
   "07.12. 18:36:21  Scan 12:35 NY: 38 Ausbrueche bisher, 0 neu",
-  "07.12. 18:33:54  VERKAUF 21 ABNB zu 169.30 EUR (Stop): -42.32 EUR nach Gebuehren",
-  "07.12. 18:31:14  Scan 12:30 NY: 35 Ausbrueche bisher, 0 neu"
+  "07.12. 18:33:54  VERKAUF 21 ABNB zu 169.30 EUR (Stop): -42.32 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -6705,10 +6705,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-09 11:29:06",
+ "clock_ny": "2026-12-09 11:34:23",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:25",
+  "at": "11:30",
   "hits": 80,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
