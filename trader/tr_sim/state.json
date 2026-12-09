@@ -5372,7 +5372,7 @@
    "target": 11.2,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 11.03,
+   "last_bid": 11.046,
    "last_time": "",
    "stop_usd": 11.57,
    "target_usd": 12.17,
@@ -5801,7 +5801,7 @@
    "target": 76.59,
    "risk_eur": 50.0,
    "status": "open",
-   "last_bid": 74.99,
+   "last_bid": 75.1,
    "last_time": "",
    "stop_usd": 79.51,
    "target_usd": 82.75,
@@ -5999,7 +5999,7 @@
    "target": 322.86,
    "risk_eur": 43.25,
    "status": "open",
-   "last_bid": 315.95,
+   "last_bid": 316.65,
    "last_time": "",
    "stop_usd": 339.46,
    "target_usd": 351.73,
@@ -6346,7 +6346,7 @@
    "target": 1326.17,
    "risk_eur": 24.36,
    "status": "open",
-   "last_bid": 1299.4,
+   "last_bid": 1297.4,
    "last_time": "",
    "stop_usd": 1414.66,
    "target_usd": 1451.38,
@@ -6394,14 +6394,7 @@
   }
  ],
  "log": [
-  "09.12. 21:48:48  Cloud-Lauf beendet.",
-  "09.12. 21:31:28  Scan 15:30 NY: 67 Ausbrueche bisher, 0 neu",
-  "09.12. 21:26:07  Scan 15:25 NY: 67 Ausbrueche bisher, 0 neu",
-  "09.12. 21:21:10  Scan 15:20 NY: 60 Ausbrueche bisher, 0 neu",
-  "09.12. 21:16:19  Scan 15:15 NY: 61 Ausbrueche bisher, 0 neu",
-  "09.12. 21:11:26  Scan 15:10 NY: 68 Ausbrueche bisher, 0 neu",
-  "09.12. 21:06:27  Scan 15:05 NY: 69 Ausbrueche bisher, 0 neu",
-  "09.12. 21:01:31  Scan 15:00 NY: 69 Ausbrueche bisher, 0 neu",
+  "09.12. 21:49:01  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "09.12. 20:56:07  Scan 14:55 NY: 69 Ausbrueche bisher, 0 neu",
   "09.12. 20:51:11  Scan 14:50 NY: 70 Ausbrueche bisher, 0 neu",
   "09.12. 20:50:07  VERKAUF 23 GILD zu 156.66 EUR (Stop): -40.64 EUR nach Gebuehren",
@@ -6593,7 +6586,14 @@
   "08.12. 16:41:30  Scan 10:40 NY: 48 Ausbrueche bisher, 0 neu",
   "08.12. 16:36:24  Scan 10:35 NY: 48 Ausbrueche bisher, 0 neu",
   "08.12. 16:31:19  Scan 10:30 NY: 48 Ausbrueche bisher, 2 neu",
-  "08.12. 16:26:16  Scan 10:25 NY: 48 Ausbrueche bisher, 5 neu"
+  "08.12. 16:26:16  Scan 10:25 NY: 48 Ausbrueche bisher, 5 neu",
+  "08.12. 16:21:13  Scan 10:20 NY: 45 Ausbrueche bisher, 6 neu",
+  "08.12. 16:19:36  Kurs ADBE nicht lesbar: could not convert string to float: '-'",
+  "08.12. 16:19:06  Kurs ADBE nicht lesbar: could not convert string to float: '-'",
+  "08.12. 16:17:34  VERKAUF 21 CRM zu 168.60 EUR (Stop): -47.36 EUR nach Gebuehren",
+  "08.12. 16:16:08  Scan 10:15 NY: 41 Ausbrueche bisher, 3 neu",
+  "08.12. 16:15:41  VERKAUF 7 MSFT zu 430.55 EUR (Stop): -52.40 EUR nach Gebuehren",
+  "08.12. 16:15:09  VERKAUF 67 NFLX zu 55.03 EUR (Stop): -44.21 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -6724,11 +6724,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-09 15:48:22",
- "status": "Cloud-Lauf pausiert, der naechste Lauf uebernimmt",
+ "clock_ny": "2026-12-09 15:53:46",
+ "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
  "last_scan": {
-  "at": "15:30",
-  "hits": 67,
+  "at": "14:55",
+  "hits": 69,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
