@@ -5372,7 +5372,7 @@
    "target": 11.2,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 11.0,
+   "last_bid": 10.96,
    "last_time": "",
    "stop_usd": 11.57,
    "target_usd": 12.17,
@@ -5801,7 +5801,7 @@
    "target": 76.59,
    "risk_eur": 50.0,
    "status": "open",
-   "last_bid": 74.62,
+   "last_bid": 74.59,
    "last_time": "",
    "stop_usd": 79.51,
    "target_usd": 82.75,
@@ -5999,7 +5999,7 @@
    "target": 322.86,
    "risk_eur": 43.25,
    "status": "open",
-   "last_bid": 317.1,
+   "last_bid": 316.75,
    "last_time": "",
    "stop_usd": 339.46,
    "target_usd": 351.73,
@@ -6346,7 +6346,7 @@
    "target": 1326.17,
    "risk_eur": 24.36,
    "status": "open",
-   "last_bid": 1299.6,
+   "last_bid": 1296.6,
    "last_time": "",
    "stop_usd": 1414.66,
    "target_usd": 1451.38,
@@ -6394,6 +6394,7 @@
   }
  ],
  "log": [
+  "09.12. 21:11:26  Scan 15:10 NY: 68 Ausbrueche bisher, 0 neu",
   "09.12. 21:06:27  Scan 15:05 NY: 69 Ausbrueche bisher, 0 neu",
   "09.12. 21:01:31  Scan 15:00 NY: 69 Ausbrueche bisher, 0 neu",
   "09.12. 20:56:07  Scan 14:55 NY: 69 Ausbrueche bisher, 0 neu",
@@ -6592,8 +6593,7 @@
   "08.12. 16:19:36  Kurs ADBE nicht lesbar: could not convert string to float: '-'",
   "08.12. 16:19:06  Kurs ADBE nicht lesbar: could not convert string to float: '-'",
   "08.12. 16:17:34  VERKAUF 21 CRM zu 168.60 EUR (Stop): -47.36 EUR nach Gebuehren",
-  "08.12. 16:16:08  Scan 10:15 NY: 41 Ausbrueche bisher, 3 neu",
-  "08.12. 16:15:41  VERKAUF 7 MSFT zu 430.55 EUR (Stop): -52.40 EUR nach Gebuehren"
+  "08.12. 16:16:08  Scan 10:15 NY: 41 Ausbrueche bisher, 3 neu"
  ],
  "rejected": [
   {
@@ -6724,11 +6724,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-09 15:09:51",
+ "clock_ny": "2026-12-09 15:15:13",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:05",
-  "hits": 69,
+  "at": "15:10",
+  "hits": 68,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -6781,8 +6781,8 @@
    "realized": -61.35,
    "cash": 296.89,
    "invested": 141.76,
-   "equity": 438.89,
-   "return_pct": -12.22,
+   "equity": 438.37,
+   "return_pct": -12.33,
    "risk_eur": 4.39,
    "open": 1,
    "cfg": {
@@ -6811,8 +6811,8 @@
    "realized": -268.54,
    "cash": 2110.08,
    "invested": 2621.38,
-   "equity": 4771.08,
-   "return_pct": -4.58,
+   "equity": 4761.4,
+   "return_pct": -4.77,
    "risk_eur": 47.31,
    "open": 1,
    "cfg": {
@@ -6841,8 +6841,8 @@
    "realized": -476.74,
    "cash": 4129.92,
    "invested": 5393.34,
-   "equity": 9606.92,
-   "return_pct": -3.93,
+   "equity": 9587.0,
+   "return_pct": -4.13,
    "risk_eur": 95.23,
    "open": 1,
    "cfg": {
@@ -6922,8 +6922,8 @@
    "pf": 0.25
   }
  },
- "now_de": "09.12.2026 21:10:17",
- "now_ny": "15:10:17",
+ "now_de": "09.12.2026 21:15:39",
+ "now_ny": "15:15:39",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
