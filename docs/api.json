@@ -5372,7 +5372,7 @@
    "target": 11.2,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 10.906,
+   "last_bid": 10.9,
    "last_time": "",
    "stop_usd": 11.57,
    "target_usd": 12.17,
@@ -5434,7 +5434,7 @@
    "target": 455.98,
    "risk_eur": 41.12,
    "status": "open",
-   "last_bid": 442.85,
+   "last_bid": 442.6,
    "last_time": "",
    "stop_usd": 481.03,
    "target_usd": 497.02,
@@ -6057,7 +6057,7 @@
    "target": 161.42,
    "risk_eur": 37.42,
    "status": "open",
-   "last_bid": 158.0,
+   "last_bid": 157.92,
    "last_time": "",
    "stop_usd": 170.93,
    "target_usd": 175.97,
@@ -6332,7 +6332,7 @@
    "target": 1326.17,
    "risk_eur": 24.36,
    "status": "open",
-   "last_bid": 1301.4,
+   "last_bid": 1301.2,
    "last_time": "",
    "stop_usd": 1414.66,
    "target_usd": 1451.38,
@@ -6380,6 +6380,7 @@
   }
  ],
  "log": [
+  "09.12. 18:46:32  Scan 12:45 NY: 75 Ausbrueche bisher, 1 neu",
   "09.12. 18:41:32  Scan 12:40 NY: 74 Ausbrueche bisher, 0 neu",
   "09.12. 18:36:32  Scan 12:35 NY: 75 Ausbrueche bisher, 0 neu",
   "09.12. 18:35:46  VERKAUF 16 COIN zu 98.06 EUR (Stop): -50.00 EUR nach Gebuehren",
@@ -6578,8 +6579,7 @@
   "07.12. 22:05:16  Cloud-Lauf beendet.",
   "07.12. 21:55:12  VERKAUF 20 ANET zu 175.64 EUR (Glattstellen 15:55 NY): -0.00 EUR nach Gebuehren",
   "07.12. 21:30:40  Scan 15:30 NY: 8 Ausbrueche bisher, 0 neu",
-  "07.12. 21:26:12  Scan 15:25 NY: 33 Ausbrueche bisher, 0 neu",
-  "07.12. 21:25:20  Scan 15:20 NY: 34 Ausbrueche bisher, 0 neu"
+  "07.12. 21:26:12  Scan 15:25 NY: 33 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -6710,12 +6710,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-09 12:43:18",
+ "clock_ny": "2026-12-09 12:48:47",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:40",
-  "hits": 74,
-  "fresh": 0,
+  "at": "12:45",
+  "hits": 75,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -6767,8 +6767,8 @@
    "realized": -61.35,
    "cash": 296.89,
    "invested": 141.76,
-   "equity": 437.66,
-   "return_pct": -12.47,
+   "equity": 437.59,
+   "return_pct": -12.48,
    "risk_eur": 4.39,
    "open": 1,
    "cfg": {
@@ -6797,8 +6797,8 @@
    "realized": -246.34,
    "cash": 346.48,
    "invested": 4407.18,
-   "equity": 4755.14,
-   "return_pct": -4.9,
+   "equity": 4752.68,
+   "return_pct": -4.95,
    "risk_eur": 47.54,
    "open": 2,
    "cfg": {
@@ -6827,8 +6827,8 @@
    "realized": -429.29,
    "cash": 160.57,
    "invested": 9410.14,
-   "equity": 9575.4,
-   "return_pct": -4.25,
+   "equity": 9570.17,
+   "return_pct": -4.3,
    "risk_eur": 95.71,
    "open": 2,
    "cfg": {
@@ -6908,8 +6908,8 @@
    "pf": 0.27
   }
  },
- "now_de": "09.12.2026 18:43:47",
- "now_ny": "12:43:47",
+ "now_de": "09.12.2026 18:49:16",
+ "now_ny": "12:49:16",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
