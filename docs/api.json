@@ -6748,7 +6748,7 @@
    "target": 11.63,
    "risk_eur": 49.99,
    "status": "open",
-   "last_bid": 11.156,
+   "last_bid": 11.134,
    "last_time": "",
    "stop_usd": 11.98,
    "target_usd": 12.52,
@@ -7484,6 +7484,7 @@
   }
  ],
  "log": [
+  "10.12. 18:11:02  Scan 12:10 NY: 20 Ausbrueche bisher, 0 neu",
   "10.12. 18:06:01  Scan 12:05 NY: 21 Ausbrueche bisher, 0 neu",
   "10.12. 18:01:00  Scan 12:00 NY: 21 Ausbrueche bisher, 1 neu",
   "10.12. 17:55:37  Scan 11:55 NY: 12 Ausbrueche bisher, 1 neu",
@@ -7682,8 +7683,7 @@
   "08.12. 21:55:11  VERKAUF 5 CRWD zu 235.90 EUR (Glattstellen 15:55 NY): -29.25 EUR nach Gebuehren",
   "08.12. 21:55:10  VERKAUF 15 ADBE zu 202.35 EUR (Glattstellen 15:55 NY): -12.50 EUR nach Gebuehren",
   "08.12. 21:31:10  Scan 15:30 NY: 49 Ausbrueche bisher, 0 neu",
-  "08.12. 21:26:14  Scan 15:25 NY: 50 Ausbrueche bisher, 0 neu",
-  "08.12. 21:21:22  Scan 15:20 NY: 41 Ausbrueche bisher, 0 neu"
+  "08.12. 21:26:14  Scan 15:25 NY: 50 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -7838,11 +7838,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 12:07:04",
+ "clock_ny": "2026-12-10 12:12:26",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:05",
-  "hits": 21,
+  "at": "12:10",
+  "hits": 20,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -7895,8 +7895,8 @@
    "realized": -69.86,
    "cash": 282.34,
    "invested": 147.8,
-   "equity": 426.37,
-   "return_pct": -14.73,
+   "equity": 426.09,
+   "return_pct": -14.78,
    "risk_eur": 4.3,
    "open": 1,
    "cfg": {
@@ -8036,8 +8036,8 @@
    "pf": 0.22
   }
  },
- "now_de": "10.12.2026 18:07:26",
- "now_ny": "12:07:26",
+ "now_de": "10.12.2026 18:12:48",
+ "now_ny": "12:12:48",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
