@@ -7491,6 +7491,7 @@
   }
  ],
  "log": [
+  "10.12. 18:20:35  Scan 12:20 NY: 5 Ausbrueche bisher, 0 neu",
   "10.12. 18:17:06  VERKAUF 279 AAL zu 11.11 EUR (Stop): -51.66 EUR nach Gebuehren",
   "10.12. 18:16:02  Scan 12:15 NY: 20 Ausbrueche bisher, 0 neu",
   "10.12. 18:11:02  Scan 12:10 NY: 20 Ausbrueche bisher, 0 neu",
@@ -7689,8 +7690,7 @@
   "08.12. 21:55:15  VERKAUF 8 IBM zu 262.65 EUR (Glattstellen 15:55 NY): +46.40 EUR nach Gebuehren",
   "08.12. 21:55:14  VERKAUF 5 DDOG zu 173.60 EUR (Glattstellen 15:55 NY): -10.00 EUR nach Gebuehren",
   "08.12. 21:55:12  VERKAUF 24 CSCO zu 108.04 EUR (Glattstellen 15:55 NY): +36.40 EUR nach Gebuehren",
-  "08.12. 21:55:11  VERKAUF 5 CRWD zu 235.90 EUR (Glattstellen 15:55 NY): -29.25 EUR nach Gebuehren",
-  "08.12. 21:55:10  VERKAUF 15 ADBE zu 202.35 EUR (Glattstellen 15:55 NY): -12.50 EUR nach Gebuehren"
+  "08.12. 21:55:11  VERKAUF 5 CRWD zu 235.90 EUR (Glattstellen 15:55 NY): -29.25 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -7845,11 +7845,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 12:17:46",
+ "clock_ny": "2026-12-10 12:22:55",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:15",
-  "hits": 20,
+  "at": "12:20",
+  "hits": 5,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
