@@ -7491,6 +7491,7 @@
   }
  ],
  "log": [
+  "10.12. 21:30:56  Scan 15:30 NY: 19 Ausbrueche bisher, 0 neu",
   "10.12. 21:25:34  Scan 15:25 NY: 2 Ausbrueche bisher, 0 neu",
   "10.12. 21:20:50  Scan 15:20 NY: 19 Ausbrueche bisher, 0 neu",
   "10.12. 21:15:49  Scan 15:15 NY: 18 Ausbrueche bisher, 0 neu",
@@ -7689,8 +7690,7 @@
   "09.12. 16:28:45  Kurs AAL nicht lesbar: could not convert string to float: '-'",
   "09.12. 16:28:11  Kurs AAL nicht lesbar: could not convert string to float: '-'",
   "09.12. 16:27:48  VERKAUF 14 IBM zu 263.15 EUR (Stop): -48.90 EUR nach Gebuehren",
-  "09.12. 16:26:40  Scan 10:25 NY: 76 Ausbrueche bisher, 1 neu",
-  "09.12. 16:24:40  VERKAUF 48 CVS zu 76.84 EUR (Stop): -38.48 EUR nach Gebuehren"
+  "09.12. 16:26:40  Scan 10:25 NY: 76 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -7845,11 +7845,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 15:25:30",
+ "clock_ny": "2026-12-10 15:30:36",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:25",
-  "hits": 2,
+  "at": "15:30",
+  "hits": 19,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -8043,8 +8043,8 @@
    "pf": 0.21
   }
  },
- "now_de": "10.12.2026 21:25:54",
- "now_ny": "15:25:54",
+ "now_de": "10.12.2026 21:31:16",
+ "now_ny": "15:31:16",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
