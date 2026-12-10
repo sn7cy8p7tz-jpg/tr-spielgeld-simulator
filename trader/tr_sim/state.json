@@ -6438,7 +6438,7 @@
    "target": 335.68,
    "risk_eur": 47.95,
    "status": "open",
-   "last_bid": 316.25,
+   "last_bid": 313.6,
    "last_time": "",
    "stop_usd": 332.63,
    "target_usd": 362.39,
@@ -6508,8 +6508,8 @@
    "stop": 42.79,
    "target": 45.65,
    "risk_eur": 49.75,
-   "status": "open",
-   "last_bid": 43.36,
+   "status": "closed",
+   "last_bid": 42.585,
    "last_time": "",
    "stop_usd": 45.73,
    "target_usd": 48.79,
@@ -6548,19 +6548,30 @@
     "500 EUR": {
      "in": true,
      "qty": 2,
-     "risk": 3.91
+     "risk": 3.91,
+     "pnl": -4.32,
+     "r": -1.1
     },
     "5.000 EUR": {
      "in": true,
      "qty": 47,
-     "risk": 46.88
+     "risk": 46.88,
+     "pnl": -56.52,
+     "r": -1.21
     },
     "10.000 EUR": {
      "in": true,
      "qty": 98,
-     "risk": 95.59
+     "risk": 95.59,
+     "pnl": -115.68,
+     "r": -1.21
     }
-   }
+   },
+   "exit": 42.585,
+   "exit_reason": "Stop",
+   "exit_time": "16:05:59",
+   "pnl": -60.0,
+   "r": -1.21
   },
   {
    "id": "20261210-SNOW",
@@ -6582,7 +6593,7 @@
    "target": 299.16,
    "risk_eur": 48.06,
    "status": "open",
-   "last_bid": 284.5,
+   "last_bid": 285.0,
    "last_time": "",
    "stop_usd": 299.73,
    "target_usd": 320.91,
@@ -6648,7 +6659,7 @@
    "target": 344.12,
    "risk_eur": 46.3,
    "status": "open",
-   "last_bid": 332.25,
+   "last_bid": 331.6,
    "last_time": "",
    "stop_usd": 353.02,
    "target_usd": 367.21,
@@ -6714,7 +6725,7 @@
    "target": 11.63,
    "risk_eur": 49.99,
    "status": "open",
-   "last_bid": 11.248,
+   "last_bid": 11.294,
    "last_time": "",
    "stop_usd": 11.98,
    "target_usd": 12.52,
@@ -6779,8 +6790,8 @@
    "stop": 182.84,
    "target": 195.25,
    "risk_eur": 47.54,
-   "status": "open",
-   "last_bid": 184.36,
+   "status": "closed",
+   "last_bid": 182.02,
    "last_time": "",
    "stop_usd": 196.27,
    "target_usd": 209.59,
@@ -6823,7 +6834,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 182.02,
+   "exit_reason": "Stop",
+   "exit_time": "16:03:05",
+   "pnl": -56.56,
+   "r": -1.19
   },
   {
    "id": "20261210-QBTS",
@@ -6844,8 +6860,8 @@
    "stop": 9.2,
    "target": 9.93,
    "risk_eur": 49.97,
-   "status": "open",
-   "last_bid": 9.32,
+   "status": "closed",
+   "last_bid": 9.11,
    "last_time": "",
    "stop_usd": 9.82,
    "target_usd": 10.6,
@@ -6877,7 +6893,9 @@
     "500 EUR": {
      "in": true,
      "qty": 9,
-     "risk": 4.21
+     "risk": 4.21,
+     "pnl": -5.02,
+     "r": -1.19
     },
     "5.000 EUR": {
      "in": false,
@@ -6887,7 +6905,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 9.11,
+   "exit_reason": "Stop",
+   "exit_time": "16:06:04",
+   "pnl": -67.52,
+   "r": -1.35
   },
   {
    "id": "20261210-RGTI",
@@ -6908,8 +6931,8 @@
    "stop": 10.54,
    "target": 11.25,
    "risk_eur": 49.84,
-   "status": "open",
-   "last_bid": 10.686,
+   "status": "closed",
+   "last_bid": 10.502,
    "last_time": "",
    "stop_usd": 11.21,
    "target_usd": 11.96,
@@ -6946,7 +6969,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 10.502,
+   "exit_reason": "Stop",
+   "exit_time": "16:06:05",
+   "pnl": -57.48,
+   "r": -1.15
   },
   {
    "id": "20261210-RIOT",
@@ -6968,7 +6996,7 @@
    "target": 18.11,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 17.36,
+   "last_bid": 17.162,
    "last_time": "",
    "stop_usd": 18.36,
    "target_usd": 19.44,
@@ -7033,7 +7061,7 @@
    "target": 439.94,
    "risk_eur": 42.08,
    "status": "open",
-   "last_bid": 418.35,
+   "last_bid": 415.25,
    "last_time": "",
    "stop_usd": 440.1,
    "target_usd": 472.38,
@@ -7092,7 +7120,7 @@
    "target": 77.73,
    "risk_eur": 38.75,
    "status": "open",
-   "last_bid": 75.92,
+   "last_bid": 75.68,
    "last_time": "",
    "stop_usd": 81.44,
    "target_usd": 83.87,
@@ -7159,7 +7187,7 @@
    "target": 180.27,
    "risk_eur": 47.28,
    "status": "open",
-   "last_bid": 173.8,
+   "last_bid": 172.8,
    "last_time": "",
    "stop_usd": 184.91,
    "target_usd": 194.06,
@@ -7217,8 +7245,8 @@
    "stop": 29.47,
    "target": 31.36,
    "risk_eur": 49.88,
-   "status": "open",
-   "last_bid": 30.05,
+   "status": "closed",
+   "last_bid": 29.39,
    "last_time": "",
    "stop_usd": 31.76,
    "target_usd": 33.8,
@@ -7262,10 +7290,26 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 29.39,
+   "exit_reason": "Stop",
+   "exit_time": "16:06:12",
+   "pnl": -55.96,
+   "r": -1.12
   }
  ],
  "log": [
+  "10.12. 16:06:35  Scan 10:05 NY: 15 Ausbrueche bisher, 0 neu",
+  "10.12. 16:06:12  VERKAUF 76 IONQ zu 29.39 EUR (Stop): -55.96 EUR nach Gebuehren",
+  "10.12. 16:06:05  VERKAUF 201 RGTI zu 10.50 EUR (Stop): -57.48 EUR nach Gebuehren",
+  "10.12. 16:06:04  VERKAUF 195 QBTS zu 9.11 EUR (Stop): -67.52 EUR nach Gebuehren",
+  "10.12. 16:06:00  Kurs SNOW nicht lesbar: could not convert string to float: '-'",
+  "10.12. 16:05:59  VERKAUF 50 CRWV zu 42.59 EUR (Stop): -60.00 EUR nach Gebuehren",
+  "10.12. 16:05:26  Kurs SNOW nicht lesbar: could not convert string to float: '-'",
+  "10.12. 16:04:50  Kurs SNOW nicht lesbar: could not convert string to float: '-'",
+  "10.12. 16:04:15  Kurs SNOW nicht lesbar: could not convert string to float: '-'",
+  "10.12. 16:03:39  Kurs SNOW nicht lesbar: could not convert string to float: '-'",
+  "10.12. 16:03:05  VERKAUF 11 ANET zu 182.02 EUR (Stop): -56.56 EUR nach Gebuehren",
   "10.12. 16:01:22  KAUF 76 IONQ zu 30.10 EUR (Brief), Stop 29.47, Ziel 31.36, Risiko 49.88 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 22 % / Stop 57 %, Ø -0.03 R",
   "10.12. 16:01:18  KAUF 16 DDOG zu 174.60 EUR (Brief), Stop 171.77, Ziel 180.27, Risiko 47.28 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 18 % / Stop 57 %, Ø -0.10 R",
   "10.12. 16:01:14  KAUF 49 DAL zu 76.23 EUR (Brief), Stop 75.48, Ziel 77.73, Risiko 38.75 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 18 % / Stop 56 %, Ø -0.05 R",
@@ -7454,18 +7498,7 @@
   "08.12. 18:26:05  Scan 12:25 NY: 52 Ausbrueche bisher, 1 neu",
   "08.12. 18:21:24  Scan 12:20 NY: 52 Ausbrueche bisher, 1 neu",
   "08.12. 18:16:14  Scan 12:15 NY: 51 Ausbrueche bisher, 0 neu",
-  "08.12. 18:11:04  Scan 12:10 NY: 51 Ausbrueche bisher, 0 neu",
-  "08.12. 18:06:23  Scan 12:05 NY: 51 Ausbrueche bisher, 2 neu",
-  "08.12. 18:01:13  Scan 12:00 NY: 51 Ausbrueche bisher, 2 neu",
-  "08.12. 17:56:03  Scan 11:55 NY: 43 Ausbrueche bisher, 0 neu",
-  "08.12. 17:51:24  Scan 11:50 NY: 49 Ausbrueche bisher, 1 neu",
-  "08.12. 17:46:16  Scan 11:45 NY: 47 Ausbrueche bisher, 0 neu",
-  "08.12. 17:41:09  Scan 11:40 NY: 48 Ausbrueche bisher, 0 neu",
-  "08.12. 17:36:28  Scan 11:35 NY: 47 Ausbrueche bisher, 0 neu",
-  "08.12. 17:33:37  VERKAUF 208 DKNG zu 16.05 EUR (Stop): -54.00 EUR nach Gebuehren",
-  "08.12. 17:31:15  Scan 11:30 NY: 48 Ausbrueche bisher, 0 neu",
-  "08.12. 17:26:19  Scan 11:25 NY: 48 Ausbrueche bisher, 0 neu",
-  "08.12. 17:25:45  Kurs CSCO nicht lesbar: could not convert string to float: '-'"
+  "08.12. 18:11:04  Scan 12:10 NY: 51 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -7620,12 +7653,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 10:00:30",
+ "clock_ny": "2026-12-10 10:05:57",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:00",
-  "hits": 16,
-  "fresh": 5,
+  "at": "10:05",
+  "hits": 15,
+  "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
