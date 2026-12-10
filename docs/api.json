@@ -7491,6 +7491,7 @@
   }
  ],
  "log": [
+  "10.12. 22:05:02  Cloud-Lauf beendet.",
   "10.12. 21:46:54  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "10.12. 21:10:47  Scan 15:10 NY: 18 Ausbrueche bisher, 0 neu",
   "10.12. 21:05:47  Scan 15:05 NY: 19 Ausbrueche bisher, 0 neu",
@@ -7689,8 +7690,7 @@
   "09.12. 16:27:48  VERKAUF 14 IBM zu 263.15 EUR (Stop): -48.90 EUR nach Gebuehren",
   "09.12. 16:26:40  Scan 10:25 NY: 76 Ausbrueche bisher, 1 neu",
   "09.12. 16:24:40  VERKAUF 48 CVS zu 76.84 EUR (Stop): -38.48 EUR nach Gebuehren",
-  "09.12. 16:23:22  VERKAUF 12 AXP zu 288.00 EUR (Stop): -34.40 EUR nach Gebuehren",
-  "09.12. 16:21:43  Scan 10:20 NY: 76 Ausbrueche bisher, 4 neu"
+  "09.12. 16:23:22  VERKAUF 12 AXP zu 288.00 EUR (Stop): -34.40 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -7845,8 +7845,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 16:01:41",
- "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
+ "clock_ny": "2026-12-10 16:04:42",
+ "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
  "last_scan": {
   "at": "15:10",
   "hits": 18,
@@ -8043,8 +8043,8 @@
    "pf": 0.21
   }
  },
- "now_de": "10.12.2026 22:02:01",
- "now_ny": "16:02:01",
+ "now_de": "10.12.2026 22:05:02",
+ "now_ny": "16:05:02",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
