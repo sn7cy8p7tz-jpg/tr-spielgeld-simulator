@@ -7491,6 +7491,7 @@
   }
  ],
  "log": [
+  "10.12. 20:56:02  Scan 14:55 NY: 19 Ausbrueche bisher, 0 neu",
   "10.12. 20:50:59  Scan 14:50 NY: 19 Ausbrueche bisher, 0 neu",
   "10.12. 20:45:58  Scan 14:45 NY: 14 Ausbrueche bisher, 0 neu",
   "10.12. 20:41:00  Scan 14:40 NY: 19 Ausbrueche bisher, 0 neu",
@@ -7689,8 +7690,7 @@
   "09.12. 16:20:54  VERKAUF 17 FSLR zu 135.00 EUR (Stop): -49.60 EUR nach Gebuehren",
   "09.12. 16:20:53  VERKAUF 173 ENPH zu 19.06 EUR (Stop): -63.93 EUR nach Gebuehren",
   "09.12. 16:20:15  VERKAUF 4 GS zu 745.40 EUR (Stop): -41.20 EUR nach Gebuehren",
-  "09.12. 16:16:48  Scan 10:15 NY: 75 Ausbrueche bisher, 10 neu",
-  "09.12. 16:11:53  Scan 10:10 NY: 74 Ausbrueche bisher, 10 neu"
+  "09.12. 16:16:48  Scan 10:15 NY: 75 Ausbrueche bisher, 10 neu"
  ],
  "rejected": [
   {
@@ -7845,10 +7845,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 14:54:19",
+ "clock_ny": "2026-12-10 14:59:23",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:50",
+  "at": "14:55",
   "hits": 19,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
@@ -8043,8 +8043,8 @@
    "pf": 0.21
   }
  },
- "now_de": "10.12.2026 20:54:39",
- "now_ny": "14:54:39",
+ "now_de": "10.12.2026 20:59:43",
+ "now_ny": "14:59:43",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
