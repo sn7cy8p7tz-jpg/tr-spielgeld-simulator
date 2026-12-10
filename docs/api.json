@@ -7491,6 +7491,7 @@
   }
  ],
  "log": [
+  "10.12. 20:41:00  Scan 14:40 NY: 19 Ausbrueche bisher, 0 neu",
   "10.12. 20:36:00  Scan 14:35 NY: 20 Ausbrueche bisher, 0 neu",
   "10.12. 20:30:57  Scan 14:30 NY: 20 Ausbrueche bisher, 0 neu",
   "10.12. 20:25:35  Scan 14:25 NY: 5 Ausbrueche bisher, 0 neu",
@@ -7689,8 +7690,7 @@
   "09.12. 16:16:48  Scan 10:15 NY: 75 Ausbrueche bisher, 10 neu",
   "09.12. 16:11:53  Scan 10:10 NY: 74 Ausbrueche bisher, 10 neu",
   "09.12. 16:06:58  Scan 10:05 NY: 67 Ausbrueche bisher, 6 neu",
-  "09.12. 16:02:06  Scan 10:00 NY: 64 Ausbrueche bisher, 23 neu",
-  "09.12. 16:00:03  KAUF 2 LLY zu 1303.80 EUR (Brief), Stop 1292.62, Ziel 1326.17, Risiko 24.36 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 18 % / Stop 60 %, Ø -0.16 R"
+  "09.12. 16:02:06  Scan 10:00 NY: 64 Ausbrueche bisher, 23 neu"
  ],
  "rejected": [
   {
@@ -7845,11 +7845,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 14:38:20",
+ "clock_ny": "2026-12-10 14:43:41",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:35",
-  "hits": 20,
+  "at": "14:40",
+  "hits": 19,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -8043,8 +8043,8 @@
    "pf": 0.21
   }
  },
- "now_de": "10.12.2026 20:38:40",
- "now_ny": "14:38:40",
+ "now_de": "10.12.2026 20:44:01",
+ "now_ny": "14:44:01",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
