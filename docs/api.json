@@ -7491,6 +7491,7 @@
   }
  ],
  "log": [
+  "10.12. 18:25:57  Scan 12:25 NY: 17 Ausbrueche bisher, 0 neu",
   "10.12. 18:20:35  Scan 12:20 NY: 5 Ausbrueche bisher, 0 neu",
   "10.12. 18:17:06  VERKAUF 279 AAL zu 11.11 EUR (Stop): -51.66 EUR nach Gebuehren",
   "10.12. 18:16:02  Scan 12:15 NY: 20 Ausbrueche bisher, 0 neu",
@@ -7689,8 +7690,7 @@
   "08.12. 21:55:16  VERKAUF 56 IONQ zu 28.52 EUR (Glattstellen 15:55 NY): -3.96 EUR nach Gebuehren",
   "08.12. 21:55:15  VERKAUF 8 IBM zu 262.65 EUR (Glattstellen 15:55 NY): +46.40 EUR nach Gebuehren",
   "08.12. 21:55:14  VERKAUF 5 DDOG zu 173.60 EUR (Glattstellen 15:55 NY): -10.00 EUR nach Gebuehren",
-  "08.12. 21:55:12  VERKAUF 24 CSCO zu 108.04 EUR (Glattstellen 15:55 NY): +36.40 EUR nach Gebuehren",
-  "08.12. 21:55:11  VERKAUF 5 CRWD zu 235.90 EUR (Glattstellen 15:55 NY): -29.25 EUR nach Gebuehren"
+  "08.12. 21:55:12  VERKAUF 24 CSCO zu 108.04 EUR (Glattstellen 15:55 NY): +36.40 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -7845,11 +7845,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 12:22:55",
+ "clock_ny": "2026-12-10 12:27:57",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:20",
-  "hits": 5,
+  "at": "12:25",
+  "hits": 17,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -8043,8 +8043,8 @@
    "pf": 0.21
   }
  },
- "now_de": "10.12.2026 18:23:15",
- "now_ny": "12:23:15",
+ "now_de": "10.12.2026 18:28:17",
+ "now_ny": "12:28:17",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
