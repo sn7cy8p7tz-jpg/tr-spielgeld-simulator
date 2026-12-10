@@ -7491,6 +7491,7 @@
   }
  ],
  "log": [
+  "10.12. 21:15:49  Scan 15:15 NY: 18 Ausbrueche bisher, 0 neu",
   "10.12. 21:10:47  Scan 15:10 NY: 18 Ausbrueche bisher, 0 neu",
   "10.12. 21:05:47  Scan 15:05 NY: 19 Ausbrueche bisher, 0 neu",
   "10.12. 21:01:03  Scan 15:00 NY: 19 Ausbrueche bisher, 0 neu",
@@ -7689,8 +7690,7 @@
   "09.12. 16:26:40  Scan 10:25 NY: 76 Ausbrueche bisher, 1 neu",
   "09.12. 16:24:40  VERKAUF 48 CVS zu 76.84 EUR (Stop): -38.48 EUR nach Gebuehren",
   "09.12. 16:23:22  VERKAUF 12 AXP zu 288.00 EUR (Stop): -34.40 EUR nach Gebuehren",
-  "09.12. 16:21:43  Scan 10:20 NY: 76 Ausbrueche bisher, 4 neu",
-  "09.12. 16:20:54  VERKAUF 17 FSLR zu 135.00 EUR (Stop): -49.60 EUR nach Gebuehren"
+  "09.12. 16:21:43  Scan 10:20 NY: 76 Ausbrueche bisher, 4 neu"
  ],
  "rejected": [
   {
@@ -7845,10 +7845,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 15:15:07",
+ "clock_ny": "2026-12-10 15:20:09",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:10",
+  "at": "15:15",
   "hits": 18,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
@@ -8043,8 +8043,8 @@
    "pf": 0.21
   }
  },
- "now_de": "10.12.2026 21:15:27",
- "now_ny": "15:15:27",
+ "now_de": "10.12.2026 21:20:29",
+ "now_ny": "15:20:29",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
