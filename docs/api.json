@@ -6748,7 +6748,7 @@
    "target": 11.63,
    "risk_eur": 49.99,
    "status": "open",
-   "last_bid": 11.232,
+   "last_bid": 11.212,
    "last_time": "",
    "stop_usd": 11.98,
    "target_usd": 12.52,
@@ -7088,8 +7088,8 @@
    "stop": 409.88,
    "target": 439.94,
    "risk_eur": 42.08,
-   "status": "open",
-   "last_bid": 410.0,
+   "status": "closed",
+   "last_bid": 409.35,
    "last_time": "",
    "stop_usd": 440.1,
    "target_usd": 472.38,
@@ -7126,7 +7126,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 409.35,
+   "exit_reason": "Stop",
+   "exit_time": "16:30:21",
+   "pnl": -44.2,
+   "r": -1.05
   },
   {
    "id": "20261210-DAL",
@@ -7354,8 +7359,8 @@
    "stop": 186.8,
    "target": 199.94,
    "risk_eur": 45.8,
-   "status": "open",
-   "last_bid": 187.12,
+   "status": "closed",
+   "last_bid": 186.58,
    "last_time": "",
    "stop_usd": 201.21,
    "target_usd": 215.37,
@@ -7401,7 +7406,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 186.58,
+   "exit_reason": "Stop",
+   "exit_time": "16:28:22",
+   "pnl": -48.0,
+   "r": -1.05
   },
   {
    "id": "20261210-CCL",
@@ -7422,8 +7432,8 @@
    "stop": 26.99,
    "target": 27.68,
    "risk_eur": 33.51,
-   "status": "open",
-   "last_bid": 27.02,
+   "status": "closed",
+   "last_bid": 26.99,
    "last_time": "",
    "stop_usd": 29.33,
    "target_usd": 30.08,
@@ -7465,10 +7475,19 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 26.99,
+   "exit_reason": "Stop",
+   "exit_time": "16:30:45",
+   "pnl": -33.51,
+   "r": -1.0
   }
  ],
  "log": [
+  "10.12. 16:31:05  Scan 10:30 NY: 20 Ausbrueche bisher, 0 neu",
+  "10.12. 16:30:45  VERKAUF 137 CCL zu 26.99 EUR (Stop): -33.51 EUR nach Gebuehren",
+  "10.12. 16:30:21  VERKAUF 4 APP zu 409.35 EUR (Stop): -44.20 EUR nach Gebuehren",
+  "10.12. 16:28:22  VERKAUF 10 ADBE zu 186.58 EUR (Stop): -48.00 EUR nach Gebuehren",
   "10.12. 16:27:26  VERKAUF 141 RIOT zu 17.09 EUR (Stop): -50.79 EUR nach Gebuehren",
   "10.12. 16:27:01  VERKAUF 16 DDOG zu 171.40 EUR (Stop): -53.20 EUR nach Gebuehren",
   "10.12. 16:26:32  VERKAUF 49 DAL zu 75.42 EUR (Stop): -41.69 EUR nach Gebuehren",
@@ -7664,11 +7683,7 @@
   "08.12. 19:46:12  Scan 13:45 NY: 48 Ausbrueche bisher, 0 neu",
   "08.12. 19:41:32  Scan 13:40 NY: 49 Ausbrueche bisher, 0 neu",
   "08.12. 19:36:17  Scan 13:35 NY: 49 Ausbrueche bisher, 0 neu",
-  "08.12. 19:31:08  Scan 13:30 NY: 50 Ausbrueche bisher, 0 neu",
-  "08.12. 19:26:26  Scan 13:25 NY: 50 Ausbrueche bisher, 0 neu",
-  "08.12. 19:21:16  Scan 13:20 NY: 50 Ausbrueche bisher, 1 neu",
-  "08.12. 19:16:07  Scan 13:15 NY: 50 Ausbrueche bisher, 1 neu",
-  "08.12. 19:11:26  Scan 13:10 NY: 50 Ausbrueche bisher, 1 neu"
+  "08.12. 19:31:08  Scan 13:30 NY: 50 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -7823,25 +7838,25 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 10:27:24",
+ "clock_ny": "2026-12-10 10:32:50",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:25",
-  "hits": 19,
+  "at": "10:30",
+  "hits": 20,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 101,
+  "n": 104,
   "wins": 18,
-  "winrate": 17.8,
+  "winrate": 17.3,
   "targets": 4,
-  "stops": 68,
+  "stops": 71,
   "flat": 29,
-  "pnl": -2474.7,
-  "fees": 202.0,
-  "avg_r": -0.64,
-  "pf": 0.23
+  "pnl": -2600.41,
+  "fees": 208.0,
+  "avg_r": -0.66,
+  "pf": 0.22
  },
  "konten": [
   {
@@ -7880,8 +7895,8 @@
    "realized": -69.86,
    "cash": 282.34,
    "invested": 147.8,
-   "equity": 427.36,
-   "return_pct": -14.53,
+   "equity": 427.1,
+   "return_pct": -14.58,
    "risk_eur": 4.3,
    "open": 1,
    "cfg": {
@@ -7966,27 +7981,27 @@
   }
  ],
  "forecast_eval": {
-  "n": 101,
+  "n": 104,
   "pred_target": 14.0,
-  "real_target": 4.0,
-  "pred_stop": 44.6,
-  "real_stop": 67.3,
+  "real_target": 3.8,
+  "pred_stop": 44.3,
+  "real_stop": 68.3,
   "pred_r": -0.03,
-  "real_r": -0.64,
+  "real_r": -0.66,
   "buckets": [
    {
     "range": "0–20 %",
-    "n": 69,
-    "pred": 8.4,
-    "real": 4.3,
-    "pnl": -1483.94
+    "n": 71,
+    "pred": 8.3,
+    "real": 4.2,
+    "pnl": -1576.14
    },
    {
     "range": "20–30 %",
-    "n": 27,
-    "pred": 25.0,
-    "real": 3.7,
-    "pnl": -866.14
+    "n": 28,
+    "pred": 25.1,
+    "real": 3.6,
+    "pnl": -899.65
    },
    {
     "range": "30–40 %",
@@ -7997,32 +8012,32 @@
    }
   ],
   "tm_pos": {
-   "n": 37,
+   "n": 38,
    "wins": 7,
-   "winrate": 18.9,
+   "winrate": 18.4,
    "targets": 1,
-   "stops": 22,
+   "stops": 23,
    "flat": 14,
-   "pnl": -801.57,
-   "fees": 74.0,
-   "avg_r": -0.63,
-   "pf": 0.22
+   "pnl": -835.08,
+   "fees": 76.0,
+   "avg_r": -0.64,
+   "pf": 0.21
   },
   "tm_neg": {
-   "n": 64,
+   "n": 66,
    "wins": 11,
-   "winrate": 17.2,
+   "winrate": 16.7,
    "targets": 3,
-   "stops": 46,
+   "stops": 48,
    "flat": 15,
-   "pnl": -1673.13,
-   "fees": 128.0,
-   "avg_r": -0.65,
-   "pf": 0.23
+   "pnl": -1765.33,
+   "fees": 132.0,
+   "avg_r": -0.66,
+   "pf": 0.22
   }
  },
- "now_de": "10.12.2026 16:27:51",
- "now_ny": "10:27:51",
+ "now_de": "10.12.2026 16:33:12",
+ "now_ny": "10:33:12",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
