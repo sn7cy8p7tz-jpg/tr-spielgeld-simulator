@@ -7491,6 +7491,7 @@
   }
  ],
  "log": [
+  "10.12. 21:46:42  Cloud-Lauf beendet.",
   "10.12. 21:30:56  Scan 15:30 NY: 19 Ausbrueche bisher, 0 neu",
   "10.12. 21:25:34  Scan 15:25 NY: 2 Ausbrueche bisher, 0 neu",
   "10.12. 21:20:50  Scan 15:20 NY: 19 Ausbrueche bisher, 0 neu",
@@ -7689,8 +7690,7 @@
   "09.12. 16:29:18  Kurs AAL nicht lesbar: could not convert string to float: '-'",
   "09.12. 16:28:45  Kurs AAL nicht lesbar: could not convert string to float: '-'",
   "09.12. 16:28:11  Kurs AAL nicht lesbar: could not convert string to float: '-'",
-  "09.12. 16:27:48  VERKAUF 14 IBM zu 263.15 EUR (Stop): -48.90 EUR nach Gebuehren",
-  "09.12. 16:26:40  Scan 10:25 NY: 76 Ausbrueche bisher, 1 neu"
+  "09.12. 16:27:48  VERKAUF 14 IBM zu 263.15 EUR (Stop): -48.90 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -7845,8 +7845,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 15:46:01",
- "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
+ "clock_ny": "2026-12-10 15:46:21",
+ "status": "Cloud-Lauf pausiert, der naechste Lauf uebernimmt",
  "last_scan": {
   "at": "15:30",
   "hits": 19,
