@@ -7491,6 +7491,7 @@
   }
  ],
  "log": [
+  "10.12. 18:45:41  Scan 12:45 NY: 15 Ausbrueche bisher, 0 neu",
   "10.12. 18:40:44  Scan 12:40 NY: 18 Ausbrueche bisher, 0 neu",
   "10.12. 18:36:04  Scan 12:35 NY: 17 Ausbrueche bisher, 0 neu",
   "10.12. 18:31:01  Scan 12:30 NY: 17 Ausbrueche bisher, 0 neu",
@@ -7689,8 +7690,7 @@
   "09.12. 15:59:01  Scan 09:55 NY: 60 Ausbrueche bisher, 60 neu",
   "09.12. 15:58:25  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "08.12. 22:05:01  Cloud-Lauf beendet.",
-  "08.12. 21:55:17  VERKAUF 3 NET zu 347.40 EUR (Glattstellen 15:55 NY): -26.30 EUR nach Gebuehren",
-  "08.12. 21:55:16  VERKAUF 56 IONQ zu 28.52 EUR (Glattstellen 15:55 NY): -3.96 EUR nach Gebuehren"
+  "08.12. 21:55:17  VERKAUF 3 NET zu 347.40 EUR (Glattstellen 15:55 NY): -26.30 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -7845,11 +7845,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 12:43:25",
+ "clock_ny": "2026-12-10 12:48:41",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:40",
-  "hits": 18,
+  "at": "12:45",
+  "hits": 15,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
