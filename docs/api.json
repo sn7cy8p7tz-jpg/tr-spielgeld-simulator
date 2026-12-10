@@ -7491,6 +7491,7 @@
   }
  ],
  "log": [
+  "10.12. 19:50:56  Scan 13:50 NY: 20 Ausbrueche bisher, 0 neu",
   "10.12. 19:45:36  Scan 13:45 NY: 12 Ausbrueche bisher, 0 neu",
   "10.12. 19:40:44  Scan 13:40 NY: 20 Ausbrueche bisher, 0 neu",
   "10.12. 19:36:03  Scan 13:35 NY: 21 Ausbrueche bisher, 0 neu",
@@ -7689,8 +7690,7 @@
   "09.12. 15:59:45  KAUF 23 GILD zu 158.34 EUR (Brief), Stop 156.80, Ziel 161.42, Risiko 37.42 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 12 % / Stop 47 %, Ø -0.07 R",
   "09.12. 15:59:41  KAUF 11 GE zu 315.35 EUR (Brief), Stop 311.60, Ziel 322.86, Risiko 43.25 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 12 % / Stop 40 %, Ø +0.07 R",
   "09.12. 15:59:38  KAUF 17 FSLR zu 137.80 EUR (Brief), Stop 135.01, Ziel 143.38, Risiko 49.43 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 9 % / Stop 48 %, Ø -0.14 R",
-  "09.12. 15:59:34  KAUF 173 ENPH zu 19.42 EUR (Brief), Stop 19.14, Ziel 19.97, Risiko 49.75 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 65 %, Ø -0.06 R",
-  "09.12. 15:59:30  KAUF 48 DAL zu 74.59 EUR (Brief), Stop 73.59, Ziel 76.59, Risiko 50.00 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 9 % / Stop 45 %, Ø -0.07 R"
+  "09.12. 15:59:34  KAUF 173 ENPH zu 19.42 EUR (Brief), Stop 19.14, Ziel 19.97, Risiko 49.75 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 65 %, Ø -0.06 R"
  ],
  "rejected": [
   {
@@ -7845,11 +7845,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 13:46:36",
+ "clock_ny": "2026-12-10 13:51:56",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:45",
-  "hits": 12,
+  "at": "13:50",
+  "hits": 20,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -8043,8 +8043,8 @@
    "pf": 0.21
   }
  },
- "now_de": "10.12.2026 19:46:56",
- "now_ny": "13:46:56",
+ "now_de": "10.12.2026 19:52:16",
+ "now_ny": "13:52:16",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
