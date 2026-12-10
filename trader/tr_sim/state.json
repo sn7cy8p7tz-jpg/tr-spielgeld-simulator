@@ -7010,7 +7010,7 @@
    "target": 18.11,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 17.234,
+   "last_bid": 17.182,
    "last_time": "",
    "stop_usd": 18.36,
    "target_usd": 19.44,
@@ -7075,7 +7075,7 @@
    "target": 439.94,
    "risk_eur": 42.08,
    "status": "open",
-   "last_bid": 417.2,
+   "last_bid": 415.0,
    "last_time": "",
    "stop_usd": 440.1,
    "target_usd": 472.38,
@@ -7134,7 +7134,7 @@
    "target": 77.73,
    "risk_eur": 38.75,
    "status": "open",
-   "last_bid": 75.86,
+   "last_bid": 76.27,
    "last_time": "",
    "stop_usd": 81.44,
    "target_usd": 83.87,
@@ -7201,7 +7201,7 @@
    "target": 180.27,
    "risk_eur": 47.28,
    "status": "open",
-   "last_bid": 172.4,
+   "last_bid": 172.2,
    "last_time": "",
    "stop_usd": 184.91,
    "target_usd": 194.06,
@@ -7331,7 +7331,7 @@
    "target": 199.94,
    "risk_eur": 45.8,
    "status": "open",
-   "last_bid": 190.6,
+   "last_bid": 188.9,
    "last_time": "",
    "stop_usd": 201.21,
    "target_usd": 215.37,
@@ -7378,9 +7378,75 @@
      "note": "schon 3 Trades heute"
     }
    }
+  },
+  {
+   "id": "20261210-CCL",
+   "day": "2026-12-10",
+   "symbol": "CCL",
+   "name": "CARNIVAL CORP. LTD DL-,01",
+   "isin": "BMG2004J1036",
+   "ls_id": 4692040,
+   "link": "/de/aktie/4692040",
+   "signal_at": "10:15 AM",
+   "signal_usd": 29.58,
+   "or_high": 29.51,
+   "or_low": 29.15,
+   "qty": 137,
+   "entry": 27.22,
+   "entry_time": "16:16:00",
+   "spread_entry": 0.05,
+   "stop": 26.99,
+   "target": 27.68,
+   "risk_eur": 33.51,
+   "status": "open",
+   "last_bid": 27.29,
+   "last_time": "",
+   "stop_usd": 29.33,
+   "target_usd": 30.08,
+   "forecast": {
+    "p_target": 0.2788,
+    "p_stop": 0.5357,
+    "p_neither": 0.1855,
+    "avg_r": 0.109,
+    "hist_triggered": 37,
+    "hist_target": 7,
+    "hist_stop": 14,
+    "hist_avg_r": 0.152,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 27.9 % vs stop first 53.6 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [
+     "earnings"
+    ],
+    "top": [
+     "Carnival (CCL) Heads Into Earnings With Record Bookings And An Undervalued Narrative",
+     "Carnival (CCL) Stock Still Looks Reasonable With 42% Upside"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "10.12. 16:16:00  KAUF 137 CCL zu 27.22 EUR (Brief), Stop 26.99, Ziel 27.68, Risiko 33.51 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 28 % / Stop 54 %, Ø +0.11 R",
+  "10.12. 16:15:57  Scan 10:15 NY: 20 Ausbrueche bisher, 4 neu",
   "10.12. 16:11:24  KAUF 10 ADBE zu 191.18 EUR (Brief), Stop 186.80, Ziel 199.94, Risiko 45.80 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 0 % / Stop 15 %, Ø -0.12 R",
   "10.12. 16:11:21  Scan 10:10 NY: 17 Ausbrueche bisher, 1 neu",
   "10.12. 16:10:50  VERKAUF 5 AVGO zu 308.00 EUR (Stop): -48.50 EUR nach Gebuehren",
@@ -7578,9 +7644,7 @@
   "08.12. 18:56:28  Scan 12:55 NY: 49 Ausbrueche bisher, 0 neu",
   "08.12. 18:51:17  Scan 12:50 NY: 50 Ausbrueche bisher, 0 neu",
   "08.12. 18:46:09  Scan 12:45 NY: 50 Ausbrueche bisher, 0 neu",
-  "08.12. 18:41:27  Scan 12:40 NY: 51 Ausbrueche bisher, 0 neu",
-  "08.12. 18:36:20  Scan 12:35 NY: 52 Ausbrueche bisher, 0 neu",
-  "08.12. 18:31:12  Scan 12:30 NY: 51 Ausbrueche bisher, 0 neu"
+  "08.12. 18:41:27  Scan 12:40 NY: 51 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -7735,12 +7799,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 10:11:44",
+ "clock_ny": "2026-12-10 10:16:50",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:10",
-  "hits": 17,
-  "fresh": 1,
+  "at": "10:15",
+  "hits": 20,
+  "fresh": 4,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
