@@ -6601,8 +6601,8 @@
    "stop": 279.42,
    "target": 299.16,
    "risk_eur": 48.06,
-   "status": "open",
-   "last_bid": 281.0,
+   "status": "closed",
+   "last_bid": 279.0,
    "last_time": "",
    "stop_usd": 299.73,
    "target_usd": 320.91,
@@ -6639,14 +6639,23 @@
     "5.000 EUR": {
      "in": true,
      "qty": 5,
-     "risk": 34.9
+     "risk": 34.9,
+     "pnl": -37.0,
+     "r": -1.06
     },
     "10.000 EUR": {
      "in": true,
      "qty": 7,
-     "risk": 48.06
+     "risk": 48.06,
+     "pnl": -51.0,
+     "r": -1.06
     }
-   }
+   },
+   "exit": 279.0,
+   "exit_reason": "Stop",
+   "exit_time": "16:18:26",
+   "pnl": -51.0,
+   "r": -1.06
   },
   {
    "id": "20261210-TSLA",
@@ -6739,7 +6748,7 @@
    "target": 11.63,
    "risk_eur": 49.99,
    "status": "open",
-   "last_bid": 11.336,
+   "last_bid": 11.348,
    "last_time": "",
    "stop_usd": 11.98,
    "target_usd": 12.52,
@@ -7010,7 +7019,7 @@
    "target": 18.11,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 17.182,
+   "last_bid": 17.192,
    "last_time": "",
    "stop_usd": 18.36,
    "target_usd": 19.44,
@@ -7075,7 +7084,7 @@
    "target": 439.94,
    "risk_eur": 42.08,
    "status": "open",
-   "last_bid": 415.0,
+   "last_bid": 413.95,
    "last_time": "",
    "stop_usd": 440.1,
    "target_usd": 472.38,
@@ -7134,7 +7143,7 @@
    "target": 77.73,
    "risk_eur": 38.75,
    "status": "open",
-   "last_bid": 76.27,
+   "last_bid": 76.05,
    "last_time": "",
    "stop_usd": 81.44,
    "target_usd": 83.87,
@@ -7201,7 +7210,7 @@
    "target": 180.27,
    "risk_eur": 47.28,
    "status": "open",
-   "last_bid": 172.2,
+   "last_bid": 172.8,
    "last_time": "",
    "stop_usd": 184.91,
    "target_usd": 194.06,
@@ -7331,7 +7340,7 @@
    "target": 199.94,
    "risk_eur": 45.8,
    "status": "open",
-   "last_bid": 188.9,
+   "last_bid": 188.0,
    "last_time": "",
    "stop_usd": 201.21,
    "target_usd": 215.37,
@@ -7399,7 +7408,7 @@
    "target": 27.68,
    "risk_eur": 33.51,
    "status": "open",
-   "last_bid": 27.29,
+   "last_bid": 27.24,
    "last_time": "",
    "stop_usd": 29.33,
    "target_usd": 30.08,
@@ -7445,6 +7454,8 @@
   }
  ],
  "log": [
+  "10.12. 16:21:25  Scan 10:20 NY: 20 Ausbrueche bisher, 3 neu",
+  "10.12. 16:18:26  VERKAUF 7 SNOW zu 279.00 EUR (Stop): -51.00 EUR nach Gebuehren",
   "10.12. 16:16:00  KAUF 137 CCL zu 27.22 EUR (Brief), Stop 26.99, Ziel 27.68, Risiko 33.51 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 28 % / Stop 54 %, Ø +0.11 R",
   "10.12. 16:15:57  Scan 10:15 NY: 20 Ausbrueche bisher, 4 neu",
   "10.12. 16:11:24  KAUF 10 ADBE zu 191.18 EUR (Brief), Stop 186.80, Ziel 199.94, Risiko 45.80 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 0 % / Stop 15 %, Ø -0.12 R",
@@ -7642,9 +7653,7 @@
   "08.12. 19:06:16  Scan 13:05 NY: 51 Ausbrueche bisher, 1 neu",
   "08.12. 19:01:07  Scan 13:00 NY: 50 Ausbrueche bisher, 0 neu",
   "08.12. 18:56:28  Scan 12:55 NY: 49 Ausbrueche bisher, 0 neu",
-  "08.12. 18:51:17  Scan 12:50 NY: 50 Ausbrueche bisher, 0 neu",
-  "08.12. 18:46:09  Scan 12:45 NY: 50 Ausbrueche bisher, 0 neu",
-  "08.12. 18:41:27  Scan 12:40 NY: 51 Ausbrueche bisher, 0 neu"
+  "08.12. 18:51:17  Scan 12:50 NY: 50 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -7799,12 +7808,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 10:16:50",
+ "clock_ny": "2026-12-10 10:22:14",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:15",
+  "at": "10:20",
   "hits": 20,
-  "fresh": 4,
+  "fresh": 3,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
