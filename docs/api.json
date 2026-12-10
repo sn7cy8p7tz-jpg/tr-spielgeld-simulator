@@ -6747,8 +6747,8 @@
    "stop": 11.12,
    "target": 11.63,
    "risk_eur": 49.99,
-   "status": "open",
-   "last_bid": 11.134,
+   "status": "closed",
+   "last_bid": 11.114,
    "last_time": "",
    "stop_usd": 11.98,
    "target_usd": 12.52,
@@ -6782,7 +6782,9 @@
     "500 EUR": {
      "in": true,
      "qty": 13,
-     "risk": 4.24
+     "risk": 4.24,
+     "pnl": -4.31,
+     "r": -1.02
     },
     "5.000 EUR": {
      "in": false,
@@ -6792,7 +6794,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 11.114,
+   "exit_reason": "Stop",
+   "exit_time": "18:17:06",
+   "pnl": -51.66,
+   "r": -1.03
   },
   {
    "id": "20261210-ANET",
@@ -7484,6 +7491,8 @@
   }
  ],
  "log": [
+  "10.12. 18:17:06  VERKAUF 279 AAL zu 11.11 EUR (Stop): -51.66 EUR nach Gebuehren",
+  "10.12. 18:16:02  Scan 12:15 NY: 20 Ausbrueche bisher, 0 neu",
   "10.12. 18:11:02  Scan 12:10 NY: 20 Ausbrueche bisher, 0 neu",
   "10.12. 18:06:01  Scan 12:05 NY: 21 Ausbrueche bisher, 0 neu",
   "10.12. 18:01:00  Scan 12:00 NY: 21 Ausbrueche bisher, 1 neu",
@@ -7681,9 +7690,7 @@
   "08.12. 21:55:14  VERKAUF 5 DDOG zu 173.60 EUR (Glattstellen 15:55 NY): -10.00 EUR nach Gebuehren",
   "08.12. 21:55:12  VERKAUF 24 CSCO zu 108.04 EUR (Glattstellen 15:55 NY): +36.40 EUR nach Gebuehren",
   "08.12. 21:55:11  VERKAUF 5 CRWD zu 235.90 EUR (Glattstellen 15:55 NY): -29.25 EUR nach Gebuehren",
-  "08.12. 21:55:10  VERKAUF 15 ADBE zu 202.35 EUR (Glattstellen 15:55 NY): -12.50 EUR nach Gebuehren",
-  "08.12. 21:31:10  Scan 15:30 NY: 49 Ausbrueche bisher, 0 neu",
-  "08.12. 21:26:14  Scan 15:25 NY: 50 Ausbrueche bisher, 0 neu"
+  "08.12. 21:55:10  VERKAUF 15 ADBE zu 202.35 EUR (Glattstellen 15:55 NY): -12.50 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -7838,25 +7845,25 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 12:12:26",
+ "clock_ny": "2026-12-10 12:17:46",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:10",
+  "at": "12:15",
   "hits": 20,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 104,
+  "n": 105,
   "wins": 18,
-  "winrate": 17.3,
+  "winrate": 17.1,
   "targets": 4,
-  "stops": 71,
+  "stops": 72,
   "flat": 29,
-  "pnl": -2600.41,
-  "fees": 208.0,
+  "pnl": -2652.07,
+  "fees": 210.0,
   "avg_r": -0.66,
-  "pf": 0.22
+  "pf": 0.21
  },
  "konten": [
   {
@@ -7892,13 +7899,13 @@
   {
    "name": "500 EUR",
    "start": 500.0,
-   "realized": -69.86,
-   "cash": 282.34,
-   "invested": 147.8,
-   "equity": 426.09,
-   "return_pct": -14.78,
-   "risk_eur": 4.3,
-   "open": 1,
+   "realized": -74.17,
+   "cash": 425.83,
+   "invested": 0,
+   "equity": 425.83,
+   "return_pct": -14.83,
+   "risk_eur": 4.26,
+   "open": 0,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -7907,14 +7914,14 @@
     "startkapital_eur": 500
    },
    "stats": {
-    "n": 20,
+    "n": 21,
     "wins": 1,
-    "winrate": 5.0,
+    "winrate": 4.8,
     "targets": 1,
-    "stops": 16,
+    "stops": 17,
     "flat": 3,
-    "pnl": -69.86,
-    "fees": 40.0,
+    "pnl": -74.17,
+    "fees": 42.0,
     "avg_r": -0.89,
     "pf": 0.01
    }
@@ -7981,20 +7988,20 @@
   }
  ],
  "forecast_eval": {
-  "n": 104,
-  "pred_target": 14.0,
+  "n": 105,
+  "pred_target": 13.9,
   "real_target": 3.8,
-  "pred_stop": 44.3,
-  "real_stop": 68.3,
+  "pred_stop": 44.4,
+  "real_stop": 68.6,
   "pred_r": -0.03,
   "real_r": -0.66,
   "buckets": [
    {
     "range": "0–20 %",
-    "n": 71,
+    "n": 72,
     "pred": 8.3,
     "real": 4.2,
-    "pnl": -1576.14
+    "pnl": -1627.8
    },
    {
     "range": "20–30 %",
@@ -8024,20 +8031,20 @@
    "pf": 0.21
   },
   "tm_neg": {
-   "n": 66,
+   "n": 67,
    "wins": 11,
-   "winrate": 16.7,
+   "winrate": 16.4,
    "targets": 3,
-   "stops": 48,
+   "stops": 49,
    "flat": 15,
-   "pnl": -1765.33,
-   "fees": 132.0,
-   "avg_r": -0.66,
-   "pf": 0.22
+   "pnl": -1816.99,
+   "fees": 134.0,
+   "avg_r": -0.67,
+   "pf": 0.21
   }
  },
- "now_de": "10.12.2026 18:12:48",
- "now_ny": "12:12:48",
+ "now_de": "10.12.2026 18:18:06",
+ "now_ny": "12:18:06",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
