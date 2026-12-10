@@ -7484,6 +7484,7 @@
   }
  ],
  "log": [
+  "10.12. 17:55:37  Scan 11:55 NY: 12 Ausbrueche bisher, 1 neu",
   "10.12. 17:50:47  Scan 11:50 NY: 20 Ausbrueche bisher, 0 neu",
   "10.12. 17:46:09  Scan 11:45 NY: 20 Ausbrueche bisher, 0 neu",
   "10.12. 17:41:08  Scan 11:40 NY: 20 Ausbrueche bisher, 0 neu",
@@ -7682,8 +7683,7 @@
   "08.12. 21:26:14  Scan 15:25 NY: 50 Ausbrueche bisher, 0 neu",
   "08.12. 21:21:22  Scan 15:20 NY: 41 Ausbrueche bisher, 0 neu",
   "08.12. 21:16:33  Scan 15:15 NY: 50 Ausbrueche bisher, 2 neu",
-  "08.12. 21:13:09  Scan 15:10 NY: 48 Ausbrueche bisher, 1 neu",
-  "08.12. 21:12:22  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar."
+  "08.12. 21:13:09  Scan 15:10 NY: 48 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -7838,12 +7838,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 11:51:28",
+ "clock_ny": "2026-12-10 11:56:39",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:50",
-  "hits": 20,
-  "fresh": 0,
+  "at": "11:55",
+  "hits": 12,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -8036,8 +8036,8 @@
    "pf": 0.22
   }
  },
- "now_de": "10.12.2026 17:51:49",
- "now_ny": "11:51:49",
+ "now_de": "10.12.2026 17:57:01",
+ "now_ny": "11:57:01",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
