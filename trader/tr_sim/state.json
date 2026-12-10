@@ -7491,6 +7491,7 @@
   }
  ],
  "log": [
+  "10.12. 19:20:49  Scan 13:20 NY: 19 Ausbrueche bisher, 1 neu",
   "10.12. 19:15:49  Scan 13:15 NY: 19 Ausbrueche bisher, 0 neu",
   "10.12. 19:10:46  Scan 13:10 NY: 20 Ausbrueche bisher, 0 neu",
   "10.12. 19:05:45  Scan 13:05 NY: 17 Ausbrueche bisher, 1 neu",
@@ -7689,8 +7690,7 @@
   "09.12. 15:59:23  KAUF 16 COIN zu 101.06 EUR (Brief), Stop 98.10, Ziel 106.99, Risiko 49.36 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 4 % / Stop 37 %, Ø -0.14 R",
   "09.12. 15:59:19  KAUF 55 BMY zu 57.94 EUR (Brief), Stop 57.08, Ziel 59.66, Risiko 49.30 EUR, 200 EUR: nein, 500 EUR: 2 Stk, 5.000 EUR: nein, 10.000 EUR: 2 Stk | Prognose: Ziel 1 % / Stop 29 %, Ø -0.08 R",
   "09.12. 15:59:15  KAUF 12 AXP zu 290.70 EUR (Brief), Stop 288.09, Ziel 295.92, Risiko 33.32 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 1 Stk, 10.000 EUR: nein | Prognose: Ziel 8 % / Stop 46 %, Ø -0.12 R",
-  "09.12. 15:59:12  KAUF 8 AMGN zu 446.20 EUR (Brief), Stop 441.31, Ziel 455.98, Risiko 41.12 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 4 Stk, 10.000 EUR: 9 Stk | Prognose: Ziel 7 % / Stop 38 %, Ø -0.03 R",
-  "09.12. 15:59:08  AFRM uebersprungen: Stop zu eng fuer den Spread (0.47 EUR Risiko, 0.26 EUR Spread)"
+  "09.12. 15:59:12  KAUF 8 AMGN zu 446.20 EUR (Brief), Stop 441.31, Ziel 455.98, Risiko 41.12 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 4 Stk, 10.000 EUR: 9 Stk | Prognose: Ziel 7 % / Stop 38 %, Ø -0.03 R"
  ],
  "rejected": [
   {
@@ -7845,12 +7845,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 13:19:49",
+ "clock_ny": "2026-12-10 13:25:09",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:15",
+  "at": "13:20",
   "hits": 19,
-  "fresh": 0,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
