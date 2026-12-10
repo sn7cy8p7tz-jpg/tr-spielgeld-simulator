@@ -6748,7 +6748,7 @@
    "target": 11.63,
    "risk_eur": 49.99,
    "status": "open",
-   "last_bid": 11.348,
+   "last_bid": 11.232,
    "last_time": "",
    "stop_usd": 11.98,
    "target_usd": 12.52,
@@ -7018,8 +7018,8 @@
    "stop": 17.1,
    "target": 18.11,
    "risk_eur": 49.94,
-   "status": "open",
-   "last_bid": 17.192,
+   "status": "closed",
+   "last_bid": 17.094,
    "last_time": "",
    "stop_usd": 18.36,
    "target_usd": 19.44,
@@ -7062,7 +7062,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 17.094,
+   "exit_reason": "Stop",
+   "exit_time": "16:27:26",
+   "pnl": -50.79,
+   "r": -1.02
   },
   {
    "id": "20261210-APP",
@@ -7084,7 +7089,7 @@
    "target": 439.94,
    "risk_eur": 42.08,
    "status": "open",
-   "last_bid": 413.95,
+   "last_bid": 410.0,
    "last_time": "",
    "stop_usd": 440.1,
    "target_usd": 472.38,
@@ -7142,8 +7147,8 @@
    "stop": 75.48,
    "target": 77.73,
    "risk_eur": 38.75,
-   "status": "open",
-   "last_bid": 76.05,
+   "status": "closed",
+   "last_bid": 75.42,
    "last_time": "",
    "stop_usd": 81.44,
    "target_usd": 83.87,
@@ -7188,7 +7193,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 75.42,
+   "exit_reason": "Stop",
+   "exit_time": "16:26:32",
+   "pnl": -41.69,
+   "r": -1.08
   },
   {
    "id": "20261210-DDOG",
@@ -7209,8 +7219,8 @@
    "stop": 171.77,
    "target": 180.27,
    "risk_eur": 47.28,
-   "status": "open",
-   "last_bid": 172.8,
+   "status": "closed",
+   "last_bid": 171.4,
    "last_time": "",
    "stop_usd": 184.91,
    "target_usd": 194.06,
@@ -7247,7 +7257,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 171.4,
+   "exit_reason": "Stop",
+   "exit_time": "16:27:01",
+   "pnl": -53.2,
+   "r": -1.13
   },
   {
    "id": "20261210-IONQ",
@@ -7340,7 +7355,7 @@
    "target": 199.94,
    "risk_eur": 45.8,
    "status": "open",
-   "last_bid": 188.0,
+   "last_bid": 187.12,
    "last_time": "",
    "stop_usd": 201.21,
    "target_usd": 215.37,
@@ -7408,7 +7423,7 @@
    "target": 27.68,
    "risk_eur": 33.51,
    "status": "open",
-   "last_bid": 27.24,
+   "last_bid": 27.02,
    "last_time": "",
    "stop_usd": 29.33,
    "target_usd": 30.08,
@@ -7454,6 +7469,10 @@
   }
  ],
  "log": [
+  "10.12. 16:27:26  VERKAUF 141 RIOT zu 17.09 EUR (Stop): -50.79 EUR nach Gebuehren",
+  "10.12. 16:27:01  VERKAUF 16 DDOG zu 171.40 EUR (Stop): -53.20 EUR nach Gebuehren",
+  "10.12. 16:26:32  VERKAUF 49 DAL zu 75.42 EUR (Stop): -41.69 EUR nach Gebuehren",
+  "10.12. 16:26:07  Scan 10:25 NY: 19 Ausbrueche bisher, 0 neu",
   "10.12. 16:21:25  Scan 10:20 NY: 20 Ausbrueche bisher, 3 neu",
   "10.12. 16:18:26  VERKAUF 7 SNOW zu 279.00 EUR (Stop): -51.00 EUR nach Gebuehren",
   "10.12. 16:16:00  KAUF 137 CCL zu 27.22 EUR (Brief), Stop 26.99, Ziel 27.68, Risiko 33.51 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 28 % / Stop 54 %, Ø +0.11 R",
@@ -7649,11 +7668,7 @@
   "08.12. 19:26:26  Scan 13:25 NY: 50 Ausbrueche bisher, 0 neu",
   "08.12. 19:21:16  Scan 13:20 NY: 50 Ausbrueche bisher, 1 neu",
   "08.12. 19:16:07  Scan 13:15 NY: 50 Ausbrueche bisher, 1 neu",
-  "08.12. 19:11:26  Scan 13:10 NY: 50 Ausbrueche bisher, 1 neu",
-  "08.12. 19:06:16  Scan 13:05 NY: 51 Ausbrueche bisher, 1 neu",
-  "08.12. 19:01:07  Scan 13:00 NY: 50 Ausbrueche bisher, 0 neu",
-  "08.12. 18:56:28  Scan 12:55 NY: 49 Ausbrueche bisher, 0 neu",
-  "08.12. 18:51:17  Scan 12:50 NY: 50 Ausbrueche bisher, 0 neu"
+  "08.12. 19:11:26  Scan 13:10 NY: 50 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -7808,12 +7823,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 10:22:14",
+ "clock_ny": "2026-12-10 10:27:24",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:20",
-  "hits": 20,
-  "fresh": 3,
+  "at": "10:25",
+  "hits": 19,
+  "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
