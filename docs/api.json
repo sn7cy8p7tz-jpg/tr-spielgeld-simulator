@@ -7484,6 +7484,7 @@
   }
  ],
  "log": [
+  "10.12. 17:05:48  Scan 11:05 NY: 12 Ausbrueche bisher, 0 neu",
   "10.12. 17:00:56  Scan 11:00 NY: 21 Ausbrueche bisher, 0 neu",
   "10.12. 16:55:57  Scan 10:55 NY: 18 Ausbrueche bisher, 0 neu",
   "10.12. 16:50:58  Scan 10:50 NY: 21 Ausbrueche bisher, 1 neu",
@@ -7682,8 +7683,7 @@
   "08.12. 20:21:04  Scan 14:20 NY: 51 Ausbrueche bisher, 0 neu",
   "08.12. 20:16:09  Scan 14:15 NY: 51 Ausbrueche bisher, 1 neu",
   "08.12. 20:11:27  Scan 14:10 NY: 50 Ausbrueche bisher, 1 neu",
-  "08.12. 20:06:18  Scan 14:05 NY: 49 Ausbrueche bisher, 1 neu",
-  "08.12. 20:01:10  Scan 14:00 NY: 49 Ausbrueche bisher, 1 neu"
+  "08.12. 20:06:18  Scan 14:05 NY: 49 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -7838,11 +7838,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 11:04:07",
+ "clock_ny": "2026-12-10 11:09:20",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:00",
-  "hits": 21,
+  "at": "11:05",
+  "hits": 12,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -8036,8 +8036,8 @@
    "pf": 0.22
   }
  },
- "now_de": "10.12.2026 17:04:28",
- "now_ny": "11:04:28",
+ "now_de": "10.12.2026 17:09:41",
+ "now_ny": "11:09:41",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
