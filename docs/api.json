@@ -7491,6 +7491,7 @@
   }
  ],
  "log": [
+  "10.12. 18:51:04  Scan 12:50 NY: 19 Ausbrueche bisher, 1 neu",
   "10.12. 18:45:41  Scan 12:45 NY: 15 Ausbrueche bisher, 0 neu",
   "10.12. 18:40:44  Scan 12:40 NY: 18 Ausbrueche bisher, 0 neu",
   "10.12. 18:36:04  Scan 12:35 NY: 17 Ausbrueche bisher, 0 neu",
@@ -7689,8 +7690,7 @@
   "09.12. 15:59:05  KAUF 255 AAL zu 10.83 EUR (Brief), Stop 10.64, Ziel 11.20, Risiko 49.94 EUR, 200 EUR: nein, 500 EUR: 13 Stk, 5.000 EUR: 242 Stk, 10.000 EUR: 498 Stk | Prognose: Ziel 7 % / Stop 44 %, Ø -0.12 R",
   "09.12. 15:59:01  Scan 09:55 NY: 60 Ausbrueche bisher, 60 neu",
   "09.12. 15:58:25  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "08.12. 22:05:01  Cloud-Lauf beendet.",
-  "08.12. 21:55:17  VERKAUF 3 NET zu 347.40 EUR (Glattstellen 15:55 NY): -26.30 EUR nach Gebuehren"
+  "08.12. 22:05:01  Cloud-Lauf beendet."
  ],
  "rejected": [
   {
@@ -7845,12 +7845,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-10 12:48:41",
+ "clock_ny": "2026-12-10 12:53:44",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:45",
-  "hits": 15,
-  "fresh": 0,
+  "at": "12:50",
+  "hits": 19,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -8043,8 +8043,8 @@
    "pf": 0.21
   }
  },
- "now_de": "10.12.2026 18:49:01",
- "now_ny": "12:49:01",
+ "now_de": "10.12.2026 18:54:04",
+ "now_ny": "12:54:04",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
