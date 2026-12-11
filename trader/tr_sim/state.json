@@ -7509,7 +7509,7 @@
    "target": 195.9,
    "risk_eur": 47.6,
    "status": "open",
-   "last_bid": 190.6,
+   "last_bid": 190.9,
    "last_time": "",
    "stop_usd": 201.06,
    "target_usd": 210.87,
@@ -7731,7 +7731,7 @@
    "target": 222.95,
    "risk_eur": 42.46,
    "status": "open",
-   "last_bid": 217.9,
+   "last_bid": 217.15,
    "last_time": "",
    "stop_usd": 231.71,
    "target_usd": 239.36,
@@ -8016,7 +8016,7 @@
    "target": 421.96,
    "risk_eur": 47.54,
    "status": "open",
-   "last_bid": 411.6,
+   "last_bid": 410.6,
    "last_time": "",
    "stop_usd": 437.59,
    "target_usd": 453.91,
@@ -8083,7 +8083,7 @@
    "target": 13.97,
    "risk_eur": 40.22,
    "status": "open",
-   "last_bid": 13.63,
+   "last_bid": 13.64,
    "last_time": "",
    "stop_usd": 14.56,
    "target_usd": 15.01,
@@ -8355,7 +8355,7 @@
    "target": 142.72,
    "risk_eur": 46.2,
    "status": "open",
-   "last_bid": 141.34,
+   "last_bid": 141.94,
    "last_time": "",
    "stop_usd": 148.31,
    "target_usd": 153.8,
@@ -8414,7 +8414,7 @@
    "target": 249.02,
    "risk_eur": 44.45,
    "status": "open",
-   "last_bid": 242.65,
+   "last_bid": 241.8,
    "last_time": "",
    "stop_usd": 258.94,
    "target_usd": 268.09,
@@ -8479,7 +8479,7 @@
    "target": 12.14,
    "risk_eur": 49.88,
    "status": "open",
-   "last_bid": 11.77,
+   "last_bid": 11.81,
    "last_time": "",
    "stop_usd": 12.46,
    "target_usd": 13.06,
@@ -8524,6 +8524,7 @@
   }
  ],
  "log": [
+  "11.12. 16:21:06  Scan 10:20 NY: 34 Ausbrueche bisher, 2 neu",
   "11.12. 16:16:18  Scan 10:15 NY: 40 Ausbrueche bisher, 9 neu",
   "11.12. 16:15:16  VERKAUF 7 DELL zu 279.55 EUR (Stop): -47.50 EUR nach Gebuehren",
   "11.12. 16:11:19  Scan 10:10 NY: 37 Ausbrueche bisher, 10 neu",
@@ -8722,8 +8723,7 @@
   "09.12. 18:07:53  Kurs DAL nicht lesbar: <urlopen error [Errno 101] Network is unreachable>",
   "09.12. 18:07:53  Kurs COIN nicht lesbar: <urlopen error [Errno 101] Network is unreachable>",
   "09.12. 18:07:52  Kurs AMGN nicht lesbar: <urlopen error [Errno 101] Network is unreachable>",
-  "09.12. 18:07:52  Kurs AAL nicht lesbar: <urlopen error [Errno 101] Network is unreachable>",
-  "09.12. 18:07:32  Kurs LLY nicht lesbar: <urlopen error [Errno 101] Network is unreachable>"
+  "09.12. 18:07:52  Kurs AAL nicht lesbar: <urlopen error [Errno 101] Network is unreachable>"
  ],
  "rejected": [
   {
@@ -8920,12 +8920,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-11 10:18:06",
+ "clock_ny": "2026-12-11 10:23:21",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:15",
-  "hits": 40,
-  "fresh": 9,
+  "at": "10:20",
+  "hits": 34,
+  "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
