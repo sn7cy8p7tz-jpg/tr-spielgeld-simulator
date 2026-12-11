@@ -7509,7 +7509,7 @@
    "target": 195.9,
    "risk_eur": 47.6,
    "status": "open",
-   "last_bid": 189.84,
+   "last_bid": 190.12,
    "last_time": "",
    "stop_usd": 201.06,
    "target_usd": 210.87,
@@ -7577,8 +7577,8 @@
    "stop": 279.02,
    "target": 284.97,
    "risk_eur": 27.74,
-   "status": "open",
-   "last_bid": 280.55,
+   "status": "closed",
+   "last_bid": 277.2,
    "last_time": "",
    "stop_usd": 301.05,
    "target_usd": 307.47,
@@ -7615,19 +7615,30 @@
     "500 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 3.98
+     "risk": 3.98,
+     "pnl": -5.8,
+     "r": -1.46
     },
     "5.000 EUR": {
      "in": true,
      "qty": 7,
-     "risk": 15.86
+     "risk": 15.86,
+     "pnl": -28.6,
+     "r": -1.8
     },
     "10.000 EUR": {
      "in": true,
      "qty": 13,
-     "risk": 27.74
+     "risk": 27.74,
+     "pnl": -51.4,
+     "r": -1.85
     }
-   }
+   },
+   "exit": 277.2,
+   "exit_reason": "Stop",
+   "exit_time": "16:00:40",
+   "pnl": -51.4,
+   "r": -1.85
   },
   {
    "id": "20261211-AMD",
@@ -7648,8 +7659,8 @@
    "stop": 377.6,
    "target": 388.4,
    "risk_eur": 34.4,
-   "status": "open",
-   "last_bid": 381.2,
+   "status": "closed",
+   "last_bid": 375.85,
    "last_time": "",
    "stop_usd": 406.11,
    "target_usd": 417.72,
@@ -7693,7 +7704,12 @@
      "in": false,
      "note": "nicht genug freies Geld (18.54 EUR frei, 1 Stueck kostet 381.20 EUR)"
     }
-   }
+   },
+   "exit": 375.85,
+   "exit_reason": "Stop",
+   "exit_time": "16:00:41",
+   "pnl": -50.15,
+   "r": -1.46
   },
   {
    "id": "20261211-CRWD",
@@ -7715,7 +7731,7 @@
    "target": 222.95,
    "risk_eur": 42.46,
    "status": "open",
-   "last_bid": 217.5,
+   "last_bid": 216.55,
    "last_time": "",
    "stop_usd": 231.71,
    "target_usd": 239.36,
@@ -7779,8 +7795,8 @@
    "stop": 49.43,
    "target": 51.02,
    "risk_eur": 41.75,
-   "status": "open",
-   "last_bid": 49.975,
+   "status": "closed",
+   "last_bid": 49.205,
    "last_time": "",
    "stop_usd": 53.37,
    "target_usd": 55.08,
@@ -7815,7 +7831,9 @@
     "500 EUR": {
      "in": true,
      "qty": 2,
-     "risk": 3.06
+     "risk": 3.06,
+     "pnl": -3.51,
+     "r": -1.15
     },
     "5.000 EUR": {
      "in": false,
@@ -7825,7 +7843,12 @@
      "in": false,
      "note": "nicht genug freies Geld (18.54 EUR frei, 1 Stueck kostet 49.96 EUR)"
     }
-   }
+   },
+   "exit": 49.205,
+   "exit_reason": "Stop",
+   "exit_time": "16:00:43",
+   "pnl": -58.63,
+   "r": -1.4
   },
   {
    "id": "20261211-LRCX",
@@ -7846,8 +7869,8 @@
    "stop": 165.99,
    "target": 170.75,
    "risk_eur": 36.98,
-   "status": "open",
-   "last_bid": 167.5,
+   "status": "closed",
+   "last_bid": 164.96,
    "last_time": "",
    "stop_usd": 179.06,
    "target_usd": 184.19,
@@ -7893,7 +7916,12 @@
      "in": false,
      "note": "nicht genug freies Geld (18.54 EUR frei, 1 Stueck kostet 167.58 EUR)"
     }
-   }
+   },
+   "exit": 164.96,
+   "exit_reason": "Stop",
+   "exit_time": "16:00:44",
+   "pnl": -59.64,
+   "r": -1.61
   },
   {
    "id": "20261211-MRVL",
@@ -7914,8 +7942,8 @@
    "stop": 133.74,
    "target": 138.59,
    "risk_eur": 45.74,
-   "status": "open",
-   "last_bid": 134.34,
+   "status": "closed",
+   "last_bid": 132.52,
    "last_time": "",
    "stop_usd": 143.98,
    "target_usd": 149.2,
@@ -7961,7 +7989,12 @@
      "in": false,
      "note": "nicht genug freies Geld (18.54 EUR frei, 1 Stueck kostet 135.36 EUR)"
     }
-   }
+   },
+   "exit": 132.52,
+   "exit_reason": "Stop",
+   "exit_time": "16:01:44",
+   "pnl": -78.68,
+   "r": -1.72
   },
   {
    "id": "20261211-PANW",
@@ -7983,7 +8016,7 @@
    "target": 421.96,
    "risk_eur": 47.54,
    "status": "open",
-   "last_bid": 410.1,
+   "last_bid": 410.25,
    "last_time": "",
    "stop_usd": 437.59,
    "target_usd": 453.91,
@@ -8050,7 +8083,7 @@
    "target": 13.97,
    "risk_eur": 40.22,
    "status": "open",
-   "last_bid": 13.65,
+   "last_bid": 13.56,
    "last_time": "",
    "stop_usd": 14.56,
    "target_usd": 15.01,
@@ -8116,7 +8149,7 @@
    "target": 173.82,
    "risk_eur": 47.79,
    "status": "open",
-   "last_bid": 168.0,
+   "last_bid": 169.0,
    "last_time": "",
    "stop_usd": 152.16,
    "target_usd": 158.76,
@@ -8177,7 +8210,7 @@
    "target": 298.74,
    "risk_eur": 46.45,
    "status": "open",
-   "last_bid": 285.45,
+   "last_bid": 282.5,
    "last_time": "",
    "stop_usd": 301.52,
    "target_usd": 322.04,
@@ -8243,8 +8276,8 @@
    "stop": 732.13,
    "target": 744.94,
    "risk_eur": 23.35,
-   "status": "open",
-   "last_bid": 734.6,
+   "status": "closed",
+   "last_bid": 731.8,
    "last_time": "",
    "stop_usd": 788.84,
    "target_usd": 802.64,
@@ -8290,7 +8323,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 731.8,
+   "exit_reason": "Stop",
+   "exit_time": "16:00:51",
+   "pnl": -25.0,
+   "r": -1.07
   },
   {
    "id": "20261211-SHOP",
@@ -8312,7 +8350,7 @@
    "target": 142.72,
    "risk_eur": 46.2,
    "status": "open",
-   "last_bid": 138.6,
+   "last_bid": 139.68,
    "last_time": "",
    "stop_usd": 148.31,
    "target_usd": 153.8,
@@ -8371,7 +8409,7 @@
    "target": 249.02,
    "risk_eur": 44.45,
    "status": "open",
-   "last_bid": 242.25,
+   "last_bid": 241.15,
    "last_time": "",
    "stop_usd": 258.94,
    "target_usd": 268.09,
@@ -8415,9 +8453,81 @@
      "note": "schon 3 Trades heute"
     }
    }
+  },
+  {
+   "id": "20261211-AAL",
+   "day": "2026-12-11",
+   "symbol": "AAL",
+   "name": "AMERICAN AIRLINES GRP",
+   "isin": "US02376R1023",
+   "ls_id": 49733,
+   "link": "/de/aktie/american-airlines-aktie",
+   "signal_at": "10:00 AM",
+   "signal_usd": 12.66,
+   "or_high": 12.65,
+   "or_low": 12.26,
+   "qty": 252,
+   "entry": 11.77,
+   "entry_time": "16:01:20",
+   "spread_entry": 0.052,
+   "stop": 11.58,
+   "target": 12.14,
+   "risk_eur": 49.88,
+   "status": "open",
+   "last_bid": 11.674,
+   "last_time": "",
+   "stop_usd": 12.46,
+   "target_usd": 13.06,
+   "forecast": {
+    "p_target": 0.0913,
+    "p_stop": 0.4353,
+    "p_neither": 0.4734,
+    "avg_r": -0.061,
+    "hist_triggered": 31,
+    "hist_target": 2,
+    "hist_stop": 7,
+    "hist_avg_r": 0.029,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 17 % (target first 9.1 % vs stop first 43.5 %)."
+   },
+   "news": {
+    "count": 3,
+    "tags": [],
+    "top": [
+     "US Airline Shares Rise as Brent and WTI Crude Prices Fall More Than 5% Amid Middle East Developments",
+     "Airline stocks rise as oil prices slide on easing Middle East tensions",
+     "Is American Airlines Stock A Buy As Fuel Bites?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "11.12. 16:01:44  VERKAUF 27 MRVL zu 132.52 EUR (Stop): -78.68 EUR nach Gebuehren",
+  "11.12. 16:01:20  KAUF 252 AAL zu 11.77 EUR (Brief), Stop 11.58, Ziel 12.14, Risiko 49.88 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 9 % / Stop 44 %, Ø -0.06 R",
+  "11.12. 16:01:17  NOC uebersprungen: Stop zu eng fuer den Spread (1.99 EUR Risiko, 2.80 EUR Spread)",
+  "11.12. 16:01:16  Scan 10:00 NY: 27 Ausbrueche bisher, 10 neu",
+  "11.12. 16:00:51  VERKAUF 5 GS zu 731.80 EUR (Stop): -25.00 EUR nach Gebuehren",
+  "11.12. 16:00:44  VERKAUF 22 LRCX zu 164.96 EUR (Stop): -59.64 EUR nach Gebuehren",
+  "11.12. 16:00:43  VERKAUF 75 INTC zu 49.20 EUR (Stop): -58.63 EUR nach Gebuehren",
+  "11.12. 16:00:41  VERKAUF 9 AMD zu 375.85 EUR (Stop): -50.15 EUR nach Gebuehren",
+  "11.12. 16:00:40  VERKAUF 13 AMAT zu 277.20 EUR (Stop): -51.40 EUR nach Gebuehren",
   "11.12. 15:56:28  KAUF 15 ZS zu 243.35 EUR (Brief), Stop 240.52, Ziel 249.02, Risiko 44.45 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 28 % / Stop 67 %, Ø -0.09 R",
   "11.12. 15:56:25  KAUF 26 SHOP zu 139.32 EUR (Brief), Stop 137.62, Ziel 142.72, Risiko 46.20 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 62 %, Ø -0.07 R",
   "11.12. 15:56:22  KAUF 5 GS zu 736.40 EUR (Brief), Stop 732.13, Ziel 744.94, Risiko 23.35 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 23 % / Stop 73 %, Ø -0.25 R",
@@ -8608,18 +8718,15 @@
   "09.12. 18:07:32  Kurs GILD nicht lesbar: <urlopen error [Errno 101] Network is unreachable>",
   "09.12. 18:07:32  Kurs GE nicht lesbar: <urlopen error [Errno 101] Network is unreachable>",
   "09.12. 18:07:32  Kurs DAL nicht lesbar: <urlopen error [Errno 101] Network is unreachable>",
-  "09.12. 18:07:31  Kurs COIN nicht lesbar: <urlopen error [Errno 101] Network is unreachable>",
-  "09.12. 18:07:31  Kurs AMGN nicht lesbar: <urlopen error [Errno 101] Network is unreachable>",
-  "09.12. 18:07:31  Kurs AAL nicht lesbar: <urlopen error [Errno 101] Network is unreachable>",
-  "09.12. 18:06:39  Scan 12:05 NY: 78 Ausbrueche bisher, 0 neu",
-  "09.12. 18:01:24  Scan 12:00 NY: 76 Ausbrueche bisher, 0 neu",
-  "09.12. 17:56:42  Scan 11:55 NY: 78 Ausbrueche bisher, 0 neu",
-  "09.12. 17:51:26  Scan 11:50 NY: 78 Ausbrueche bisher, 0 neu",
-  "09.12. 17:46:12  Scan 11:45 NY: 63 Ausbrueche bisher, 0 neu",
-  "09.12. 17:41:33  Scan 11:40 NY: 80 Ausbrueche bisher, 0 neu",
-  "09.12. 17:36:18  Scan 11:35 NY: 80 Ausbrueche bisher, 0 neu"
+  "09.12. 18:07:31  Kurs COIN nicht lesbar: <urlopen error [Errno 101] Network is unreachable>"
  ],
  "rejected": [
+  {
+   "day": "2026-12-11",
+   "symbol": "NOC",
+   "at": "9:55 AM",
+   "reason": "Stop zu eng fuer den Spread (1.99 EUR Risiko, 2.80 EUR Spread)"
+  },
   {
    "day": "2026-12-11",
    "symbol": "TSM",
@@ -8808,12 +8915,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-11 09:55:41",
+ "clock_ny": "2026-12-11 10:01:41",
  "status": "Handel offen",
  "last_scan": {
-  "at": "09:55",
-  "hits": 17,
-  "fresh": 8,
+  "at": "10:00",
+  "hits": 27,
+  "fresh": 10,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
