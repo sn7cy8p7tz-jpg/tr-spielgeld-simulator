@@ -7509,7 +7509,7 @@
    "target": 195.9,
    "risk_eur": 47.6,
    "status": "open",
-   "last_bid": 190.56,
+   "last_bid": 190.78,
    "last_time": "",
    "stop_usd": 201.06,
    "target_usd": 210.87,
@@ -7731,7 +7731,7 @@
    "target": 222.95,
    "risk_eur": 42.46,
    "status": "open",
-   "last_bid": 216.85,
+   "last_bid": 216.05,
    "last_time": "",
    "stop_usd": 231.71,
    "target_usd": 239.36,
@@ -8016,7 +8016,7 @@
    "target": 421.96,
    "risk_eur": 47.54,
    "status": "open",
-   "last_bid": 410.95,
+   "last_bid": 410.0,
    "last_time": "",
    "stop_usd": 437.59,
    "target_usd": 453.91,
@@ -8083,7 +8083,7 @@
    "target": 13.97,
    "risk_eur": 40.22,
    "status": "open",
-   "last_bid": 13.7,
+   "last_bid": 13.68,
    "last_time": "",
    "stop_usd": 14.56,
    "target_usd": 15.01,
@@ -8210,7 +8210,7 @@
    "target": 298.74,
    "risk_eur": 46.45,
    "status": "open",
-   "last_bid": 280.95,
+   "last_bid": 281.7,
    "last_time": "",
    "stop_usd": 301.52,
    "target_usd": 322.04,
@@ -8350,7 +8350,7 @@
    "target": 142.72,
    "risk_eur": 46.2,
    "status": "open",
-   "last_bid": 141.02,
+   "last_bid": 141.48,
    "last_time": "",
    "stop_usd": 148.31,
    "target_usd": 153.8,
@@ -8409,7 +8409,7 @@
    "target": 249.02,
    "risk_eur": 44.45,
    "status": "open",
-   "last_bid": 241.55,
+   "last_bid": 240.65,
    "last_time": "",
    "stop_usd": 258.94,
    "target_usd": 268.09,
@@ -8474,7 +8474,7 @@
    "target": 12.14,
    "risk_eur": 49.88,
    "status": "open",
-   "last_bid": 11.736,
+   "last_bid": 11.746,
    "last_time": "",
    "stop_usd": 12.46,
    "target_usd": 13.06,
@@ -8519,6 +8519,7 @@
   }
  ],
  "log": [
+  "11.12. 16:11:19  Scan 10:10 NY: 37 Ausbrueche bisher, 10 neu",
   "11.12. 16:06:19  Scan 10:05 NY: 31 Ausbrueche bisher, 12 neu",
   "11.12. 16:01:44  VERKAUF 27 MRVL zu 132.52 EUR (Stop): -78.68 EUR nach Gebuehren",
   "11.12. 16:01:20  KAUF 252 AAL zu 11.77 EUR (Brief), Stop 11.58, Ziel 12.14, Risiko 49.88 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 9 % / Stop 44 %, Ø -0.06 R",
@@ -8717,8 +8718,7 @@
   "09.12. 18:07:52  Kurs AAL nicht lesbar: <urlopen error [Errno 101] Network is unreachable>",
   "09.12. 18:07:32  Kurs LLY nicht lesbar: <urlopen error [Errno 101] Network is unreachable>",
   "09.12. 18:07:32  Kurs GILD nicht lesbar: <urlopen error [Errno 101] Network is unreachable>",
-  "09.12. 18:07:32  Kurs GE nicht lesbar: <urlopen error [Errno 101] Network is unreachable>",
-  "09.12. 18:07:32  Kurs DAL nicht lesbar: <urlopen error [Errno 101] Network is unreachable>"
+  "09.12. 18:07:32  Kurs GE nicht lesbar: <urlopen error [Errno 101] Network is unreachable>"
  ],
  "rejected": [
   {
@@ -8915,12 +8915,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-11 10:07:09",
+ "clock_ny": "2026-12-11 10:12:39",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:05",
-  "hits": 31,
-  "fresh": 12,
+  "at": "10:10",
+  "hits": 37,
+  "fresh": 10,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
