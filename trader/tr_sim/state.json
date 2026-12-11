@@ -7509,7 +7509,7 @@
    "target": 195.9,
    "risk_eur": 47.6,
    "status": "open",
-   "last_bid": 189.9,
+   "last_bid": 189.96,
    "last_time": "",
    "stop_usd": 201.06,
    "target_usd": 210.87,
@@ -7731,7 +7731,7 @@
    "target": 222.95,
    "risk_eur": 42.46,
    "status": "open",
-   "last_bid": 218.65,
+   "last_bid": 218.55,
    "last_time": "",
    "stop_usd": 231.71,
    "target_usd": 239.36,
@@ -8154,7 +8154,7 @@
    "target": 173.82,
    "risk_eur": 47.79,
    "status": "open",
-   "last_bid": 170.0,
+   "last_bid": 169.0,
    "last_time": "",
    "stop_usd": 152.16,
    "target_usd": 158.76,
@@ -8424,7 +8424,7 @@
    "target": 249.02,
    "risk_eur": 44.45,
    "status": "open",
-   "last_bid": 243.55,
+   "last_bid": 243.4,
    "last_time": "",
    "stop_usd": 258.94,
    "target_usd": 268.09,
@@ -8489,7 +8489,7 @@
    "target": 12.14,
    "risk_eur": 49.88,
    "status": "open",
-   "last_bid": 12.02,
+   "last_bid": 11.992,
    "last_time": "",
    "stop_usd": 12.46,
    "target_usd": 13.06,
@@ -8534,6 +8534,7 @@
   }
  ],
  "log": [
+  "11.12. 18:36:16  Scan 12:35 NY: 77 Ausbrueche bisher, 0 neu",
   "11.12. 18:31:11  Scan 12:30 NY: 79 Ausbrueche bisher, 0 neu",
   "11.12. 18:26:31  Scan 12:25 NY: 81 Ausbrueche bisher, 0 neu",
   "11.12. 18:21:25  Scan 12:20 NY: 81 Ausbrueche bisher, 0 neu",
@@ -8732,8 +8733,7 @@
   "09.12. 19:41:15  Scan 13:40 NY: 74 Ausbrueche bisher, 0 neu",
   "09.12. 19:36:17  Scan 13:35 NY: 75 Ausbrueche bisher, 0 neu",
   "09.12. 19:31:19  Scan 13:30 NY: 61 Ausbrueche bisher, 0 neu",
-  "09.12. 19:26:26  Scan 13:25 NY: 74 Ausbrueche bisher, 0 neu",
-  "09.12. 19:21:27  Scan 13:20 NY: 67 Ausbrueche bisher, 0 neu"
+  "09.12. 19:26:26  Scan 13:25 NY: 74 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -8930,11 +8930,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-11 12:32:52",
+ "clock_ny": "2026-12-11 12:37:56",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:30",
-  "hits": 79,
+  "at": "12:35",
+  "hits": 77,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
