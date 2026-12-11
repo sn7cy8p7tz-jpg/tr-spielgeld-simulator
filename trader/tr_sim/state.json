@@ -7731,7 +7731,7 @@
    "target": 222.95,
    "risk_eur": 42.46,
    "status": "open",
-   "last_bid": 219.05,
+   "last_bid": 219.6,
    "last_time": "",
    "stop_usd": 231.71,
    "target_usd": 239.36,
@@ -8088,7 +8088,7 @@
    "target": 13.97,
    "risk_eur": 40.22,
    "status": "open",
-   "last_bid": 13.84,
+   "last_bid": 13.81,
    "last_time": "",
    "stop_usd": 14.56,
    "target_usd": 15.01,
@@ -8424,7 +8424,7 @@
    "target": 249.02,
    "risk_eur": 44.45,
    "status": "open",
-   "last_bid": 244.1,
+   "last_bid": 244.6,
    "last_time": "",
    "stop_usd": 258.94,
    "target_usd": 268.09,
@@ -8489,7 +8489,7 @@
    "target": 12.14,
    "risk_eur": 49.88,
    "status": "open",
-   "last_bid": 12.014,
+   "last_bid": 12.032,
    "last_time": "",
    "stop_usd": 12.46,
    "target_usd": 13.06,
@@ -8534,6 +8534,7 @@
   }
  ],
  "log": [
+  "11.12. 17:56:22  Scan 11:55 NY: 85 Ausbrueche bisher, 0 neu",
   "11.12. 17:51:15  Scan 11:50 NY: 86 Ausbrueche bisher, 0 neu",
   "11.12. 17:46:34  Scan 11:45 NY: 85 Ausbrueche bisher, 0 neu",
   "11.12. 17:41:25  Scan 11:40 NY: 86 Ausbrueche bisher, 2 neu",
@@ -8732,8 +8733,7 @@
   "09.12. 19:01:30  Scan 13:00 NY: 76 Ausbrueche bisher, 0 neu",
   "09.12. 18:56:31  Scan 12:55 NY: 76 Ausbrueche bisher, 1 neu",
   "09.12. 18:51:31  Scan 12:50 NY: 76 Ausbrueche bisher, 2 neu",
-  "09.12. 18:46:32  Scan 12:45 NY: 75 Ausbrueche bisher, 1 neu",
-  "09.12. 18:41:32  Scan 12:40 NY: 74 Ausbrueche bisher, 0 neu"
+  "09.12. 18:46:32  Scan 12:45 NY: 75 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -8930,11 +8930,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-11 11:52:02",
+ "clock_ny": "2026-12-11 11:57:09",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:50",
-  "hits": 86,
+  "at": "11:55",
+  "hits": 85,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
