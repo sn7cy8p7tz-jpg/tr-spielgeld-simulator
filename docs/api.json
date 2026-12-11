@@ -7509,7 +7509,7 @@
    "target": 195.9,
    "risk_eur": 47.6,
    "status": "open",
-   "last_bid": 191.52,
+   "last_bid": 191.36,
    "last_time": "",
    "stop_usd": 201.06,
    "target_usd": 210.87,
@@ -8159,7 +8159,7 @@
    "target": 173.82,
    "risk_eur": 47.79,
    "status": "open",
-   "last_bid": 169.0,
+   "last_bid": 168.0,
    "last_time": "",
    "stop_usd": 152.16,
    "target_usd": 158.76,
@@ -8499,7 +8499,7 @@
    "target": 12.14,
    "risk_eur": 49.88,
    "status": "open",
-   "last_bid": 12.02,
+   "last_bid": 12.014,
    "last_time": "",
    "stop_usd": 12.46,
    "target_usd": 13.06,
@@ -8544,6 +8544,7 @@
   }
  ],
  "log": [
+  "11.12. 20:31:21  Scan 14:30 NY: 71 Ausbrueche bisher, 0 neu",
   "11.12. 20:26:13  Scan 14:25 NY: 71 Ausbrueche bisher, 0 neu",
   "11.12. 20:21:07  Scan 14:20 NY: 72 Ausbrueche bisher, 0 neu",
   "11.12. 20:16:26  Scan 14:15 NY: 72 Ausbrueche bisher, 0 neu",
@@ -8742,8 +8743,7 @@
   "10.12. 15:56:55  Scan 09:55 NY: 12 Ausbrueche bisher, 12 neu",
   "10.12. 15:56:34  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "09.12. 22:05:14  Cloud-Lauf beendet.",
-  "09.12. 21:55:11  VERKAUF 2 LLY zu 1297.40 EUR (Glattstellen 15:55 NY): -14.80 EUR nach Gebuehren",
-  "09.12. 21:55:09  VERKAUF 11 GE zu 316.65 EUR (Glattstellen 15:55 NY): +12.30 EUR nach Gebuehren"
+  "09.12. 21:55:11  VERKAUF 2 LLY zu 1297.40 EUR (Glattstellen 15:55 NY): -14.80 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -8940,10 +8940,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-11 14:25:34",
+ "clock_ny": "2026-12-11 14:30:39",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:25",
+  "at": "14:30",
   "hits": 71,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
@@ -9027,8 +9027,8 @@
    "realized": -379.1,
    "cash": 1947.73,
    "invested": 2673.17,
-   "equity": 4640.71,
-   "return_pct": -7.19,
+   "equity": 4638.47,
+   "return_pct": -7.23,
    "risk_eur": 46.21,
    "open": 2,
    "cfg": {
@@ -9057,8 +9057,8 @@
    "realized": -683.26,
    "cash": 3606.45,
    "invested": 5710.29,
-   "equity": 9363.75,
-   "return_pct": -6.36,
+   "equity": 9358.95,
+   "return_pct": -6.41,
    "risk_eur": 93.17,
    "open": 2,
    "cfg": {
@@ -9138,8 +9138,8 @@
    "pf": 0.22
   }
  },
- "now_de": "11.12.2026 20:26:33",
- "now_ny": "14:26:33",
+ "now_de": "11.12.2026 20:31:41",
+ "now_ny": "14:31:41",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
