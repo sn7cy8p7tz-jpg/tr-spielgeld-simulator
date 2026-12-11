@@ -7509,7 +7509,7 @@
    "target": 195.9,
    "risk_eur": 47.6,
    "status": "open",
-   "last_bid": 191.1,
+   "last_bid": 191.48,
    "last_time": "",
    "stop_usd": 201.06,
    "target_usd": 210.87,
@@ -8093,7 +8093,7 @@
    "target": 13.97,
    "risk_eur": 40.22,
    "status": "open",
-   "last_bid": 13.7,
+   "last_bid": 13.68,
    "last_time": "",
    "stop_usd": 14.56,
    "target_usd": 15.01,
@@ -8499,7 +8499,7 @@
    "target": 12.14,
    "risk_eur": 49.88,
    "status": "open",
-   "last_bid": 11.988,
+   "last_bid": 11.99,
    "last_time": "",
    "stop_usd": 12.46,
    "target_usd": 13.06,
@@ -8544,6 +8544,7 @@
   }
  ],
  "log": [
+  "11.12. 20:41:03  Scan 14:40 NY: 70 Ausbrueche bisher, 0 neu",
   "11.12. 20:36:24  Scan 14:35 NY: 70 Ausbrueche bisher, 0 neu",
   "11.12. 20:31:21  Scan 14:30 NY: 71 Ausbrueche bisher, 0 neu",
   "11.12. 20:26:13  Scan 14:25 NY: 71 Ausbrueche bisher, 0 neu",
@@ -8742,8 +8743,7 @@
   "10.12. 15:57:02  KAUF 50 CRWV zu 43.74 EUR (Brief), Stop 42.79, Ziel 45.65, Risiko 49.75 EUR, 200 EUR: nein, 500 EUR: 2 Stk, 5.000 EUR: 47 Stk, 10.000 EUR: 98 Stk | Prognose: Ziel 27 % / Stop 62 %, Ø -0.02 R",
   "10.12. 15:56:58  KAUF 5 AVGO zu 317.30 EUR (Brief), Stop 308.11, Ziel 335.68, Risiko 47.95 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 4 Stk, 10.000 EUR: 10 Stk | Prognose: Ziel 1 % / Stop 19 %, Ø -0.08 R",
   "10.12. 15:56:55  Scan 09:55 NY: 12 Ausbrueche bisher, 12 neu",
-  "10.12. 15:56:34  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "09.12. 22:05:14  Cloud-Lauf beendet."
+  "10.12. 15:56:34  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar."
  ],
  "rejected": [
   {
@@ -8940,10 +8940,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-11 14:35:46",
+ "clock_ny": "2026-12-11 14:41:23",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:35",
+  "at": "14:40",
   "hits": 70,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
