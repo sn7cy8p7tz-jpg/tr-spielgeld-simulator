@@ -7509,7 +7509,7 @@
    "target": 195.9,
    "risk_eur": 47.6,
    "status": "open",
-   "last_bid": 188.62,
+   "last_bid": 188.86,
    "last_time": "",
    "stop_usd": 201.06,
    "target_usd": 210.87,
@@ -7731,7 +7731,7 @@
    "target": 222.95,
    "risk_eur": 42.46,
    "status": "open",
-   "last_bid": 220.1,
+   "last_bid": 219.5,
    "last_time": "",
    "stop_usd": 231.71,
    "target_usd": 239.36,
@@ -8088,7 +8088,7 @@
    "target": 13.97,
    "risk_eur": 40.22,
    "status": "open",
-   "last_bid": 13.75,
+   "last_bid": 13.77,
    "last_time": "",
    "stop_usd": 14.56,
    "target_usd": 15.01,
@@ -8424,7 +8424,7 @@
    "target": 249.02,
    "risk_eur": 44.45,
    "status": "open",
-   "last_bid": 245.05,
+   "last_bid": 244.8,
    "last_time": "",
    "stop_usd": 258.94,
    "target_usd": 268.09,
@@ -8534,6 +8534,7 @@
   }
  ],
  "log": [
+  "11.12. 17:21:26  Scan 11:20 NY: 82 Ausbrueche bisher, 3 neu",
   "11.12. 17:16:17  Scan 11:15 NY: 79 Ausbrueche bisher, 3 neu",
   "11.12. 17:11:11  Scan 11:10 NY: 79 Ausbrueche bisher, 3 neu",
   "11.12. 17:10:02  VERKAUF 9 PANW zu 422.60 EUR (Ziel): +94.75 EUR nach Gebuehren",
@@ -8732,8 +8733,7 @@
   "09.12. 18:31:19  Scan 12:30 NY: 62 Ausbrueche bisher, 0 neu",
   "09.12. 18:26:38  Scan 12:25 NY: 76 Ausbrueche bisher, 0 neu",
   "09.12. 18:21:24  Scan 12:20 NY: 75 Ausbrueche bisher, 0 neu",
-  "09.12. 18:16:39  Scan 12:15 NY: 75 Ausbrueche bisher, 0 neu",
-  "09.12. 18:11:27  Scan 12:10 NY: 76 Ausbrueche bisher, 0 neu"
+  "09.12. 18:16:39  Scan 12:15 NY: 75 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -8930,11 +8930,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-11 11:15:34",
+ "clock_ny": "2026-12-11 11:20:41",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:15",
-  "hits": 79,
+  "at": "11:20",
+  "hits": 82,
   "fresh": 3,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
