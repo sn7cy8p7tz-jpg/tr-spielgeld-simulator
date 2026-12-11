@@ -8574,6 +8574,7 @@
   }
  ],
  "log": [
+  "11.12. 22:05:12  Cloud-Lauf beendet.",
   "11.12. 21:55:09  VERKAUF 252 AAL zu 11.97 EUR (Glattstellen 15:55 NY): +47.39 EUR nach Gebuehren",
   "11.12. 21:55:08  VERKAUF 273 TTD zu 13.82 EUR (Glattstellen 15:55 NY): +33.49 EUR nach Gebuehren",
   "11.12. 21:55:07  VERKAUF 15 ADBE zu 191.82 EUR (Glattstellen 15:55 NY): +28.00 EUR nach Gebuehren",
@@ -8772,8 +8773,7 @@
   "10.12. 16:01:07  LI uebersprungen: Stop zu eng fuer den Spread (0.12 EUR Risiko, 0.08 EUR Spread)",
   "10.12. 16:01:06  Scan 10:00 NY: 16 Ausbrueche bisher, 5 neu",
   "10.12. 15:57:30  KAUF 141 RIOT zu 17.44 EUR (Brief), Stop 17.10, Ziel 18.11, Risiko 49.94 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 29 % / Stop 62 %, Ø +0.01 R",
-  "10.12. 15:57:27  KAUF 201 RGTI zu 10.78 EUR (Brief), Stop 10.54, Ziel 11.25, Risiko 49.84 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 22 % / Stop 56 %, Ø -0.03 R",
-  "10.12. 15:57:23  KAUF 195 QBTS zu 9.45 EUR (Brief), Stop 9.20, Ziel 9.93, Risiko 49.97 EUR, 200 EUR: nein, 500 EUR: 9 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 14 % / Stop 53 %, Ø -0.11 R"
+  "10.12. 15:57:27  KAUF 201 RGTI zu 10.78 EUR (Brief), Stop 10.54, Ziel 11.25, Risiko 49.84 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 22 % / Stop 56 %, Ø -0.03 R"
  ],
  "rejected": [
   {
@@ -8970,8 +8970,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-11 16:02:31",
- "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
+ "clock_ny": "2026-12-11 16:04:52",
+ "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
  "last_scan": {
   "at": "15:10",
   "hits": 70,
@@ -9168,8 +9168,8 @@
    "pf": 0.25
   }
  },
- "now_de": "11.12.2026 22:02:51",
- "now_ny": "16:02:51",
+ "now_de": "11.12.2026 22:05:12",
+ "now_ny": "16:05:12",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
