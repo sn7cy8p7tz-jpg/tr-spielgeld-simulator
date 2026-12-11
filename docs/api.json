@@ -7509,7 +7509,7 @@
    "target": 195.9,
    "risk_eur": 47.6,
    "status": "open",
-   "last_bid": 192.2,
+   "last_bid": 192.4,
    "last_time": "",
    "stop_usd": 201.06,
    "target_usd": 210.87,
@@ -8093,7 +8093,7 @@
    "target": 13.97,
    "risk_eur": 40.22,
    "status": "open",
-   "last_bid": 13.76,
+   "last_bid": 13.75,
    "last_time": "",
    "stop_usd": 14.56,
    "target_usd": 15.01,
@@ -8504,7 +8504,7 @@
    "target": 12.14,
    "risk_eur": 49.88,
    "status": "open",
-   "last_bid": 11.942,
+   "last_bid": 11.962,
    "last_time": "",
    "stop_usd": 12.46,
    "target_usd": 13.06,
@@ -8549,6 +8549,7 @@
   }
  ],
  "log": [
+  "11.12. 21:41:47  Cloud-Lauf beendet.",
   "11.12. 21:31:19  Scan 15:30 NY: 67 Ausbrueche bisher, 0 neu",
   "11.12. 21:26:05  Scan 15:25 NY: 66 Ausbrueche bisher, 0 neu",
   "11.12. 21:21:16  Scan 15:20 NY: 69 Ausbrueche bisher, 0 neu",
@@ -8747,8 +8748,7 @@
   "10.12. 16:01:07  LI uebersprungen: Stop zu eng fuer den Spread (0.12 EUR Risiko, 0.08 EUR Spread)",
   "10.12. 16:01:06  Scan 10:00 NY: 16 Ausbrueche bisher, 5 neu",
   "10.12. 15:57:30  KAUF 141 RIOT zu 17.44 EUR (Brief), Stop 17.10, Ziel 18.11, Risiko 49.94 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 29 % / Stop 62 %, Ø +0.01 R",
-  "10.12. 15:57:27  KAUF 201 RGTI zu 10.78 EUR (Brief), Stop 10.54, Ziel 11.25, Risiko 49.84 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 22 % / Stop 56 %, Ø -0.03 R",
-  "10.12. 15:57:23  KAUF 195 QBTS zu 9.45 EUR (Brief), Stop 9.20, Ziel 9.93, Risiko 49.97 EUR, 200 EUR: nein, 500 EUR: 9 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 14 % / Stop 53 %, Ø -0.11 R"
+  "10.12. 15:57:27  KAUF 201 RGTI zu 10.78 EUR (Brief), Stop 10.54, Ziel 11.25, Risiko 49.84 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 22 % / Stop 56 %, Ø -0.03 R"
  ],
  "rejected": [
   {
@@ -8945,8 +8945,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-11 15:37:29",
- "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
+ "clock_ny": "2026-12-11 15:41:24",
+ "status": "Cloud-Lauf pausiert, der naechste Lauf uebernimmt",
  "last_scan": {
   "at": "15:30",
   "hits": 67,
@@ -9002,8 +9002,8 @@
    "realized": -83.48,
    "cash": 374.45,
    "invested": 42.07,
-   "equity": 414.73,
-   "return_pct": -17.05,
+   "equity": 414.7,
+   "return_pct": -17.06,
    "risk_eur": 4.17,
    "open": 1,
    "cfg": {
@@ -9032,8 +9032,8 @@
    "realized": -379.1,
    "cash": 1947.73,
    "invested": 2673.17,
-   "equity": 4650.29,
-   "return_pct": -6.99,
+   "equity": 4653.08,
+   "return_pct": -6.94,
    "risk_eur": 46.21,
    "open": 2,
    "cfg": {
@@ -9062,8 +9062,8 @@
    "realized": -683.26,
    "cash": 3606.45,
    "invested": 5710.29,
-   "equity": 9384.21,
-   "return_pct": -6.16,
+   "equity": 9390.2,
+   "return_pct": -6.1,
    "risk_eur": 93.17,
    "open": 2,
    "cfg": {
@@ -9143,8 +9143,8 @@
    "pf": 0.22
   }
  },
- "now_de": "11.12.2026 21:37:53",
- "now_ny": "15:37:53",
+ "now_de": "11.12.2026 21:41:47",
+ "now_ny": "15:41:47",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
