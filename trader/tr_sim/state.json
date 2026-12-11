@@ -7509,7 +7509,7 @@
    "target": 195.9,
    "risk_eur": 47.6,
    "status": "open",
-   "last_bid": 189.08,
+   "last_bid": 189.56,
    "last_time": "",
    "stop_usd": 201.06,
    "target_usd": 210.87,
@@ -7731,7 +7731,7 @@
    "target": 222.95,
    "risk_eur": 42.46,
    "status": "open",
-   "last_bid": 219.65,
+   "last_bid": 221.55,
    "last_time": "",
    "stop_usd": 231.71,
    "target_usd": 239.36,
@@ -8088,7 +8088,7 @@
    "target": 13.97,
    "risk_eur": 40.22,
    "status": "open",
-   "last_bid": 13.77,
+   "last_bid": 13.76,
    "last_time": "",
    "stop_usd": 14.56,
    "target_usd": 15.01,
@@ -8424,7 +8424,7 @@
    "target": 249.02,
    "risk_eur": 44.45,
    "status": "open",
-   "last_bid": 244.75,
+   "last_bid": 246.9,
    "last_time": "",
    "stop_usd": 258.94,
    "target_usd": 268.09,
@@ -8489,7 +8489,7 @@
    "target": 12.14,
    "risk_eur": 49.88,
    "status": "open",
-   "last_bid": 11.954,
+   "last_bid": 11.95,
    "last_time": "",
    "stop_usd": 12.46,
    "target_usd": 13.06,
@@ -8534,6 +8534,7 @@
   }
  ],
  "log": [
+  "11.12. 17:31:10  Scan 11:30 NY: 84 Ausbrueche bisher, 2 neu",
   "11.12. 17:26:31  Scan 11:25 NY: 83 Ausbrueche bisher, 4 neu",
   "11.12. 17:21:26  Scan 11:20 NY: 82 Ausbrueche bisher, 3 neu",
   "11.12. 17:16:17  Scan 11:15 NY: 79 Ausbrueche bisher, 3 neu",
@@ -8732,8 +8733,7 @@
   "09.12. 18:36:32  Scan 12:35 NY: 75 Ausbrueche bisher, 0 neu",
   "09.12. 18:35:46  VERKAUF 16 COIN zu 98.06 EUR (Stop): -50.00 EUR nach Gebuehren",
   "09.12. 18:31:19  Scan 12:30 NY: 62 Ausbrueche bisher, 0 neu",
-  "09.12. 18:26:38  Scan 12:25 NY: 76 Ausbrueche bisher, 0 neu",
-  "09.12. 18:21:24  Scan 12:20 NY: 75 Ausbrueche bisher, 0 neu"
+  "09.12. 18:26:38  Scan 12:25 NY: 76 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -8930,12 +8930,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-11 11:25:46",
+ "clock_ny": "2026-12-11 11:31:30",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:25",
-  "hits": 83,
-  "fresh": 4,
+  "at": "11:30",
+  "hits": 84,
+  "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
