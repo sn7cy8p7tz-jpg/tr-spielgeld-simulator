@@ -9168,7 +9168,7 @@
    "target": 183.47,
    "risk_eur": 42.2,
    "status": "open",
-   "last_bid": 164.6,
+   "last_bid": 164.2,
    "last_time": "",
    "stop_usd": 172.75,
    "target_usd": 198.88,
@@ -9303,7 +9303,7 @@
    "target": 63.73,
    "risk_eur": 38.6,
    "status": "open",
-   "last_bid": 63.58,
+   "last_bid": 63.41,
    "last_time": "",
    "stop_usd": 67.61,
    "target_usd": 69.62,
@@ -9627,6 +9627,7 @@
   }
  ],
  "log": [
+  "14.12. 21:05:53  Scan 15:05 NY: 35 Ausbrueche bisher, 0 neu",
   "14.12. 21:01:14  Scan 15:00 NY: 36 Ausbrueche bisher, 0 neu",
   "14.12. 20:58:05  VERKAUF 26 CSCO zu 111.40 EUR (Stop): -50.36 EUR nach Gebuehren",
   "14.12. 20:56:05  Scan 14:55 NY: 29 Ausbrueche bisher, 0 neu",
@@ -9825,8 +9826,7 @@
   "11.12. 15:52:19  TSM uebersprungen: Stop zu eng fuer den Spread (1.59 EUR Risiko, 1.00 EUR Spread)",
   "11.12. 15:52:18  KAUF 9 PANW zu 411.85 EUR (Brief), Stop 406.79, Ziel 421.96, Risiko 47.54 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 31 % / Stop 58 %, Ø +0.10 R",
   "11.12. 15:52:15  KAUF 27 MRVL zu 135.36 EUR (Brief), Stop 133.74, Ziel 138.59, Risiko 45.74 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 72 %, Ø -0.18 R",
-  "11.12. 15:52:12  KAUF 22 LRCX zu 167.58 EUR (Brief), Stop 165.99, Ziel 170.75, Risiko 36.98 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 71 %, Ø -0.16 R",
-  "11.12. 15:52:09  KLAC uebersprungen: Stop zu eng fuer den Spread (1.37 EUR Risiko, 0.78 EUR Spread)"
+  "11.12. 15:52:12  KAUF 22 LRCX zu 167.58 EUR (Brief), Stop 165.99, Ziel 170.75, Risiko 36.98 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 71 %, Ø -0.16 R"
  ],
  "rejected": [
   {
@@ -10035,11 +10035,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-14 15:02:21",
+ "clock_ny": "2026-12-14 15:07:22",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:00",
-  "hits": 36,
+  "at": "15:05",
+  "hits": 35,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -10233,8 +10233,8 @@
    "pf": 0.21
   }
  },
- "now_de": "14.12.2026 21:02:43",
- "now_ny": "15:02:43",
+ "now_de": "14.12.2026 21:07:45",
+ "now_ny": "15:07:45",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
