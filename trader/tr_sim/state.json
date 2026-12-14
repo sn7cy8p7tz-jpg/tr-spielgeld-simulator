@@ -8592,7 +8592,7 @@
    "target": 12.17,
    "risk_eur": 29.46,
    "status": "open",
-   "last_bid": 11.976,
+   "last_bid": 12.01,
    "last_time": "",
    "stop_usd": 12.93,
    "target_usd": 13.23,
@@ -8739,7 +8739,7 @@
    "target": 421.53,
    "risk_eur": 46.3,
    "status": "open",
-   "last_bid": 402.9,
+   "last_bid": 401.15,
    "last_time": "",
    "stop_usd": 423.31,
    "target_usd": 451.81,
@@ -8806,7 +8806,7 @@
    "target": 242.88,
    "risk_eur": 39.8,
    "status": "open",
-   "last_bid": 236.6,
+   "last_bid": 236.8,
    "last_time": "",
    "stop_usd": 252.5,
    "target_usd": 260.6,
@@ -8872,8 +8872,8 @@
    "stop": 282.03,
    "target": 289.45,
    "risk_eur": 34.11,
-   "status": "open",
-   "last_bid": 282.1,
+   "status": "closed",
+   "last_bid": 282.0,
    "last_time": "",
    "stop_usd": 304.47,
    "target_usd": 312.48,
@@ -8912,7 +8912,12 @@
      "in": false,
      "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 284.50 EUR)"
     }
-   }
+   },
+   "exit": 282.0,
+   "exit_reason": "Stop",
+   "exit_time": "16:54:00",
+   "pnl": -34.5,
+   "r": -1.01
   },
   {
    "id": "20261214-C",
@@ -9000,7 +9005,7 @@
    "target": 116.91,
    "risk_eur": 49.58,
    "status": "open",
-   "last_bid": 114.48,
+   "last_bid": 114.2,
    "last_time": "",
    "stop_usd": 120.16,
    "target_usd": 126.07,
@@ -9066,7 +9071,7 @@
    "target": 168.34,
    "risk_eur": 48.2,
    "status": "open",
-   "last_bid": 162.28,
+   "last_bid": 162.3,
    "last_time": "",
    "stop_usd": 174.59,
    "target_usd": 181.37,
@@ -9127,7 +9132,7 @@
    "target": 183.47,
    "risk_eur": 42.2,
    "status": "open",
-   "last_bid": 170.8,
+   "last_bid": 170.6,
    "last_time": "",
    "stop_usd": 172.75,
    "target_usd": 198.88,
@@ -9191,7 +9196,7 @@
    "target": 692.37,
    "risk_eur": 46.76,
    "status": "open",
-   "last_bid": 666.0,
+   "last_bid": 666.2,
    "last_time": "",
    "stop_usd": 710.88,
    "target_usd": 747.09,
@@ -9257,7 +9262,7 @@
    "target": 63.73,
    "risk_eur": 38.6,
    "status": "open",
-   "last_bid": 62.96,
+   "last_bid": 62.88,
    "last_time": "",
    "stop_usd": 67.61,
    "target_usd": 69.62,
@@ -9322,7 +9327,7 @@
    "target": 52.21,
    "risk_eur": 49.36,
    "status": "open",
-   "last_bid": 50.5,
+   "last_bid": 50.27,
    "last_time": "",
    "stop_usd": 54.4,
    "target_usd": 56.83,
@@ -9390,7 +9395,7 @@
    "target": 135.63,
    "risk_eur": 48.76,
    "status": "open",
-   "last_bid": 131.3,
+   "last_bid": 130.92,
    "last_time": "",
    "stop_usd": 140.44,
    "target_usd": 145.81,
@@ -9449,7 +9454,7 @@
    "target": 174.42,
    "risk_eur": 48.86,
    "status": "open",
-   "last_bid": 169.16,
+   "last_bid": 168.56,
    "last_time": "",
    "stop_usd": 180.44,
    "target_usd": 187.31,
@@ -9557,6 +9562,8 @@
   }
  ],
  "log": [
+  "14.12. 16:56:44  Scan 10:55 NY: 38 Ausbrueche bisher, 0 neu",
+  "14.12. 16:54:00  VERKAUF 13 AXP zu 282.00 EUR (Stop): -34.50 EUR nach Gebuehren",
   "14.12. 16:51:29  Scan 10:50 NY: 40 Ausbrueche bisher, 0 neu",
   "14.12. 16:46:48  Scan 10:45 NY: 40 Ausbrueche bisher, 0 neu",
   "14.12. 16:41:26  Scan 10:40 NY: 42 Ausbrueche bisher, 1 neu",
@@ -9754,9 +9761,7 @@
   "10.12. 17:21:07  Scan 11:20 NY: 21 Ausbrueche bisher, 0 neu",
   "10.12. 17:16:07  Scan 11:15 NY: 21 Ausbrueche bisher, 1 neu",
   "10.12. 17:10:44  Scan 11:10 NY: 15 Ausbrueche bisher, 0 neu",
-  "10.12. 17:05:48  Scan 11:05 NY: 12 Ausbrueche bisher, 0 neu",
-  "10.12. 17:00:56  Scan 11:00 NY: 21 Ausbrueche bisher, 0 neu",
-  "10.12. 16:55:57  Scan 10:55 NY: 18 Ausbrueche bisher, 0 neu"
+  "10.12. 17:05:48  Scan 11:05 NY: 12 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -9965,11 +9970,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-14 10:51:49",
+ "clock_ny": "2026-12-14 10:57:04",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:50",
-  "hits": 40,
+  "at": "10:55",
+  "hits": 38,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
