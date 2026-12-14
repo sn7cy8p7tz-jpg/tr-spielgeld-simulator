@@ -9031,7 +9031,7 @@
    "target": 116.91,
    "risk_eur": 49.58,
    "status": "open",
-   "last_bid": 112.04,
+   "last_bid": 112.16,
    "last_time": "",
    "stop_usd": 120.16,
    "target_usd": 126.07,
@@ -9163,7 +9163,7 @@
    "target": 183.47,
    "risk_eur": 42.2,
    "status": "open",
-   "last_bid": 166.2,
+   "last_bid": 165.8,
    "last_time": "",
    "stop_usd": 172.75,
    "target_usd": 198.88,
@@ -9298,7 +9298,7 @@
    "target": 63.73,
    "risk_eur": 38.6,
    "status": "open",
-   "last_bid": 63.29,
+   "last_bid": 63.46,
    "last_time": "",
    "stop_usd": 67.61,
    "target_usd": 69.62,
@@ -9622,6 +9622,7 @@
   }
  ],
  "log": [
+  "14.12. 20:01:00  Scan 14:00 NY: 33 Ausbrueche bisher, 0 neu",
   "14.12. 19:56:07  Scan 13:55 NY: 36 Ausbrueche bisher, 0 neu",
   "14.12. 19:51:12  Scan 13:50 NY: 37 Ausbrueche bisher, 0 neu",
   "14.12. 19:45:51  Scan 13:45 NY: 31 Ausbrueche bisher, 0 neu",
@@ -9820,8 +9821,7 @@
   "10.12. 21:46:54  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "10.12. 21:10:47  Scan 15:10 NY: 18 Ausbrueche bisher, 0 neu",
   "10.12. 21:05:47  Scan 15:05 NY: 19 Ausbrueche bisher, 0 neu",
-  "10.12. 21:01:03  Scan 15:00 NY: 19 Ausbrueche bisher, 0 neu",
-  "10.12. 20:56:02  Scan 14:55 NY: 19 Ausbrueche bisher, 0 neu"
+  "10.12. 21:01:03  Scan 15:00 NY: 19 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -10030,11 +10030,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-14 13:58:30",
+ "clock_ny": "2026-12-14 14:03:49",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:55",
-  "hits": 36,
+  "at": "14:00",
+  "hits": 33,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -10228,8 +10228,8 @@
    "pf": 0.21
   }
  },
- "now_de": "14.12.2026 19:58:54",
- "now_ny": "13:58:54",
+ "now_de": "14.12.2026 20:04:13",
+ "now_ny": "14:04:13",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
