@@ -8592,7 +8592,7 @@
    "target": 12.17,
    "risk_eur": 29.46,
    "status": "open",
-   "last_bid": 11.924,
+   "last_bid": 11.932,
    "last_time": "",
    "stop_usd": 12.93,
    "target_usd": 13.23,
@@ -8811,7 +8811,7 @@
    "target": 242.88,
    "risk_eur": 39.8,
    "status": "open",
-   "last_bid": 236.25,
+   "last_bid": 236.0,
    "last_time": "",
    "stop_usd": 252.5,
    "target_usd": 260.6,
@@ -9015,7 +9015,7 @@
    "target": 116.91,
    "risk_eur": 49.58,
    "status": "open",
-   "last_bid": 113.08,
+   "last_bid": 113.06,
    "last_time": "",
    "stop_usd": 120.16,
    "target_usd": 126.07,
@@ -9282,7 +9282,7 @@
    "target": 63.73,
    "risk_eur": 38.6,
    "status": "open",
-   "last_bid": 62.62,
+   "last_bid": 62.71,
    "last_time": "",
    "stop_usd": 67.61,
    "target_usd": 69.62,
@@ -9606,6 +9606,7 @@
   }
  ],
  "log": [
+  "14.12. 18:01:20  Scan 12:00 NY: 38 Ausbrueche bisher, 0 neu",
   "14.12. 17:56:16  Scan 11:55 NY: 39 Ausbrueche bisher, 0 neu",
   "14.12. 17:51:12  Scan 11:50 NY: 39 Ausbrueche bisher, 0 neu",
   "14.12. 17:49:46  VERKAUF 4 GEV zu 656.00 EUR (Stop): -58.00 EUR nach Gebuehren",
@@ -9804,8 +9805,7 @@
   "10.12. 19:05:45  Scan 13:05 NY: 17 Ausbrueche bisher, 1 neu",
   "10.12. 19:01:04  Scan 13:00 NY: 20 Ausbrueche bisher, 1 neu",
   "10.12. 18:55:40  Scan 12:55 NY: 14 Ausbrueche bisher, 0 neu",
-  "10.12. 18:51:04  Scan 12:50 NY: 19 Ausbrueche bisher, 1 neu",
-  "10.12. 18:45:41  Scan 12:45 NY: 15 Ausbrueche bisher, 0 neu"
+  "10.12. 18:51:04  Scan 12:50 NY: 19 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -10014,11 +10014,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-14 12:00:16",
+ "clock_ny": "2026-12-14 12:05:21",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:55",
-  "hits": 39,
+  "at": "12:00",
+  "hits": 38,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
