@@ -8591,8 +8591,8 @@
    "stop": 11.9,
    "target": 12.17,
    "risk_eur": 29.46,
-   "status": "open",
-   "last_bid": 11.932,
+   "status": "closed",
+   "last_bid": 11.9,
    "last_time": "",
    "stop_usd": 12.93,
    "target_usd": 13.23,
@@ -8625,19 +8625,30 @@
     "500 EUR": {
      "in": true,
      "qty": 24,
-     "risk": 4.11
+     "risk": 4.11,
+     "pnl": -4.11,
+     "r": -1.0
     },
     "5.000 EUR": {
      "in": true,
      "qty": 290,
-     "risk": 27.52
+     "risk": 27.52,
+     "pnl": -27.52,
+     "r": -1.0
     },
     "10.000 EUR": {
      "in": true,
      "qty": 586,
-     "risk": 53.57
+     "risk": 53.57,
+     "pnl": -53.57,
+     "r": -1.0
     }
-   }
+   },
+   "exit": 11.9,
+   "exit_reason": "Stop",
+   "exit_time": "18:06:47",
+   "pnl": -29.46,
+   "r": -1.0
   },
   {
    "id": "20261214-AFRM",
@@ -8810,8 +8821,8 @@
    "stop": 235.33,
    "target": 242.88,
    "risk_eur": 39.8,
-   "status": "open",
-   "last_bid": 236.0,
+   "status": "closed",
+   "last_bid": 235.2,
    "last_time": "",
    "stop_usd": 252.5,
    "target_usd": 260.6,
@@ -8856,7 +8867,12 @@
      "in": false,
      "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 237.85 EUR)"
     }
-   }
+   },
+   "exit": 235.2,
+   "exit_reason": "Stop",
+   "exit_time": "18:10:41",
+   "pnl": -41.75,
+   "r": -1.05
   },
   {
    "id": "20261214-AXP",
@@ -9015,7 +9031,7 @@
    "target": 116.91,
    "risk_eur": 49.58,
    "status": "open",
-   "last_bid": 113.06,
+   "last_bid": 112.98,
    "last_time": "",
    "stop_usd": 120.16,
    "target_usd": 126.07,
@@ -9147,7 +9163,7 @@
    "target": 183.47,
    "risk_eur": 42.2,
    "status": "open",
-   "last_bid": 167.0,
+   "last_bid": 166.4,
    "last_time": "",
    "stop_usd": 172.75,
    "target_usd": 198.88,
@@ -9282,7 +9298,7 @@
    "target": 63.73,
    "risk_eur": 38.6,
    "status": "open",
-   "last_bid": 62.71,
+   "last_bid": 62.52,
    "last_time": "",
    "stop_usd": 67.61,
    "target_usd": 69.62,
@@ -9606,6 +9622,10 @@
   }
  ],
  "log": [
+  "14.12. 18:11:13  Scan 12:10 NY: 38 Ausbrueche bisher, 0 neu",
+  "14.12. 18:10:41  VERKAUF 15 AMZN zu 235.20 EUR (Stop): -41.75 EUR nach Gebuehren",
+  "14.12. 18:06:47  VERKAUF 312 AAL zu 11.90 EUR (Stop): -29.46 EUR nach Gebuehren",
+  "14.12. 18:06:26  Scan 12:05 NY: 38 Ausbrueche bisher, 0 neu",
   "14.12. 18:01:20  Scan 12:00 NY: 38 Ausbrueche bisher, 0 neu",
   "14.12. 17:56:16  Scan 11:55 NY: 39 Ausbrueche bisher, 0 neu",
   "14.12. 17:51:12  Scan 11:50 NY: 39 Ausbrueche bisher, 0 neu",
@@ -9801,11 +9821,7 @@
   "10.12. 19:25:50  Scan 13:25 NY: 19 Ausbrueche bisher, 1 neu",
   "10.12. 19:20:49  Scan 13:20 NY: 19 Ausbrueche bisher, 1 neu",
   "10.12. 19:15:49  Scan 13:15 NY: 19 Ausbrueche bisher, 0 neu",
-  "10.12. 19:10:46  Scan 13:10 NY: 20 Ausbrueche bisher, 0 neu",
-  "10.12. 19:05:45  Scan 13:05 NY: 17 Ausbrueche bisher, 1 neu",
-  "10.12. 19:01:04  Scan 13:00 NY: 20 Ausbrueche bisher, 1 neu",
-  "10.12. 18:55:40  Scan 12:55 NY: 14 Ausbrueche bisher, 0 neu",
-  "10.12. 18:51:04  Scan 12:50 NY: 19 Ausbrueche bisher, 1 neu"
+  "10.12. 19:10:46  Scan 13:10 NY: 20 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -10014,10 +10030,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-14 12:05:21",
+ "clock_ny": "2026-12-14 12:10:40",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:00",
+  "at": "12:10",
   "hits": 38,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
