@@ -9168,7 +9168,7 @@
    "target": 183.47,
    "risk_eur": 42.2,
    "status": "open",
-   "last_bid": 164.0,
+   "last_bid": 164.6,
    "last_time": "",
    "stop_usd": 172.75,
    "target_usd": 198.88,
@@ -9303,7 +9303,7 @@
    "target": 63.73,
    "risk_eur": 38.6,
    "status": "open",
-   "last_bid": 62.99,
+   "last_bid": 62.81,
    "last_time": "",
    "stop_usd": 67.61,
    "target_usd": 69.62,
@@ -9627,6 +9627,7 @@
   }
  ],
  "log": [
+  "14.12. 21:20:59  Scan 15:20 NY: 37 Ausbrueche bisher, 0 neu",
   "14.12. 21:15:57  Scan 15:15 NY: 37 Ausbrueche bisher, 1 neu",
   "14.12. 21:10:55  Scan 15:10 NY: 37 Ausbrueche bisher, 1 neu",
   "14.12. 21:05:53  Scan 15:05 NY: 35 Ausbrueche bisher, 0 neu",
@@ -9825,8 +9826,7 @@
   "11.12. 15:56:10  DASH uebersprungen: Stop zu eng fuer den Spread (1.19 EUR Risiko, 0.90 EUR Spread)",
   "11.12. 15:56:09  Scan 09:55 NY: 17 Ausbrueche bisher, 8 neu",
   "11.12. 15:52:22  KAUF 273 TTD zu 13.69 EUR (Brief), Stop 13.55, Ziel 13.97, Risiko 40.22 EUR, 200 EUR: nein, 500 EUR: 3 Stk, 5.000 EUR: 1 Stk, 10.000 EUR: 1 Stk | Prognose: Ziel 30 % / Stop 67 %, Ø -0.06 R",
-  "11.12. 15:52:19  TSM uebersprungen: Stop zu eng fuer den Spread (1.59 EUR Risiko, 1.00 EUR Spread)",
-  "11.12. 15:52:18  KAUF 9 PANW zu 411.85 EUR (Brief), Stop 406.79, Ziel 421.96, Risiko 47.54 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 31 % / Stop 58 %, Ø +0.10 R"
+  "11.12. 15:52:19  TSM uebersprungen: Stop zu eng fuer den Spread (1.59 EUR Risiko, 1.00 EUR Spread)"
  ],
  "rejected": [
   {
@@ -10035,12 +10035,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-14 15:17:27",
+ "clock_ny": "2026-12-14 15:22:29",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:15",
+  "at": "15:20",
   "hits": 37,
-  "fresh": 1,
+  "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -10233,8 +10233,8 @@
    "pf": 0.21
   }
  },
- "now_de": "14.12.2026 21:17:50",
- "now_ny": "15:17:50",
+ "now_de": "14.12.2026 21:22:52",
+ "now_ny": "15:22:52",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
