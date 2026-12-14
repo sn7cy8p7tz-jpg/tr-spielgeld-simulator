@@ -9167,7 +9167,7 @@
    "stop": 159.36,
    "target": 183.47,
    "risk_eur": 42.2,
-   "status": "open",
+   "status": "closed",
    "last_bid": 164.8,
    "last_time": "",
    "stop_usd": 172.75,
@@ -9210,7 +9210,12 @@
      "in": false,
      "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 167.40 EUR)"
     }
-   }
+   },
+   "exit": 164.8,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:22",
+   "pnl": -15.0,
+   "r": -0.36
   },
   {
    "id": "20261214-GEV",
@@ -9302,7 +9307,7 @@
    "stop": 61.89,
    "target": 63.73,
    "risk_eur": 38.6,
-   "status": "open",
+   "status": "closed",
    "last_bid": 62.73,
    "last_time": "",
    "stop_usd": 67.61,
@@ -9346,7 +9351,12 @@
      "in": false,
      "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 62.50 EUR)"
     }
-   }
+   },
+   "exit": 62.73,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:23",
+   "pnl": 11.8,
+   "r": 0.31
   },
   {
    "id": "20261214-INTC",
@@ -9627,6 +9637,8 @@
   }
  ],
  "log": [
+  "14.12. 21:55:23  VERKAUF 60 HOOD zu 62.73 EUR (Glattstellen 15:55 NY): +11.80 EUR nach Gebuehren",
+  "14.12. 21:55:22  VERKAUF 5 DDOG zu 164.80 EUR (Glattstellen 15:55 NY): -15.00 EUR nach Gebuehren",
   "14.12. 21:47:46  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "14.12. 21:01:14  Scan 15:00 NY: 36 Ausbrueche bisher, 0 neu",
   "14.12. 20:58:05  VERKAUF 26 CSCO zu 111.40 EUR (Stop): -50.36 EUR nach Gebuehren",
@@ -9824,9 +9836,7 @@
   "11.12. 15:56:09  Scan 09:55 NY: 17 Ausbrueche bisher, 8 neu",
   "11.12. 15:52:22  KAUF 273 TTD zu 13.69 EUR (Brief), Stop 13.55, Ziel 13.97, Risiko 40.22 EUR, 200 EUR: nein, 500 EUR: 3 Stk, 5.000 EUR: 1 Stk, 10.000 EUR: 1 Stk | Prognose: Ziel 30 % / Stop 67 %, Ø -0.06 R",
   "11.12. 15:52:19  TSM uebersprungen: Stop zu eng fuer den Spread (1.59 EUR Risiko, 1.00 EUR Spread)",
-  "11.12. 15:52:18  KAUF 9 PANW zu 411.85 EUR (Brief), Stop 406.79, Ziel 421.96, Risiko 47.54 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 31 % / Stop 58 %, Ø +0.10 R",
-  "11.12. 15:52:15  KAUF 27 MRVL zu 135.36 EUR (Brief), Stop 133.74, Ziel 138.59, Risiko 45.74 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 72 %, Ø -0.18 R",
-  "11.12. 15:52:12  KAUF 22 LRCX zu 167.58 EUR (Brief), Stop 165.99, Ziel 170.75, Risiko 36.98 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 71 %, Ø -0.16 R"
+  "11.12. 15:52:18  KAUF 9 PANW zu 411.85 EUR (Brief), Stop 406.79, Ziel 421.96, Risiko 47.54 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 31 % / Stop 58 %, Ø +0.10 R"
  ],
  "rejected": [
   {
@@ -10035,7 +10045,7 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-14 15:52:42",
+ "clock_ny": "2026-12-14 15:58:04",
  "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
  "last_scan": {
   "at": "15:00",
@@ -10044,15 +10054,15 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 133,
-  "wins": 23,
-  "winrate": 17.3,
+  "n": 135,
+  "wins": 24,
+  "winrate": 17.8,
   "targets": 6,
   "stops": 95,
-  "flat": 32,
-  "pnl": -3479.3,
-  "fees": 266.0,
-  "avg_r": -0.68,
+  "flat": 34,
+  "pnl": -3482.5,
+  "fees": 270.0,
+  "avg_r": -0.67,
   "pf": 0.23
  },
  "konten": [
@@ -10178,27 +10188,27 @@
   }
  ],
  "forecast_eval": {
-  "n": 133,
+  "n": 135,
   "pred_target": 15.4,
-  "real_target": 4.5,
-  "pred_stop": 47.8,
-  "real_stop": 71.4,
+  "real_target": 4.4,
+  "pred_stop": 47.7,
+  "real_stop": 70.4,
   "pred_r": -0.05,
-  "real_r": -0.68,
+  "real_r": -0.67,
   "buckets": [
    {
     "range": "0–20 %",
-    "n": 82,
-    "pred": 8.6,
-    "real": 3.7,
-    "pnl": -1938.05
+    "n": 83,
+    "pred": 8.5,
+    "real": 3.6,
+    "pnl": -1953.05
    },
    {
     "range": "20–30 %",
-    "n": 44,
+    "n": 45,
     "pred": 25.3,
-    "real": 4.5,
-    "pnl": -1465.18
+    "real": 4.4,
+    "pnl": -1453.38
    },
    {
     "range": "30–40 %",
@@ -10221,20 +10231,20 @@
    "pf": 0.29
   },
   "tm_neg": {
-   "n": 93,
-   "wins": 15,
-   "winrate": 16.1,
+   "n": 95,
+   "wins": 16,
+   "winrate": 16.8,
    "targets": 4,
    "stops": 71,
-   "flat": 18,
-   "pnl": -2692.77,
-   "fees": 186.0,
-   "avg_r": -0.72,
+   "flat": 20,
+   "pnl": -2695.97,
+   "fees": 190.0,
+   "avg_r": -0.7,
    "pf": 0.21
   }
  },
- "now_de": "14.12.2026 21:53:05",
- "now_ny": "15:53:05",
+ "now_de": "14.12.2026 21:58:24",
+ "now_ny": "15:58:24",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
