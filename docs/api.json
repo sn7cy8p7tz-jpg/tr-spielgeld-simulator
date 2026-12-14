@@ -9163,7 +9163,7 @@
    "target": 183.47,
    "risk_eur": 42.2,
    "status": "open",
-   "last_bid": 164.6,
+   "last_bid": 164.8,
    "last_time": "",
    "stop_usd": 172.75,
    "target_usd": 198.88,
@@ -9298,7 +9298,7 @@
    "target": 63.73,
    "risk_eur": 38.6,
    "status": "open",
-   "last_bid": 63.11,
+   "last_bid": 63.1,
    "last_time": "",
    "stop_usd": 67.61,
    "target_usd": 69.62,
@@ -9622,6 +9622,7 @@
   }
  ],
  "log": [
+  "14.12. 20:25:56  Scan 14:25 NY: 36 Ausbrueche bisher, 0 neu",
   "14.12. 20:21:00  Scan 14:20 NY: 36 Ausbrueche bisher, 0 neu",
   "14.12. 20:16:05  Scan 14:15 NY: 36 Ausbrueche bisher, 0 neu",
   "14.12. 20:11:09  Scan 14:10 NY: 36 Ausbrueche bisher, 0 neu",
@@ -9820,8 +9821,7 @@
   "11.12. 15:51:57  KAUF 13 AMAT zu 281.00 EUR (Brief), Stop 279.02, Ziel 284.97, Risiko 27.74 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: 7 Stk, 10.000 EUR: 13 Stk | Prognose: Ziel 28 % / Stop 72 %, Ø -0.16 R",
   "11.12. 15:51:54  KAUF 15 ADBE zu 189.82 EUR (Brief), Stop 186.78, Ziel 195.90, Risiko 47.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 14 Stk, 10.000 EUR: 30 Stk | Prognose: Ziel 4 % / Stop 40 %, Ø -0.16 R",
   "11.12. 15:51:50  Scan 09:50 NY: 12 Ausbrueche bisher, 12 neu",
-  "11.12. 15:51:36  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "10.12. 22:05:02  Cloud-Lauf beendet."
+  "11.12. 15:51:36  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar."
  ],
  "rejected": [
   {
@@ -10030,10 +10030,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-14 14:25:00",
+ "clock_ny": "2026-12-14 14:30:21",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:20",
+  "at": "14:25",
   "hits": 36,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
@@ -10228,8 +10228,8 @@
    "pf": 0.21
   }
  },
- "now_de": "14.12.2026 20:25:25",
- "now_ny": "14:25:25",
+ "now_de": "14.12.2026 20:30:45",
+ "now_ny": "14:30:45",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
