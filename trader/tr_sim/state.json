@@ -8592,7 +8592,7 @@
    "target": 12.17,
    "risk_eur": 29.46,
    "status": "open",
-   "last_bid": 11.94,
+   "last_bid": 11.954,
    "last_time": "",
    "stop_usd": 12.93,
    "target_usd": 13.23,
@@ -8658,8 +8658,8 @@
    "stop": 61.61,
    "target": 64.39,
    "risk_eur": 49.43,
-   "status": "open",
-   "last_bid": 61.7,
+   "status": "closed",
+   "last_bid": 61.51,
    "last_time": "",
    "stop_usd": 67.24,
    "target_usd": 70.27,
@@ -8694,19 +8694,30 @@
     "500 EUR": {
      "in": true,
      "qty": 2,
-     "risk": 3.86
+     "risk": 3.86,
+     "pnl": -4.06,
+     "r": -1.05
     },
     "5.000 EUR": {
      "in": true,
      "qty": 18,
-     "risk": 18.74
+     "risk": 18.74,
+     "pnl": -20.54,
+     "r": -1.1
     },
     "10.000 EUR": {
      "in": true,
      "qty": 37,
-     "risk": 36.41
+     "risk": 36.41,
+     "pnl": -40.11,
+     "r": -1.1
     }
-   }
+   },
+   "exit": 61.51,
+   "exit_reason": "Stop",
+   "exit_time": "16:31:12",
+   "pnl": -54.53,
+   "r": -1.1
   },
   {
    "id": "20261214-AMD",
@@ -8728,7 +8739,7 @@
    "target": 421.53,
    "risk_eur": 46.3,
    "status": "open",
-   "last_bid": 406.6,
+   "last_bid": 405.35,
    "last_time": "",
    "stop_usd": 423.31,
    "target_usd": 451.81,
@@ -8795,7 +8806,7 @@
    "target": 242.88,
    "risk_eur": 39.8,
    "status": "open",
-   "last_bid": 237.25,
+   "last_bid": 237.3,
    "last_time": "",
    "stop_usd": 252.5,
    "target_usd": 260.6,
@@ -8862,7 +8873,7 @@
    "target": 289.45,
    "risk_eur": 34.11,
    "status": "open",
-   "last_bid": 282.6,
+   "last_bid": 282.3,
    "last_time": "",
    "stop_usd": 304.47,
    "target_usd": 312.48,
@@ -8923,7 +8934,7 @@
    "target": 101.99,
    "risk_eur": 27.53,
    "status": "open",
-   "last_bid": 100.52,
+   "last_bid": 100.36,
    "last_time": "",
    "stop_usd": 107.87,
    "target_usd": 110.09,
@@ -8989,7 +9000,7 @@
    "target": 116.91,
    "risk_eur": 49.58,
    "status": "open",
-   "last_bid": 115.1,
+   "last_bid": 114.48,
    "last_time": "",
    "stop_usd": 120.16,
    "target_usd": 126.07,
@@ -9055,7 +9066,7 @@
    "target": 168.34,
    "risk_eur": 48.2,
    "status": "open",
-   "last_bid": 162.82,
+   "last_bid": 162.54,
    "last_time": "",
    "stop_usd": 174.59,
    "target_usd": 181.37,
@@ -9116,7 +9127,7 @@
    "target": 183.47,
    "risk_eur": 42.2,
    "status": "open",
-   "last_bid": 169.8,
+   "last_bid": 169.4,
    "last_time": "",
    "stop_usd": 172.75,
    "target_usd": 198.88,
@@ -9180,7 +9191,7 @@
    "target": 692.37,
    "risk_eur": 46.76,
    "status": "open",
-   "last_bid": 666.6,
+   "last_bid": 665.6,
    "last_time": "",
    "stop_usd": 710.88,
    "target_usd": 747.09,
@@ -9246,7 +9257,7 @@
    "target": 63.73,
    "risk_eur": 38.6,
    "status": "open",
-   "last_bid": 63.23,
+   "last_bid": 63.03,
    "last_time": "",
    "stop_usd": 67.61,
    "target_usd": 69.62,
@@ -9311,7 +9322,7 @@
    "target": 52.21,
    "risk_eur": 49.36,
    "status": "open",
-   "last_bid": 50.68,
+   "last_bid": 50.59,
    "last_time": "",
    "stop_usd": 54.4,
    "target_usd": 56.83,
@@ -9379,7 +9390,7 @@
    "target": 135.63,
    "risk_eur": 48.76,
    "status": "open",
-   "last_bid": 131.6,
+   "last_bid": 131.44,
    "last_time": "",
    "stop_usd": 140.44,
    "target_usd": 145.81,
@@ -9438,7 +9449,7 @@
    "target": 174.42,
    "risk_eur": 48.86,
    "status": "open",
-   "last_bid": 169.26,
+   "last_bid": 168.82,
    "last_time": "",
    "stop_usd": 180.44,
    "target_usd": 187.31,
@@ -9499,7 +9510,7 @@
    "target": 14.61,
    "risk_eur": 50.0,
    "status": "open",
-   "last_bid": 14.1,
+   "last_bid": 14.05,
    "last_time": "",
    "stop_usd": 15.13,
    "target_usd": 15.79,
@@ -9546,6 +9557,8 @@
   }
  ],
  "log": [
+  "14.12. 16:32:02  Scan 10:30 NY: 40 Ausbrueche bisher, 1 neu",
+  "14.12. 16:31:12  VERKAUF 51 AFRM zu 61.51 EUR (Stop): -54.53 EUR nach Gebuehren",
   "14.12. 16:27:38  Kurs CSCO nicht lesbar: could not convert string to float: '-'",
   "14.12. 16:26:56  Kurs CSCO nicht lesbar: could not convert string to float: '-'",
   "14.12. 16:26:26  Scan 10:25 NY: 41 Ausbrueche bisher, 2 neu",
@@ -9743,9 +9756,7 @@
   "10.12. 16:50:58  Scan 10:50 NY: 21 Ausbrueche bisher, 1 neu",
   "10.12. 16:45:58  Scan 10:45 NY: 21 Ausbrueche bisher, 1 neu",
   "10.12. 16:40:33  Scan 10:40 NY: 5 Ausbrueche bisher, 0 neu",
-  "10.12. 16:36:09  Scan 10:35 NY: 20 Ausbrueche bisher, 0 neu",
-  "10.12. 16:31:05  Scan 10:30 NY: 20 Ausbrueche bisher, 0 neu",
-  "10.12. 16:30:45  VERKAUF 137 CCL zu 26.99 EUR (Stop): -33.51 EUR nach Gebuehren"
+  "10.12. 16:36:09  Scan 10:35 NY: 20 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -9954,12 +9965,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-14 10:29:39",
+ "clock_ny": "2026-12-14 10:35:08",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:25",
-  "hits": 41,
-  "fresh": 2,
+  "at": "10:30",
+  "hits": 40,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
