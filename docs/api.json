@@ -8571,9 +8571,1001 @@
    "exit_time": "21:55:09",
    "pnl": 47.39,
    "r": 0.95
+  },
+  {
+   "id": "20261214-AAL",
+   "day": "2026-12-14",
+   "symbol": "AAL",
+   "name": "AMERICAN AIRLINES GRP",
+   "isin": "US02376R1023",
+   "ls_id": 49733,
+   "link": "/de/aktie/american-airlines-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 13.03,
+   "or_high": 13.02,
+   "or_low": 12.84,
+   "qty": 312,
+   "entry": 11.988,
+   "entry_time": "15:57:58",
+   "spread_entry": 0.036,
+   "stop": 11.9,
+   "target": 12.17,
+   "risk_eur": 29.46,
+   "status": "open",
+   "last_bid": 11.956,
+   "last_time": "",
+   "stop_usd": 12.93,
+   "target_usd": 13.23,
+   "forecast": {
+    "p_target": 0.2928,
+    "p_stop": 0.6827,
+    "p_neither": 0.0245,
+    "avg_r": -0.085,
+    "hist_triggered": 31,
+    "hist_target": 5,
+    "hist_stop": 12,
+    "hist_avg_r": 0.111,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 30 % (target first 29.3 % vs stop first 68.3 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [
+     "earnings"
+    ],
+    "top": [
+     "What Just Happened To American Airlines Stock?",
+     "Airlines Stocks & ETF Fly High on Friday: What's Ahead in 2027?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 24,
+     "risk": 4.11
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 290,
+     "risk": 27.52
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 586,
+     "risk": 53.57
+    }
+   }
+  },
+  {
+   "id": "20261214-AFRM",
+   "day": "2026-12-14",
+   "symbol": "AFRM",
+   "name": "AFFIRM HLDGS A  DL-,00001",
+   "isin": "US00827B1061",
+   "ls_id": 1348651,
+   "link": "/de/aktie/1348651",
+   "signal_at": "9:50 AM",
+   "signal_usd": 68.25,
+   "or_high": 68.22,
+   "or_low": 66.26,
+   "qty": 51,
+   "entry": 62.54,
+   "entry_time": "15:58:02",
+   "spread_entry": 0.35,
+   "stop": 61.61,
+   "target": 64.39,
+   "risk_eur": 49.43,
+   "status": "open",
+   "last_bid": 62.44,
+   "last_time": "",
+   "stop_usd": 67.24,
+   "target_usd": 70.27,
+   "forecast": {
+    "p_target": 0.1999,
+    "p_stop": 0.624,
+    "p_neither": 0.1761,
+    "avg_r": -0.138,
+    "hist_triggered": 32,
+    "hist_target": 5,
+    "hist_stop": 15,
+    "hist_avg_r": -0.152,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 24 % (target first 20.0 % vs stop first 62.4 %)."
+   },
+   "news": {
+    "count": 4,
+    "tags": [
+     "earnings",
+     "regulatory"
+    ],
+    "top": [
+     "Affirm Holdings (AFRM) Moves 7.4% Higher: Will This Strength Last?",
+     "Can Affirm Bank on Cheaper Funding After FDIC Nod? Stock Jumps 7.4%",
+     "What Explains The Move In Affirm Stock?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 2,
+     "risk": 3.86
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 18,
+     "risk": 18.74
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 37,
+     "risk": 36.41
+    }
+   }
+  },
+  {
+   "id": "20261214-AMD",
+   "day": "2026-12-14",
+   "symbol": "AMD",
+   "name": "ADVANCED MIC.DEV.  DL-,01",
+   "isin": "US0079031078",
+   "ls_id": 41789,
+   "link": "/de/aktie/advanced-mic-dev-dl-01-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 432.81,
+   "or_high": 431.3,
+   "or_low": 415.31,
+   "qty": 5,
+   "entry": 403.8,
+   "entry_time": "15:58:06",
+   "spread_entry": 0.45,
+   "stop": 394.94,
+   "target": 421.53,
+   "risk_eur": 46.3,
+   "status": "open",
+   "last_bid": 403.6,
+   "last_time": "",
+   "stop_usd": 423.31,
+   "target_usd": 451.81,
+   "forecast": {
+    "p_target": 0.1195,
+    "p_stop": 0.5377,
+    "p_neither": 0.3428,
+    "avg_r": -0.138,
+    "hist_triggered": 34,
+    "hist_target": 2,
+    "hist_stop": 11,
+    "hist_avg_r": -0.007,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 18 % (target first 11.9 % vs stop first 53.8 %)."
+   },
+   "news": {
+    "count": 12,
+    "tags": [
+     "capital",
+     "earnings",
+     "people"
+    ],
+    "top": [
+     "Broadcom Says XPUs Are “Rapidly Gaining Share” From GPUs. AMD Has the Most to Lose",
+     "‘Estimate Cuts Are Why the Multiple Keeps Shrinking,’ Says Jim Cramer. Nvidia Has Tumbled 26% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
+     "Cathie Wood Bets Big on SpaceX and 2 Other AI Stocks"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "4.15 EUR Risiko reichen nicht fuer 1 Stueck (8.86 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (40.79 EUR frei, 1 Stueck kostet 403.80 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 403.80 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261214-AMZN",
+   "day": "2026-12-14",
+   "symbol": "AMZN",
+   "name": "AMAZON.COM INC.    DL-,01",
+   "isin": "US0231351067",
+   "ls_id": 41786,
+   "link": "/de/aktie/amazon-com-dl-01-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 255.2,
+   "or_high": 254.25,
+   "or_low": 250.74,
+   "qty": 15,
+   "entry": 237.85,
+   "entry_time": "15:58:10",
+   "spread_entry": 0.2,
+   "stop": 235.33,
+   "target": 242.88,
+   "risk_eur": 39.8,
+   "status": "open",
+   "last_bid": 237.3,
+   "last_time": "",
+   "stop_usd": 252.5,
+   "target_usd": 260.6,
+   "forecast": {
+    "p_target": 0.109,
+    "p_stop": 0.5093,
+    "p_neither": 0.3817,
+    "avg_r": -0.145,
+    "hist_triggered": 36,
+    "hist_target": 2,
+    "hist_stop": 15,
+    "hist_avg_r": -0.052,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 18 % (target first 10.9 % vs stop first 50.9 %)."
+   },
+   "news": {
+    "count": 16,
+    "tags": [
+     "deal",
+     "earnings",
+     "macro"
+    ],
+    "top": [
+     "Nielsen Unveils Bespoke Measurement Deal With Microsoft Ads",
+     "Goldman Sees AWS Earning About $126 Billion by 2028, $41 Billion From AI. That’s Great News for Amazon",
+     "Anthropic Has The Brain. Accenture Has 814,000 Pairs Of Hands."
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "4.15 EUR Risiko reichen nicht fuer 1 Stueck (2.52 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (40.79 EUR frei, 1 Stueck kostet 237.85 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 237.85 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261214-AXP",
+   "day": "2026-12-14",
+   "symbol": "AXP",
+   "name": "AMER. EXPRESS DL -,20",
+   "isin": "US0258161092",
+   "ls_id": 43100,
+   "link": "/de/aktie/amer-express-dl-20-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 307.14,
+   "or_high": 306.33,
+   "or_low": 302.61,
+   "qty": 13,
+   "entry": 284.5,
+   "entry_time": "15:58:16",
+   "spread_entry": 0.5,
+   "stop": 282.03,
+   "target": 289.45,
+   "risk_eur": 34.11,
+   "status": "open",
+   "last_bid": 283.5,
+   "last_time": "",
+   "stop_usd": 304.47,
+   "target_usd": 312.48,
+   "forecast": {
+    "p_target": 0.081,
+    "p_stop": 0.506,
+    "p_neither": 0.413,
+    "avg_r": -0.185,
+    "hist_triggered": 29,
+    "hist_target": 1,
+    "hist_stop": 11,
+    "hist_avg_r": -0.159,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 14 % (target first 8.1 % vs stop first 50.6 %)."
+   },
+   "news": {
+    "count": 1,
+    "tags": [],
+    "top": [
+     "Nation backs small businesses with an estimated £638 million spent on Small Business Saturday"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "4.15 EUR Risiko reichen nicht fuer 1 Stueck (2.47 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (40.79 EUR frei, 1 Stueck kostet 284.50 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 284.50 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261214-C",
+   "day": "2026-12-14",
+   "symbol": "C",
+   "name": "CITIGROUP INC. DL -,01",
+   "isin": "US1729674242",
+   "ls_id": 41774,
+   "link": "/de/aktie/citigroup-dl-01-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 108.61,
+   "or_high": 108.25,
+   "or_low": 107.49,
+   "qty": 37,
+   "entry": 100.62,
+   "entry_time": "15:58:21",
+   "spread_entry": 0.16,
+   "stop": 99.93,
+   "target": 101.99,
+   "risk_eur": 27.53,
+   "status": "open",
+   "last_bid": 100.5,
+   "last_time": "",
+   "stop_usd": 107.87,
+   "target_usd": 110.09,
+   "forecast": {
+    "p_target": 0.2022,
+    "p_stop": 0.6921,
+    "p_neither": 0.1057,
+    "avg_r": -0.235,
+    "hist_triggered": 34,
+    "hist_target": 0,
+    "hist_stop": 21,
+    "hist_avg_r": -0.524,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 23 % (target first 20.2 % vs stop first 69.2 %)."
+   },
+   "news": {
+    "count": 3,
+    "tags": [
+     "analyst",
+     "macro"
+    ],
+    "top": [
+     "Anthropic Is Near Its High as Its Lockup Ends. Citi Sees Another 52%",
+     "Citi lifts Apple stock target, says it is \"poised to outperform again\"",
+     "Fed's Capital Relief: 5 Bank Stocks Worth Watching for 2027"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (0.12 EUR frei, 1 Stueck kostet 100.62 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (40.79 EUR frei, 1 Stueck kostet 100.62 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 100.62 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261214-CSCO",
+   "day": "2026-12-14",
+   "symbol": "CSCO",
+   "name": "CISCO SYSTEMS    DL-,001",
+   "isin": "US17275R1023",
+   "ls_id": 41777,
+   "link": "/de/aktie/cisco-systems-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 122.13,
+   "or_high": 121.8,
+   "or_low": 118.52,
+   "qty": 26,
+   "entry": 113.26,
+   "entry_time": "15:58:25",
+   "spread_entry": 0.16,
+   "stop": 111.43,
+   "target": 116.91,
+   "risk_eur": 49.58,
+   "status": "open",
+   "last_bid": 113.16,
+   "last_time": "",
+   "stop_usd": 120.16,
+   "target_usd": 126.07,
+   "forecast": {
+    "p_target": 0.0338,
+    "p_stop": 0.2975,
+    "p_neither": 0.6687,
+    "avg_r": -0.028,
+    "hist_triggered": 36,
+    "hist_target": 9,
+    "hist_stop": 10,
+    "hist_avg_r": 0.26,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 10 % (target first 3.4 % vs stop first 29.8 %)."
+   },
+   "news": {
+    "count": 3,
+    "tags": [
+     "capital",
+     "earnings"
+    ],
+    "top": [
+     "Partner Incentive Optimization AI Market Forecast to Grow from $2.11 Billion (2026) to $4.63 Billion by 2030, Profiling Cisco, SAP, Salesforce & 17 Other Key Players",
+     "Top AI Cybersecurity Stocks to Buy as Digital Threats Keep Rising",
+     "Nvidia’s Fall “Has Already Been Steeper” Than Cisco’s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (0.12 EUR frei, 1 Stueck kostet 113.26 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (40.79 EUR frei, 1 Stueck kostet 113.26 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 113.26 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261214-DASH",
+   "day": "2026-12-14",
+   "symbol": "DASH",
+   "name": "DOORDASH INC.CL.A -,00001",
+   "isin": "US25809K1051",
+   "ls_id": 2862702,
+   "link": "/de/aktie/2862702",
+   "signal_at": "9:50 AM",
+   "signal_usd": 176.85,
+   "or_high": 176.52,
+   "or_low": 172.66,
+   "qty": 22,
+   "entry": 164.14,
+   "entry_time": "15:58:29",
+   "spread_entry": 0.96,
+   "stop": 162.04,
+   "target": 168.34,
+   "risk_eur": 48.2,
+   "status": "open",
+   "last_bid": 163.9,
+   "last_time": "",
+   "stop_usd": 174.59,
+   "target_usd": 181.37,
+   "forecast": {
+    "p_target": 0.2354,
+    "p_stop": 0.5942,
+    "p_neither": 0.1704,
+    "avg_r": -0.029,
+    "hist_triggered": 30,
+    "hist_target": 5,
+    "hist_stop": 14,
+    "hist_avg_r": 0.087,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 23.5 % vs stop first 59.4 %)."
+   },
+   "news": {
+    "count": 1,
+    "tags": [],
+    "top": [
+     "Short Takes: Perry Partners With DoorDash, Madhappy Puts Down Roots in Aspen and More"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (0.12 EUR frei, 1 Stueck kostet 164.14 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (40.79 EUR frei, 1 Stueck kostet 164.14 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 164.14 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261214-DDOG",
+   "day": "2026-12-14",
+   "symbol": "DDOG",
+   "name": "DATADOG INC.  A DL-,00001",
+   "isin": "US23804L1035",
+   "ls_id": 1187399,
+   "link": "/de/aktie/1187399",
+   "signal_at": "9:50 AM",
+   "signal_usd": 181.46,
+   "or_high": 180.16,
+   "or_low": 165.35,
+   "qty": 5,
+   "entry": 167.4,
+   "entry_time": "15:58:33",
+   "spread_entry": 0.6,
+   "stop": 159.36,
+   "target": 183.47,
+   "risk_eur": 42.2,
+   "status": "open",
+   "last_bid": 167.0,
+   "last_time": "",
+   "stop_usd": 172.75,
+   "target_usd": 198.88,
+   "forecast": {
+    "p_target": 0.0017,
+    "p_stop": 0.0972,
+    "p_neither": 0.9011,
+    "avg_r": -0.064,
+    "hist_triggered": 30,
+    "hist_target": 4,
+    "hist_stop": 14,
+    "hist_avg_r": -0.058,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 2 % (target first 0.2 % vs stop first 9.7 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [
+     "earnings"
+    ],
+    "top": [
+     "What Just Happened To NOW Stock?",
+     "Why Did Datadog Stock Fall On Friday?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "4.15 EUR Risiko reichen nicht fuer 1 Stueck (8.04 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (40.79 EUR frei, 1 Stueck kostet 167.40 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 167.40 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261214-GEV",
+   "day": "2026-12-14",
+   "symbol": "GEV",
+   "name": "GE VERNOVA INC.",
+   "isin": "US36828A1016",
+   "ls_id": 3178710,
+   "link": "/de/aktie/3178710",
+   "signal_at": "9:50 AM",
+   "signal_usd": 722.95,
+   "or_high": 721.07,
+   "or_low": 700.7,
+   "qty": 4,
+   "entry": 670.0,
+   "entry_time": "15:58:37",
+   "spread_entry": 1.4,
+   "stop": 658.81,
+   "target": 692.37,
+   "risk_eur": 46.76,
+   "status": "open",
+   "last_bid": 666.6,
+   "last_time": "",
+   "stop_usd": 710.88,
+   "target_usd": 747.09,
+   "forecast": {
+    "p_target": 0.1431,
+    "p_stop": 0.521,
+    "p_neither": 0.3359,
+    "avg_r": -0.08,
+    "hist_triggered": 30,
+    "hist_target": 3,
+    "hist_stop": 12,
+    "hist_avg_r": -0.199,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 22 % (target first 14.3 % vs stop first 52.1 %)."
+   },
+   "news": {
+    "count": 4,
+    "tags": [
+     "analyst",
+     "deal"
+    ],
+    "top": [
+     "Anthropic initiated, Costco downgraded: Wall Street's top analyst calls",
+     "Howmet's Gas Turbine Market Gains Momentum: Can It Sustain?",
+     "Own GE Vernova? You Own A $9 Billion Deal"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "4.15 EUR Risiko reichen nicht fuer 1 Stueck (11.19 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (40.79 EUR frei, 1 Stueck kostet 670.00 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 670.00 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261214-HOOD",
+   "day": "2026-12-14",
+   "symbol": "HOOD",
+   "name": "ROBINH.MKTS CL.A DL-,0001",
+   "isin": "US7707001027",
+   "ls_id": 1626099,
+   "link": "/de/aktie/1626099",
+   "signal_at": "9:50 AM",
+   "signal_usd": 68.28,
+   "or_high": 68.24,
+   "or_low": 66.98,
+   "qty": 60,
+   "entry": 62.5,
+   "entry_time": "15:58:41",
+   "spread_entry": 0.12,
+   "stop": 61.89,
+   "target": 63.73,
+   "risk_eur": 38.6,
+   "status": "open",
+   "last_bid": 62.36,
+   "last_time": "",
+   "stop_usd": 67.61,
+   "target_usd": 69.62,
+   "forecast": {
+    "p_target": 0.2628,
+    "p_stop": 0.7168,
+    "p_neither": 0.0204,
+    "avg_r": -0.182,
+    "hist_triggered": 31,
+    "hist_target": 4,
+    "hist_stop": 21,
+    "hist_avg_r": -0.375,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 27 % (target first 26.3 % vs stop first 71.7 %)."
+   },
+   "news": {
+    "count": 4,
+    "tags": [
+     "analyst"
+    ],
+    "top": [
+     "Here’s What Happened the Last Time Cathie Wood Bought the Crypto Crash",
+     "Coinbase’s Biggest Opportunity May Have Little to Do With Bitcoin",
+     "How Much More Could You Lose In Robinhood Stock?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (0.12 EUR frei, 1 Stueck kostet 62.50 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (40.79 EUR frei, 1 Stueck kostet 62.50 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 62.50 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261214-INTC",
+   "day": "2026-12-14",
+   "symbol": "INTC",
+   "name": "INTEL CORP.       DL-,001",
+   "isin": "US4581401001",
+   "ls_id": 42023,
+   "link": "/de/aktie/intel-dl-001-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 55.21,
+   "or_high": 54.9,
+   "or_low": 53.9,
+   "qty": 64,
+   "entry": 50.72,
+   "entry_time": "15:58:45",
+   "spread_entry": 0.05,
+   "stop": 49.98,
+   "target": 52.21,
+   "risk_eur": 49.36,
+   "status": "open",
+   "last_bid": 51.02,
+   "last_time": "",
+   "stop_usd": 54.4,
+   "target_usd": 56.83,
+   "forecast": {
+    "p_target": 0.2468,
+    "p_stop": 0.6442,
+    "p_neither": 0.109,
+    "avg_r": -0.097,
+    "hist_triggered": 32,
+    "hist_target": 4,
+    "hist_stop": 17,
+    "hist_avg_r": -0.201,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 24.7 % vs stop first 64.4 %)."
+   },
+   "news": {
+    "count": 9,
+    "tags": [
+     "capital",
+     "deal",
+     "earnings",
+     "people"
+    ],
+    "top": [
+     "Artificial Intelligence in Neuromorphic Computing Market Forecast to Grow from $2.76 Billion (2026) to $9.28 Billion by 2030, Profiling Samsung, IBM, Intel & 18 Other Key Players",
+     "Data Center Accelerator Market Forecast to Grow from $52.08 Billion (2026) to $145.79 Billion by 2032, Profiling NVIDIA, AMD, Intel, Broadcom, Qualcomm & 22 Other Key Players",
+     "QuickLogic Announces New Contract for Signal Processing IP Supporting its eFPGA on Intel 18A-P"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (0.12 EUR frei, 1 Stueck kostet 50.72 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (40.79 EUR frei, 1 Stueck kostet 50.72 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 50.72 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261214-KLAC",
+   "day": "2026-12-14",
+   "symbol": "KLAC",
+   "name": "KLA CORP.        DL -,001",
+   "isin": "US4824801009",
+   "ls_id": 284804,
+   "link": "/de/aktie/284804",
+   "signal_at": "9:50 AM",
+   "signal_usd": 142.23,
+   "or_high": 141.84,
+   "or_low": 139.04,
+   "qty": 28,
+   "entry": 132.3,
+   "entry_time": "15:58:49",
+   "spread_entry": 0.6,
+   "stop": 130.63,
+   "target": 135.63,
+   "risk_eur": 48.76,
+   "status": "open",
+   "last_bid": 131.96,
+   "last_time": "",
+   "stop_usd": 140.44,
+   "target_usd": 145.81,
+   "forecast": {
+    "p_target": 0.2477,
+    "p_stop": 0.6669,
+    "p_neither": 0.0854,
+    "avg_r": -0.135,
+    "hist_triggered": 33,
+    "hist_target": 4,
+    "hist_stop": 16,
+    "hist_avg_r": -0.152,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 27 % (target first 24.8 % vs stop first 66.7 %)."
+   },
+   "news": {
+    "count": 0,
+    "tags": [],
+    "top": []
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (0.12 EUR frei, 1 Stueck kostet 132.30 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (40.79 EUR frei, 1 Stueck kostet 132.30 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 132.30 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261214-LRCX",
+   "day": "2026-12-14",
+   "symbol": "LRCX",
+   "name": "LAM RESEARCH CORP. NEW",
+   "isin": "US5128073062",
+   "ls_id": 3383719,
+   "link": "/de/aktie/3383719",
+   "signal_at": "9:50 AM",
+   "signal_usd": 182.73,
+   "or_high": 182.14,
+   "or_low": 178.75,
+   "qty": 22,
+   "entry": 170.16,
+   "entry_time": "15:58:55",
+   "spread_entry": 0.5,
+   "stop": 168.03,
+   "target": 174.42,
+   "risk_eur": 48.86,
+   "status": "open",
+   "last_bid": 170.06,
+   "last_time": "",
+   "stop_usd": 180.44,
+   "target_usd": 187.31,
+   "forecast": {
+    "p_target": 0.2365,
+    "p_stop": 0.6895,
+    "p_neither": 0.074,
+    "avg_r": -0.179,
+    "hist_triggered": 32,
+    "hist_target": 6,
+    "hist_stop": 14,
+    "hist_avg_r": 0.026,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 26 % (target first 23.6 % vs stop first 69.0 %)."
+   },
+   "news": {
+    "count": 1,
+    "tags": [],
+    "top": [
+     "What Are Lam Research Stock Investors Betting On?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (0.12 EUR frei, 1 Stueck kostet 170.16 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (40.79 EUR frei, 1 Stueck kostet 170.16 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 170.16 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261214-LYFT",
+   "day": "2026-12-14",
+   "symbol": "LYFT",
+   "name": "LYFT INC. CL.A -,00001",
+   "isin": "US55087P1049",
+   "ls_id": 832005,
+   "link": "/de/aktie/832005",
+   "signal_at": "9:50 AM",
+   "signal_usd": 15.35,
+   "or_high": 15.34,
+   "or_low": 14.92,
+   "qty": 240,
+   "entry": 14.2,
+   "entry_time": "15:59:00",
+   "spread_entry": 0.05,
+   "stop": 14.0,
+   "target": 14.61,
+   "risk_eur": 50.0,
+   "status": "open",
+   "last_bid": 14.2,
+   "last_time": "",
+   "stop_usd": 15.13,
+   "target_usd": 15.79,
+   "forecast": {
+    "p_target": 0.1582,
+    "p_stop": 0.5437,
+    "p_neither": 0.2981,
+    "avg_r": -0.082,
+    "hist_triggered": 36,
+    "hist_target": 2,
+    "hist_stop": 15,
+    "hist_avg_r": -0.151,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 23 % (target first 15.8 % vs stop first 54.4 %)."
+   },
+   "news": {
+    "count": 1,
+    "tags": [
+     "earnings"
+    ],
+    "top": [
+     "What Investors Got Wrong About Lyft Before The Drop"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (0.12 EUR frei, 1 Stueck kostet 14.20 EUR)"
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 2,
+     "risk": 2.4
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 2,
+     "risk": 2.4
+    }
+   }
   }
  ],
  "log": [
+  "14.12. 16:01:37  Scan 10:00 NY: 37 Ausbrueche bisher, 5 neu",
+  "14.12. 15:59:00  KAUF 240 LYFT zu 14.20 EUR (Brief), Stop 14.00, Ziel 14.61, Risiko 50.00 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 2 Stk, 10.000 EUR: 2 Stk | Prognose: Ziel 16 % / Stop 54 %, Ø -0.08 R",
+  "14.12. 15:58:55  KAUF 22 LRCX zu 170.16 EUR (Brief), Stop 168.03, Ziel 174.42, Risiko 48.86 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 69 %, Ø -0.18 R",
+  "14.12. 15:58:51  LI uebersprungen: Stop zu eng fuer den Spread (0.10 EUR Risiko, 0.10 EUR Spread)",
+  "14.12. 15:58:49  KAUF 28 KLAC zu 132.30 EUR (Brief), Stop 130.63, Ziel 135.63, Risiko 48.76 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 25 % / Stop 67 %, Ø -0.14 R",
+  "14.12. 15:58:45  KAUF 64 INTC zu 50.72 EUR (Brief), Stop 49.98, Ziel 52.21, Risiko 49.36 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 25 % / Stop 64 %, Ø -0.10 R",
+  "14.12. 15:58:41  KAUF 60 HOOD zu 62.50 EUR (Brief), Stop 61.89, Ziel 63.73, Risiko 38.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 26 % / Stop 72 %, Ø -0.18 R",
+  "14.12. 15:58:37  KAUF 4 GEV zu 670.00 EUR (Brief), Stop 658.81, Ziel 692.37, Risiko 46.76 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 14 % / Stop 52 %, Ø -0.08 R",
+  "14.12. 15:58:33  KAUF 5 DDOG zu 167.40 EUR (Brief), Stop 159.36, Ziel 183.47, Risiko 42.20 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 0 % / Stop 10 %, Ø -0.06 R",
+  "14.12. 15:58:29  KAUF 22 DASH zu 164.14 EUR (Brief), Stop 162.04, Ziel 168.34, Risiko 48.20 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 59 %, Ø -0.03 R",
+  "14.12. 15:58:25  KAUF 26 CSCO zu 113.26 EUR (Brief), Stop 111.43, Ziel 116.91, Risiko 49.58 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 3 % / Stop 30 %, Ø -0.03 R",
+  "14.12. 15:58:21  KAUF 37 C zu 100.62 EUR (Brief), Stop 99.93, Ziel 101.99, Risiko 27.53 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 20 % / Stop 69 %, Ø -0.23 R",
+  "14.12. 15:58:16  KAUF 13 AXP zu 284.50 EUR (Brief), Stop 282.03, Ziel 289.45, Risiko 34.11 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 8 % / Stop 51 %, Ø -0.18 R",
+  "14.12. 15:58:12  ARM uebersprungen: Stop zu eng fuer den Spread (3.47 EUR Risiko, 2.00 EUR Spread)",
+  "14.12. 15:58:10  KAUF 15 AMZN zu 237.85 EUR (Brief), Stop 235.33, Ziel 242.88, Risiko 39.80 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 11 % / Stop 51 %, Ø -0.14 R",
+  "14.12. 15:58:06  KAUF 5 AMD zu 403.80 EUR (Brief), Stop 394.94, Ziel 421.53, Risiko 46.30 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 12 % / Stop 54 %, Ø -0.14 R",
+  "14.12. 15:58:02  KAUF 51 AFRM zu 62.54 EUR (Brief), Stop 61.61, Ziel 64.39, Risiko 49.43 EUR, 200 EUR: nein, 500 EUR: 2 Stk, 5.000 EUR: 18 Stk, 10.000 EUR: 37 Stk | Prognose: Ziel 20 % / Stop 62 %, Ø -0.14 R",
+  "14.12. 15:57:58  KAUF 312 AAL zu 11.99 EUR (Brief), Stop 11.90, Ziel 12.17, Risiko 29.46 EUR, 200 EUR: nein, 500 EUR: 24 Stk, 5.000 EUR: 290 Stk, 10.000 EUR: 586 Stk | Prognose: Ziel 29 % / Stop 68 %, Ø -0.09 R",
+  "14.12. 15:57:53  Scan 09:55 NY: 34 Ausbrueche bisher, 34 neu",
+  "14.12. 15:57:25  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "11.12. 22:05:12  Cloud-Lauf beendet.",
   "11.12. 21:55:09  VERKAUF 252 AAL zu 11.97 EUR (Glattstellen 15:55 NY): +47.39 EUR nach Gebuehren",
   "11.12. 21:55:08  VERKAUF 273 TTD zu 13.82 EUR (Glattstellen 15:55 NY): +33.49 EUR nach Gebuehren",
@@ -8753,29 +9745,21 @@
   "10.12. 16:15:57  Scan 10:15 NY: 20 Ausbrueche bisher, 4 neu",
   "10.12. 16:11:24  KAUF 10 ADBE zu 191.18 EUR (Brief), Stop 186.80, Ziel 199.94, Risiko 45.80 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 0 % / Stop 15 %, Ø -0.12 R",
   "10.12. 16:11:21  Scan 10:10 NY: 17 Ausbrueche bisher, 1 neu",
-  "10.12. 16:10:50  VERKAUF 5 AVGO zu 308.00 EUR (Stop): -48.50 EUR nach Gebuehren",
-  "10.12. 16:07:00  VERKAUF 10 TSLA zu 330.45 EUR (Stop): -50.00 EUR nach Gebuehren",
-  "10.12. 16:06:35  Scan 10:05 NY: 15 Ausbrueche bisher, 0 neu",
-  "10.12. 16:06:12  VERKAUF 76 IONQ zu 29.39 EUR (Stop): -55.96 EUR nach Gebuehren",
-  "10.12. 16:06:05  VERKAUF 201 RGTI zu 10.50 EUR (Stop): -57.48 EUR nach Gebuehren",
-  "10.12. 16:06:04  VERKAUF 195 QBTS zu 9.11 EUR (Stop): -67.52 EUR nach Gebuehren",
-  "10.12. 16:06:00  Kurs SNOW nicht lesbar: could not convert string to float: '-'",
-  "10.12. 16:05:59  VERKAUF 50 CRWV zu 42.59 EUR (Stop): -60.00 EUR nach Gebuehren",
-  "10.12. 16:05:26  Kurs SNOW nicht lesbar: could not convert string to float: '-'",
-  "10.12. 16:04:50  Kurs SNOW nicht lesbar: could not convert string to float: '-'",
-  "10.12. 16:04:15  Kurs SNOW nicht lesbar: could not convert string to float: '-'",
-  "10.12. 16:03:39  Kurs SNOW nicht lesbar: could not convert string to float: '-'",
-  "10.12. 16:03:05  VERKAUF 11 ANET zu 182.02 EUR (Stop): -56.56 EUR nach Gebuehren",
-  "10.12. 16:01:22  KAUF 76 IONQ zu 30.10 EUR (Brief), Stop 29.47, Ziel 31.36, Risiko 49.88 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 22 % / Stop 57 %, Ø -0.03 R",
-  "10.12. 16:01:18  KAUF 16 DDOG zu 174.60 EUR (Brief), Stop 171.77, Ziel 180.27, Risiko 47.28 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 18 % / Stop 57 %, Ø -0.10 R",
-  "10.12. 16:01:14  KAUF 49 DAL zu 76.23 EUR (Brief), Stop 75.48, Ziel 77.73, Risiko 38.75 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 18 % / Stop 56 %, Ø -0.05 R",
-  "10.12. 16:01:10  KAUF 4 APP zu 419.90 EUR (Brief), Stop 409.88, Ziel 439.94, Risiko 42.08 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 7 % / Stop 34 %, Ø -0.01 R",
-  "10.12. 16:01:07  LI uebersprungen: Stop zu eng fuer den Spread (0.12 EUR Risiko, 0.08 EUR Spread)",
-  "10.12. 16:01:06  Scan 10:00 NY: 16 Ausbrueche bisher, 5 neu",
-  "10.12. 15:57:30  KAUF 141 RIOT zu 17.44 EUR (Brief), Stop 17.10, Ziel 18.11, Risiko 49.94 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 29 % / Stop 62 %, Ø +0.01 R",
-  "10.12. 15:57:27  KAUF 201 RGTI zu 10.78 EUR (Brief), Stop 10.54, Ziel 11.25, Risiko 49.84 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 22 % / Stop 56 %, Ø -0.03 R"
+  "10.12. 16:10:50  VERKAUF 5 AVGO zu 308.00 EUR (Stop): -48.50 EUR nach Gebuehren"
  ],
  "rejected": [
+  {
+   "day": "2026-12-14",
+   "symbol": "LI",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (0.10 EUR Risiko, 0.10 EUR Spread)"
+  },
+  {
+   "day": "2026-12-14",
+   "symbol": "ARM",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (3.47 EUR Risiko, 2.00 EUR Spread)"
+  },
   {
    "day": "2026-12-11",
    "symbol": "NOC",
@@ -8970,12 +9954,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-11 16:04:52",
- "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
+ "clock_ny": "2026-12-14 10:01:57",
+ "status": "Handel offen",
  "last_scan": {
-  "at": "15:10",
-  "hits": 70,
-  "fresh": 0,
+  "at": "10:00",
+  "hits": 37,
+  "fresh": 5,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -9025,12 +10009,12 @@
    "name": "500 EUR",
    "start": 500.0,
    "realized": -85.09,
-   "cash": 414.91,
-   "invested": 0,
-   "equity": 414.91,
-   "return_pct": -17.02,
+   "cash": 0.12,
+   "invested": 414.79,
+   "equity": 409.94,
+   "return_pct": -18.01,
    "risk_eur": 4.15,
-   "open": 0,
+   "open": 2,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -9055,12 +10039,12 @@
    "name": "5.000 EUR",
    "start": 5000.0,
    "realized": -354.97,
-   "cash": 4645.03,
-   "invested": 0,
-   "equity": 4645.03,
-   "return_pct": -7.1,
+   "cash": 11.39,
+   "invested": 4633.64,
+   "equity": 4627.95,
+   "return_pct": -7.44,
    "risk_eur": 46.45,
-   "open": 0,
+   "open": 3,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -9085,12 +10069,12 @@
    "name": "10.000 EUR",
    "start": 10000.0,
    "realized": -627.13,
-   "cash": 9372.87,
-   "invested": 0,
-   "equity": 9372.87,
-   "return_pct": -6.27,
+   "cash": 2.52,
+   "invested": 9370.35,
+   "equity": 9344.42,
+   "return_pct": -6.56,
    "risk_eur": 93.73,
-   "open": 0,
+   "open": 3,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -9168,8 +10152,8 @@
    "pf": 0.25
   }
  },
- "now_de": "14.12.2026 15:57:25",
- "now_ny": "09:57:25",
+ "now_de": "14.12.2026 16:02:40",
+ "now_ny": "10:02:40",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
