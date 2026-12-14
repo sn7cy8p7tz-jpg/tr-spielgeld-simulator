@@ -8811,7 +8811,7 @@
    "target": 242.88,
    "risk_eur": 39.8,
    "status": "open",
-   "last_bid": 235.95,
+   "last_bid": 236.2,
    "last_time": "",
    "stop_usd": 252.5,
    "target_usd": 260.6,
@@ -9015,7 +9015,7 @@
    "target": 116.91,
    "risk_eur": 49.58,
    "status": "open",
-   "last_bid": 113.1,
+   "last_bid": 112.98,
    "last_time": "",
    "stop_usd": 120.16,
    "target_usd": 126.07,
@@ -9147,7 +9147,7 @@
    "target": 183.47,
    "risk_eur": 42.2,
    "status": "open",
-   "last_bid": 166.2,
+   "last_bid": 166.8,
    "last_time": "",
    "stop_usd": 172.75,
    "target_usd": 198.88,
@@ -9282,7 +9282,7 @@
    "target": 63.73,
    "risk_eur": 38.6,
    "status": "open",
-   "last_bid": 62.41,
+   "last_bid": 62.57,
    "last_time": "",
    "stop_usd": 67.61,
    "target_usd": 69.62,
@@ -9606,6 +9606,7 @@
   }
  ],
  "log": [
+  "14.12. 17:51:12  Scan 11:50 NY: 39 Ausbrueche bisher, 0 neu",
   "14.12. 17:49:46  VERKAUF 4 GEV zu 656.00 EUR (Stop): -58.00 EUR nach Gebuehren",
   "14.12. 17:46:25  Scan 11:45 NY: 39 Ausbrueche bisher, 0 neu",
   "14.12. 17:41:06  Scan 11:40 NY: 38 Ausbrueche bisher, 0 neu",
@@ -9804,8 +9805,7 @@
   "10.12. 18:55:40  Scan 12:55 NY: 14 Ausbrueche bisher, 0 neu",
   "10.12. 18:51:04  Scan 12:50 NY: 19 Ausbrueche bisher, 1 neu",
   "10.12. 18:45:41  Scan 12:45 NY: 15 Ausbrueche bisher, 0 neu",
-  "10.12. 18:40:44  Scan 12:40 NY: 18 Ausbrueche bisher, 0 neu",
-  "10.12. 18:36:04  Scan 12:35 NY: 17 Ausbrueche bisher, 0 neu"
+  "10.12. 18:40:44  Scan 12:40 NY: 18 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -10014,10 +10014,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-14 11:50:08",
+ "clock_ny": "2026-12-14 11:55:12",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:45",
+  "at": "11:50",
   "hits": 39,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
@@ -10212,8 +10212,8 @@
    "pf": 0.22
   }
  },
- "now_de": "14.12.2026 17:50:35",
- "now_ny": "11:50:35",
+ "now_de": "14.12.2026 17:55:40",
+ "now_ny": "11:55:40",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
