@@ -9298,7 +9298,7 @@
    "target": 63.73,
    "risk_eur": 38.6,
    "status": "open",
-   "last_bid": 62.96,
+   "last_bid": 63.03,
    "last_time": "",
    "stop_usd": 67.61,
    "target_usd": 69.62,
@@ -9622,6 +9622,7 @@
   }
  ],
  "log": [
+  "14.12. 19:40:59  Scan 13:40 NY: 36 Ausbrueche bisher, 0 neu",
   "14.12. 19:36:03  Scan 13:35 NY: 36 Ausbrueche bisher, 0 neu",
   "14.12. 19:31:08  Scan 13:30 NY: 36 Ausbrueche bisher, 0 neu",
   "14.12. 19:26:12  Scan 13:25 NY: 37 Ausbrueche bisher, 1 neu",
@@ -9820,8 +9821,7 @@
   "10.12. 20:56:02  Scan 14:55 NY: 19 Ausbrueche bisher, 0 neu",
   "10.12. 20:50:59  Scan 14:50 NY: 19 Ausbrueche bisher, 0 neu",
   "10.12. 20:45:58  Scan 14:45 NY: 14 Ausbrueche bisher, 0 neu",
-  "10.12. 20:41:00  Scan 14:40 NY: 19 Ausbrueche bisher, 0 neu",
-  "10.12. 20:36:00  Scan 14:35 NY: 20 Ausbrueche bisher, 0 neu"
+  "10.12. 20:41:00  Scan 14:40 NY: 19 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -10030,10 +10030,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-14 13:37:13",
+ "clock_ny": "2026-12-14 13:42:33",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:35",
+  "at": "13:40",
   "hits": 36,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
