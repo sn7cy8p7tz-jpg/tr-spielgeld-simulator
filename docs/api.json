@@ -8592,7 +8592,7 @@
    "target": 12.17,
    "risk_eur": 29.46,
    "status": "open",
-   "last_bid": 12.042,
+   "last_bid": 12.048,
    "last_time": "",
    "stop_usd": 12.93,
    "target_usd": 13.23,
@@ -8739,7 +8739,7 @@
    "target": 421.53,
    "risk_eur": 46.3,
    "status": "open",
-   "last_bid": 397.55,
+   "last_bid": 397.65,
    "last_time": "",
    "stop_usd": 423.31,
    "target_usd": 451.81,
@@ -8806,7 +8806,7 @@
    "target": 242.88,
    "risk_eur": 39.8,
    "status": "open",
-   "last_bid": 237.3,
+   "last_bid": 237.6,
    "last_time": "",
    "stop_usd": 252.5,
    "target_usd": 260.6,
@@ -8939,7 +8939,7 @@
    "target": 101.99,
    "risk_eur": 27.53,
    "status": "open",
-   "last_bid": 100.46,
+   "last_bid": 100.2,
    "last_time": "",
    "stop_usd": 107.87,
    "target_usd": 110.09,
@@ -9005,7 +9005,7 @@
    "target": 116.91,
    "risk_eur": 49.58,
    "status": "open",
-   "last_bid": 114.34,
+   "last_bid": 114.32,
    "last_time": "",
    "stop_usd": 120.16,
    "target_usd": 126.07,
@@ -9137,7 +9137,7 @@
    "target": 183.47,
    "risk_eur": 42.2,
    "status": "open",
-   "last_bid": 169.4,
+   "last_bid": 168.0,
    "last_time": "",
    "stop_usd": 172.75,
    "target_usd": 198.88,
@@ -9201,7 +9201,7 @@
    "target": 692.37,
    "risk_eur": 46.76,
    "status": "open",
-   "last_bid": 662.2,
+   "last_bid": 661.0,
    "last_time": "",
    "stop_usd": 710.88,
    "target_usd": 747.09,
@@ -9267,7 +9267,7 @@
    "target": 63.73,
    "risk_eur": 38.6,
    "status": "open",
-   "last_bid": 62.96,
+   "last_bid": 62.84,
    "last_time": "",
    "stop_usd": 67.61,
    "target_usd": 69.62,
@@ -9332,7 +9332,7 @@
    "target": 52.21,
    "risk_eur": 49.36,
    "status": "open",
-   "last_bid": 50.27,
+   "last_bid": 50.19,
    "last_time": "",
    "stop_usd": 54.4,
    "target_usd": 56.83,
@@ -9530,7 +9530,7 @@
    "target": 14.61,
    "risk_eur": 50.0,
    "status": "open",
-   "last_bid": 14.15,
+   "last_bid": 14.1,
    "last_time": "",
    "stop_usd": 15.13,
    "target_usd": 15.79,
@@ -9577,6 +9577,7 @@
   }
  ],
  "log": [
+  "14.12. 17:26:10  Scan 11:25 NY: 40 Ausbrueche bisher, 1 neu",
   "14.12. 17:21:31  Scan 11:20 NY: 40 Ausbrueche bisher, 2 neu",
   "14.12. 17:16:18  Scan 11:15 NY: 38 Ausbrueche bisher, 1 neu",
   "14.12. 17:11:37  Scan 11:10 NY: 37 Ausbrueche bisher, 0 neu",
@@ -9775,8 +9776,7 @@
   "10.12. 18:06:01  Scan 12:05 NY: 21 Ausbrueche bisher, 0 neu",
   "10.12. 18:01:00  Scan 12:00 NY: 21 Ausbrueche bisher, 1 neu",
   "10.12. 17:55:37  Scan 11:55 NY: 12 Ausbrueche bisher, 1 neu",
-  "10.12. 17:50:47  Scan 11:50 NY: 20 Ausbrueche bisher, 0 neu",
-  "10.12. 17:46:09  Scan 11:45 NY: 20 Ausbrueche bisher, 0 neu"
+  "10.12. 17:50:47  Scan 11:50 NY: 20 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -9985,12 +9985,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-14 11:23:37",
+ "clock_ny": "2026-12-14 11:28:51",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:20",
+  "at": "11:25",
   "hits": 40,
-  "fresh": 2,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -10042,8 +10042,8 @@
    "realized": -89.15,
    "cash": 122.14,
    "invested": 288.71,
-   "equity": 410.15,
-   "return_pct": -17.97,
+   "equity": 410.29,
+   "return_pct": -17.94,
    "risk_eur": 4.11,
    "open": 1,
    "cfg": {
@@ -10072,8 +10072,8 @@
    "realized": -375.51,
    "cash": 1117.57,
    "invested": 3506.92,
-   "equity": 4636.05,
-   "return_pct": -7.28,
+   "equity": 4637.69,
+   "return_pct": -7.25,
    "risk_eur": 46.24,
    "open": 2,
    "cfg": {
@@ -10102,8 +10102,8 @@
    "realized": -667.24,
    "cash": 2277.39,
    "invested": 7055.37,
-   "equity": 9360.3,
-   "return_pct": -6.4,
+   "equity": 9363.72,
+   "return_pct": -6.36,
    "risk_eur": 93.33,
    "open": 2,
    "cfg": {
@@ -10183,8 +10183,8 @@
    "pf": 0.23
   }
  },
- "now_de": "14.12.2026 17:24:12",
- "now_ny": "11:24:12",
+ "now_de": "14.12.2026 17:29:26",
+ "now_ny": "11:29:26",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
