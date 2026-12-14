@@ -8592,7 +8592,7 @@
    "target": 12.17,
    "risk_eur": 29.46,
    "status": "open",
-   "last_bid": 12.01,
+   "last_bid": 12.0,
    "last_time": "",
    "stop_usd": 12.93,
    "target_usd": 13.23,
@@ -8739,7 +8739,7 @@
    "target": 421.53,
    "risk_eur": 46.3,
    "status": "open",
-   "last_bid": 401.15,
+   "last_bid": 397.25,
    "last_time": "",
    "stop_usd": 423.31,
    "target_usd": 451.81,
@@ -8806,7 +8806,7 @@
    "target": 242.88,
    "risk_eur": 39.8,
    "status": "open",
-   "last_bid": 236.8,
+   "last_bid": 236.55,
    "last_time": "",
    "stop_usd": 252.5,
    "target_usd": 260.6,
@@ -8939,7 +8939,7 @@
    "target": 101.99,
    "risk_eur": 27.53,
    "status": "open",
-   "last_bid": 100.5,
+   "last_bid": 100.6,
    "last_time": "",
    "stop_usd": 107.87,
    "target_usd": 110.09,
@@ -9005,7 +9005,7 @@
    "target": 116.91,
    "risk_eur": 49.58,
    "status": "open",
-   "last_bid": 114.2,
+   "last_bid": 114.46,
    "last_time": "",
    "stop_usd": 120.16,
    "target_usd": 126.07,
@@ -9070,8 +9070,8 @@
    "stop": 162.04,
    "target": 168.34,
    "risk_eur": 48.2,
-   "status": "open",
-   "last_bid": 162.3,
+   "status": "closed",
+   "last_bid": 161.96,
    "last_time": "",
    "stop_usd": 174.59,
    "target_usd": 181.37,
@@ -9110,7 +9110,12 @@
      "in": false,
      "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 164.14 EUR)"
     }
-   }
+   },
+   "exit": 161.96,
+   "exit_reason": "Stop",
+   "exit_time": "16:57:53",
+   "pnl": -49.96,
+   "r": -1.04
   },
   {
    "id": "20261214-DDOG",
@@ -9132,7 +9137,7 @@
    "target": 183.47,
    "risk_eur": 42.2,
    "status": "open",
-   "last_bid": 170.6,
+   "last_bid": 169.8,
    "last_time": "",
    "stop_usd": 172.75,
    "target_usd": 198.88,
@@ -9196,7 +9201,7 @@
    "target": 692.37,
    "risk_eur": 46.76,
    "status": "open",
-   "last_bid": 666.2,
+   "last_bid": 663.0,
    "last_time": "",
    "stop_usd": 710.88,
    "target_usd": 747.09,
@@ -9262,7 +9267,7 @@
    "target": 63.73,
    "risk_eur": 38.6,
    "status": "open",
-   "last_bid": 62.88,
+   "last_bid": 62.91,
    "last_time": "",
    "stop_usd": 67.61,
    "target_usd": 69.62,
@@ -9327,7 +9332,7 @@
    "target": 52.21,
    "risk_eur": 49.36,
    "status": "open",
-   "last_bid": 50.27,
+   "last_bid": 50.23,
    "last_time": "",
    "stop_usd": 54.4,
    "target_usd": 56.83,
@@ -9394,8 +9399,8 @@
    "stop": 130.63,
    "target": 135.63,
    "risk_eur": 48.76,
-   "status": "open",
-   "last_bid": 130.92,
+   "status": "closed",
+   "last_bid": 130.48,
    "last_time": "",
    "stop_usd": 140.44,
    "target_usd": 145.81,
@@ -9432,7 +9437,12 @@
      "in": false,
      "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 132.30 EUR)"
     }
-   }
+   },
+   "exit": 130.48,
+   "exit_reason": "Stop",
+   "exit_time": "17:00:36",
+   "pnl": -52.96,
+   "r": -1.09
   },
   {
    "id": "20261214-LRCX",
@@ -9453,8 +9463,8 @@
    "stop": 168.03,
    "target": 174.42,
    "risk_eur": 48.86,
-   "status": "open",
-   "last_bid": 168.56,
+   "status": "closed",
+   "last_bid": 167.98,
    "last_time": "",
    "stop_usd": 180.44,
    "target_usd": 187.31,
@@ -9493,7 +9503,12 @@
      "in": false,
      "note": "nicht genug freies Geld (31.92 EUR frei, 1 Stueck kostet 170.16 EUR)"
     }
-   }
+   },
+   "exit": 167.98,
+   "exit_reason": "Stop",
+   "exit_time": "17:00:38",
+   "pnl": -49.96,
+   "r": -1.02
   },
   {
    "id": "20261214-LYFT",
@@ -9562,6 +9577,10 @@
   }
  ],
  "log": [
+  "14.12. 17:01:44  Scan 11:00 NY: 38 Ausbrueche bisher, 0 neu",
+  "14.12. 17:00:38  VERKAUF 22 LRCX zu 167.98 EUR (Stop): -49.96 EUR nach Gebuehren",
+  "14.12. 17:00:36  VERKAUF 28 KLAC zu 130.48 EUR (Stop): -52.96 EUR nach Gebuehren",
+  "14.12. 16:57:53  VERKAUF 22 DASH zu 161.96 EUR (Stop): -49.96 EUR nach Gebuehren",
   "14.12. 16:56:44  Scan 10:55 NY: 38 Ausbrueche bisher, 0 neu",
   "14.12. 16:54:00  VERKAUF 13 AXP zu 282.00 EUR (Stop): -34.50 EUR nach Gebuehren",
   "14.12. 16:51:29  Scan 10:50 NY: 40 Ausbrueche bisher, 0 neu",
@@ -9757,11 +9776,7 @@
   "10.12. 17:41:08  Scan 11:40 NY: 20 Ausbrueche bisher, 0 neu",
   "10.12. 17:35:45  Scan 11:35 NY: 11 Ausbrueche bisher, 0 neu",
   "10.12. 17:30:53  Scan 11:30 NY: 20 Ausbrueche bisher, 0 neu",
-  "10.12. 17:25:52  Scan 11:25 NY: 6 Ausbrueche bisher, 0 neu",
-  "10.12. 17:21:07  Scan 11:20 NY: 21 Ausbrueche bisher, 0 neu",
-  "10.12. 17:16:07  Scan 11:15 NY: 21 Ausbrueche bisher, 1 neu",
-  "10.12. 17:10:44  Scan 11:10 NY: 15 Ausbrueche bisher, 0 neu",
-  "10.12. 17:05:48  Scan 11:05 NY: 12 Ausbrueche bisher, 0 neu"
+  "10.12. 17:25:52  Scan 11:25 NY: 6 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -9970,10 +9985,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-14 10:57:04",
+ "clock_ny": "2026-12-14 11:02:39",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:55",
+  "at": "11:00",
   "hits": 38,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
