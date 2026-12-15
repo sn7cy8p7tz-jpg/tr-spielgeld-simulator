@@ -10288,7 +10288,7 @@
    "target": 330.26,
    "risk_eur": 48.4,
    "status": "open",
-   "last_bid": 322.3,
+   "last_bid": 322.8,
    "last_time": "",
    "stop_usd": 322.62,
    "target_usd": 352.32,
@@ -10358,7 +10358,7 @@
    "target": 40.82,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 39.79,
+   "last_bid": 39.97,
    "last_time": "",
    "stop_usd": 42.22,
    "target_usd": 43.87,
@@ -10424,7 +10424,7 @@
    "target": 425.36,
    "risk_eur": 46.65,
    "status": "open",
-   "last_bid": 410.95,
+   "last_bid": 412.4,
    "last_time": "",
    "stop_usd": 428.99,
    "target_usd": 457.82,
@@ -10563,7 +10563,7 @@
    "target": 29.14,
    "risk_eur": 49.36,
    "status": "open",
-   "last_bid": 27.695,
+   "last_bid": 27.775,
    "last_time": "",
    "stop_usd": 28.88,
    "target_usd": 31.25,
@@ -10682,6 +10682,7 @@
   }
  ],
  "log": [
+  "15.12. 21:06:12  Scan 15:05 NY: 24 Ausbrueche bisher, 0 neu",
   "15.12. 21:01:12  Scan 15:00 NY: 24 Ausbrueche bisher, 0 neu",
   "15.12. 20:56:15  Scan 14:55 NY: 24 Ausbrueche bisher, 0 neu",
   "15.12. 20:51:17  Scan 14:50 NY: 24 Ausbrueche bisher, 0 neu",
@@ -10880,8 +10881,7 @@
   "14.12. 15:57:25  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "11.12. 22:05:12  Cloud-Lauf beendet.",
   "11.12. 21:55:09  VERKAUF 252 AAL zu 11.97 EUR (Glattstellen 15:55 NY): +47.39 EUR nach Gebuehren",
-  "11.12. 21:55:08  VERKAUF 273 TTD zu 13.82 EUR (Glattstellen 15:55 NY): +33.49 EUR nach Gebuehren",
-  "11.12. 21:55:07  VERKAUF 15 ADBE zu 191.82 EUR (Glattstellen 15:55 NY): +28.00 EUR nach Gebuehren"
+  "11.12. 21:55:08  VERKAUF 273 TTD zu 13.82 EUR (Glattstellen 15:55 NY): +33.49 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -11102,10 +11102,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-15 15:00:47",
+ "clock_ny": "2026-12-15 15:06:32",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:00",
+  "at": "15:05",
   "hits": 24,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
@@ -11300,8 +11300,8 @@
    "pf": 0.19
   }
  },
- "now_de": "15.12.2026 21:01:32",
- "now_ny": "15:01:32",
+ "now_de": "15.12.2026 21:07:01",
+ "now_ny": "15:07:01",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
