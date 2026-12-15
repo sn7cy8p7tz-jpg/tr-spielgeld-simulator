@@ -9655,7 +9655,7 @@
    "target": 591.39,
    "risk_eur": 47.95,
    "status": "open",
-   "last_bid": 568.0,
+   "last_bid": 569.0,
    "last_time": "",
    "stop_usd": 604.03,
    "target_usd": 633.58,
@@ -9800,7 +9800,7 @@
    "target": 119.31,
    "risk_eur": 39.44,
    "status": "open",
-   "last_bid": 116.24,
+   "last_bid": 116.06,
    "last_time": "",
    "stop_usd": 124.32,
    "target_usd": 128.1,
@@ -9937,8 +9937,8 @@
    "stop": 45.15,
    "target": 46.43,
    "risk_eur": 36.85,
-   "status": "open",
-   "last_bid": 45.27,
+   "status": "closed",
+   "last_bid": 45.135,
    "last_time": "",
    "stop_usd": 48.55,
    "target_usd": 49.93,
@@ -9981,7 +9981,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 45.135,
+   "exit_reason": "Stop",
+   "exit_time": "16:50:29",
+   "pnl": -38.08,
+   "r": -1.03
   },
   {
    "id": "20261215-RBLX",
@@ -10003,7 +10008,7 @@
    "target": 69.03,
    "risk_eur": 48.81,
    "status": "open",
-   "last_bid": 65.0,
+   "last_bid": 65.5,
    "last_time": "",
    "stop_usd": 69.05,
    "target_usd": 73.91,
@@ -10214,7 +10219,7 @@
    "target": 83.5,
    "risk_eur": 40.25,
    "status": "open",
-   "last_bid": 81.4,
+   "last_bid": 81.6,
    "last_time": "",
    "stop_usd": 86.69,
    "target_usd": 89.42,
@@ -10278,7 +10283,7 @@
    "target": 330.26,
    "risk_eur": 48.4,
    "status": "open",
-   "last_bid": 307.2,
+   "last_bid": 306.7,
    "last_time": "",
    "stop_usd": 322.62,
    "target_usd": 352.32,
@@ -10348,7 +10353,7 @@
    "target": 40.82,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 39.73,
+   "last_bid": 39.56,
    "last_time": "",
    "stop_usd": 42.22,
    "target_usd": 43.87,
@@ -10414,7 +10419,7 @@
    "target": 425.36,
    "risk_eur": 46.65,
    "status": "open",
-   "last_bid": 407.55,
+   "last_bid": 407.85,
    "last_time": "",
    "stop_usd": 428.99,
    "target_usd": 457.82,
@@ -10461,9 +10466,146 @@
      "note": "schon 3 Trades heute"
     }
    }
+  },
+  {
+   "id": "20261215-RKLB",
+   "day": "2026-12-15",
+   "symbol": "RKLB",
+   "name": "ROCKET LAB CORP. DL-,0001",
+   "isin": "US7731211089",
+   "ls_id": 3793845,
+   "link": "/de/aktie/3793845",
+   "signal_at": "10:45 AM",
+   "signal_usd": 59.71,
+   "or_high": 59.2,
+   "or_low": 56.85,
+   "qty": 30,
+   "entry": 55.6,
+   "entry_time": "16:46:04",
+   "spread_entry": 0.1,
+   "stop": 54.04,
+   "target": 58.73,
+   "risk_eur": 48.8,
+   "status": "open",
+   "last_bid": 55.9,
+   "last_time": "",
+   "stop_usd": 58.03,
+   "target_usd": 63.07,
+   "forecast": {
+    "p_target": 0.0464,
+    "p_stop": 0.2993,
+    "p_neither": 0.6543,
+    "avg_r": -0.015,
+    "hist_triggered": 30,
+    "hist_target": 5,
+    "hist_stop": 7,
+    "hist_avg_r": 0.157,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 13 % (target first 4.6 % vs stop first 29.9 %)."
+   },
+   "news": {
+    "count": 5,
+    "tags": [
+     "deal",
+     "people"
+    ],
+    "top": [
+     "Rocket Lab (RKLB) Moderated in Q3 with Space Ecosystem Despite Record Backlog",
+     "Can Planet Labs Stock Jump 50%?",
+     "Planet Labs Is Down 40% in 2026. Oppenheimer Sees 121% Upside From Here"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261215-IONQ",
+   "day": "2026-12-15",
+   "symbol": "IONQ",
+   "name": "IONQ INC. CL.A   DL-,0001",
+   "isin": "US46222L1089",
+   "ls_id": 3493695,
+   "link": "/de/aktie/3493695",
+   "signal_at": "10:50 AM",
+   "signal_usd": 29.67,
+   "or_high": 29.53,
+   "or_low": 28.22,
+   "qty": 64,
+   "entry": 27.67,
+   "entry_time": "16:50:56",
+   "spread_entry": 0.055,
+   "stop": 26.93,
+   "target": 29.14,
+   "risk_eur": 49.36,
+   "status": "open",
+   "last_bid": 27.615,
+   "last_time": "",
+   "stop_usd": 28.88,
+   "target_usd": 31.25,
+   "forecast": {
+    "p_target": 0.0792,
+    "p_stop": 0.3933,
+    "p_neither": 0.5275,
+    "avg_r": -0.05,
+    "hist_triggered": 25,
+    "hist_target": 5,
+    "hist_stop": 9,
+    "hist_avg_r": 0.174,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 17 % (target first 7.9 % vs stop first 39.3 %)."
+   },
+   "news": {
+    "count": 7,
+    "tags": [
+     "analyst",
+     "deal"
+    ],
+    "top": [
+     "Potential Risks and Challenges for QBTS Heading Into 2027",
+     "Brokers Suggest Investing in IonQ (IONQ): Read This Before Placing a Bet",
+     "IonQ, Inc. (IONQ) Is a Trending Stock: Facts to Know Before Betting on It"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "15.12. 16:50:56  KAUF 64 IONQ zu 27.67 EUR (Brief), Stop 26.93, Ziel 29.14, Risiko 49.36 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 8 % / Stop 39 %, Ø -0.05 R",
+  "15.12. 16:50:53  Scan 10:50 NY: 14 Ausbrueche bisher, 1 neu",
+  "15.12. 16:50:29  VERKAUF 82 OXY zu 45.13 EUR (Stop): -38.08 EUR nach Gebuehren",
+  "15.12. 16:46:04  KAUF 30 RKLB zu 55.60 EUR (Brief), Stop 54.04, Ziel 58.73, Risiko 48.80 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 5 % / Stop 30 %, Ø -0.01 R",
+  "15.12. 16:46:02  Scan 10:45 NY: 14 Ausbrueche bisher, 1 neu",
   "15.12. 16:44:12  VERKAUF 20 CVX zu 180.80 EUR (Stop): -30.80 EUR nach Gebuehren",
   "15.12. 16:41:16  Scan 10:40 NY: 13 Ausbrueche bisher, 0 neu",
   "15.12. 16:35:56  Scan 10:35 NY: 13 Ausbrueche bisher, 0 neu",
@@ -10658,12 +10800,7 @@
   "11.12. 17:16:17  Scan 11:15 NY: 79 Ausbrueche bisher, 3 neu",
   "11.12. 17:11:11  Scan 11:10 NY: 79 Ausbrueche bisher, 3 neu",
   "11.12. 17:10:02  VERKAUF 9 PANW zu 422.60 EUR (Ziel): +94.75 EUR nach Gebuehren",
-  "11.12. 17:06:24  Scan 11:05 NY: 76 Ausbrueche bisher, 1 neu",
-  "11.12. 17:01:09  Scan 11:00 NY: 71 Ausbrueche bisher, 4 neu",
-  "11.12. 16:56:26  Scan 10:55 NY: 76 Ausbrueche bisher, 9 neu",
-  "11.12. 16:51:37  Scan 10:50 NY: 73 Ausbrueche bisher, 7 neu",
-  "11.12. 16:46:20  Scan 10:45 NY: 67 Ausbrueche bisher, 2 neu",
-  "11.12. 16:45:12  Kurs PANW nicht lesbar: could not convert string to float: '-'"
+  "11.12. 17:06:24  Scan 11:05 NY: 76 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -10884,12 +11021,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-15 10:45:07",
+ "clock_ny": "2026-12-15 10:50:26",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:40",
-  "hits": 13,
-  "fresh": 0,
+  "at": "10:50",
+  "hits": 14,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
