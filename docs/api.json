@@ -9655,7 +9655,7 @@
    "target": 591.39,
    "risk_eur": 47.95,
    "status": "open",
-   "last_bid": 570.0,
+   "last_bid": 571.0,
    "last_time": "",
    "stop_usd": 604.03,
    "target_usd": 633.58,
@@ -10224,7 +10224,7 @@
    "target": 83.5,
    "risk_eur": 40.25,
    "status": "open",
-   "last_bid": 81.4,
+   "last_bid": 81.6,
    "last_time": "",
    "stop_usd": 86.69,
    "target_usd": 89.42,
@@ -10288,7 +10288,7 @@
    "target": 330.26,
    "risk_eur": 48.4,
    "status": "open",
-   "last_bid": 316.5,
+   "last_bid": 318.6,
    "last_time": "",
    "stop_usd": 322.62,
    "target_usd": 352.32,
@@ -10358,7 +10358,7 @@
    "target": 40.82,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 39.76,
+   "last_bid": 39.81,
    "last_time": "",
    "stop_usd": 42.22,
    "target_usd": 43.87,
@@ -10424,7 +10424,7 @@
    "target": 425.36,
    "risk_eur": 46.65,
    "status": "open",
-   "last_bid": 407.25,
+   "last_bid": 408.25,
    "last_time": "",
    "stop_usd": 428.99,
    "target_usd": 457.82,
@@ -10558,7 +10558,7 @@
    "target": 29.14,
    "risk_eur": 49.36,
    "status": "open",
-   "last_bid": 27.575,
+   "last_bid": 27.495,
    "last_time": "",
    "stop_usd": 28.88,
    "target_usd": 31.25,
@@ -10677,6 +10677,7 @@
   }
  ],
  "log": [
+  "15.12. 19:51:03  Scan 13:50 NY: 24 Ausbrueche bisher, 0 neu",
   "15.12. 19:45:54  Scan 13:45 NY: 25 Ausbrueche bisher, 0 neu",
   "15.12. 19:41:15  Scan 13:40 NY: 24 Ausbrueche bisher, 0 neu",
   "15.12. 19:36:06  Scan 13:35 NY: 25 Ausbrueche bisher, 0 neu",
@@ -10875,8 +10876,7 @@
   "11.12. 20:26:13  Scan 14:25 NY: 71 Ausbrueche bisher, 0 neu",
   "11.12. 20:21:07  Scan 14:20 NY: 72 Ausbrueche bisher, 0 neu",
   "11.12. 20:16:26  Scan 14:15 NY: 72 Ausbrueche bisher, 0 neu",
-  "11.12. 20:11:14  Scan 14:10 NY: 74 Ausbrueche bisher, 0 neu",
-  "11.12. 20:06:07  Scan 14:05 NY: 75 Ausbrueche bisher, 0 neu"
+  "11.12. 20:11:14  Scan 14:10 NY: 74 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -11097,11 +11097,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-15 13:45:26",
+ "clock_ny": "2026-12-15 13:50:37",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:45",
-  "hits": 25,
+  "at": "13:50",
+  "hits": 24,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -11184,8 +11184,8 @@
    "realized": -421.08,
    "cash": 2285.92,
    "invested": 2293.0,
-   "equity": 4564.92,
-   "return_pct": -8.7,
+   "equity": 4568.92,
+   "return_pct": -8.62,
    "risk_eur": 45.79,
    "open": 1,
    "cfg": {
@@ -11214,8 +11214,8 @@
    "realized": -747.88,
    "cash": 4094.12,
    "invested": 5158.0,
-   "equity": 9223.12,
-   "return_pct": -7.77,
+   "equity": 9232.12,
+   "return_pct": -7.68,
    "risk_eur": 92.52,
    "open": 1,
    "cfg": {
@@ -11295,8 +11295,8 @@
    "pf": 0.2
   }
  },
- "now_de": "15.12.2026 19:46:14",
- "now_ny": "13:46:14",
+ "now_de": "15.12.2026 19:51:23",
+ "now_ny": "13:51:23",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
