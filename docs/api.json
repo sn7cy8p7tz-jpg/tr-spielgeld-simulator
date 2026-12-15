@@ -10013,7 +10013,7 @@
    "target": 69.03,
    "risk_eur": 48.81,
    "status": "open",
-   "last_bid": 65.5,
+   "last_bid": 66.0,
    "last_time": "",
    "stop_usd": 69.05,
    "target_usd": 73.91,
@@ -10288,7 +10288,7 @@
    "target": 330.26,
    "risk_eur": 48.4,
    "status": "open",
-   "last_bid": 322.3,
+   "last_bid": 322.2,
    "last_time": "",
    "stop_usd": 322.62,
    "target_usd": 352.32,
@@ -10358,7 +10358,7 @@
    "target": 40.82,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 39.96,
+   "last_bid": 39.89,
    "last_time": "",
    "stop_usd": 42.22,
    "target_usd": 43.87,
@@ -10424,7 +10424,7 @@
    "target": 425.36,
    "risk_eur": 46.65,
    "status": "open",
-   "last_bid": 409.15,
+   "last_bid": 409.1,
    "last_time": "",
    "stop_usd": 428.99,
    "target_usd": 457.82,
@@ -10563,7 +10563,7 @@
    "target": 29.14,
    "risk_eur": 49.36,
    "status": "open",
-   "last_bid": 27.635,
+   "last_bid": 27.605,
    "last_time": "",
    "stop_usd": 28.88,
    "target_usd": 31.25,
@@ -10682,6 +10682,7 @@
   }
  ],
  "log": [
+  "15.12. 20:16:03  Scan 14:15 NY: 25 Ausbrueche bisher, 0 neu",
   "15.12. 20:11:04  Scan 14:10 NY: 25 Ausbrueche bisher, 0 neu",
   "15.12. 20:07:01  VERKAUF 30 RKLB zu 54.00 EUR (Stop): -50.00 EUR nach Gebuehren",
   "15.12. 20:06:03  Scan 14:05 NY: 25 Ausbrueche bisher, 0 neu",
@@ -10880,8 +10881,7 @@
   "11.12. 20:56:16  Scan 14:55 NY: 71 Ausbrueche bisher, 0 neu",
   "11.12. 20:51:11  Scan 14:50 NY: 71 Ausbrueche bisher, 0 neu",
   "11.12. 20:46:07  Scan 14:45 NY: 71 Ausbrueche bisher, 0 neu",
-  "11.12. 20:41:03  Scan 14:40 NY: 70 Ausbrueche bisher, 0 neu",
-  "11.12. 20:36:24  Scan 14:35 NY: 70 Ausbrueche bisher, 0 neu"
+  "11.12. 20:41:03  Scan 14:40 NY: 70 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -11102,10 +11102,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-15 14:11:52",
+ "clock_ny": "2026-12-15 14:17:20",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:10",
+  "at": "14:15",
   "hits": 25,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
@@ -11300,8 +11300,8 @@
    "pf": 0.19
   }
  },
- "now_de": "15.12.2026 20:12:20",
- "now_ny": "14:12:20",
+ "now_de": "15.12.2026 20:17:48",
+ "now_ny": "14:17:48",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
