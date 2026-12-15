@@ -9800,7 +9800,7 @@
    "target": 119.31,
    "risk_eur": 39.44,
    "status": "open",
-   "last_bid": 116.06,
+   "last_bid": 116.04,
    "last_time": "",
    "stop_usd": 124.32,
    "target_usd": 128.1,
@@ -10219,7 +10219,7 @@
    "target": 83.5,
    "risk_eur": 40.25,
    "status": "open",
-   "last_bid": 81.6,
+   "last_bid": 81.4,
    "last_time": "",
    "stop_usd": 86.69,
    "target_usd": 89.42,
@@ -10353,7 +10353,7 @@
    "target": 40.82,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 39.56,
+   "last_bid": 39.53,
    "last_time": "",
    "stop_usd": 42.22,
    "target_usd": 43.87,
@@ -10419,7 +10419,7 @@
    "target": 425.36,
    "risk_eur": 46.65,
    "status": "open",
-   "last_bid": 407.85,
+   "last_bid": 408.8,
    "last_time": "",
    "stop_usd": 428.99,
    "target_usd": 457.82,
@@ -10487,7 +10487,7 @@
    "target": 58.73,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 55.9,
+   "last_bid": 56.0,
    "last_time": "",
    "stop_usd": 58.03,
    "target_usd": 63.07,
@@ -10553,7 +10553,7 @@
    "target": 29.14,
    "risk_eur": 49.36,
    "status": "open",
-   "last_bid": 27.615,
+   "last_bid": 27.76,
    "last_time": "",
    "stop_usd": 28.88,
    "target_usd": 31.25,
@@ -10598,9 +10598,77 @@
      "note": "schon 3 Trades heute"
     }
    }
+  },
+  {
+   "id": "20261215-QBTS",
+   "day": "2026-12-15",
+   "symbol": "QBTS",
+   "name": "D-WAVE QUATUM    DL-,0001",
+   "isin": "US26740W1099",
+   "ls_id": 1875100,
+   "link": "/de/aktie/1875100",
+   "signal_at": "10:55 AM",
+   "signal_usd": 8.94,
+   "or_high": 8.9,
+   "or_low": 8.54,
+   "qty": 230,
+   "entry": 8.348,
+   "entry_time": "16:56:18",
+   "spread_entry": 0.034,
+   "stop": 8.14,
+   "target": 8.76,
+   "risk_eur": 49.84,
+   "status": "open",
+   "last_bid": 8.314,
+   "last_time": "",
+   "stop_usd": 8.72,
+   "target_usd": 9.38,
+   "forecast": {
+    "p_target": 0.094,
+    "p_stop": 0.4589,
+    "p_neither": 0.4471,
+    "avg_r": -0.109,
+    "hist_triggered": 25,
+    "hist_target": 5,
+    "hist_stop": 10,
+    "hist_avg_r": -0.071,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 17 % (target first 9.4 % vs stop first 45.9 %)."
+   },
+   "news": {
+    "count": 7,
+    "tags": [
+     "analyst",
+     "deal"
+    ],
+    "top": [
+     "D-Wave’s Latest Acquisition Could Reshape Its Future Beyond Quantum Computing",
+     "D-Wave Sinks 13% in a Week Despite a Deal for a Contractor With Nearly 3x Its Expected Revenue. Buy?",
+     "Potential Risks and Challenges for QBTS Heading Into 2027"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "15.12. 16:56:18  KAUF 230 QBTS zu 8.35 EUR (Brief), Stop 8.14, Ziel 8.76, Risiko 49.84 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 9 % / Stop 46 %, Ø -0.11 R",
+  "15.12. 16:56:16  Scan 10:55 NY: 17 Ausbrueche bisher, 3 neu",
   "15.12. 16:50:56  KAUF 64 IONQ zu 27.67 EUR (Brief), Stop 26.93, Ziel 29.14, Risiko 49.36 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 8 % / Stop 39 %, Ø -0.05 R",
   "15.12. 16:50:53  Scan 10:50 NY: 14 Ausbrueche bisher, 1 neu",
   "15.12. 16:50:29  VERKAUF 82 OXY zu 45.13 EUR (Stop): -38.08 EUR nach Gebuehren",
@@ -10798,9 +10866,7 @@
   "11.12. 17:26:31  Scan 11:25 NY: 83 Ausbrueche bisher, 4 neu",
   "11.12. 17:21:26  Scan 11:20 NY: 82 Ausbrueche bisher, 3 neu",
   "11.12. 17:16:17  Scan 11:15 NY: 79 Ausbrueche bisher, 3 neu",
-  "11.12. 17:11:11  Scan 11:10 NY: 79 Ausbrueche bisher, 3 neu",
-  "11.12. 17:10:02  VERKAUF 9 PANW zu 422.60 EUR (Ziel): +94.75 EUR nach Gebuehren",
-  "11.12. 17:06:24  Scan 11:05 NY: 76 Ausbrueche bisher, 1 neu"
+  "11.12. 17:11:11  Scan 11:10 NY: 79 Ausbrueche bisher, 3 neu"
  ],
  "rejected": [
   {
@@ -11021,12 +11087,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-15 10:50:26",
+ "clock_ny": "2026-12-15 10:55:49",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:50",
-  "hits": 14,
-  "fresh": 1,
+  "at": "10:55",
+  "hits": 17,
+  "fresh": 3,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -11219,8 +11285,8 @@
    "pf": 0.2
   }
  },
- "now_de": "15.12.2026 16:51:16",
- "now_ny": "10:51:16",
+ "now_de": "15.12.2026 16:56:39",
+ "now_ny": "10:56:39",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
