@@ -9655,7 +9655,7 @@
    "target": 591.39,
    "risk_eur": 47.95,
    "status": "open",
-   "last_bid": 571.0,
+   "last_bid": 569.0,
    "last_time": "",
    "stop_usd": 604.03,
    "target_usd": 633.58,
@@ -10358,7 +10358,7 @@
    "target": 40.82,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 39.77,
+   "last_bid": 39.88,
    "last_time": "",
    "stop_usd": 42.22,
    "target_usd": 43.87,
@@ -10424,7 +10424,7 @@
    "target": 425.36,
    "risk_eur": 46.65,
    "status": "open",
-   "last_bid": 410.35,
+   "last_bid": 411.65,
    "last_time": "",
    "stop_usd": 428.99,
    "target_usd": 457.82,
@@ -10492,7 +10492,7 @@
    "target": 58.73,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 54.8,
+   "last_bid": 54.9,
    "last_time": "",
    "stop_usd": 58.03,
    "target_usd": 63.07,
@@ -10558,7 +10558,7 @@
    "target": 29.14,
    "risk_eur": 49.36,
    "status": "open",
-   "last_bid": 27.795,
+   "last_bid": 27.88,
    "last_time": "",
    "stop_usd": 28.88,
    "target_usd": 31.25,
@@ -10623,8 +10623,8 @@
    "stop": 8.14,
    "target": 8.76,
    "risk_eur": 49.84,
-   "status": "open",
-   "last_bid": 8.152,
+   "status": "closed",
+   "last_bid": 8.134,
    "last_time": "",
    "stop_usd": 8.72,
    "target_usd": 9.38,
@@ -10668,10 +10668,17 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 8.134,
+   "exit_reason": "Stop",
+   "exit_time": "19:21:35",
+   "pnl": -51.22,
+   "r": -1.03
   }
  ],
  "log": [
+  "15.12. 19:21:35  VERKAUF 230 QBTS zu 8.13 EUR (Stop): -51.22 EUR nach Gebuehren",
+  "15.12. 19:21:06  Scan 13:20 NY: 25 Ausbrueche bisher, 0 neu",
   "15.12. 19:16:14  Scan 13:15 NY: 25 Ausbrueche bisher, 0 neu",
   "15.12. 19:10:52  Scan 13:10 NY: 23 Ausbrueche bisher, 1 neu",
   "15.12. 19:06:03  Scan 13:05 NY: 26 Ausbrueche bisher, 1 neu",
@@ -10869,9 +10876,7 @@
   "11.12. 19:56:18  Scan 13:55 NY: 76 Ausbrueche bisher, 0 neu",
   "11.12. 19:51:11  Scan 13:50 NY: 77 Ausbrueche bisher, 0 neu",
   "11.12. 19:46:28  Scan 13:45 NY: 78 Ausbrueche bisher, 0 neu",
-  "11.12. 19:41:38  VERKAUF 15 ZS zu 240.40 EUR (Stop): -46.25 EUR nach Gebuehren",
-  "11.12. 19:41:34  VERKAUF 17 CRWD zu 215.60 EUR (Stop): -46.20 EUR nach Gebuehren",
-  "11.12. 19:41:12  Scan 13:40 NY: 78 Ausbrueche bisher, 0 neu"
+  "11.12. 19:41:38  VERKAUF 15 ZS zu 240.40 EUR (Stop): -46.25 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -11092,24 +11097,24 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-15 13:19:35",
+ "clock_ny": "2026-12-15 13:24:50",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:15",
+  "at": "13:20",
   "hits": 25,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 141,
+  "n": 142,
   "wins": 24,
-  "winrate": 17.0,
+  "winrate": 16.9,
   "targets": 6,
-  "stops": 101,
+  "stops": 102,
   "flat": 34,
-  "pnl": -3713.2,
-  "fees": 282.0,
-  "avg_r": -0.68,
+  "pnl": -3764.42,
+  "fees": 284.0,
+  "avg_r": -0.69,
   "pf": 0.22
  },
  "konten": [
@@ -11179,8 +11184,8 @@
    "realized": -421.08,
    "cash": 2285.92,
    "invested": 2293.0,
-   "equity": 4568.92,
-   "return_pct": -8.62,
+   "equity": 4560.92,
+   "return_pct": -8.78,
    "risk_eur": 45.79,
    "open": 1,
    "cfg": {
@@ -11209,8 +11214,8 @@
    "realized": -747.88,
    "cash": 4094.12,
    "invested": 5158.0,
-   "equity": 9232.12,
-   "return_pct": -7.68,
+   "equity": 9214.12,
+   "return_pct": -7.86,
    "risk_eur": 92.52,
    "open": 1,
    "cfg": {
@@ -11235,20 +11240,20 @@
   }
  ],
  "forecast_eval": {
-  "n": 141,
-  "pred_target": 15.3,
-  "real_target": 4.3,
+  "n": 142,
+  "pred_target": 15.2,
+  "real_target": 4.2,
   "pred_stop": 47.9,
-  "real_stop": 71.6,
+  "real_stop": 71.8,
   "pred_r": -0.06,
-  "real_r": -0.68,
+  "real_r": -0.69,
   "buckets": [
    {
     "range": "0–20 %",
-    "n": 87,
+    "n": 88,
     "pred": 8.5,
     "real": 3.4,
-    "pnl": -2113.35
+    "pnl": -2164.57
    },
    {
     "range": "20–30 %",
@@ -11278,20 +11283,20 @@
    "pf": 0.29
   },
   "tm_neg": {
-   "n": 101,
+   "n": 102,
    "wins": 16,
-   "winrate": 15.8,
+   "winrate": 15.7,
    "targets": 4,
-   "stops": 77,
+   "stops": 78,
    "flat": 20,
-   "pnl": -2926.67,
-   "fees": 202.0,
+   "pnl": -2977.89,
+   "fees": 204.0,
    "avg_r": -0.72,
    "pf": 0.2
   }
  },
- "now_de": "15.12.2026 19:20:06",
- "now_ny": "13:20:06",
+ "now_de": "15.12.2026 19:25:20",
+ "now_ny": "13:25:20",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
