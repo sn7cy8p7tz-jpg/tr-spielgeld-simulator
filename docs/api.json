@@ -9655,7 +9655,7 @@
    "target": 591.39,
    "risk_eur": 47.95,
    "status": "open",
-   "last_bid": 569.0,
+   "last_bid": 566.0,
    "last_time": "",
    "stop_usd": 604.03,
    "target_usd": 633.58,
@@ -9800,7 +9800,7 @@
    "target": 119.31,
    "risk_eur": 39.44,
    "status": "open",
-   "last_bid": 116.58,
+   "last_bid": 116.36,
    "last_time": "",
    "stop_usd": 124.32,
    "target_usd": 128.1,
@@ -9927,7 +9927,7 @@
    "target": 46.43,
    "risk_eur": 36.85,
    "status": "open",
-   "last_bid": 45.365,
+   "last_bid": 45.345,
    "last_time": "",
    "stop_usd": 48.55,
    "target_usd": 49.93,
@@ -9992,7 +9992,7 @@
    "target": 69.03,
    "risk_eur": 48.81,
    "status": "open",
-   "last_bid": 65.5,
+   "last_bid": 65.0,
    "last_time": "",
    "stop_usd": 69.05,
    "target_usd": 73.91,
@@ -10129,7 +10129,7 @@
    "target": 185.08,
    "risk_eur": 30.4,
    "status": "open",
-   "last_bid": 181.84,
+   "last_bid": 181.66,
    "last_time": "",
    "stop_usd": 194.59,
    "target_usd": 199.18,
@@ -10180,6 +10180,7 @@
   }
  ],
  "log": [
+  "15.12. 16:10:45  Scan 10:10 NY: 8 Ausbrueche bisher, 0 neu",
   "15.12. 16:08:16  VERKAUF 333 RIVN zu 11.10 EUR (Stop): -49.95 EUR nach Gebuehren",
   "15.12. 16:05:57  Scan 10:05 NY: 8 Ausbrueche bisher, 0 neu",
   "15.12. 16:04:43  VERKAUF 90 BAC zu 41.03 EUR (Stop): -20.45 EUR nach Gebuehren",
@@ -10378,8 +10379,7 @@
   "11.12. 16:01:44  VERKAUF 27 MRVL zu 132.52 EUR (Stop): -78.68 EUR nach Gebuehren",
   "11.12. 16:01:20  KAUF 252 AAL zu 11.77 EUR (Brief), Stop 11.58, Ziel 12.14, Risiko 49.88 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 9 % / Stop 44 %, Ø -0.06 R",
   "11.12. 16:01:17  NOC uebersprungen: Stop zu eng fuer den Spread (1.99 EUR Risiko, 2.80 EUR Spread)",
-  "11.12. 16:01:16  Scan 10:00 NY: 27 Ausbrueche bisher, 10 neu",
-  "11.12. 16:00:51  VERKAUF 5 GS zu 731.80 EUR (Stop): -25.00 EUR nach Gebuehren"
+  "11.12. 16:01:16  Scan 10:00 NY: 27 Ausbrueche bisher, 10 neu"
  ],
  "rejected": [
   {
@@ -10588,10 +10588,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-15 10:08:37",
+ "clock_ny": "2026-12-15 10:13:47",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:05",
+  "at": "10:10",
   "hits": 8,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
@@ -10675,8 +10675,8 @@
    "realized": -418.7,
    "cash": 2262.08,
    "invested": 2319.22,
-   "equity": 4561.03,
-   "return_pct": -8.78,
+   "equity": 4549.03,
+   "return_pct": -9.02,
    "risk_eur": 45.81,
    "open": 2,
    "cfg": {
@@ -10705,8 +10705,8 @@
    "realized": -745.5,
    "cash": 4070.28,
    "invested": 5184.22,
-   "equity": 9214.23,
-   "return_pct": -7.86,
+   "equity": 9187.23,
+   "return_pct": -8.13,
    "risk_eur": 92.55,
    "open": 2,
    "cfg": {
@@ -10786,8 +10786,8 @@
    "pf": 0.21
   }
  },
- "now_de": "15.12.2026 16:09:04",
- "now_ny": "10:09:04",
+ "now_de": "15.12.2026 16:14:14",
+ "now_ny": "10:14:14",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
