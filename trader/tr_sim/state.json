@@ -9655,7 +9655,7 @@
    "target": 591.39,
    "risk_eur": 47.95,
    "status": "open",
-   "last_bid": 570.0,
+   "last_bid": 571.0,
    "last_time": "",
    "stop_usd": 604.03,
    "target_usd": 633.58,
@@ -10013,7 +10013,7 @@
    "target": 69.03,
    "risk_eur": 48.81,
    "status": "open",
-   "last_bid": 66.0,
+   "last_bid": 65.5,
    "last_time": "",
    "stop_usd": 69.05,
    "target_usd": 73.91,
@@ -10288,7 +10288,7 @@
    "target": 330.26,
    "risk_eur": 48.4,
    "status": "open",
-   "last_bid": 320.1,
+   "last_bid": 322.5,
    "last_time": "",
    "stop_usd": 322.62,
    "target_usd": 352.32,
@@ -10358,7 +10358,7 @@
    "target": 40.82,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 39.76,
+   "last_bid": 39.97,
    "last_time": "",
    "stop_usd": 42.22,
    "target_usd": 43.87,
@@ -10424,7 +10424,7 @@
    "target": 425.36,
    "risk_eur": 46.65,
    "status": "open",
-   "last_bid": 412.25,
+   "last_bid": 411.85,
    "last_time": "",
    "stop_usd": 428.99,
    "target_usd": 457.82,
@@ -10492,7 +10492,7 @@
    "target": 58.73,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 55.1,
+   "last_bid": 55.3,
    "last_time": "",
    "stop_usd": 58.03,
    "target_usd": 63.07,
@@ -10558,7 +10558,7 @@
    "target": 29.14,
    "risk_eur": 49.36,
    "status": "open",
-   "last_bid": 28.02,
+   "last_bid": 28.16,
    "last_time": "",
    "stop_usd": 28.88,
    "target_usd": 31.25,
@@ -10624,7 +10624,7 @@
    "target": 8.76,
    "risk_eur": 49.84,
    "status": "open",
-   "last_bid": 8.248,
+   "last_bid": 8.276,
    "last_time": "",
    "stop_usd": 8.72,
    "target_usd": 9.38,
@@ -10672,6 +10672,7 @@
   }
  ],
  "log": [
+  "15.12. 19:06:03  Scan 13:05 NY: 26 Ausbrueche bisher, 1 neu",
   "15.12. 19:01:11  Scan 13:00 NY: 25 Ausbrueche bisher, 0 neu",
   "15.12. 18:56:18  Scan 12:55 NY: 25 Ausbrueche bisher, 0 neu",
   "15.12. 18:50:58  Scan 12:50 NY: 25 Ausbrueche bisher, 0 neu",
@@ -10870,8 +10871,7 @@
   "11.12. 19:41:34  VERKAUF 17 CRWD zu 215.60 EUR (Stop): -46.20 EUR nach Gebuehren",
   "11.12. 19:41:12  Scan 13:40 NY: 78 Ausbrueche bisher, 0 neu",
   "11.12. 19:36:09  Scan 13:35 NY: 78 Ausbrueche bisher, 0 neu",
-  "11.12. 19:31:28  Scan 13:30 NY: 78 Ausbrueche bisher, 0 neu",
-  "11.12. 19:26:23  Scan 13:25 NY: 79 Ausbrueche bisher, 0 neu"
+  "11.12. 19:31:28  Scan 13:30 NY: 78 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -11092,12 +11092,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-15 13:03:31",
+ "clock_ny": "2026-12-15 13:08:53",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:00",
-  "hits": 25,
-  "fresh": 0,
+  "at": "13:05",
+  "hits": 26,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
