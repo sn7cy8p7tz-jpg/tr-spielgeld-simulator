@@ -9634,9 +9634,475 @@
    "exit_time": "17:37:10",
    "pnl": -50.0,
    "r": -1.0
+  },
+  {
+   "id": "20261215-SPOT",
+   "day": "2026-12-15",
+   "symbol": "SPOT",
+   "name": "SPOTIFY TECH. S.A.  EUR 1",
+   "isin": "LU1778762911",
+   "ls_id": 601657,
+   "link": "/de/aktie/601657",
+   "signal_at": "9:50 AM",
+   "signal_usd": 613.88,
+   "or_high": 613.05,
+   "or_low": 595.02,
+   "qty": 5,
+   "entry": 573.0,
+   "entry_time": "15:52:59",
+   "spread_entry": 2.0,
+   "stop": 563.81,
+   "target": 591.39,
+   "risk_eur": 47.95,
+   "status": "open",
+   "last_bid": 569.0,
+   "last_time": "",
+   "stop_usd": 604.03,
+   "target_usd": 633.58,
+   "forecast": {
+    "p_target": 0.0846,
+    "p_stop": 0.3228,
+    "p_neither": 0.5926,
+    "avg_r": 0.102,
+    "hist_triggered": 37,
+    "hist_target": 2,
+    "hist_stop": 17,
+    "hist_avg_r": -0.144,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 21 % (target first 8.5 % vs stop first 32.3 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [],
+    "top": [
+     "Here’s What Drives Spotify Technology’s (SPOT) Relative Gains",
+     "Top 5 Non-AI Stocks to Buy and Hold for Next 5 Years"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "4.07 EUR Risiko reichen nicht fuer 1 Stueck (9.19 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 4,
+     "risk": 38.76
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 9,
+     "risk": 84.71
+    }
+   }
+  },
+  {
+   "id": "20261215-BAC",
+   "day": "2026-12-15",
+   "symbol": "BAC",
+   "name": "BANKAMERICA",
+   "isin": "US0605051046",
+   "ls_id": 42029,
+   "link": "/de/aktie/bankamerica-aktie",
+   "signal_at": "9:55 AM",
+   "signal_usd": 44.35,
+   "or_high": 44.35,
+   "or_low": 43.95,
+   "qty": 90,
+   "entry": 41.235,
+   "entry_time": "15:55:43",
+   "spread_entry": 0.045,
+   "stop": 41.05,
+   "target": 41.61,
+   "risk_eur": 18.65,
+   "status": "open",
+   "last_bid": 41.12,
+   "last_time": "",
+   "stop_usd": 44.15,
+   "target_usd": 44.75,
+   "forecast": {
+    "p_target": 0.2203,
+    "p_stop": 0.734,
+    "p_neither": 0.0457,
+    "avg_r": -0.273,
+    "hist_triggered": 29,
+    "hist_target": 4,
+    "hist_stop": 19,
+    "hist_avg_r": -0.41,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 23 % (target first 22.0 % vs stop first 73.4 %)."
+   },
+   "news": {
+    "count": 14,
+    "tags": [
+     "analyst",
+     "earnings",
+     "people"
+    ],
+    "top": [
+     "Warren Buffett First Bought Bank of America Stock in 2007. $5,000 Invested Then Is Now Worth This Much.",
+     "CNH Industrial Shares Rise Following BofA Upgrade and Higher Truist Price Target",
+     "Stock Market News for Dec 15, 2026"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 7,
+     "risk": 3.3
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 55,
+     "risk": 12.18
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 99,
+     "risk": 20.32
+    }
+   }
+  },
+  {
+   "id": "20261215-COP",
+   "day": "2026-12-15",
+   "symbol": "COP",
+   "name": "CONOCOPHILLIPS",
+   "isin": "US20825C1045",
+   "ls_id": 45398,
+   "link": "/de/aktie/conocophillips-aktie",
+   "signal_at": "9:55 AM",
+   "signal_usd": 125.58,
+   "or_high": 125.25,
+   "or_low": 123.39,
+   "qty": 32,
+   "entry": 116.96,
+   "entry_time": "15:55:46",
+   "spread_entry": 0.34,
+   "stop": 115.79,
+   "target": 119.31,
+   "risk_eur": 39.44,
+   "status": "open",
+   "last_bid": 116.62,
+   "last_time": "",
+   "stop_usd": 124.32,
+   "target_usd": 128.1,
+   "forecast": {
+    "p_target": 0.084,
+    "p_stop": 0.423,
+    "p_neither": 0.493,
+    "avg_r": -0.096,
+    "hist_triggered": 38,
+    "hist_target": 4,
+    "hist_stop": 16,
+    "hist_avg_r": -0.087,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 17 % (target first 8.4 % vs stop first 42.3 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [
+     "deal",
+     "macro"
+    ],
+    "top": [
+     "Trump Wants to Send US Oil to China. Beijing’s 20% Crude Tariff Is the Catch for Exxon and Chevron",
+     "3 US Oil Stocks Investors Are Watching After Middle East Supply Shocks"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (117.10 EUR frei, 1 Stueck kostet 116.96 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (32.64 EUR frei, 1 Stueck kostet 116.96 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (35.53 EUR frei, 1 Stueck kostet 116.96 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261215-HAL",
+   "day": "2026-12-15",
+   "symbol": "HAL",
+   "name": "HALLIBURTON CO",
+   "isin": "US4062161017",
+   "ls_id": 46580,
+   "link": "/de/aktie/halliburton-co-aktie",
+   "signal_at": "9:55 AM",
+   "signal_usd": 27.11,
+   "or_high": 27.06,
+   "or_low": 26.36,
+   "qty": 129,
+   "entry": 25.22,
+   "entry_time": "15:55:49",
+   "spread_entry": 0.09,
+   "stop": 24.85,
+   "target": 25.96,
+   "risk_eur": 49.73,
+   "status": "open",
+   "last_bid": 25.11,
+   "last_time": "",
+   "stop_usd": 26.71,
+   "target_usd": 27.91,
+   "forecast": {
+    "p_target": 0.0484,
+    "p_stop": 0.3733,
+    "p_neither": 0.5783,
+    "avg_r": -0.119,
+    "hist_triggered": 34,
+    "hist_target": 1,
+    "hist_stop": 12,
+    "hist_avg_r": -0.174,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 11 % (target first 4.8 % vs stop first 37.3 %)."
+   },
+   "news": {
+    "count": 0,
+    "tags": [],
+    "top": []
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 4,
+     "risk": 3.48
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 2.37
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 2.37
+    }
+   }
+  },
+  {
+   "id": "20261215-OXY",
+   "day": "2026-12-15",
+   "symbol": "OXY",
+   "name": "OCCIDENTAL PET.    DL-,20",
+   "isin": "US6745991058",
+   "ls_id": 43163,
+   "link": "/de/aktie/occidential-petroleum-aktie",
+   "signal_at": "9:55 AM",
+   "signal_usd": 49.01,
+   "or_high": 48.86,
+   "or_low": 48.25,
+   "qty": 82,
+   "entry": 45.575,
+   "entry_time": "15:55:52",
+   "spread_entry": 0.085,
+   "stop": 45.15,
+   "target": 46.43,
+   "risk_eur": 36.85,
+   "status": "open",
+   "last_bid": 45.44,
+   "last_time": "",
+   "stop_usd": 48.55,
+   "target_usd": 49.93,
+   "forecast": {
+    "p_target": 0.1052,
+    "p_stop": 0.5005,
+    "p_neither": 0.3943,
+    "avg_r": -0.164,
+    "hist_triggered": 36,
+    "hist_target": 4,
+    "hist_stop": 21,
+    "hist_avg_r": -0.328,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 17 % (target first 10.5 % vs stop first 50.0 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [
+     "deal",
+     "macro"
+    ],
+    "top": [
+     "Trump Wants to Send US Oil to China. Beijing’s 20% Crude Tariff Is the Catch for Exxon and Chevron",
+     "How Much More Could Occidental Stock Fall?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (15.22 EUR frei, 1 Stueck kostet 45.58 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261215-RBLX",
+   "day": "2026-12-15",
+   "symbol": "RBLX",
+   "name": "ROBLOX CORP.CL.A DL-,0001",
+   "isin": "US7710491033",
+   "ls_id": 3381926,
+   "link": "/de/aktie/3381926",
+   "signal_at": "9:55 AM",
+   "signal_usd": 70.67,
+   "or_high": 70.4,
+   "or_low": 67.69,
+   "qty": 31,
+   "entry": 66.0,
+   "entry_time": "15:55:56",
+   "spread_entry": 0.5,
+   "stop": 64.49,
+   "target": 69.03,
+   "risk_eur": 48.81,
+   "status": "open",
+   "last_bid": 65.0,
+   "last_time": "",
+   "stop_usd": 69.05,
+   "target_usd": 73.91,
+   "forecast": {
+    "p_target": 0.1209,
+    "p_stop": 0.4286,
+    "p_neither": 0.4505,
+    "avg_r": 0.04,
+    "hist_triggered": 34,
+    "hist_target": 1,
+    "hist_stop": 11,
+    "hist_avg_r": 0.075,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 22 % (target first 12.1 % vs stop first 42.9 %)."
+   },
+   "news": {
+    "count": 1,
+    "tags": [
+     "earnings",
+     "legal"
+    ],
+    "top": [
+     "Why Did Take-Two Stock Fall So Hard On Monday?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (15.22 EUR frei, 1 Stueck kostet 66.00 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261215-RIVN",
+   "day": "2026-12-15",
+   "symbol": "RIVN",
+   "name": "RIVIAN AUTOMOT.A DL-,0001",
+   "isin": "US76954A1034",
+   "ls_id": 3051106,
+   "link": "/de/aktie/3051106",
+   "signal_at": "9:55 AM",
+   "signal_usd": 12.11,
+   "or_high": 12.1,
+   "or_low": 11.83,
+   "qty": 333,
+   "entry": 11.248,
+   "entry_time": "15:55:59",
+   "spread_entry": 0.036,
+   "stop": 11.11,
+   "target": 11.53,
+   "risk_eur": 47.95,
+   "status": "open",
+   "last_bid": 11.192,
+   "last_time": "",
+   "stop_usd": 11.96,
+   "target_usd": 12.41,
+   "forecast": {
+    "p_target": 0.278,
+    "p_stop": 0.6075,
+    "p_neither": 0.1145,
+    "avg_r": -0.005,
+    "hist_triggered": 31,
+    "hist_target": 4,
+    "hist_stop": 15,
+    "hist_avg_r": -0.067,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 31 % (target first 27.8 % vs stop first 60.8 %)."
+   },
+   "news": {
+    "count": 4,
+    "tags": [
+     "analyst"
+    ],
+    "top": [
+     "Lucid Just Gained 17% in a Week. Is Its Affordable Midsize Platform Really That Good?",
+     "Rivian's Latest Technology Breakthrough Comes With a $250 Million Payday",
+     "Driverless Rideshare Debut Could Be A Game Changer For Rivian Stock (RIVN)"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 2.14
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "15.12. 15:55:59  KAUF 333 RIVN zu 11.25 EUR (Brief), Stop 11.11, Ziel 11.53, Risiko 47.95 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 28 % / Stop 61 %, Ø -0.01 R",
+  "15.12. 15:55:56  KAUF 31 RBLX zu 66.00 EUR (Brief), Stop 64.49, Ziel 69.03, Risiko 48.81 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 12 % / Stop 43 %, Ø +0.04 R",
+  "15.12. 15:55:52  KAUF 82 OXY zu 45.58 EUR (Brief), Stop 45.15, Ziel 46.43, Risiko 36.85 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 11 % / Stop 50 %, Ø -0.16 R",
+  "15.12. 15:55:49  KAUF 129 HAL zu 25.22 EUR (Brief), Stop 24.85, Ziel 25.96, Risiko 49.73 EUR, 200 EUR: nein, 500 EUR: 4 Stk, 5.000 EUR: 1 Stk, 10.000 EUR: 1 Stk | Prognose: Ziel 5 % / Stop 37 %, Ø -0.12 R",
+  "15.12. 15:55:46  KAUF 32 COP zu 116.96 EUR (Brief), Stop 115.79, Ziel 119.31, Risiko 39.44 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 8 % / Stop 42 %, Ø -0.10 R",
+  "15.12. 15:55:43  KAUF 90 BAC zu 41.23 EUR (Brief), Stop 41.05, Ziel 41.61, Risiko 18.65 EUR, 200 EUR: nein, 500 EUR: 7 Stk, 5.000 EUR: 55 Stk, 10.000 EUR: 99 Stk | Prognose: Ziel 22 % / Stop 73 %, Ø -0.27 R",
+  "15.12. 15:55:40  Scan 09:55 NY: 7 Ausbrueche bisher, 6 neu",
+  "15.12. 15:52:59  KAUF 5 SPOT zu 573.00 EUR (Brief), Stop 563.81, Ziel 591.39, Risiko 47.95 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 4 Stk, 10.000 EUR: 9 Stk | Prognose: Ziel 8 % / Stop 32 %, Ø +0.10 R",
+  "15.12. 15:52:57  Scan 09:50 NY: 1 Ausbrueche bisher, 1 neu",
+  "15.12. 15:52:49  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "14.12. 22:05:07  Cloud-Lauf beendet.",
   "14.12. 21:55:23  VERKAUF 60 HOOD zu 62.73 EUR (Glattstellen 15:55 NY): +11.80 EUR nach Gebuehren",
   "14.12. 21:55:22  VERKAUF 5 DDOG zu 164.80 EUR (Glattstellen 15:55 NY): -15.00 EUR nach Gebuehren",
@@ -9826,17 +10292,7 @@
   "11.12. 16:00:43  VERKAUF 75 INTC zu 49.20 EUR (Stop): -58.63 EUR nach Gebuehren",
   "11.12. 16:00:41  VERKAUF 9 AMD zu 375.85 EUR (Stop): -50.15 EUR nach Gebuehren",
   "11.12. 16:00:40  VERKAUF 13 AMAT zu 277.20 EUR (Stop): -51.40 EUR nach Gebuehren",
-  "11.12. 15:56:28  KAUF 15 ZS zu 243.35 EUR (Brief), Stop 240.52, Ziel 249.02, Risiko 44.45 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 28 % / Stop 67 %, Ø -0.09 R",
-  "11.12. 15:56:25  KAUF 26 SHOP zu 139.32 EUR (Brief), Stop 137.62, Ziel 142.72, Risiko 46.20 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 62 %, Ø -0.07 R",
-  "11.12. 15:56:22  KAUF 5 GS zu 736.40 EUR (Brief), Stop 732.13, Ziel 744.94, Risiko 23.35 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 23 % / Stop 73 %, Ø -0.25 R",
-  "11.12. 15:56:19  KAUF 7 DELL zu 286.05 EUR (Brief), Stop 279.70, Ziel 298.74, Risiko 46.45 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 11 % / Stop 53 %, Ø -0.18 R",
-  "11.12. 15:56:16  KAUF 19 ARM zu 169.00 EUR (Brief), Stop 166.59, Ziel 173.82, Risiko 47.79 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 25 % / Stop 69 %, Ø -0.17 R",
-  "11.12. 15:56:12  TSM uebersprungen: Stop zu eng fuer den Spread (1.59 EUR Risiko, 1.00 EUR Spread)",
-  "11.12. 15:56:11  KLAC uebersprungen: Stop zu eng fuer den Spread (1.38 EUR Risiko, 0.92 EUR Spread)",
-  "11.12. 15:56:10  DASH uebersprungen: Stop zu eng fuer den Spread (1.19 EUR Risiko, 0.90 EUR Spread)",
-  "11.12. 15:56:09  Scan 09:55 NY: 17 Ausbrueche bisher, 8 neu",
-  "11.12. 15:52:22  KAUF 273 TTD zu 13.69 EUR (Brief), Stop 13.55, Ziel 13.97, Risiko 40.22 EUR, 200 EUR: nein, 500 EUR: 3 Stk, 5.000 EUR: 1 Stk, 10.000 EUR: 1 Stk | Prognose: Ziel 30 % / Stop 67 %, Ø -0.06 R",
-  "11.12. 15:52:19  TSM uebersprungen: Stop zu eng fuer den Spread (1.59 EUR Risiko, 1.00 EUR Spread)"
+  "11.12. 15:56:28  KAUF 15 ZS zu 243.35 EUR (Brief), Stop 240.52, Ziel 249.02, Risiko 44.45 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 28 % / Stop 67 %, Ø -0.09 R"
  ],
  "rejected": [
   {
@@ -10045,12 +10501,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-14 16:04:47",
- "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
+ "clock_ny": "2026-12-15 09:57:43",
+ "status": "Handel offen",
  "last_scan": {
-  "at": "15:00",
-  "hits": 36,
-  "fresh": 0,
+  "at": "09:55",
+  "hits": 7,
+  "fresh": 6,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -10100,12 +10556,12 @@
    "name": "500 EUR",
    "start": 500.0,
    "realized": -93.26,
-   "cash": 406.74,
-   "invested": 0,
-   "equity": 406.74,
-   "return_pct": -18.65,
+   "cash": 2.97,
+   "invested": 403.77,
+   "equity": 399.44,
+   "return_pct": -20.11,
    "risk_eur": 4.07,
-   "open": 0,
+   "open": 3,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -10130,12 +10586,12 @@
    "name": "5.000 EUR",
    "start": 5000.0,
    "realized": -405.43,
-   "cash": 4594.57,
-   "invested": 0,
-   "equity": 4594.57,
-   "return_pct": -8.11,
+   "cash": 6.42,
+   "invested": 4588.15,
+   "equity": 4566.13,
+   "return_pct": -8.68,
    "risk_eur": 45.95,
-   "open": 0,
+   "open": 3,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -10160,12 +10616,12 @@
    "name": "10.000 EUR",
    "start": 10000.0,
    "realized": -723.21,
-   "cash": 9276.79,
-   "invested": 0,
-   "equity": 9276.79,
-   "return_pct": -7.23,
+   "cash": 9.31,
+   "invested": 9267.49,
+   "equity": 9223.3,
+   "return_pct": -7.77,
    "risk_eur": 92.77,
-   "open": 0,
+   "open": 3,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -10243,8 +10699,8 @@
    "pf": 0.21
   }
  },
- "now_de": "15.12.2026 15:52:49",
- "now_ny": "09:52:49",
+ "now_de": "15.12.2026 15:58:10",
+ "now_ny": "09:58:10",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
