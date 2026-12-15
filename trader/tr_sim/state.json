@@ -10288,7 +10288,7 @@
    "target": 330.26,
    "risk_eur": 48.4,
    "status": "open",
-   "last_bid": 321.1,
+   "last_bid": 320.6,
    "last_time": "",
    "stop_usd": 322.62,
    "target_usd": 352.32,
@@ -10358,7 +10358,7 @@
    "target": 40.82,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 39.88,
+   "last_bid": 39.96,
    "last_time": "",
    "stop_usd": 42.22,
    "target_usd": 43.87,
@@ -10424,7 +10424,7 @@
    "target": 425.36,
    "risk_eur": 46.65,
    "status": "open",
-   "last_bid": 411.65,
+   "last_bid": 411.4,
    "last_time": "",
    "stop_usd": 428.99,
    "target_usd": 457.82,
@@ -10492,7 +10492,7 @@
    "target": 58.73,
    "risk_eur": 48.8,
    "status": "open",
-   "last_bid": 54.9,
+   "last_bid": 54.6,
    "last_time": "",
    "stop_usd": 58.03,
    "target_usd": 63.07,
@@ -10558,7 +10558,7 @@
    "target": 29.14,
    "risk_eur": 49.36,
    "status": "open",
-   "last_bid": 27.88,
+   "last_bid": 27.86,
    "last_time": "",
    "stop_usd": 28.88,
    "target_usd": 31.25,
@@ -10677,6 +10677,7 @@
   }
  ],
  "log": [
+  "15.12. 19:26:17  Scan 13:25 NY: 25 Ausbrueche bisher, 0 neu",
   "15.12. 19:21:35  VERKAUF 230 QBTS zu 8.13 EUR (Stop): -51.22 EUR nach Gebuehren",
   "15.12. 19:21:06  Scan 13:20 NY: 25 Ausbrueche bisher, 0 neu",
   "15.12. 19:16:14  Scan 13:15 NY: 25 Ausbrueche bisher, 0 neu",
@@ -10875,8 +10876,7 @@
   "11.12. 20:01:25  Scan 14:00 NY: 76 Ausbrueche bisher, 0 neu",
   "11.12. 19:56:18  Scan 13:55 NY: 76 Ausbrueche bisher, 0 neu",
   "11.12. 19:51:11  Scan 13:50 NY: 77 Ausbrueche bisher, 0 neu",
-  "11.12. 19:46:28  Scan 13:45 NY: 78 Ausbrueche bisher, 0 neu",
-  "11.12. 19:41:38  VERKAUF 15 ZS zu 240.40 EUR (Stop): -46.25 EUR nach Gebuehren"
+  "11.12. 19:46:28  Scan 13:45 NY: 78 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -11097,10 +11097,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-15 13:24:50",
+ "clock_ny": "2026-12-15 13:30:00",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:20",
+  "at": "13:25",
   "hits": 25,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
