@@ -11035,8 +11035,8 @@
    "stop": 25.72,
    "target": 26.59,
    "risk_eur": 43.76,
-   "status": "open",
-   "last_bid": 26.56,
+   "status": "closed",
+   "last_bid": 26.59,
    "last_time": "",
    "stop_usd": 27.42,
    "target_usd": 28.35,
@@ -11064,7 +11064,9 @@
     "500 EUR": {
      "in": true,
      "qty": 2,
-     "risk": 2.58
+     "risk": 2.58,
+     "pnl": -0.84,
+     "r": -0.33
     },
     "5.000 EUR": {
      "in": false,
@@ -11074,7 +11076,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 26.59,
+   "exit_reason": "Ziel",
+   "exit_time": "20:05:35",
+   "pnl": 81.52,
+   "r": 1.86
   },
   {
    "id": "20261216-LRCX",
@@ -11731,7 +11738,7 @@
    "target": 394.69,
    "risk_eur": 21.53,
    "status": "open",
-   "last_bid": 393.5,
+   "last_bid": 393.45,
    "last_time": "",
    "stop_usd": 414.78,
    "target_usd": 421.74,
@@ -11779,6 +11786,8 @@
   }
  ],
  "log": [
+  "16.12. 20:06:06  Scan 14:05 NY: 58 Ausbrueche bisher, 3 neu",
+  "16.12. 20:05:35  VERKAUF 144 HPQ zu 26.59 EUR (Ziel): +81.52 EUR nach Gebuehren",
   "16.12. 20:01:20  Scan 14:00 NY: 58 Ausbrueche bisher, 3 neu",
   "16.12. 19:56:11  Scan 13:55 NY: 55 Ausbrueche bisher, 8 neu",
   "16.12. 19:51:02  Scan 13:50 NY: 55 Ausbrueche bisher, 8 neu",
@@ -11976,9 +11985,7 @@
   "15.12. 15:55:46  KAUF 32 COP zu 116.96 EUR (Brief), Stop 115.79, Ziel 119.31, Risiko 39.44 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 8 % / Stop 42 %, Ø -0.10 R",
   "15.12. 15:55:43  KAUF 90 BAC zu 41.23 EUR (Brief), Stop 41.05, Ziel 41.61, Risiko 18.65 EUR, 200 EUR: nein, 500 EUR: 7 Stk, 5.000 EUR: 55 Stk, 10.000 EUR: 99 Stk | Prognose: Ziel 22 % / Stop 73 %, Ø -0.27 R",
   "15.12. 15:55:40  Scan 09:55 NY: 7 Ausbrueche bisher, 6 neu",
-  "15.12. 15:52:59  KAUF 5 SPOT zu 573.00 EUR (Brief), Stop 563.81, Ziel 591.39, Risiko 47.95 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 4 Stk, 10.000 EUR: 9 Stk | Prognose: Ziel 8 % / Stop 32 %, Ø +0.10 R",
-  "15.12. 15:52:57  Scan 09:50 NY: 1 Ausbrueche bisher, 1 neu",
-  "15.12. 15:52:49  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar."
+  "15.12. 15:52:59  KAUF 5 SPOT zu 573.00 EUR (Brief), Stop 563.81, Ziel 591.39, Risiko 47.95 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 4 Stk, 10.000 EUR: 9 Stk | Prognose: Ziel 8 % / Stop 32 %, Ø +0.10 R"
  ],
  "rejected": [
   {
@@ -12307,10 +12314,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-16 14:02:27",
+ "clock_ny": "2026-12-16 14:07:31",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:00",
+  "at": "14:05",
   "hits": 58,
   "fresh": 3,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
