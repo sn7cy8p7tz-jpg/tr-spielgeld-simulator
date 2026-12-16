@@ -11036,7 +11036,7 @@
    "target": 26.59,
    "risk_eur": 43.76,
    "status": "open",
-   "last_bid": 26.38,
+   "last_bid": 26.4,
    "last_time": "",
    "stop_usd": 27.42,
    "target_usd": 28.35,
@@ -11731,7 +11731,7 @@
    "target": 394.69,
    "risk_eur": 21.53,
    "status": "open",
-   "last_bid": 393.75,
+   "last_bid": 393.65,
    "last_time": "",
    "stop_usd": 414.78,
    "target_usd": 421.74,
@@ -11779,6 +11779,7 @@
   }
  ],
  "log": [
+  "16.12. 19:21:12  Scan 13:20 NY: 45 Ausbrueche bisher, 0 neu",
   "16.12. 19:16:05  Scan 13:15 NY: 45 Ausbrueche bisher, 0 neu",
   "16.12. 19:10:59  Scan 13:10 NY: 47 Ausbrueche bisher, 0 neu",
   "16.12. 19:06:15  Scan 13:05 NY: 47 Ausbrueche bisher, 0 neu",
@@ -11977,8 +11978,7 @@
   "14.12. 21:01:14  Scan 15:00 NY: 36 Ausbrueche bisher, 0 neu",
   "14.12. 20:58:05  VERKAUF 26 CSCO zu 111.40 EUR (Stop): -50.36 EUR nach Gebuehren",
   "14.12. 20:56:05  Scan 14:55 NY: 29 Ausbrueche bisher, 0 neu",
-  "14.12. 20:51:16  Scan 14:50 NY: 36 Ausbrueche bisher, 0 neu",
-  "14.12. 20:45:55  Scan 14:45 NY: 36 Ausbrueche bisher, 0 neu"
+  "14.12. 20:51:16  Scan 14:50 NY: 36 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -12307,10 +12307,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-16 13:16:25",
+ "clock_ny": "2026-12-16 13:21:32",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:15",
+  "at": "13:20",
   "hits": 45,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
@@ -12364,8 +12364,8 @@
    "realized": -101.49,
    "cash": 345.49,
    "invested": 53.02,
-   "equity": 397.25,
-   "return_pct": -20.55,
+   "equity": 397.29,
+   "return_pct": -20.54,
    "risk_eur": 3.99,
    "open": 1,
    "cfg": {
@@ -12505,8 +12505,8 @@
    "pf": 0.21
   }
  },
- "now_de": "16.12.2026 19:16:49",
- "now_ny": "13:16:49",
+ "now_de": "16.12.2026 19:21:55",
+ "now_ny": "13:21:55",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
