@@ -11036,7 +11036,7 @@
    "target": 26.59,
    "risk_eur": 43.76,
    "status": "open",
-   "last_bid": 26.3,
+   "last_bid": 26.35,
    "last_time": "",
    "stop_usd": 27.42,
    "target_usd": 28.35,
@@ -11731,7 +11731,7 @@
    "target": 394.69,
    "risk_eur": 21.53,
    "status": "open",
-   "last_bid": 394.15,
+   "last_bid": 394.1,
    "last_time": "",
    "stop_usd": 414.78,
    "target_usd": 421.74,
@@ -11779,6 +11779,7 @@
   }
  ],
  "log": [
+  "16.12. 18:56:00  Scan 12:55 NY: 46 Ausbrueche bisher, 2 neu",
   "16.12. 18:50:52  Scan 12:50 NY: 39 Ausbrueche bisher, 2 neu",
   "16.12. 18:46:13  Scan 12:45 NY: 44 Ausbrueche bisher, 1 neu",
   "16.12. 18:41:06  Scan 12:40 NY: 44 Ausbrueche bisher, 1 neu",
@@ -11977,8 +11978,7 @@
   "14.12. 20:41:01  Scan 14:40 NY: 37 Ausbrueche bisher, 1 neu",
   "14.12. 20:36:06  Scan 14:35 NY: 30 Ausbrueche bisher, 0 neu",
   "14.12. 20:31:16  Scan 14:30 NY: 36 Ausbrueche bisher, 0 neu",
-  "14.12. 20:25:56  Scan 14:25 NY: 36 Ausbrueche bisher, 0 neu",
-  "14.12. 20:21:00  Scan 14:20 NY: 36 Ausbrueche bisher, 0 neu"
+  "14.12. 20:25:56  Scan 14:25 NY: 36 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -12307,11 +12307,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-16 12:50:25",
+ "clock_ny": "2026-12-16 12:55:29",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:50",
-  "hits": 39,
+  "at": "12:55",
+  "hits": 46,
   "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
