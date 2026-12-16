@@ -11036,7 +11036,7 @@
    "target": 26.59,
    "risk_eur": 43.76,
    "status": "open",
-   "last_bid": 26.51,
+   "last_bid": 26.56,
    "last_time": "",
    "stop_usd": 27.42,
    "target_usd": 28.35,
@@ -11731,7 +11731,7 @@
    "target": 394.69,
    "risk_eur": 21.53,
    "status": "open",
-   "last_bid": 393.95,
+   "last_bid": 393.5,
    "last_time": "",
    "stop_usd": 414.78,
    "target_usd": 421.74,
@@ -11779,6 +11779,7 @@
   }
  ],
  "log": [
+  "16.12. 20:01:20  Scan 14:00 NY: 58 Ausbrueche bisher, 3 neu",
   "16.12. 19:56:11  Scan 13:55 NY: 55 Ausbrueche bisher, 8 neu",
   "16.12. 19:51:02  Scan 13:50 NY: 55 Ausbrueche bisher, 8 neu",
   "16.12. 19:45:55  Scan 13:45 NY: 46 Ausbrueche bisher, 3 neu",
@@ -11977,8 +11978,7 @@
   "15.12. 15:55:40  Scan 09:55 NY: 7 Ausbrueche bisher, 6 neu",
   "15.12. 15:52:59  KAUF 5 SPOT zu 573.00 EUR (Brief), Stop 563.81, Ziel 591.39, Risiko 47.95 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 4 Stk, 10.000 EUR: 9 Stk | Prognose: Ziel 8 % / Stop 32 %, Ø +0.10 R",
   "15.12. 15:52:57  Scan 09:50 NY: 1 Ausbrueche bisher, 1 neu",
-  "15.12. 15:52:49  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "14.12. 22:05:07  Cloud-Lauf beendet."
+  "15.12. 15:52:49  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar."
  ],
  "rejected": [
   {
@@ -12307,12 +12307,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-16 13:57:17",
+ "clock_ny": "2026-12-16 14:02:27",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:55",
-  "hits": 55,
-  "fresh": 8,
+  "at": "14:00",
+  "hits": 58,
+  "fresh": 3,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -12364,8 +12364,8 @@
    "realized": -101.49,
    "cash": 345.49,
    "invested": 53.02,
-   "equity": 397.51,
-   "return_pct": -20.5,
+   "equity": 397.61,
+   "return_pct": -20.48,
    "risk_eur": 3.99,
    "open": 1,
    "cfg": {
@@ -12505,8 +12505,8 @@
    "pf": 0.21
   }
  },
- "now_de": "16.12.2026 19:57:40",
- "now_ny": "13:57:40",
+ "now_de": "16.12.2026 20:02:50",
+ "now_ny": "14:02:50",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
