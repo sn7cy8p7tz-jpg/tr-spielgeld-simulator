@@ -10809,7 +10809,7 @@
    "target": 187.38,
    "risk_eur": 28.2,
    "status": "open",
-   "last_bid": 185.04,
+   "last_bid": 185.5,
    "last_time": "",
    "stop_usd": 196.06,
    "target_usd": 200.26,
@@ -11368,8 +11368,8 @@
    "stop": 694.75,
    "target": 727.89,
    "risk_eur": 46.2,
-   "status": "open",
-   "last_bid": 696.6,
+   "status": "closed",
+   "last_bid": 694.0,
    "last_time": "",
    "stop_usd": 746.62,
    "target_usd": 782.23,
@@ -11414,7 +11414,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 694.0,
+   "exit_reason": "Stop",
+   "exit_time": "17:11:25",
+   "pnl": -49.2,
+   "r": -1.06
   },
   {
    "id": "20261216-CRWV",
@@ -11715,7 +11720,7 @@
    "target": 394.69,
    "risk_eur": 21.53,
    "status": "open",
-   "last_bid": 393.7,
+   "last_bid": 392.8,
    "last_time": "",
    "stop_usd": 414.78,
    "target_usd": 421.74,
@@ -11763,6 +11768,8 @@
   }
  ],
  "log": [
+  "16.12. 17:11:25  VERKAUF 4 GEV zu 694.00 EUR (Stop): -49.20 EUR nach Gebuehren",
+  "16.12. 17:11:01  Scan 11:10 NY: 35 Ausbrueche bisher, 0 neu",
   "16.12. 17:06:09  Scan 11:05 NY: 35 Ausbrueche bisher, 2 neu",
   "16.12. 17:01:19  Scan 11:00 NY: 34 Ausbrueche bisher, 3 neu",
   "16.12. 17:00:51  VERKAUF 6 PANW zu 419.60 EUR (Stop): -58.10 EUR nach Gebuehren",
@@ -11960,9 +11967,7 @@
   "14.12. 18:51:16  Scan 12:50 NY: 36 Ausbrueche bisher, 0 neu",
   "14.12. 18:45:53  Scan 12:45 NY: 33 Ausbrueche bisher, 0 neu",
   "14.12. 18:40:59  Scan 12:40 NY: 36 Ausbrueche bisher, 0 neu",
-  "14.12. 18:36:00  Scan 12:35 NY: 36 Ausbrueche bisher, 0 neu",
-  "14.12. 18:31:03  Scan 12:30 NY: 37 Ausbrueche bisher, 0 neu",
-  "14.12. 18:26:05  Scan 12:25 NY: 34 Ausbrueche bisher, 0 neu"
+  "14.12. 18:36:00  Scan 12:35 NY: 36 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -12291,23 +12296,23 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-16 11:05:38",
+ "clock_ny": "2026-12-16 11:11:21",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:05",
+  "at": "11:10",
   "hits": 35,
-  "fresh": 2,
+  "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 161,
+  "n": 162,
   "wins": 29,
-  "winrate": 18.0,
+  "winrate": 17.9,
   "targets": 8,
-  "stops": 112,
+  "stops": 113,
   "flat": 41,
-  "pnl": -4107.79,
-  "fees": 322.0,
+  "pnl": -4156.99,
+  "fees": 324.0,
   "avg_r": -0.66,
   "pf": 0.22
  },
@@ -12348,8 +12353,8 @@
    "realized": -102.29,
    "cash": 158.93,
    "invested": 238.78,
-   "equity": 393.79,
-   "return_pct": -21.24,
+   "equity": 394.25,
+   "return_pct": -21.15,
    "risk_eur": 3.98,
    "open": 2,
    "cfg": {
@@ -12378,8 +12383,8 @@
    "realized": -472.43,
    "cash": 1200.89,
    "invested": 3326.68,
-   "equity": 4530.61,
-   "return_pct": -9.39,
+   "equity": 4538.89,
+   "return_pct": -9.22,
    "risk_eur": 45.28,
    "open": 1,
    "cfg": {
@@ -12408,8 +12413,8 @@
    "realized": -847.98,
    "cash": 2314.9,
    "invested": 6837.12,
-   "equity": 9160.38,
-   "return_pct": -8.4,
+   "equity": 9177.4,
+   "return_pct": -8.23,
    "risk_eur": 91.52,
    "open": 1,
    "cfg": {
@@ -12434,20 +12439,20 @@
   }
  ],
  "forecast_eval": {
-  "n": 161,
+  "n": 162,
   "pred_target": 15.4,
-  "real_target": 5.0,
-  "pred_stop": 48.2,
-  "real_stop": 69.6,
+  "real_target": 4.9,
+  "pred_stop": 48.3,
+  "real_stop": 69.8,
   "pred_r": -0.06,
   "real_r": -0.66,
   "buckets": [
    {
     "range": "0–20 %",
-    "n": 100,
-    "pred": 8.7,
+    "n": 101,
+    "pred": 8.8,
     "real": 4.0,
-    "pnl": -2343.66
+    "pnl": -2392.86
    },
    {
     "range": "20–30 %",
@@ -12477,20 +12482,20 @@
    "pf": 0.3
   },
   "tm_neg": {
-   "n": 116,
+   "n": 117,
    "wins": 19,
-   "winrate": 16.4,
+   "winrate": 16.2,
    "targets": 5,
-   "stops": 87,
+   "stops": 88,
    "flat": 24,
-   "pnl": -3276.29,
-   "fees": 232.0,
+   "pnl": -3325.49,
+   "fees": 234.0,
    "avg_r": -0.71,
    "pf": 0.2
   }
  },
- "now_de": "16.12.2026 17:06:29",
- "now_ny": "11:06:29",
+ "now_de": "16.12.2026 17:11:47",
+ "now_ny": "11:11:47",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
