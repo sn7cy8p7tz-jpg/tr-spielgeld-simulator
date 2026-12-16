@@ -10809,7 +10809,7 @@
    "target": 187.38,
    "risk_eur": 28.2,
    "status": "open",
-   "last_bid": 183.9,
+   "last_bid": 184.36,
    "last_time": "",
    "stop_usd": 196.06,
    "target_usd": 200.26,
@@ -10952,8 +10952,8 @@
    "stop": 142.4,
    "target": 145.4,
    "risk_eur": 28.0,
-   "status": "open",
-   "last_bid": 145.34,
+   "status": "closed",
+   "last_bid": 145.46,
    "last_time": "",
    "stop_usd": 152.05,
    "target_usd": 155.26,
@@ -10986,7 +10986,9 @@
     "500 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 3.0
+     "risk": 3.0,
+     "pnl": 0.06,
+     "r": 0.02
     },
     "5.000 EUR": {
      "in": false,
@@ -10996,7 +10998,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 145.46,
+   "exit_reason": "Ziel",
+   "exit_time": "16:45:32",
+   "pnl": 51.56,
+   "r": 1.84
   },
   {
    "id": "20261216-HPQ",
@@ -11147,7 +11154,7 @@
    "target": 442.81,
    "risk_eur": 43.58,
    "status": "open",
-   "last_bid": 425.45,
+   "last_bid": 423.55,
    "last_time": "",
    "stop_usd": 449.94,
    "target_usd": 472.11,
@@ -11357,7 +11364,7 @@
    "target": 727.89,
    "risk_eur": 46.2,
    "status": "open",
-   "last_bid": 699.0,
+   "last_bid": 702.6,
    "last_time": "",
    "stop_usd": 746.62,
    "target_usd": 782.23,
@@ -11703,7 +11710,7 @@
    "target": 394.69,
    "risk_eur": 21.53,
    "status": "open",
-   "last_bid": 391.3,
+   "last_bid": 391.75,
    "last_time": "",
    "stop_usd": 414.78,
    "target_usd": 421.74,
@@ -11751,6 +11758,8 @@
   }
  ],
  "log": [
+  "16.12. 16:46:02  Scan 10:45 NY: 32 Ausbrueche bisher, 1 neu",
+  "16.12. 16:45:32  VERKAUF 26 GILD zu 145.46 EUR (Ziel): +51.56 EUR nach Gebuehren",
   "16.12. 16:44:06  VERKAUF 75 PYPL zu 50.03 EUR (Ziel): +35.88 EUR nach Gebuehren",
   "16.12. 16:42:27  VERKAUF 18 LRCX zu 170.84 EUR (Stop): -51.32 EUR nach Gebuehren",
   "16.12. 16:41:27  Scan 10:40 NY: 32 Ausbrueche bisher, 3 neu",
@@ -11948,9 +11957,7 @@
   "14.12. 18:16:12  Scan 12:15 NY: 38 Ausbrueche bisher, 0 neu",
   "14.12. 18:11:13  Scan 12:10 NY: 38 Ausbrueche bisher, 0 neu",
   "14.12. 18:10:41  VERKAUF 15 AMZN zu 235.20 EUR (Stop): -41.75 EUR nach Gebuehren",
-  "14.12. 18:06:47  VERKAUF 312 AAL zu 11.90 EUR (Stop): -29.46 EUR nach Gebuehren",
-  "14.12. 18:06:26  Scan 12:05 NY: 38 Ausbrueche bisher, 0 neu",
-  "14.12. 18:01:20  Scan 12:00 NY: 38 Ausbrueche bisher, 0 neu"
+  "14.12. 18:06:47  VERKAUF 312 AAL zu 11.90 EUR (Stop): -29.46 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -12279,25 +12286,25 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-16 10:44:58",
+ "clock_ny": "2026-12-16 10:50:06",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:40",
+  "at": "10:45",
   "hits": 32,
-  "fresh": 3,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 159,
-  "wins": 28,
-  "winrate": 17.6,
-  "targets": 7,
+  "n": 160,
+  "wins": 29,
+  "winrate": 18.1,
+  "targets": 8,
   "stops": 111,
   "flat": 41,
-  "pnl": -4101.25,
-  "fees": 318.0,
-  "avg_r": -0.67,
-  "pf": 0.21
+  "pnl": -4049.69,
+  "fees": 320.0,
+  "avg_r": -0.65,
+  "pf": 0.22
  },
  "konten": [
   {
@@ -12333,13 +12340,13 @@
   {
    "name": "500 EUR",
    "start": 500.0,
-   "realized": -102.35,
-   "cash": 14.47,
-   "invested": 383.18,
-   "equity": 392.39,
-   "return_pct": -21.52,
+   "realized": -102.29,
+   "cash": 158.93,
+   "invested": 238.78,
+   "equity": 392.97,
+   "return_pct": -21.41,
    "risk_eur": 3.98,
-   "open": 3,
+   "open": 2,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -12348,15 +12355,15 @@
     "startkapital_eur": 500
    },
    "stats": {
-    "n": 29,
-    "wins": 1,
-    "winrate": 3.4,
-    "targets": 1,
+    "n": 30,
+    "wins": 2,
+    "winrate": 6.7,
+    "targets": 2,
     "stops": 24,
     "flat": 4,
-    "pnl": -102.35,
-    "fees": 58.0,
-    "avg_r": -0.94,
+    "pnl": -102.29,
+    "fees": 60.0,
+    "avg_r": -0.9,
     "pf": 0.01
    }
   },
@@ -12366,8 +12373,8 @@
    "realized": -472.43,
    "cash": 1200.89,
    "invested": 3326.68,
-   "equity": 4510.09,
-   "return_pct": -9.8,
+   "equity": 4518.37,
+   "return_pct": -9.63,
    "risk_eur": 45.28,
    "open": 1,
    "cfg": {
@@ -12396,8 +12403,8 @@
    "realized": -847.98,
    "cash": 2314.9,
    "invested": 6837.12,
-   "equity": 9118.2,
-   "return_pct": -8.82,
+   "equity": 9135.22,
+   "return_pct": -8.65,
    "risk_eur": 91.52,
    "open": 1,
    "cfg": {
@@ -12422,20 +12429,20 @@
   }
  ],
  "forecast_eval": {
-  "n": 159,
+  "n": 160,
   "pred_target": 15.4,
-  "real_target": 4.4,
-  "pred_stop": 48.2,
-  "real_stop": 69.8,
+  "real_target": 5.0,
+  "pred_stop": 48.3,
+  "real_stop": 69.4,
   "pred_r": -0.06,
-  "real_r": -0.67,
+  "real_r": -0.65,
   "buckets": [
    {
     "range": "0–20 %",
-    "n": 98,
-    "pred": 8.6,
-    "real": 3.1,
-    "pnl": -2337.12
+    "n": 99,
+    "pred": 8.7,
+    "real": 4.0,
+    "pnl": -2285.56
    },
    {
     "range": "20–30 %",
@@ -12465,20 +12472,20 @@
    "pf": 0.31
   },
   "tm_neg": {
-   "n": 115,
-   "wins": 18,
-   "winrate": 15.7,
-   "targets": 4,
+   "n": 116,
+   "wins": 19,
+   "winrate": 16.4,
+   "targets": 5,
    "stops": 87,
    "flat": 24,
-   "pnl": -3327.85,
-   "fees": 230.0,
-   "avg_r": -0.73,
-   "pf": 0.19
+   "pnl": -3276.29,
+   "fees": 232.0,
+   "avg_r": -0.71,
+   "pf": 0.2
   }
  },
- "now_de": "16.12.2026 16:45:28",
- "now_ny": "10:45:28",
+ "now_de": "16.12.2026 16:50:34",
+ "now_ny": "10:50:34",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,

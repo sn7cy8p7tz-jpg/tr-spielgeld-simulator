@@ -10809,7 +10809,7 @@
    "target": 187.38,
    "risk_eur": 28.2,
    "status": "open",
-   "last_bid": 183.9,
+   "last_bid": 184.36,
    "last_time": "",
    "stop_usd": 196.06,
    "target_usd": 200.26,
@@ -10952,8 +10952,8 @@
    "stop": 142.4,
    "target": 145.4,
    "risk_eur": 28.0,
-   "status": "open",
-   "last_bid": 145.34,
+   "status": "closed",
+   "last_bid": 145.46,
    "last_time": "",
    "stop_usd": 152.05,
    "target_usd": 155.26,
@@ -10986,7 +10986,9 @@
     "500 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 3.0
+     "risk": 3.0,
+     "pnl": 0.06,
+     "r": 0.02
     },
     "5.000 EUR": {
      "in": false,
@@ -10996,7 +10998,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 145.46,
+   "exit_reason": "Ziel",
+   "exit_time": "16:45:32",
+   "pnl": 51.56,
+   "r": 1.84
   },
   {
    "id": "20261216-HPQ",
@@ -11147,7 +11154,7 @@
    "target": 442.81,
    "risk_eur": 43.58,
    "status": "open",
-   "last_bid": 425.45,
+   "last_bid": 423.55,
    "last_time": "",
    "stop_usd": 449.94,
    "target_usd": 472.11,
@@ -11357,7 +11364,7 @@
    "target": 727.89,
    "risk_eur": 46.2,
    "status": "open",
-   "last_bid": 699.0,
+   "last_bid": 702.6,
    "last_time": "",
    "stop_usd": 746.62,
    "target_usd": 782.23,
@@ -11703,7 +11710,7 @@
    "target": 394.69,
    "risk_eur": 21.53,
    "status": "open",
-   "last_bid": 391.3,
+   "last_bid": 391.75,
    "last_time": "",
    "stop_usd": 414.78,
    "target_usd": 421.74,
@@ -11751,6 +11758,8 @@
   }
  ],
  "log": [
+  "16.12. 16:46:02  Scan 10:45 NY: 32 Ausbrueche bisher, 1 neu",
+  "16.12. 16:45:32  VERKAUF 26 GILD zu 145.46 EUR (Ziel): +51.56 EUR nach Gebuehren",
   "16.12. 16:44:06  VERKAUF 75 PYPL zu 50.03 EUR (Ziel): +35.88 EUR nach Gebuehren",
   "16.12. 16:42:27  VERKAUF 18 LRCX zu 170.84 EUR (Stop): -51.32 EUR nach Gebuehren",
   "16.12. 16:41:27  Scan 10:40 NY: 32 Ausbrueche bisher, 3 neu",
@@ -11948,9 +11957,7 @@
   "14.12. 18:16:12  Scan 12:15 NY: 38 Ausbrueche bisher, 0 neu",
   "14.12. 18:11:13  Scan 12:10 NY: 38 Ausbrueche bisher, 0 neu",
   "14.12. 18:10:41  VERKAUF 15 AMZN zu 235.20 EUR (Stop): -41.75 EUR nach Gebuehren",
-  "14.12. 18:06:47  VERKAUF 312 AAL zu 11.90 EUR (Stop): -29.46 EUR nach Gebuehren",
-  "14.12. 18:06:26  Scan 12:05 NY: 38 Ausbrueche bisher, 0 neu",
-  "14.12. 18:01:20  Scan 12:00 NY: 38 Ausbrueche bisher, 0 neu"
+  "14.12. 18:06:47  VERKAUF 312 AAL zu 11.90 EUR (Stop): -29.46 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -12279,12 +12286,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-16 10:44:58",
+ "clock_ny": "2026-12-16 10:50:06",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:40",
+  "at": "10:45",
   "hits": 32,
-  "fresh": 3,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
