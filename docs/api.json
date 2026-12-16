@@ -11141,7 +11141,7 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-16 09:06:28",
+ "clock_ny": "2026-12-16 09:11:30",
  "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
  "last_scan": {
   "at": "15:05",
@@ -11339,8 +11339,8 @@
    "pf": 0.2
   }
  },
- "now_de": "16.12.2026 15:06:48",
- "now_ny": "09:06:48",
+ "now_de": "16.12.2026 15:11:50",
+ "now_ny": "09:11:50",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
