@@ -11036,7 +11036,7 @@
    "target": 26.59,
    "risk_eur": 43.76,
    "status": "open",
-   "last_bid": 26.1,
+   "last_bid": 26.11,
    "last_time": "",
    "stop_usd": 27.42,
    "target_usd": 28.35,
@@ -11731,7 +11731,7 @@
    "target": 394.69,
    "risk_eur": 21.53,
    "status": "open",
-   "last_bid": 393.5,
+   "last_bid": 393.3,
    "last_time": "",
    "stop_usd": 414.78,
    "target_usd": 421.74,
@@ -11779,6 +11779,7 @@
   }
  ],
  "log": [
+  "16.12. 17:56:15  Scan 11:55 NY: 41 Ausbrueche bisher, 2 neu",
   "16.12. 17:51:08  Scan 11:50 NY: 40 Ausbrueche bisher, 3 neu",
   "16.12. 17:46:01  Scan 11:45 NY: 38 Ausbrueche bisher, 2 neu",
   "16.12. 17:44:44  VERKAUF 20 ADBE zu 187.56 EUR (Ziel): +54.00 EUR nach Gebuehren",
@@ -11977,8 +11978,7 @@
   "14.12. 19:40:59  Scan 13:40 NY: 36 Ausbrueche bisher, 0 neu",
   "14.12. 19:36:03  Scan 13:35 NY: 36 Ausbrueche bisher, 0 neu",
   "14.12. 19:31:08  Scan 13:30 NY: 36 Ausbrueche bisher, 0 neu",
-  "14.12. 19:26:12  Scan 13:25 NY: 37 Ausbrueche bisher, 1 neu",
-  "14.12. 19:21:17  Scan 13:20 NY: 37 Ausbrueche bisher, 1 neu"
+  "14.12. 19:26:12  Scan 13:25 NY: 37 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -12307,12 +12307,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-16 11:54:10",
+ "clock_ny": "2026-12-16 11:59:17",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:50",
-  "hits": 40,
-  "fresh": 3,
+  "at": "11:55",
+  "hits": 41,
+  "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
