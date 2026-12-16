@@ -11036,7 +11036,7 @@
    "target": 26.59,
    "risk_eur": 43.76,
    "status": "open",
-   "last_bid": 26.4,
+   "last_bid": 26.33,
    "last_time": "",
    "stop_usd": 27.42,
    "target_usd": 28.35,
@@ -11779,6 +11779,7 @@
   }
  ],
  "log": [
+  "16.12. 19:25:55  Scan 13:25 NY: 45 Ausbrueche bisher, 0 neu",
   "16.12. 19:21:12  Scan 13:20 NY: 45 Ausbrueche bisher, 0 neu",
   "16.12. 19:16:05  Scan 13:15 NY: 45 Ausbrueche bisher, 0 neu",
   "16.12. 19:10:59  Scan 13:10 NY: 47 Ausbrueche bisher, 0 neu",
@@ -11977,8 +11978,7 @@
   "14.12. 21:47:46  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "14.12. 21:01:14  Scan 15:00 NY: 36 Ausbrueche bisher, 0 neu",
   "14.12. 20:58:05  VERKAUF 26 CSCO zu 111.40 EUR (Stop): -50.36 EUR nach Gebuehren",
-  "14.12. 20:56:05  Scan 14:55 NY: 29 Ausbrueche bisher, 0 neu",
-  "14.12. 20:51:16  Scan 14:50 NY: 36 Ausbrueche bisher, 0 neu"
+  "14.12. 20:56:05  Scan 14:55 NY: 29 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -12307,10 +12307,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-16 13:21:32",
+ "clock_ny": "2026-12-16 13:26:38",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:20",
+  "at": "13:25",
   "hits": 45,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
