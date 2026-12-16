@@ -11738,7 +11738,7 @@
    "target": 394.69,
    "risk_eur": 21.53,
    "status": "open",
-   "last_bid": 393.0,
+   "last_bid": 392.65,
    "last_time": "",
    "stop_usd": 414.78,
    "target_usd": 421.74,
@@ -11786,6 +11786,8 @@
   }
  ],
  "log": [
+  "16.12. 20:47:00  Cloud-Lauf beendet.",
+  "16.12. 20:46:17  Scan 14:45 NY: 56 Ausbrueche bisher, 0 neu",
   "16.12. 20:41:05  Scan 14:40 NY: 57 Ausbrueche bisher, 1 neu",
   "16.12. 20:36:15  Scan 14:35 NY: 57 Ausbrueche bisher, 1 neu",
   "16.12. 20:31:02  Scan 14:30 NY: 56 Ausbrueche bisher, 0 neu",
@@ -11983,9 +11985,7 @@
   "15.12. 16:08:16  VERKAUF 333 RIVN zu 11.10 EUR (Stop): -49.95 EUR nach Gebuehren",
   "15.12. 16:05:57  Scan 10:05 NY: 8 Ausbrueche bisher, 0 neu",
   "15.12. 16:04:43  VERKAUF 90 BAC zu 41.03 EUR (Stop): -20.45 EUR nach Gebuehren",
-  "15.12. 16:00:55  KAUF 20 CVX zu 182.24 EUR (Brief), Stop 180.82, Ziel 185.08, Risiko 30.40 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 8 % / Stop 45 %, Ø -0.13 R",
-  "15.12. 16:00:52  Scan 10:00 NY: 8 Ausbrueche bisher, 1 neu",
-  "15.12. 15:55:59  KAUF 333 RIVN zu 11.25 EUR (Brief), Stop 11.11, Ziel 11.53, Risiko 47.95 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 28 % / Stop 61 %, Ø -0.01 R"
+  "15.12. 16:00:55  KAUF 20 CVX zu 182.24 EUR (Brief), Stop 180.82, Ziel 185.08, Risiko 30.40 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 8 % / Stop 45 %, Ø -0.13 R"
  ],
  "rejected": [
   {
@@ -12314,12 +12314,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-16 14:43:56",
- "status": "Handel offen",
+ "clock_ny": "2026-12-16 14:46:37",
+ "status": "Cloud-Lauf pausiert, der naechste Lauf uebernimmt",
  "last_scan": {
-  "at": "14:40",
-  "hits": 57,
-  "fresh": 1,
+  "at": "14:45",
+  "hits": 56,
+  "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
