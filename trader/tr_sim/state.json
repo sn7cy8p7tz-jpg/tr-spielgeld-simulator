@@ -10738,8 +10738,8 @@
    "stop": 431.88,
    "target": 438.54,
    "risk_eur": 19.76,
-   "status": "open",
-   "last_bid": 433.1,
+   "status": "closed",
+   "last_bid": 431.65,
    "last_time": "",
    "stop_usd": 461.4,
    "target_usd": 468.51,
@@ -10771,17 +10771,30 @@
     "5.000 EUR": {
      "in": true,
      "qty": 7,
-     "risk": 17.54
+     "risk": 17.54,
+     "pnl": -19.15,
+     "r": -1.09
     },
     "10.000 EUR": {
      "in": true,
      "qty": 15,
-     "risk": 35.3
+     "risk": 35.3,
+     "pnl": -38.75,
+     "r": -1.1
     }
-   }
+   },
+   "exit": 431.65,
+   "exit_reason": "Stop",
+   "exit_time": "15:52:19",
+   "pnl": -21.6,
+   "r": -1.09
   }
  ],
  "log": [
+  "16.12. 15:55:50  GM uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "16.12. 15:55:49  ABBV uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "16.12. 15:55:47  Scan 09:55 NY: 3 Ausbrueche bisher, 2 neu",
+  "16.12. 15:52:19  VERKAUF 8 AMGN zu 431.65 EUR (Stop): -21.60 EUR nach Gebuehren",
   "16.12. 15:50:51  KAUF 8 AMGN zu 434.10 EUR (Brief), Stop 431.88, Ziel 438.54, Risiko 19.76 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 7 Stk, 10.000 EUR: 15 Stk | Prognose: Ziel 30 % / Stop 65 %, Ø -0.02 R",
   "16.12. 15:50:47  ABBV uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "16.12. 15:50:45  Scan 09:50 NY: 2 Ausbrueche bisher, 2 neu",
@@ -10977,13 +10990,21 @@
   "14.12. 15:58:55  KAUF 22 LRCX zu 170.16 EUR (Brief), Stop 168.03, Ziel 174.42, Risiko 48.86 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 69 %, Ø -0.18 R",
   "14.12. 15:58:51  LI uebersprungen: Stop zu eng fuer den Spread (0.10 EUR Risiko, 0.10 EUR Spread)",
   "14.12. 15:58:49  KAUF 28 KLAC zu 132.30 EUR (Brief), Stop 130.63, Ziel 135.63, Risiko 48.76 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 25 % / Stop 67 %, Ø -0.14 R",
-  "14.12. 15:58:45  KAUF 64 INTC zu 50.72 EUR (Brief), Stop 49.98, Ziel 52.21, Risiko 49.36 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 25 % / Stop 64 %, Ø -0.10 R",
-  "14.12. 15:58:41  KAUF 60 HOOD zu 62.50 EUR (Brief), Stop 61.89, Ziel 63.73, Risiko 38.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 26 % / Stop 72 %, Ø -0.18 R",
-  "14.12. 15:58:37  KAUF 4 GEV zu 670.00 EUR (Brief), Stop 658.81, Ziel 692.37, Risiko 46.76 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 14 % / Stop 52 %, Ø -0.08 R",
-  "14.12. 15:58:33  KAUF 5 DDOG zu 167.40 EUR (Brief), Stop 159.36, Ziel 183.47, Risiko 42.20 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 0 % / Stop 10 %, Ø -0.06 R",
-  "14.12. 15:58:29  KAUF 22 DASH zu 164.14 EUR (Brief), Stop 162.04, Ziel 168.34, Risiko 48.20 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 59 %, Ø -0.03 R"
+  "14.12. 15:58:45  KAUF 64 INTC zu 50.72 EUR (Brief), Stop 49.98, Ziel 52.21, Risiko 49.36 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 25 % / Stop 64 %, Ø -0.10 R"
  ],
  "rejected": [
+  {
+   "day": "2026-12-16",
+   "symbol": "GM",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-16",
+   "symbol": "ABBV",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
   {
    "day": "2026-12-16",
    "symbol": "ABBV",
@@ -11208,11 +11229,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-16 09:51:55",
+ "clock_ny": "2026-12-16 09:57:11",
  "status": "Handel offen",
  "last_scan": {
-  "at": "09:50",
-  "hits": 2,
+  "at": "09:55",
+  "hits": 3,
   "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }

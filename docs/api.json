@@ -10738,8 +10738,8 @@
    "stop": 431.88,
    "target": 438.54,
    "risk_eur": 19.76,
-   "status": "open",
-   "last_bid": 433.1,
+   "status": "closed",
+   "last_bid": 431.65,
    "last_time": "",
    "stop_usd": 461.4,
    "target_usd": 468.51,
@@ -10771,17 +10771,30 @@
     "5.000 EUR": {
      "in": true,
      "qty": 7,
-     "risk": 17.54
+     "risk": 17.54,
+     "pnl": -19.15,
+     "r": -1.09
     },
     "10.000 EUR": {
      "in": true,
      "qty": 15,
-     "risk": 35.3
+     "risk": 35.3,
+     "pnl": -38.75,
+     "r": -1.1
     }
-   }
+   },
+   "exit": 431.65,
+   "exit_reason": "Stop",
+   "exit_time": "15:52:19",
+   "pnl": -21.6,
+   "r": -1.09
   }
  ],
  "log": [
+  "16.12. 15:55:50  GM uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "16.12. 15:55:49  ABBV uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "16.12. 15:55:47  Scan 09:55 NY: 3 Ausbrueche bisher, 2 neu",
+  "16.12. 15:52:19  VERKAUF 8 AMGN zu 431.65 EUR (Stop): -21.60 EUR nach Gebuehren",
   "16.12. 15:50:51  KAUF 8 AMGN zu 434.10 EUR (Brief), Stop 431.88, Ziel 438.54, Risiko 19.76 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 7 Stk, 10.000 EUR: 15 Stk | Prognose: Ziel 30 % / Stop 65 %, Ø -0.02 R",
   "16.12. 15:50:47  ABBV uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "16.12. 15:50:45  Scan 09:50 NY: 2 Ausbrueche bisher, 2 neu",
@@ -10977,13 +10990,21 @@
   "14.12. 15:58:55  KAUF 22 LRCX zu 170.16 EUR (Brief), Stop 168.03, Ziel 174.42, Risiko 48.86 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 69 %, Ø -0.18 R",
   "14.12. 15:58:51  LI uebersprungen: Stop zu eng fuer den Spread (0.10 EUR Risiko, 0.10 EUR Spread)",
   "14.12. 15:58:49  KAUF 28 KLAC zu 132.30 EUR (Brief), Stop 130.63, Ziel 135.63, Risiko 48.76 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 25 % / Stop 67 %, Ø -0.14 R",
-  "14.12. 15:58:45  KAUF 64 INTC zu 50.72 EUR (Brief), Stop 49.98, Ziel 52.21, Risiko 49.36 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 25 % / Stop 64 %, Ø -0.10 R",
-  "14.12. 15:58:41  KAUF 60 HOOD zu 62.50 EUR (Brief), Stop 61.89, Ziel 63.73, Risiko 38.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 26 % / Stop 72 %, Ø -0.18 R",
-  "14.12. 15:58:37  KAUF 4 GEV zu 670.00 EUR (Brief), Stop 658.81, Ziel 692.37, Risiko 46.76 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 14 % / Stop 52 %, Ø -0.08 R",
-  "14.12. 15:58:33  KAUF 5 DDOG zu 167.40 EUR (Brief), Stop 159.36, Ziel 183.47, Risiko 42.20 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 0 % / Stop 10 %, Ø -0.06 R",
-  "14.12. 15:58:29  KAUF 22 DASH zu 164.14 EUR (Brief), Stop 162.04, Ziel 168.34, Risiko 48.20 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 59 %, Ø -0.03 R"
+  "14.12. 15:58:45  KAUF 64 INTC zu 50.72 EUR (Brief), Stop 49.98, Ziel 52.21, Risiko 49.36 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 25 % / Stop 64 %, Ø -0.10 R"
  ],
  "rejected": [
+  {
+   "day": "2026-12-16",
+   "symbol": "GM",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-16",
+   "symbol": "ABBV",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
   {
    "day": "2026-12-16",
    "symbol": "ABBV",
@@ -11208,23 +11229,23 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-16 09:51:55",
+ "clock_ny": "2026-12-16 09:57:11",
  "status": "Handel offen",
  "last_scan": {
-  "at": "09:50",
-  "hits": 2,
+  "at": "09:55",
+  "hits": 3,
   "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 150,
+  "n": 151,
   "wins": 27,
-  "winrate": 18.0,
+  "winrate": 17.9,
   "targets": 6,
-  "stops": 103,
+  "stops": 104,
   "flat": 41,
-  "pnl": -3845.53,
-  "fees": 300.0,
+  "pnl": -3867.13,
+  "fees": 302.0,
   "avg_r": -0.66,
   "pf": 0.22
  },
@@ -11292,13 +11313,13 @@
   {
    "name": "5.000 EUR",
    "start": 5000.0,
-   "realized": -439.08,
-   "cash": 1521.22,
-   "invested": 3039.7,
-   "equity": 4551.92,
-   "return_pct": -8.96,
-   "risk_eur": 45.61,
-   "open": 1,
+   "realized": -458.23,
+   "cash": 4541.77,
+   "invested": 0,
+   "equity": 4541.77,
+   "return_pct": -9.16,
+   "risk_eur": 45.42,
+   "open": 0,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -11307,28 +11328,28 @@
     "startkapital_eur": 5000
    },
    "stats": {
-    "n": 29,
+    "n": 30,
     "wins": 3,
-    "winrate": 10.3,
+    "winrate": 10.0,
     "targets": 0,
-    "stops": 20,
+    "stops": 21,
     "flat": 9,
-    "pnl": -439.08,
-    "fees": 58.0,
-    "avg_r": -0.77,
+    "pnl": -458.23,
+    "fees": 60.0,
+    "avg_r": -0.78,
     "pf": 0.15
    }
   },
   {
    "name": "10.000 EUR",
    "start": 10000.0,
-   "realized": -785.88,
-   "cash": 2701.62,
-   "invested": 6512.5,
-   "equity": 9197.12,
-   "return_pct": -8.03,
-   "risk_eur": 92.14,
-   "open": 1,
+   "realized": -824.63,
+   "cash": 9175.37,
+   "invested": 0,
+   "equity": 9175.37,
+   "return_pct": -8.25,
+   "risk_eur": 91.75,
+   "open": 0,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -11337,25 +11358,25 @@
     "startkapital_eur": 10000
    },
    "stats": {
-    "n": 29,
+    "n": 30,
     "wins": 3,
-    "winrate": 10.3,
+    "winrate": 10.0,
     "targets": 0,
-    "stops": 21,
+    "stops": 22,
     "flat": 8,
-    "pnl": -785.88,
-    "fees": 58.0,
-    "avg_r": -0.8,
-    "pf": 0.18
+    "pnl": -824.63,
+    "fees": 60.0,
+    "avg_r": -0.81,
+    "pf": 0.17
    }
   }
  ],
  "forecast_eval": {
-  "n": 150,
-  "pred_target": 14.9,
+  "n": 151,
+  "pred_target": 15.0,
   "real_target": 4.0,
-  "pred_stop": 47.3,
-  "real_stop": 68.7,
+  "pred_stop": 47.4,
+  "real_stop": 68.9,
   "pred_r": -0.05,
   "real_r": -0.66,
   "buckets": [
@@ -11368,10 +11389,10 @@
    },
    {
     "range": "20–30 %",
-    "n": 48,
-    "pred": 25.3,
-    "real": 4.2,
-    "pnl": -1546.46
+    "n": 49,
+    "pred": 25.4,
+    "real": 4.1,
+    "pnl": -1568.06
    },
    {
     "range": "30–40 %",
@@ -11394,20 +11415,20 @@
    "pf": 0.28
   },
   "tm_neg": {
-   "n": 107,
+   "n": 108,
    "wins": 18,
-   "winrate": 16.8,
+   "winrate": 16.7,
    "targets": 4,
-   "stops": 79,
+   "stops": 80,
    "flat": 24,
-   "pnl": -3036.25,
-   "fees": 214.0,
-   "avg_r": -0.7,
+   "pnl": -3057.85,
+   "fees": 216.0,
+   "avg_r": -0.71,
    "pf": 0.2
   }
  },
- "now_de": "16.12.2026 15:52:16",
- "now_ny": "09:52:16",
+ "now_de": "16.12.2026 15:57:31",
+ "now_ny": "09:57:31",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
