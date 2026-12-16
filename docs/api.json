@@ -11791,6 +11791,7 @@
   }
  ],
  "log": [
+  "16.12. 22:05:09  Cloud-Lauf beendet.",
   "16.12. 21:55:06  VERKAUF 9 V zu 393.05 EUR (Glattstellen 15:55 NY): +22.30 EUR nach Gebuehren",
   "16.12. 21:31:14  Scan 15:30 NY: 56 Ausbrueche bisher, 2 neu",
   "16.12. 21:26:02  Scan 15:25 NY: 55 Ausbrueche bisher, 2 neu",
@@ -11989,8 +11990,7 @@
   "15.12. 16:26:10  Scan 10:25 NY: 13 Ausbrueche bisher, 4 neu",
   "15.12. 16:20:57  ZM uebersprungen: Stop zu eng fuer den Spread (0.48 EUR Risiko, 0.40 EUR Spread)",
   "15.12. 16:20:55  KAUF 45 PDD zu 81.80 EUR (Brief), Stop 80.95, Ziel 83.50, Risiko 40.25 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 5 % / Stop 34 %, Ø -0.03 R",
-  "15.12. 16:20:52  Scan 10:20 NY: 10 Ausbrueche bisher, 2 neu",
-  "15.12. 16:15:56  Scan 10:15 NY: 8 Ausbrueche bisher, 0 neu"
+  "15.12. 16:20:52  Scan 10:20 NY: 10 Ausbrueche bisher, 2 neu"
  ],
  "rejected": [
   {
@@ -12319,8 +12319,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-16 16:04:08",
- "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
+ "clock_ny": "2026-12-16 16:04:49",
+ "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
  "last_scan": {
   "at": "15:30",
   "hits": 56,
@@ -12517,8 +12517,8 @@
    "pf": 0.23
   }
  },
- "now_de": "16.12.2026 22:04:28",
- "now_ny": "16:04:28",
+ "now_de": "16.12.2026 22:05:09",
+ "now_ny": "16:05:09",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
