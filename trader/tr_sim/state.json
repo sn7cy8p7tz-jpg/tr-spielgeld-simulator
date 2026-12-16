@@ -10809,7 +10809,7 @@
    "target": 187.38,
    "risk_eur": 28.2,
    "status": "open",
-   "last_bid": 184.5,
+   "last_bid": 184.98,
    "last_time": "",
    "stop_usd": 196.06,
    "target_usd": 200.26,
@@ -10953,7 +10953,7 @@
    "target": 145.4,
    "risk_eur": 28.0,
    "status": "open",
-   "last_bid": 145.34,
+   "last_bid": 145.24,
    "last_time": "",
    "stop_usd": 152.05,
    "target_usd": 155.26,
@@ -11018,7 +11018,7 @@
    "target": 26.59,
    "risk_eur": 43.76,
    "status": "open",
-   "last_bid": 25.82,
+   "last_bid": 25.86,
    "last_time": "",
    "stop_usd": 27.42,
    "target_usd": 28.35,
@@ -11078,7 +11078,7 @@
    "target": 178.7,
    "risk_eur": 48.08,
    "status": "open",
-   "last_bid": 171.62,
+   "last_bid": 171.46,
    "last_time": "",
    "stop_usd": 182.87,
    "target_usd": 191.09,
@@ -11142,7 +11142,7 @@
    "target": 442.81,
    "risk_eur": 43.58,
    "status": "open",
-   "last_bid": 424.6,
+   "last_bid": 425.95,
    "last_time": "",
    "stop_usd": 449.94,
    "target_usd": 472.11,
@@ -11278,8 +11278,8 @@
    "stop": 303.36,
    "target": 308.29,
    "risk_eur": 21.68,
-   "status": "open",
-   "last_bid": 303.7,
+   "status": "closed",
+   "last_bid": 303.35,
    "last_time": "",
    "stop_usd": 324.92,
    "target_usd": 330.2,
@@ -11325,7 +11325,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 303.35,
+   "exit_reason": "Stop",
+   "exit_time": "16:37:07",
+   "pnl": -21.8,
+   "r": -1.01
   },
   {
    "id": "20261216-GEV",
@@ -11347,7 +11352,7 @@
    "target": 727.89,
    "risk_eur": 46.2,
    "status": "open",
-   "last_bid": 704.0,
+   "last_bid": 702.0,
    "last_time": "",
    "stop_usd": 746.62,
    "target_usd": 782.23,
@@ -11555,7 +11560,7 @@
    "target": 50.03,
    "risk_eur": 21.12,
    "status": "open",
-   "last_bid": 49.875,
+   "last_bid": 50.02,
    "last_time": "",
    "stop_usd": 52.58,
    "target_usd": 53.39,
@@ -11613,8 +11618,8 @@
    "stop": 626.52,
    "target": 647.76,
    "risk_eur": 37.4,
-   "status": "open",
-   "last_bid": 627.1,
+   "status": "closed",
+   "last_bid": 625.8,
    "last_time": "",
    "stop_usd": 669.02,
    "target_usd": 691.7,
@@ -11661,7 +11666,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 625.8,
+   "exit_reason": "Stop",
+   "exit_time": "16:35:03",
+   "pnl": -41.0,
+   "r": -1.1
   },
   {
    "id": "20261216-V",
@@ -11683,7 +11693,7 @@
    "target": 394.69,
    "risk_eur": 21.53,
    "status": "open",
-   "last_bid": 391.9,
+   "last_bid": 391.8,
    "last_time": "",
    "stop_usd": 414.78,
    "target_usd": 421.74,
@@ -11731,6 +11741,9 @@
   }
  ],
  "log": [
+  "16.12. 16:37:07  VERKAUF 12 AAPL zu 303.35 EUR (Stop): -21.80 EUR nach Gebuehren",
+  "16.12. 16:36:03  Scan 10:35 NY: 31 Ausbrueche bisher, 6 neu",
+  "16.12. 16:35:03  VERKAUF 5 META zu 625.80 EUR (Stop): -41.00 EUR nach Gebuehren",
   "16.12. 16:34:23  VERKAUF 60 CRWV zu 41.20 EUR (Stop): -54.80 EUR nach Gebuehren",
   "16.12. 16:31:20  Scan 10:30 NY: 29 Ausbrueche bisher, 5 neu",
   "16.12. 16:30:52  VERKAUF 5 GS zu 729.60 EUR (Stop): -21.00 EUR nach Gebuehren",
@@ -11927,10 +11940,7 @@
   "14.12. 18:01:20  Scan 12:00 NY: 38 Ausbrueche bisher, 0 neu",
   "14.12. 17:56:16  Scan 11:55 NY: 39 Ausbrueche bisher, 0 neu",
   "14.12. 17:51:12  Scan 11:50 NY: 39 Ausbrueche bisher, 0 neu",
-  "14.12. 17:49:46  VERKAUF 4 GEV zu 656.00 EUR (Stop): -58.00 EUR nach Gebuehren",
-  "14.12. 17:46:25  Scan 11:45 NY: 39 Ausbrueche bisher, 0 neu",
-  "14.12. 17:41:06  Scan 11:40 NY: 38 Ausbrueche bisher, 0 neu",
-  "14.12. 17:37:10  VERKAUF 240 LYFT zu 14.00 EUR (Stop): -50.00 EUR nach Gebuehren"
+  "14.12. 17:49:46  VERKAUF 4 GEV zu 656.00 EUR (Stop): -58.00 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -12259,12 +12269,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-16 10:34:11",
+ "clock_ny": "2026-12-16 10:39:43",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:30",
-  "hits": 29,
-  "fresh": 5,
+  "at": "10:35",
+  "hits": 31,
+  "fresh": 6,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
