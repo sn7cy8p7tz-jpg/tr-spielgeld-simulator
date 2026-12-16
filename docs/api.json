@@ -10788,9 +10788,478 @@
    "exit_time": "15:52:19",
    "pnl": -21.6,
    "r": -1.09
+  },
+  {
+   "id": "20261216-ADBE",
+   "day": "2026-12-16",
+   "symbol": "ADBE",
+   "name": "ADOBE INC.",
+   "isin": "US00724F1012",
+   "ls_id": 44597,
+   "link": "/de/aktie/adobe-systems-aktie",
+   "signal_at": "10:10 AM",
+   "signal_usd": 197.46,
+   "or_high": 197.24,
+   "or_low": 194.89,
+   "qty": 20,
+   "entry": 184.76,
+   "entry_time": "16:11:06",
+   "spread_entry": 0.22,
+   "stop": 183.45,
+   "target": 187.38,
+   "risk_eur": 28.2,
+   "status": "open",
+   "last_bid": 184.44,
+   "last_time": "",
+   "stop_usd": 196.06,
+   "target_usd": 200.26,
+   "forecast": {
+    "p_target": 0.2145,
+    "p_stop": 0.6955,
+    "p_neither": 0.09,
+    "avg_r": -0.219,
+    "hist_triggered": 36,
+    "hist_target": 2,
+    "hist_stop": 19,
+    "hist_avg_r": -0.447,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 24 % (target first 21.4 % vs stop first 69.5 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [],
+    "top": [
+     "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping",
+     "Investors Heavily Search Adobe Inc. (ADBE): Here is What You Need to Know"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 3.31
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 18,
+     "risk": 25.58
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 37,
+     "risk": 50.47
+    }
+   }
+  },
+  {
+   "id": "20261216-DELL",
+   "day": "2026-12-16",
+   "symbol": "DELL",
+   "name": "DELL TECHS INC. C  DL-,01",
+   "isin": "US24703L2025",
+   "ls_id": 791773,
+   "link": "/de/aktie/791773",
+   "signal_at": "10:10 AM",
+   "signal_usd": 316.74,
+   "or_high": 316.73,
+   "or_low": 311.03,
+   "qty": 12,
+   "entry": 296.7,
+   "entry_time": "16:11:10",
+   "spread_entry": 0.75,
+   "stop": 294.02,
+   "target": 302.06,
+   "risk_eur": 34.16,
+   "status": "open",
+   "last_bid": 295.0,
+   "last_time": "",
+   "stop_usd": 313.88,
+   "target_usd": 322.46,
+   "forecast": {
+    "p_target": 0.2849,
+    "p_stop": 0.7087,
+    "p_neither": 0.0064,
+    "avg_r": -0.135,
+    "hist_triggered": 30,
+    "hist_target": 4,
+    "hist_stop": 13,
+    "hist_avg_r": -0.229,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 29 % (target first 28.5 % vs stop first 70.9 %)."
+   },
+   "news": {
+    "count": 8,
+    "tags": [
+     "analyst",
+     "capital",
+     "earnings",
+     "macro"
+    ],
+    "top": [
+     "AI-Enhanced High-Performance Computing (HPC) Market Forecast to Grow from $7.86 Billion (2026) to $12.95 Billion by 2030, Profiling NVIDIA, HPE, Dell & 18 Other Key Players",
+     "Premarket movers: Caterpillar, Ciena Rise on analyst upgrades; Worthington soars",
+     "Bet on These 5 Dividend Growth Stocks as PPI Data Fails to Impress"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "3.98 EUR Risiko reichen nicht fuer 1 Stueck (2.68 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 4,
+     "risk": 12.72
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 7,
+     "risk": 20.76
+    }
+   }
+  },
+  {
+   "id": "20261216-GILD",
+   "day": "2026-12-16",
+   "symbol": "GILD",
+   "name": "GILEAD SCIENCES   DL-,001",
+   "isin": "US3755581036",
+   "ls_id": 46349,
+   "link": "/de/aktie/gilead-sciences-dl-001-aktie",
+   "signal_at": "10:10 AM",
+   "signal_usd": 153.12,
+   "or_high": 153.0,
+   "or_low": 151.1,
+   "qty": 26,
+   "entry": 143.4,
+   "entry_time": "16:11:16",
+   "spread_entry": 0.32,
+   "stop": 142.4,
+   "target": 145.4,
+   "risk_eur": 28.0,
+   "status": "open",
+   "last_bid": 143.26,
+   "last_time": "",
+   "stop_usd": 152.05,
+   "target_usd": 155.26,
+   "forecast": {
+    "p_target": 0.1609,
+    "p_stop": 0.6201,
+    "p_neither": 0.219,
+    "avg_r": -0.205,
+    "hist_triggered": 28,
+    "hist_target": 3,
+    "hist_stop": 14,
+    "hist_avg_r": -0.129,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 21 % (target first 16.1 % vs stop first 62.0 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [
+     "earnings"
+    ],
+    "top": [
+     "What Would It Take For Medicare To Break Gilead Stock?",
+     "Gilead Concludes Pan-Canadian Negotiations for HEPCLUDEX® (bulevirtide), Advancing Public Access for Canadians with Hepatitis Delta"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 3.0
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261216-HPQ",
+   "day": "2026-12-16",
+   "symbol": "HPQ",
+   "name": "HP INC            DL -,01",
+   "isin": "US40434L1052",
+   "ls_id": 174354,
+   "link": "/de/aktie/hp-aktie",
+   "signal_at": "10:10 AM",
+   "signal_usd": 27.73,
+   "or_high": 27.57,
+   "or_low": 27.27,
+   "qty": 144,
+   "entry": 26.01,
+   "entry_time": "16:11:20",
+   "spread_entry": 0.1,
+   "stop": 25.72,
+   "target": 26.59,
+   "risk_eur": 43.76,
+   "status": "open",
+   "last_bid": 25.82,
+   "last_time": "",
+   "stop_usd": 27.42,
+   "target_usd": 28.35,
+   "forecast": {
+    "p_target": 0.1912,
+    "p_stop": 0.6097,
+    "p_neither": 0.1991,
+    "avg_r": -0.144,
+    "hist_triggered": 31,
+    "hist_target": 4,
+    "hist_stop": 12,
+    "hist_avg_r": -0.208,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 24 % (target first 19.1 % vs stop first 61.0 %)."
+   },
+   "news": {
+    "count": 0,
+    "tags": [],
+    "top": []
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 2,
+     "risk": 2.58
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261216-LRCX",
+   "day": "2026-12-16",
+   "symbol": "LRCX",
+   "name": "LAM RESEARCH CORP. NEW",
+   "isin": "US5128073062",
+   "ls_id": 3383719,
+   "link": "/de/aktie/3383719",
+   "signal_at": "10:10 AM",
+   "signal_usd": 185.61,
+   "or_high": 184.98,
+   "or_low": 180.76,
+   "qty": 18,
+   "entry": 173.58,
+   "entry_time": "16:11:29",
+   "spread_entry": 0.32,
+   "stop": 171.02,
+   "target": 178.7,
+   "risk_eur": 48.08,
+   "status": "open",
+   "last_bid": 172.78,
+   "last_time": "",
+   "stop_usd": 182.87,
+   "target_usd": 191.09,
+   "forecast": {
+    "p_target": 0.1736,
+    "p_stop": 0.6348,
+    "p_neither": 0.1916,
+    "avg_r": -0.2,
+    "hist_triggered": 31,
+    "hist_target": 5,
+    "hist_stop": 15,
+    "hist_avg_r": -0.118,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 21 % (target first 17.4 % vs stop first 63.5 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [
+     "people"
+    ],
+    "top": [
+     "Lam Research Corporation (LRCX) Lagged in Q3 as Investors Question Pace of AI CapEx Returns",
+     "Intel Soars 5% as China Says Trump Agreed to “Cooperate in the Chip Sector”"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261216-PANW",
+   "day": "2026-12-16",
+   "symbol": "PANW",
+   "name": "PALO ALTO NETWKS DL-,0001",
+   "isin": "US6974351057",
+   "ls_id": 56456,
+   "link": "/de/aktie/palo-alto-networks-aktie",
+   "signal_at": "10:10 AM",
+   "signal_usd": 457.33,
+   "or_high": 454.42,
+   "or_low": 445.45,
+   "qty": 6,
+   "entry": 428.95,
+   "entry_time": "16:11:32",
+   "spread_entry": 0.9,
+   "stop": 422.02,
+   "target": 442.81,
+   "risk_eur": 43.58,
+   "status": "open",
+   "last_bid": 426.55,
+   "last_time": "",
+   "stop_usd": 449.94,
+   "target_usd": 472.11,
+   "forecast": {
+    "p_target": 0.1611,
+    "p_stop": 0.456,
+    "p_neither": 0.3829,
+    "avg_r": 0.031,
+    "hist_triggered": 27,
+    "hist_target": 5,
+    "hist_stop": 10,
+    "hist_avg_r": 0.132,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 26 % (target first 16.1 % vs stop first 45.6 %)."
+   },
+   "news": {
+    "count": 5,
+    "tags": [
+     "deal",
+     "people"
+    ],
+    "top": [
+     "Palo Alto Networks (PANW) Gained on Customer Consolidation onto Unified Cybersecurity Platform",
+     "Palo Alto Networks vs. CrowdStrike: which has the stronger AI moat",
+     "If You Ran Akamai, What Would You Fix First?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261216-PLTR",
+   "day": "2026-12-16",
+   "symbol": "PLTR",
+   "name": "PALANTIR TECHNOLOGIES INC",
+   "isin": "US69608A1088",
+   "ls_id": 1241119,
+   "link": "/de/aktie/1241119",
+   "signal_at": "10:10 AM",
+   "signal_usd": 181.85,
+   "or_high": 181.53,
+   "or_low": 178.62,
+   "qty": 21,
+   "entry": 170.68,
+   "entry_time": "16:11:36",
+   "spread_entry": 0.24,
+   "stop": 169.01,
+   "target": 174.02,
+   "risk_eur": 37.07,
+   "status": "open",
+   "last_bid": 170.18,
+   "last_time": "",
+   "stop_usd": 180.07,
+   "target_usd": 185.41,
+   "forecast": {
+    "p_target": 0.2335,
+    "p_stop": 0.6626,
+    "p_neither": 0.1039,
+    "avg_r": -0.148,
+    "hist_triggered": 30,
+    "hist_target": 1,
+    "hist_stop": 12,
+    "hist_avg_r": -0.24,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 26 % (target first 23.4 % vs stop first 66.3 %)."
+   },
+   "news": {
+    "count": 5,
+    "tags": [
+     "earnings",
+     "people"
+    ],
+    "top": [
+     "Palantir Technologies (PLTR) Rallied on Strong Operating Results",
+     "Prediction: Here's What a $5,000 Investment in Palantir Stock Could Be Worth in 2031",
+     "Howard Lutnick Hearing ‘Could Be the Straw that Broke the Camel’s Back’ for Nvidia Stock, Jensen Huang"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "16.12. 16:11:38  ZM uebersprungen: Stop zu eng fuer den Spread (0.81 EUR Risiko, 0.45 EUR Spread)",
+  "16.12. 16:11:36  KAUF 21 PLTR zu 170.68 EUR (Brief), Stop 169.01, Ziel 174.02, Risiko 37.07 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 23 % / Stop 66 %, Ø -0.15 R",
+  "16.12. 16:11:32  KAUF 6 PANW zu 428.95 EUR (Brief), Stop 422.02, Ziel 442.81, Risiko 43.58 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 16 % / Stop 46 %, Ø +0.03 R",
+  "16.12. 16:11:29  KAUF 18 LRCX zu 173.58 EUR (Brief), Stop 171.02, Ziel 178.70, Risiko 48.08 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 17 % / Stop 63 %, Ø -0.20 R",
+  "16.12. 16:11:25  LI uebersprungen: Stop zu eng fuer den Spread (0.07 EUR Risiko, 0.05 EUR Spread)",
+  "16.12. 16:11:20  KAUF 144 HPQ zu 26.01 EUR (Brief), Stop 25.72, Ziel 26.59, Risiko 43.76 EUR, 200 EUR: nein, 500 EUR: 2 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 19 % / Stop 61 %, Ø -0.14 R",
+  "16.12. 16:11:16  KAUF 26 GILD zu 143.40 EUR (Brief), Stop 142.40, Ziel 145.40, Risiko 28.00 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 16 % / Stop 62 %, Ø -0.20 R",
+  "16.12. 16:11:12  GEV uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "16.12. 16:11:10  KAUF 12 DELL zu 296.70 EUR (Brief), Stop 294.02, Ziel 302.06, Risiko 34.16 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 4 Stk, 10.000 EUR: 7 Stk | Prognose: Ziel 28 % / Stop 71 %, Ø -0.14 R",
+  "16.12. 16:11:06  KAUF 20 ADBE zu 184.76 EUR (Brief), Stop 183.45, Ziel 187.38, Risiko 28.20 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: 18 Stk, 10.000 EUR: 37 Stk | Prognose: Ziel 21 % / Stop 70 %, Ø -0.22 R",
+  "16.12. 16:11:03  AAPL uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "16.12. 16:11:01  JNJ uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "16.12. 16:10:59  Scan 10:10 NY: 18 Ausbrueche bisher, 12 neu",
   "16.12. 16:06:00  JNJ uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "16.12. 16:05:58  TGT uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "16.12. 16:05:57  MRK uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
@@ -10977,22 +11446,39 @@
   "14.12. 16:51:29  Scan 10:50 NY: 40 Ausbrueche bisher, 0 neu",
   "14.12. 16:46:48  Scan 10:45 NY: 40 Ausbrueche bisher, 0 neu",
   "14.12. 16:41:26  Scan 10:40 NY: 42 Ausbrueche bisher, 1 neu",
-  "14.12. 16:36:43  Scan 10:35 NY: 42 Ausbrueche bisher, 1 neu",
-  "14.12. 16:32:02  Scan 10:30 NY: 40 Ausbrueche bisher, 1 neu",
-  "14.12. 16:31:12  VERKAUF 51 AFRM zu 61.51 EUR (Stop): -54.53 EUR nach Gebuehren",
-  "14.12. 16:27:38  Kurs CSCO nicht lesbar: could not convert string to float: '-'",
-  "14.12. 16:26:56  Kurs CSCO nicht lesbar: could not convert string to float: '-'",
-  "14.12. 16:26:26  Scan 10:25 NY: 41 Ausbrueche bisher, 2 neu",
-  "14.12. 16:25:43  Kurs CSCO nicht lesbar: could not convert string to float: '-'",
-  "14.12. 16:25:00  Kurs CSCO nicht lesbar: could not convert string to float: '-'",
-  "14.12. 16:24:16  Kurs CSCO nicht lesbar: could not convert string to float: '-'",
-  "14.12. 16:21:36  Scan 10:20 NY: 40 Ausbrueche bisher, 1 neu",
-  "14.12. 16:20:13  Kurs DDOG nicht lesbar: could not convert string to float: '-'",
-  "14.12. 16:19:30  Kurs DDOG nicht lesbar: could not convert string to float: '-'",
-  "14.12. 16:18:46  Kurs DDOG nicht lesbar: could not convert string to float: '-'",
-  "14.12. 16:17:28  Scan 10:15 NY: 40 Ausbrueche bisher, 2 neu"
+  "14.12. 16:36:43  Scan 10:35 NY: 42 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
+  {
+   "day": "2026-12-16",
+   "symbol": "ZM",
+   "at": "10:10 AM",
+   "reason": "Stop zu eng fuer den Spread (0.81 EUR Risiko, 0.45 EUR Spread)"
+  },
+  {
+   "day": "2026-12-16",
+   "symbol": "LI",
+   "at": "10:10 AM",
+   "reason": "Stop zu eng fuer den Spread (0.07 EUR Risiko, 0.05 EUR Spread)"
+  },
+  {
+   "day": "2026-12-16",
+   "symbol": "GEV",
+   "at": "10:10 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-16",
+   "symbol": "AAPL",
+   "at": "10:10 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-16",
+   "symbol": "JNJ",
+   "at": "10:05 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
   {
    "day": "2026-12-16",
    "symbol": "JNJ",
@@ -11265,12 +11751,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-16 10:07:40",
+ "clock_ny": "2026-12-16 10:13:01",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:05",
-  "hits": 7,
-  "fresh": 4,
+  "at": "10:10",
+  "hits": 18,
+  "fresh": 12,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -11320,12 +11806,12 @@
    "name": "500 EUR",
    "start": 500.0,
    "realized": -102.35,
-   "cash": 397.65,
-   "invested": 0,
-   "equity": 397.65,
-   "return_pct": -20.47,
+   "cash": 14.47,
+   "invested": 383.18,
+   "equity": 390.81,
+   "return_pct": -21.84,
    "risk_eur": 3.98,
-   "open": 0,
+   "open": 3,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -11350,12 +11836,12 @@
    "name": "5.000 EUR",
    "start": 5000.0,
    "realized": -458.23,
-   "cash": 4541.77,
-   "invested": 0,
-   "equity": 4541.77,
-   "return_pct": -9.16,
+   "cash": 27.29,
+   "invested": 4514.48,
+   "equity": 4525.21,
+   "return_pct": -9.5,
    "risk_eur": 45.42,
-   "open": 0,
+   "open": 2,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -11380,12 +11866,12 @@
    "name": "10.000 EUR",
    "start": 10000.0,
    "realized": -824.63,
-   "cash": 9175.37,
-   "invested": 0,
-   "equity": 9175.37,
-   "return_pct": -8.25,
+   "cash": 260.35,
+   "invested": 8915.02,
+   "equity": 9147.63,
+   "return_pct": -8.52,
    "risk_eur": 91.75,
-   "open": 0,
+   "open": 2,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -11463,8 +11949,8 @@
    "pf": 0.2
   }
  },
- "now_de": "16.12.2026 16:08:00",
- "now_ny": "10:08:00",
+ "now_de": "16.12.2026 16:13:32",
+ "now_ny": "10:13:32",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
