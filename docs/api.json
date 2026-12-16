@@ -10809,7 +10809,7 @@
    "target": 187.38,
    "risk_eur": 28.2,
    "status": "open",
-   "last_bid": 184.38,
+   "last_bid": 184.5,
    "last_time": "",
    "stop_usd": 196.06,
    "target_usd": 200.26,
@@ -10874,7 +10874,7 @@
    "target": 302.06,
    "risk_eur": 34.16,
    "status": "open",
-   "last_bid": 295.3,
+   "last_bid": 294.15,
    "last_time": "",
    "stop_usd": 313.88,
    "target_usd": 322.46,
@@ -10944,7 +10944,7 @@
    "target": 145.4,
    "risk_eur": 28.0,
    "status": "open",
-   "last_bid": 144.28,
+   "last_bid": 144.04,
    "last_time": "",
    "stop_usd": 152.05,
    "target_usd": 155.26,
@@ -11009,7 +11009,7 @@
    "target": 26.59,
    "risk_eur": 43.76,
    "status": "open",
-   "last_bid": 25.92,
+   "last_bid": 25.93,
    "last_time": "",
    "stop_usd": 27.42,
    "target_usd": 28.35,
@@ -11069,7 +11069,7 @@
    "target": 178.7,
    "risk_eur": 48.08,
    "status": "open",
-   "last_bid": 172.8,
+   "last_bid": 172.84,
    "last_time": "",
    "stop_usd": 182.87,
    "target_usd": 191.09,
@@ -11133,7 +11133,7 @@
    "target": 442.81,
    "risk_eur": 43.58,
    "status": "open",
-   "last_bid": 426.7,
+   "last_bid": 425.35,
    "last_time": "",
    "stop_usd": 449.94,
    "target_usd": 472.11,
@@ -11199,7 +11199,7 @@
    "target": 174.02,
    "risk_eur": 37.07,
    "status": "open",
-   "last_bid": 170.48,
+   "last_bid": 169.66,
    "last_time": "",
    "stop_usd": 180.07,
    "target_usd": 185.41,
@@ -11265,7 +11265,7 @@
    "target": 308.29,
    "risk_eur": 21.68,
    "status": "open",
-   "last_bid": 305.05,
+   "last_bid": 305.45,
    "last_time": "",
    "stop_usd": 324.92,
    "target_usd": 330.2,
@@ -11400,7 +11400,7 @@
    "target": 43.68,
    "risk_eur": 50.0,
    "status": "open",
-   "last_bid": 42.09,
+   "last_bid": 41.93,
    "last_time": "",
    "stop_usd": 44.39,
    "target_usd": 46.97,
@@ -11465,7 +11465,7 @@
    "target": 739.53,
    "risk_eur": 17.3,
    "status": "open",
-   "last_bid": 733.8,
+   "last_bid": 733.4,
    "last_time": "",
    "stop_usd": 779.5,
    "target_usd": 789.31,
@@ -11531,7 +11531,7 @@
    "target": 50.03,
    "risk_eur": 21.12,
    "status": "open",
-   "last_bid": 49.55,
+   "last_bid": 49.625,
    "last_time": "",
    "stop_usd": 52.58,
    "target_usd": 53.39,
@@ -11569,9 +11569,148 @@
      "note": "schon 3 Trades heute"
     }
    }
+  },
+  {
+   "id": "20261216-META",
+   "day": "2026-12-16",
+   "symbol": "META",
+   "name": "META PLATF.  A DL-,000006",
+   "isin": "US30303M1027",
+   "ls_id": 41765,
+   "link": "/de/aktie/facebook-aktie",
+   "signal_at": "10:20 AM",
+   "signal_usd": 676.58,
+   "or_high": 676.5,
+   "or_low": 661.55,
+   "qty": 5,
+   "entry": 633.6,
+   "entry_time": "16:21:39",
+   "spread_entry": 0.7,
+   "stop": 626.52,
+   "target": 647.76,
+   "risk_eur": 37.4,
+   "status": "open",
+   "last_bid": 631.8,
+   "last_time": "",
+   "stop_usd": 669.02,
+   "target_usd": 691.7,
+   "forecast": {
+    "p_target": 0.1314,
+    "p_stop": 0.4602,
+    "p_neither": 0.4084,
+    "avg_r": -0.051,
+    "hist_triggered": 26,
+    "hist_target": 2,
+    "hist_stop": 13,
+    "hist_avg_r": -0.162,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 22 % (target first 13.1 % vs stop first 46.0 %)."
+   },
+   "news": {
+    "count": 17,
+    "tags": [
+     "deal",
+     "earnings",
+     "halt",
+     "legal",
+     "people"
+    ],
+    "top": [
+     "Meta Introduces Scroll Break Reminders, Algorithm Controls in US for Teens Using Instagram, Facebook",
+     "Meta Platforms (META) Rallied on Strong Execution and Growing AI Capabilities",
+     "Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261216-V",
+   "day": "2026-12-16",
+   "symbol": "V",
+   "name": "VISA",
+   "isin": "US92826C8394",
+   "ls_id": 46382,
+   "link": "/de/aktie/visa-aktie",
+   "signal_at": "10:20 AM",
+   "signal_usd": 417.1,
+   "or_high": 417.01,
+   "or_low": 412.56,
+   "qty": 9,
+   "entry": 390.35,
+   "entry_time": "16:21:43",
+   "spread_entry": 0.35,
+   "stop": 388.18,
+   "target": 394.69,
+   "risk_eur": 21.53,
+   "status": "open",
+   "last_bid": 390.35,
+   "last_time": "",
+   "stop_usd": 414.78,
+   "target_usd": 421.74,
+   "forecast": {
+    "p_target": 0.152,
+    "p_stop": 0.438,
+    "p_neither": 0.41,
+    "avg_r": 0.044,
+    "hist_triggered": 34,
+    "hist_target": 4,
+    "hist_stop": 8,
+    "hist_avg_r": 0.206,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 26 % (target first 15.2 % vs stop first 43.8 %)."
+   },
+   "news": {
+    "count": 8,
+    "tags": [
+     "analyst",
+     "macro"
+    ],
+    "top": [
+     "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell",
+     "Keyfactor Unveils \"The Road to Cryptographic Resilience\" Docuseries, to Guide the Market from Awareness to Action",
+     "Forget Visa and Mastercard: These 3 Overlooked Payments Stocks Also Pay Dividends"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "16.12. 16:21:43  KAUF 9 V zu 390.35 EUR (Brief), Stop 388.18, Ziel 394.69, Risiko 21.53 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 15 % / Stop 44 %, Ø +0.04 R",
+  "16.12. 16:21:39  KAUF 5 META zu 633.60 EUR (Brief), Stop 626.52, Ziel 647.76, Risiko 37.40 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 13 % / Stop 46 %, Ø -0.05 R",
+  "16.12. 16:21:36  COST uebersprungen: Stop zu eng fuer den Spread (3.99 EUR Risiko, 2.50 EUR Spread)",
+  "16.12. 16:21:34  Scan 10:20 NY: 24 Ausbrueche bisher, 3 neu",
   "16.12. 16:16:34  KAUF 75 PYPL zu 49.52 EUR (Brief), Stop 49.27, Ziel 50.03, Risiko 21.12 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 33 % / Stop 61 %, Ø +0.07 R",
   "16.12. 16:16:31  KAUF 5 GS zu 733.40 EUR (Brief), Stop 730.34, Ziel 739.53, Risiko 17.30 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 72 %, Ø -0.17 R",
   "16.12. 16:16:27  KAUF 60 CRWV zu 42.08 EUR (Brief), Stop 41.28, Ziel 43.68, Risiko 50.00 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 28 % / Stop 61 %, Ø -0.01 R",
@@ -11767,13 +11906,15 @@
   "14.12. 17:31:24  Scan 11:30 NY: 40 Ausbrueche bisher, 0 neu",
   "14.12. 17:30:12  Kurs DDOG nicht lesbar: could not convert string to float: '-'",
   "14.12. 17:26:10  Scan 11:25 NY: 40 Ausbrueche bisher, 1 neu",
-  "14.12. 17:21:31  Scan 11:20 NY: 40 Ausbrueche bisher, 2 neu",
-  "14.12. 17:16:18  Scan 11:15 NY: 38 Ausbrueche bisher, 1 neu",
-  "14.12. 17:11:37  Scan 11:10 NY: 37 Ausbrueche bisher, 0 neu",
-  "14.12. 17:06:23  Scan 11:05 NY: 37 Ausbrueche bisher, 0 neu",
-  "14.12. 17:01:44  Scan 11:00 NY: 38 Ausbrueche bisher, 0 neu"
+  "14.12. 17:21:31  Scan 11:20 NY: 40 Ausbrueche bisher, 2 neu"
  ],
  "rejected": [
+  {
+   "day": "2026-12-16",
+   "symbol": "COST",
+   "at": "10:15 AM",
+   "reason": "Stop zu eng fuer den Spread (3.99 EUR Risiko, 2.50 EUR Spread)"
+  },
   {
    "day": "2026-12-16",
    "symbol": "COST",
@@ -12094,12 +12235,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-16 10:18:13",
+ "clock_ny": "2026-12-16 10:23:29",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:15",
-  "hits": 22,
-  "fresh": 8,
+  "at": "10:20",
+  "hits": 24,
+  "fresh": 3,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -12151,8 +12292,8 @@
    "realized": -102.35,
    "cash": 14.47,
    "invested": 383.18,
-   "equity": 391.97,
-   "return_pct": -21.61,
+   "equity": 391.87,
+   "return_pct": -21.63,
    "risk_eur": 3.98,
    "open": 3,
    "cfg": {
@@ -12181,8 +12322,8 @@
    "realized": -458.23,
    "cash": 27.29,
    "invested": 4514.48,
-   "equity": 4525.33,
-   "return_pct": -9.49,
+   "equity": 4522.89,
+   "return_pct": -9.54,
    "risk_eur": 45.42,
    "open": 2,
    "cfg": {
@@ -12211,8 +12352,8 @@
    "realized": -824.63,
    "cash": 260.35,
    "invested": 8915.02,
-   "equity": 9147.51,
-   "return_pct": -8.52,
+   "equity": 9143.9,
+   "return_pct": -8.56,
    "risk_eur": 91.75,
    "open": 2,
    "cfg": {
@@ -12292,8 +12433,8 @@
    "pf": 0.2
   }
  },
- "now_de": "16.12.2026 16:18:53",
- "now_ny": "10:18:53",
+ "now_de": "16.12.2026 16:24:11",
+ "now_ny": "10:24:11",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
