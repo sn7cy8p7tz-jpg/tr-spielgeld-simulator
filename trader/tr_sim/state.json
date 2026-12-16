@@ -10809,7 +10809,7 @@
    "target": 187.38,
    "risk_eur": 28.2,
    "status": "open",
-   "last_bid": 184.44,
+   "last_bid": 184.38,
    "last_time": "",
    "stop_usd": 196.06,
    "target_usd": 200.26,
@@ -10874,7 +10874,7 @@
    "target": 302.06,
    "risk_eur": 34.16,
    "status": "open",
-   "last_bid": 295.0,
+   "last_bid": 295.3,
    "last_time": "",
    "stop_usd": 313.88,
    "target_usd": 322.46,
@@ -10944,7 +10944,7 @@
    "target": 145.4,
    "risk_eur": 28.0,
    "status": "open",
-   "last_bid": 143.26,
+   "last_bid": 144.28,
    "last_time": "",
    "stop_usd": 152.05,
    "target_usd": 155.26,
@@ -11009,7 +11009,7 @@
    "target": 26.59,
    "risk_eur": 43.76,
    "status": "open",
-   "last_bid": 25.82,
+   "last_bid": 25.92,
    "last_time": "",
    "stop_usd": 27.42,
    "target_usd": 28.35,
@@ -11069,7 +11069,7 @@
    "target": 178.7,
    "risk_eur": 48.08,
    "status": "open",
-   "last_bid": 172.78,
+   "last_bid": 172.8,
    "last_time": "",
    "stop_usd": 182.87,
    "target_usd": 191.09,
@@ -11133,7 +11133,7 @@
    "target": 442.81,
    "risk_eur": 43.58,
    "status": "open",
-   "last_bid": 426.55,
+   "last_bid": 426.7,
    "last_time": "",
    "stop_usd": 449.94,
    "target_usd": 472.11,
@@ -11199,7 +11199,7 @@
    "target": 174.02,
    "risk_eur": 37.07,
    "status": "open",
-   "last_bid": 170.18,
+   "last_bid": 170.48,
    "last_time": "",
    "stop_usd": 180.07,
    "target_usd": 185.41,
@@ -11244,9 +11244,343 @@
      "note": "schon 3 Trades heute"
     }
    }
+  },
+  {
+   "id": "20261216-AAPL",
+   "day": "2026-12-16",
+   "symbol": "AAPL",
+   "name": "Apple Inc.",
+   "isin": "US0378331005",
+   "ls_id": 41780,
+   "link": "/de/aktie/apple-aktie",
+   "signal_at": "10:10 AM",
+   "signal_usd": 326.68,
+   "or_high": 326.65,
+   "or_low": 323.2,
+   "qty": 12,
+   "entry": 305.0,
+   "entry_time": "16:16:13",
+   "spread_entry": 0.15,
+   "stop": 303.36,
+   "target": 308.29,
+   "risk_eur": 21.68,
+   "status": "open",
+   "last_bid": 305.05,
+   "last_time": "",
+   "stop_usd": 324.92,
+   "target_usd": 330.2,
+   "forecast": {
+    "p_target": 0.1677,
+    "p_stop": 0.6461,
+    "p_neither": 0.1862,
+    "avg_r": -0.217,
+    "hist_triggered": 23,
+    "hist_target": 4,
+    "hist_stop": 9,
+    "hist_avg_r": 0.102,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 21 % (target first 16.8 % vs stop first 64.6 %)."
+   },
+   "news": {
+    "count": 17,
+    "tags": [
+     "capital",
+     "deal",
+     "earnings",
+     "macro"
+    ],
+    "top": [
+     "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
+     "Nvidia sheds 51% of market cap, Anthropic's massive cash burn estimates",
+     "Broadcom (AVGO): Position Trimmed for Sizing as Core AI Thesis Remains Intact"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261216-GEV",
+   "day": "2026-12-16",
+   "symbol": "GEV",
+   "name": "GE VERNOVA INC.",
+   "isin": "US36828A1016",
+   "ls_id": 3178710,
+   "link": "/de/aktie/3178710",
+   "signal_at": "10:10 AM",
+   "signal_usd": 758.49,
+   "or_high": 756.23,
+   "or_low": 737.0,
+   "qty": 4,
+   "entry": 705.8,
+   "entry_time": "16:16:17",
+   "spread_entry": 1.8,
+   "stop": 694.75,
+   "target": 727.89,
+   "risk_eur": 46.2,
+   "status": "open",
+   "last_bid": 705.6,
+   "last_time": "",
+   "stop_usd": 746.62,
+   "target_usd": 782.23,
+   "forecast": {
+    "p_target": 0.1302,
+    "p_stop": 0.5046,
+    "p_neither": 0.3652,
+    "avg_r": -0.075,
+    "hist_triggered": 29,
+    "hist_target": 1,
+    "hist_stop": 14,
+    "hist_avg_r": -0.368,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 21 % (target first 13.0 % vs stop first 50.5 %)."
+   },
+   "news": {
+    "count": 12,
+    "tags": [
+     "capital",
+     "earnings",
+     "people"
+    ],
+    "top": [
+     "GE Vernova Soars 5% as It Doubles Dividend and Names CEO Strazik Chair",
+     "No AI Slowdown Here: GE Vernova Just Doubled Its Dividend",
+     "HVDC Converter Station Market Forecast to Grow from $44.65 Billion (2026) to $74.31 Billion by 2032, Profiling Hitachi, Siemens Energy, GE Vernova & 28 Other Key Players"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261216-CRWV",
+   "day": "2026-12-16",
+   "symbol": "CRWV",
+   "name": "COREWEAVE INC. A DL-,0001",
+   "isin": "US21873S1087",
+   "ls_id": 3776584,
+   "link": "/de/aktie/3776584",
+   "signal_at": "10:15 AM",
+   "signal_usd": 45.25,
+   "or_high": 45.24,
+   "or_low": 43.55,
+   "qty": 60,
+   "entry": 42.08,
+   "entry_time": "16:16:27",
+   "spread_entry": 0.08,
+   "stop": 41.28,
+   "target": 43.68,
+   "risk_eur": 50.0,
+   "status": "open",
+   "last_bid": 42.09,
+   "last_time": "",
+   "stop_usd": 44.39,
+   "target_usd": 46.97,
+   "forecast": {
+    "p_target": 0.2763,
+    "p_stop": 0.6148,
+    "p_neither": 0.1089,
+    "avg_r": -0.011,
+    "hist_triggered": 30,
+    "hist_target": 6,
+    "hist_stop": 14,
+    "hist_avg_r": -0.059,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 31 % (target first 27.6 % vs stop first 61.5 %)."
+   },
+   "news": {
+    "count": 5,
+    "tags": [
+     "analyst"
+    ],
+    "top": [
+     "Nebius Pushed Its $7-9 Billion ARR Target to “Perhaps in February or March,” per Ankur Crawford. Neocloud Delays Keep Spreading",
+     "Nvidia Stock Gave Back Its 31% Huang Jump. It Now Waits 64 Days To Get Paid",
+     "CoreWeave Is Down 42% in 2026: Dead Money, or Due for a Bounce?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261216-GS",
+   "day": "2026-12-16",
+   "symbol": "GS",
+   "name": "GOLDMAN SACHS",
+   "isin": "US38141G1040",
+   "ls_id": 44933,
+   "link": "/de/aktie/goldman-sachs-aktie",
+   "signal_at": "10:15 AM",
+   "signal_usd": 782.77,
+   "or_high": 782.75,
+   "or_low": 776.24,
+   "qty": 5,
+   "entry": 733.4,
+   "entry_time": "16:16:31",
+   "spread_entry": 1.2,
+   "stop": 730.34,
+   "target": 739.53,
+   "risk_eur": 17.3,
+   "status": "open",
+   "last_bid": 733.8,
+   "last_time": "",
+   "stop_usd": 779.5,
+   "target_usd": 789.31,
+   "forecast": {
+    "p_target": 0.2748,
+    "p_stop": 0.7186,
+    "p_neither": 0.0066,
+    "avg_r": -0.166,
+    "hist_triggered": 29,
+    "hist_target": 6,
+    "hist_stop": 19,
+    "hist_avg_r": -0.139,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 27.5 % vs stop first 71.9 %)."
+   },
+   "news": {
+    "count": 7,
+    "tags": [
+     "analyst",
+     "macro"
+    ],
+    "top": [
+     "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+     "Goldman Sachs 10,000 Small Businesses Achieves Milestone of More Than 20,000 Graduates",
+     "This Options Strategy Is Even More Lucrative Than Investors Think"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261216-PYPL",
+   "day": "2026-12-16",
+   "symbol": "PYPL",
+   "name": "PAYPAL HDGS INC.DL-,0001",
+   "isin": "US70450Y1038",
+   "ls_id": 104289,
+   "link": "/de/aktie/paypal-aktie",
+   "signal_at": "10:15 AM",
+   "signal_usd": 52.85,
+   "or_high": 52.79,
+   "or_low": 52.36,
+   "qty": 75,
+   "entry": 49.525,
+   "entry_time": "16:16:34",
+   "spread_entry": 0.06,
+   "stop": 49.27,
+   "target": 50.03,
+   "risk_eur": 21.12,
+   "status": "open",
+   "last_bid": 49.55,
+   "last_time": "",
+   "stop_usd": 52.58,
+   "target_usd": 53.39,
+   "forecast": {
+    "p_target": 0.3286,
+    "p_stop": 0.6111,
+    "p_neither": 0.0603,
+    "avg_r": 0.073,
+    "hist_triggered": 39,
+    "hist_target": 4,
+    "hist_stop": 25,
+    "hist_avg_r": -0.334,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 35 % (target first 32.9 % vs stop first 61.1 %)."
+   },
+   "news": {
+    "count": 0,
+    "tags": [],
+    "top": []
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "16.12. 16:16:34  KAUF 75 PYPL zu 49.52 EUR (Brief), Stop 49.27, Ziel 50.03, Risiko 21.12 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 33 % / Stop 61 %, Ø +0.07 R",
+  "16.12. 16:16:31  KAUF 5 GS zu 733.40 EUR (Brief), Stop 730.34, Ziel 739.53, Risiko 17.30 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 72 %, Ø -0.17 R",
+  "16.12. 16:16:27  KAUF 60 CRWV zu 42.08 EUR (Brief), Stop 41.28, Ziel 43.68, Risiko 50.00 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 28 % / Stop 61 %, Ø -0.01 R",
+  "16.12. 16:16:23  COST uebersprungen: Stop zu eng fuer den Spread (4.00 EUR Risiko, 3.10 EUR Spread)",
+  "16.12. 16:16:21  ZM uebersprungen: Stop zu eng fuer den Spread (0.81 EUR Risiko, 0.60 EUR Spread)",
+  "16.12. 16:16:19  LI uebersprungen: Stop zu eng fuer den Spread (0.07 EUR Risiko, 0.05 EUR Spread)",
+  "16.12. 16:16:17  KAUF 4 GEV zu 705.80 EUR (Brief), Stop 694.75, Ziel 727.89, Risiko 46.20 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 13 % / Stop 50 %, Ø -0.07 R",
+  "16.12. 16:16:13  KAUF 12 AAPL zu 305.00 EUR (Brief), Stop 303.36, Ziel 308.29, Risiko 21.68 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 17 % / Stop 65 %, Ø -0.22 R",
+  "16.12. 16:16:10  Scan 10:15 NY: 22 Ausbrueche bisher, 8 neu",
   "16.12. 16:11:38  ZM uebersprungen: Stop zu eng fuer den Spread (0.81 EUR Risiko, 0.45 EUR Spread)",
   "16.12. 16:11:36  KAUF 21 PLTR zu 170.68 EUR (Brief), Stop 169.01, Ziel 174.02, Risiko 37.07 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 23 % / Stop 66 %, Ø -0.15 R",
   "16.12. 16:11:32  KAUF 6 PANW zu 428.95 EUR (Brief), Stop 422.02, Ziel 442.81, Risiko 43.58 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 16 % / Stop 46 %, Ø +0.03 R",
@@ -11437,18 +11771,27 @@
   "14.12. 17:16:18  Scan 11:15 NY: 38 Ausbrueche bisher, 1 neu",
   "14.12. 17:11:37  Scan 11:10 NY: 37 Ausbrueche bisher, 0 neu",
   "14.12. 17:06:23  Scan 11:05 NY: 37 Ausbrueche bisher, 0 neu",
-  "14.12. 17:01:44  Scan 11:00 NY: 38 Ausbrueche bisher, 0 neu",
-  "14.12. 17:00:38  VERKAUF 22 LRCX zu 167.98 EUR (Stop): -49.96 EUR nach Gebuehren",
-  "14.12. 17:00:36  VERKAUF 28 KLAC zu 130.48 EUR (Stop): -52.96 EUR nach Gebuehren",
-  "14.12. 16:57:53  VERKAUF 22 DASH zu 161.96 EUR (Stop): -49.96 EUR nach Gebuehren",
-  "14.12. 16:56:44  Scan 10:55 NY: 38 Ausbrueche bisher, 0 neu",
-  "14.12. 16:54:00  VERKAUF 13 AXP zu 282.00 EUR (Stop): -34.50 EUR nach Gebuehren",
-  "14.12. 16:51:29  Scan 10:50 NY: 40 Ausbrueche bisher, 0 neu",
-  "14.12. 16:46:48  Scan 10:45 NY: 40 Ausbrueche bisher, 0 neu",
-  "14.12. 16:41:26  Scan 10:40 NY: 42 Ausbrueche bisher, 1 neu",
-  "14.12. 16:36:43  Scan 10:35 NY: 42 Ausbrueche bisher, 1 neu"
+  "14.12. 17:01:44  Scan 11:00 NY: 38 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
+  {
+   "day": "2026-12-16",
+   "symbol": "COST",
+   "at": "10:15 AM",
+   "reason": "Stop zu eng fuer den Spread (4.00 EUR Risiko, 3.10 EUR Spread)"
+  },
+  {
+   "day": "2026-12-16",
+   "symbol": "ZM",
+   "at": "10:10 AM",
+   "reason": "Stop zu eng fuer den Spread (0.81 EUR Risiko, 0.60 EUR Spread)"
+  },
+  {
+   "day": "2026-12-16",
+   "symbol": "LI",
+   "at": "10:10 AM",
+   "reason": "Stop zu eng fuer den Spread (0.07 EUR Risiko, 0.05 EUR Spread)"
+  },
   {
    "day": "2026-12-16",
    "symbol": "ZM",
@@ -11751,12 +12094,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-16 10:13:01",
+ "clock_ny": "2026-12-16 10:18:13",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:10",
-  "hits": 18,
-  "fresh": 12,
+  "at": "10:15",
+  "hits": 22,
+  "fresh": 8,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
