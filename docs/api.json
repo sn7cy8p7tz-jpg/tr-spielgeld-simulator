@@ -12889,6 +12889,7 @@
   }
  ],
  "log": [
+  "17.12. 22:05:05  Cloud-Lauf beendet.",
   "17.12. 21:55:22  VERKAUF 40 INTC zu 54.13 EUR (Glattstellen 15:55 NY): +18.00 EUR nach Gebuehren",
   "17.12. 21:55:21  VERKAUF 14 GOOGL zu 255.90 EUR (Glattstellen 15:55 NY): +21.10 EUR nach Gebuehren",
   "17.12. 21:55:19  VERKAUF 13 CRWD zu 224.40 EUR (Glattstellen 15:55 NY): -24.75 EUR nach Gebuehren",
@@ -13087,8 +13088,7 @@
   "16.12. 18:46:13  Scan 12:45 NY: 44 Ausbrueche bisher, 1 neu",
   "16.12. 18:41:06  Scan 12:40 NY: 44 Ausbrueche bisher, 1 neu",
   "16.12. 18:35:59  Scan 12:35 NY: 44 Ausbrueche bisher, 1 neu",
-  "16.12. 18:31:16  Scan 12:30 NY: 43 Ausbrueche bisher, 1 neu",
-  "16.12. 18:26:09  Scan 12:25 NY: 43 Ausbrueche bisher, 1 neu"
+  "16.12. 18:31:16  Scan 12:30 NY: 43 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -13441,8 +13441,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-17 16:00:24",
- "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
+ "clock_ny": "2026-12-17 16:04:45",
+ "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
  "last_scan": {
   "at": "15:30",
   "hits": 81,
@@ -13639,8 +13639,8 @@
    "pf": 0.35
   }
  },
- "now_de": "17.12.2026 22:00:44",
- "now_ny": "16:00:44",
+ "now_de": "17.12.2026 22:05:05",
+ "now_ny": "16:05:05",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
