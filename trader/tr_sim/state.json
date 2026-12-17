@@ -11809,7 +11809,7 @@
    "target": 468.73,
    "risk_eur": 48.34,
    "status": "open",
-   "last_bid": 461.75,
+   "last_bid": 461.15,
    "last_time": "",
    "stop_usd": 478.38,
    "target_usd": 499.53,
@@ -11880,7 +11880,7 @@
    "target": 242.87,
    "risk_eur": 24.35,
    "status": "open",
-   "last_bid": 240.8,
+   "last_bid": 241.45,
    "last_time": "",
    "stop_usd": 255.18,
    "target_usd": 259.95,
@@ -11954,7 +11954,7 @@
    "target": 363.71,
    "risk_eur": 47.9,
    "status": "open",
-   "last_bid": 355.3,
+   "last_bid": 354.55,
    "last_time": "",
    "stop_usd": 371.37,
    "target_usd": 387.69,
@@ -12024,7 +12024,7 @@
    "target": 144.19,
    "risk_eur": 29.82,
    "status": "open",
-   "last_bid": 142.2,
+   "last_bid": 142.22,
    "last_time": "",
    "stop_usd": 150.97,
    "target_usd": 154.42,
@@ -12092,7 +12092,7 @@
    "target": 86.55,
    "risk_eur": 39.4,
    "status": "open",
-   "last_bid": 85.83,
+   "last_bid": 85.79,
    "last_time": "",
    "stop_usd": 89.78,
    "target_usd": 92.51,
@@ -12157,7 +12157,7 @@
    "target": 233.16,
    "risk_eur": 47.5,
    "status": "open",
-   "last_bid": 224.85,
+   "last_bid": 225.4,
    "last_time": "",
    "stop_usd": 237.65,
    "target_usd": 248.87,
@@ -12220,8 +12220,8 @@
    "stop": 113.62,
    "target": 116.8,
    "risk_eur": 35.92,
-   "status": "open",
-   "last_bid": 116.78,
+   "status": "closed",
+   "last_bid": 116.98,
    "last_time": "",
    "stop_usd": 121.37,
    "target_usd": 124.76,
@@ -12265,7 +12265,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 116.98,
+   "exit_reason": "Ziel",
+   "exit_time": "17:31:34",
+   "pnl": 71.6,
+   "r": 1.99
   },
   {
    "id": "20261217-CVX",
@@ -12489,7 +12494,7 @@
    "target": 259.46,
    "risk_eur": 38.54,
    "status": "open",
-   "last_bid": 255.75,
+   "last_bid": 256.15,
    "last_time": "",
    "stop_usd": 272.39,
    "target_usd": 280.85,
@@ -12561,7 +12566,7 @@
    "target": 765.34,
    "risk_eur": 15.48,
    "status": "open",
-   "last_bid": 762.0,
+   "last_bid": 762.2,
    "last_time": "",
    "stop_usd": 807.02,
    "target_usd": 817.82,
@@ -12628,7 +12633,7 @@
    "target": 66.06,
    "risk_eur": 49.17,
    "status": "open",
-   "last_bid": 65.7,
+   "last_bid": 65.78,
    "last_time": "",
    "stop_usd": 67.65,
    "target_usd": 70.5,
@@ -12763,7 +12768,7 @@
    "target": 56.01,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 54.12,
+   "last_bid": 53.82,
    "last_time": "",
    "stop_usd": 56.0,
    "target_usd": 59.81,
@@ -12813,6 +12818,8 @@
   }
  ],
  "log": [
+  "17.12. 17:31:34  VERKAUF 32 CSCO zu 116.98 EUR (Ziel): +71.60 EUR nach Gebuehren",
+  "17.12. 17:31:06  Scan 11:30 NY: 51 Ausbrueche bisher, 2 neu",
   "17.12. 17:29:57  Kurs BA nicht lesbar: could not convert string to float: '-'",
   "17.12. 17:26:39  Scan 11:25 NY: 87 Ausbrueche bisher, 0 neu",
   "17.12. 17:21:21  Scan 11:20 NY: 72 Ausbrueche bisher, 0 neu",
@@ -13010,9 +13017,7 @@
   "16.12. 16:11:32  KAUF 6 PANW zu 428.95 EUR (Brief), Stop 422.02, Ziel 442.81, Risiko 43.58 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 16 % / Stop 46 %, Ø +0.03 R",
   "16.12. 16:11:29  KAUF 18 LRCX zu 173.58 EUR (Brief), Stop 171.02, Ziel 178.70, Risiko 48.08 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 17 % / Stop 63 %, Ø -0.20 R",
   "16.12. 16:11:25  LI uebersprungen: Stop zu eng fuer den Spread (0.07 EUR Risiko, 0.05 EUR Spread)",
-  "16.12. 16:11:20  KAUF 144 HPQ zu 26.01 EUR (Brief), Stop 25.72, Ziel 26.59, Risiko 43.76 EUR, 200 EUR: nein, 500 EUR: 2 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 19 % / Stop 61 %, Ø -0.14 R",
-  "16.12. 16:11:16  KAUF 26 GILD zu 143.40 EUR (Brief), Stop 142.40, Ziel 145.40, Risiko 28.00 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 16 % / Stop 62 %, Ø -0.20 R",
-  "16.12. 16:11:12  GEV uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  "16.12. 16:11:20  KAUF 144 HPQ zu 26.01 EUR (Brief), Stop 25.72, Ziel 26.59, Risiko 43.76 EUR, 200 EUR: nein, 500 EUR: 2 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 19 % / Stop 61 %, Ø -0.14 R"
  ],
  "rejected": [
   {
@@ -13365,12 +13370,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-17 11:29:53",
+ "clock_ny": "2026-12-17 11:35:20",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:25",
-  "hits": 87,
-  "fresh": 0,
+  "at": "11:30",
+  "hits": 51,
+  "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
