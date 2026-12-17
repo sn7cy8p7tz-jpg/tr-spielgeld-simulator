@@ -11809,7 +11809,7 @@
    "target": 468.73,
    "risk_eur": 48.34,
    "status": "open",
-   "last_bid": 465.5,
+   "last_bid": 465.7,
    "last_time": "",
    "stop_usd": 478.38,
    "target_usd": 499.53,
@@ -11954,7 +11954,7 @@
    "target": 363.71,
    "risk_eur": 47.9,
    "status": "open",
-   "last_bid": 358.7,
+   "last_bid": 358.8,
    "last_time": "",
    "stop_usd": 371.37,
    "target_usd": 387.69,
@@ -12024,7 +12024,7 @@
    "target": 144.19,
    "risk_eur": 29.82,
    "status": "open",
-   "last_bid": 142.62,
+   "last_bid": 142.72,
    "last_time": "",
    "stop_usd": 150.97,
    "target_usd": 154.42,
@@ -12162,7 +12162,7 @@
    "target": 233.16,
    "risk_eur": 47.5,
    "status": "open",
-   "last_bid": 224.55,
+   "last_bid": 224.1,
    "last_time": "",
    "stop_usd": 237.65,
    "target_usd": 248.87,
@@ -12499,7 +12499,7 @@
    "target": 259.46,
    "risk_eur": 38.54,
    "status": "open",
-   "last_bid": 255.85,
+   "last_bid": 255.95,
    "last_time": "",
    "stop_usd": 272.39,
    "target_usd": 280.85,
@@ -12571,7 +12571,7 @@
    "target": 765.34,
    "risk_eur": 15.48,
    "status": "open",
-   "last_bid": 762.2,
+   "last_bid": 761.6,
    "last_time": "",
    "stop_usd": 807.02,
    "target_usd": 817.82,
@@ -12778,7 +12778,7 @@
    "target": 56.01,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 54.08,
+   "last_bid": 54.03,
    "last_time": "",
    "stop_usd": 56.0,
    "target_usd": 59.81,
@@ -12828,6 +12828,7 @@
   }
  ],
  "log": [
+  "17.12. 19:11:03  Scan 13:10 NY: 34 Ausbrueche bisher, 0 neu",
   "17.12. 19:06:38  Scan 13:05 NY: 86 Ausbrueche bisher, 1 neu",
   "17.12. 19:00:48  Scan 13:00 NY: 1 Ausbrueche bisher, 0 neu",
   "17.12. 18:56:36  Scan 12:55 NY: 85 Ausbrueche bisher, 1 neu",
@@ -13026,8 +13027,7 @@
   "16.12. 16:31:20  Scan 10:30 NY: 29 Ausbrueche bisher, 5 neu",
   "16.12. 16:30:52  VERKAUF 5 GS zu 729.60 EUR (Stop): -21.00 EUR nach Gebuehren",
   "16.12. 16:30:16  Kurs META nicht lesbar: could not convert string to float: '-'",
-  "16.12. 16:28:17  Kurs META nicht lesbar: could not convert string to float: '-'",
-  "16.12. 16:26:22  Scan 10:25 NY: 25 Ausbrueche bisher, 1 neu"
+  "16.12. 16:28:17  Kurs META nicht lesbar: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -13380,12 +13380,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-17 13:06:58",
+ "clock_ny": "2026-12-17 13:12:24",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:05",
-  "hits": 86,
-  "fresh": 1,
+  "at": "13:10",
+  "hits": 34,
+  "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
