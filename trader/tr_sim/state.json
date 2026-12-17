@@ -11889,7 +11889,7 @@
    "target": 242.87,
    "risk_eur": 24.35,
    "status": "open",
-   "last_bid": 241.55,
+   "last_bid": 241.75,
    "last_time": "",
    "stop_usd": 255.18,
    "target_usd": 259.95,
@@ -11963,7 +11963,7 @@
    "target": 363.71,
    "risk_eur": 47.9,
    "status": "open",
-   "last_bid": 360.0,
+   "last_bid": 359.35,
    "last_time": "",
    "stop_usd": 371.37,
    "target_usd": 387.69,
@@ -12033,7 +12033,7 @@
    "target": 144.19,
    "risk_eur": 29.82,
    "status": "open",
-   "last_bid": 142.12,
+   "last_bid": 142.46,
    "last_time": "",
    "stop_usd": 150.97,
    "target_usd": 154.42,
@@ -12171,7 +12171,7 @@
    "target": 233.16,
    "risk_eur": 47.5,
    "status": "open",
-   "last_bid": 225.2,
+   "last_bid": 225.35,
    "last_time": "",
    "stop_usd": 237.65,
    "target_usd": 248.87,
@@ -12513,7 +12513,7 @@
    "target": 259.46,
    "risk_eur": 38.54,
    "status": "open",
-   "last_bid": 257.25,
+   "last_bid": 257.65,
    "last_time": "",
    "stop_usd": 272.39,
    "target_usd": 280.85,
@@ -12585,7 +12585,7 @@
    "target": 765.34,
    "risk_eur": 15.48,
    "status": "open",
-   "last_bid": 759.2,
+   "last_bid": 759.8,
    "last_time": "",
    "stop_usd": 807.02,
    "target_usd": 817.82,
@@ -12792,7 +12792,7 @@
    "target": 56.01,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 54.19,
+   "last_bid": 54.21,
    "last_time": "",
    "stop_usd": 56.0,
    "target_usd": 59.81,
@@ -12842,6 +12842,7 @@
   }
  ],
  "log": [
+  "17.12. 21:21:15  Scan 15:20 NY: 80 Ausbrueche bisher, 0 neu",
   "17.12. 21:16:39  Scan 15:15 NY: 80 Ausbrueche bisher, 1 neu",
   "17.12. 21:11:51  VERKAUF 7 AMD zu 468.85 EUR (Ziel): +91.45 EUR nach Gebuehren",
   "17.12. 21:11:30  Scan 15:10 NY: 81 Ausbrueche bisher, 1 neu",
@@ -13040,8 +13041,7 @@
   "16.12. 17:56:15  Scan 11:55 NY: 41 Ausbrueche bisher, 2 neu",
   "16.12. 17:51:08  Scan 11:50 NY: 40 Ausbrueche bisher, 3 neu",
   "16.12. 17:46:01  Scan 11:45 NY: 38 Ausbrueche bisher, 2 neu",
-  "16.12. 17:44:44  VERKAUF 20 ADBE zu 187.56 EUR (Ziel): +54.00 EUR nach Gebuehren",
-  "16.12. 17:41:03  Scan 11:40 NY: 36 Ausbrueche bisher, 0 neu"
+  "16.12. 17:44:44  VERKAUF 20 ADBE zu 187.56 EUR (Ziel): +54.00 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -13394,12 +13394,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-17 15:18:59",
+ "clock_ny": "2026-12-17 15:24:05",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:15",
+  "at": "15:20",
   "hits": 80,
-  "fresh": 1,
+  "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
