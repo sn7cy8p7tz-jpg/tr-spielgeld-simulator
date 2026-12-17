@@ -11809,7 +11809,7 @@
    "target": 468.73,
    "risk_eur": 48.34,
    "status": "open",
-   "last_bid": 467.2,
+   "last_bid": 467.5,
    "last_time": "",
    "stop_usd": 478.38,
    "target_usd": 499.53,
@@ -11954,7 +11954,7 @@
    "target": 363.71,
    "risk_eur": 47.9,
    "status": "open",
-   "last_bid": 358.25,
+   "last_bid": 358.7,
    "last_time": "",
    "stop_usd": 371.37,
    "target_usd": 387.69,
@@ -12024,7 +12024,7 @@
    "target": 144.19,
    "risk_eur": 29.82,
    "status": "open",
-   "last_bid": 142.5,
+   "last_bid": 142.6,
    "last_time": "",
    "stop_usd": 150.97,
    "target_usd": 154.42,
@@ -12162,7 +12162,7 @@
    "target": 233.16,
    "risk_eur": 47.5,
    "status": "open",
-   "last_bid": 225.35,
+   "last_bid": 225.7,
    "last_time": "",
    "stop_usd": 237.65,
    "target_usd": 248.87,
@@ -12434,7 +12434,7 @@
    "target": 15.68,
    "risk_eur": 49.85,
    "status": "open",
-   "last_bid": 15.25,
+   "last_bid": 15.3,
    "last_time": "",
    "stop_usd": 15.75,
    "target_usd": 16.68,
@@ -12499,7 +12499,7 @@
    "target": 259.46,
    "risk_eur": 38.54,
    "status": "open",
-   "last_bid": 256.95,
+   "last_bid": 257.3,
    "last_time": "",
    "stop_usd": 272.39,
    "target_usd": 280.85,
@@ -12571,7 +12571,7 @@
    "target": 765.34,
    "risk_eur": 15.48,
    "status": "open",
-   "last_bid": 760.4,
+   "last_bid": 760.8,
    "last_time": "",
    "stop_usd": 807.02,
    "target_usd": 817.82,
@@ -12778,7 +12778,7 @@
    "target": 56.01,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 54.08,
+   "last_bid": 54.25,
    "last_time": "",
    "stop_usd": 56.0,
    "target_usd": 59.81,
@@ -12828,6 +12828,7 @@
   }
  ],
  "log": [
+  "17.12. 19:46:24  Scan 13:45 NY: 85 Ausbrueche bisher, 0 neu",
   "17.12. 19:41:08  Scan 13:40 NY: 67 Ausbrueche bisher, 0 neu",
   "17.12. 19:36:27  Scan 13:35 NY: 86 Ausbrueche bisher, 2 neu",
   "17.12. 19:31:09  Scan 13:30 NY: 63 Ausbrueche bisher, 3 neu",
@@ -13026,8 +13027,7 @@
   "16.12. 16:44:06  VERKAUF 75 PYPL zu 50.03 EUR (Ziel): +35.88 EUR nach Gebuehren",
   "16.12. 16:42:27  VERKAUF 18 LRCX zu 170.84 EUR (Stop): -51.32 EUR nach Gebuehren",
   "16.12. 16:41:27  Scan 10:40 NY: 32 Ausbrueche bisher, 3 neu",
-  "16.12. 16:37:07  VERKAUF 12 AAPL zu 303.35 EUR (Stop): -21.80 EUR nach Gebuehren",
-  "16.12. 16:36:03  Scan 10:35 NY: 31 Ausbrueche bisher, 6 neu"
+  "16.12. 16:37:07  VERKAUF 12 AAPL zu 303.35 EUR (Stop): -21.80 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -13380,11 +13380,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-17 13:44:01",
+ "clock_ny": "2026-12-17 13:49:18",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:40",
-  "hits": 67,
+  "at": "13:45",
+  "hits": 85,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -13437,8 +13437,8 @@
    "realized": -102.33,
    "cash": 13.73,
    "invested": 383.94,
-   "equity": 396.18,
-   "return_pct": -20.76,
+   "equity": 396.28,
+   "return_pct": -20.74,
    "risk_eur": 3.98,
    "open": 2,
    "cfg": {
@@ -13467,8 +13467,8 @@
    "realized": -424.03,
    "cash": 18.63,
    "invested": 4557.34,
-   "equity": 4654.98,
-   "return_pct": -6.9,
+   "equity": 4656.88,
+   "return_pct": -6.86,
    "risk_eur": 45.76,
    "open": 3,
    "cfg": {
@@ -13497,8 +13497,8 @@
    "realized": -746.38,
    "cash": 68.38,
    "invested": 9185.24,
-   "equity": 9426.83,
-   "return_pct": -5.73,
+   "equity": 9430.83,
+   "return_pct": -5.69,
    "risk_eur": 92.54,
    "open": 3,
    "cfg": {
@@ -13578,8 +13578,8 @@
    "pf": 0.3
   }
  },
- "now_de": "17.12.2026 19:44:31",
- "now_ny": "13:44:31",
+ "now_de": "17.12.2026 19:49:49",
+ "now_ny": "13:49:49",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
