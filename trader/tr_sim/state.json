@@ -11963,7 +11963,7 @@
    "target": 363.71,
    "risk_eur": 47.9,
    "status": "open",
-   "last_bid": 358.9,
+   "last_bid": 358.1,
    "last_time": "",
    "stop_usd": 371.37,
    "target_usd": 387.69,
@@ -12033,7 +12033,7 @@
    "target": 144.19,
    "risk_eur": 29.82,
    "status": "open",
-   "last_bid": 142.04,
+   "last_bid": 141.8,
    "last_time": "",
    "stop_usd": 150.97,
    "target_usd": 154.42,
@@ -12171,7 +12171,7 @@
    "target": 233.16,
    "risk_eur": 47.5,
    "status": "open",
-   "last_bid": 225.4,
+   "last_bid": 225.35,
    "last_time": "",
    "stop_usd": 237.65,
    "target_usd": 248.87,
@@ -12513,7 +12513,7 @@
    "target": 259.46,
    "risk_eur": 38.54,
    "status": "open",
-   "last_bid": 256.35,
+   "last_bid": 256.25,
    "last_time": "",
    "stop_usd": 272.39,
    "target_usd": 280.85,
@@ -12584,8 +12584,8 @@
    "stop": 755.23,
    "target": 765.34,
    "risk_eur": 15.48,
-   "status": "open",
-   "last_bid": 756.8,
+   "status": "closed",
+   "last_bid": 755.0,
    "last_time": "",
    "stop_usd": 807.02,
    "target_usd": 817.82,
@@ -12630,7 +12630,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 755.0,
+   "exit_reason": "Stop",
+   "exit_time": "21:49:08",
+   "pnl": -16.4,
+   "r": -1.06
   },
   {
    "id": "20261217-HOOD",
@@ -12792,7 +12797,7 @@
    "target": 56.01,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 54.22,
+   "last_bid": 54.19,
    "last_time": "",
    "stop_usd": 56.0,
    "target_usd": 59.81,
@@ -12842,6 +12847,7 @@
   }
  ],
  "log": [
+  "17.12. 21:49:08  VERKAUF 4 GS zu 755.00 EUR (Stop): -16.40 EUR nach Gebuehren",
   "17.12. 21:31:35  Scan 15:30 NY: 81 Ausbrueche bisher, 1 neu",
   "17.12. 21:26:21  Scan 15:25 NY: 80 Ausbrueche bisher, 0 neu",
   "17.12. 21:21:15  Scan 15:20 NY: 80 Ausbrueche bisher, 0 neu",
@@ -13040,8 +13046,7 @@
   "16.12. 18:11:12  Scan 12:10 NY: 43 Ausbrueche bisher, 2 neu",
   "16.12. 18:06:05  Scan 12:05 NY: 43 Ausbrueche bisher, 2 neu",
   "16.12. 18:00:58  Scan 12:00 NY: 41 Ausbrueche bisher, 1 neu",
-  "16.12. 17:56:15  Scan 11:55 NY: 41 Ausbrueche bisher, 2 neu",
-  "16.12. 17:51:08  Scan 11:50 NY: 40 Ausbrueche bisher, 3 neu"
+  "16.12. 17:56:15  Scan 11:55 NY: 41 Ausbrueche bisher, 2 neu"
  ],
  "rejected": [
   {
@@ -13394,7 +13399,7 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-17 15:44:29",
+ "clock_ny": "2026-12-17 15:49:59",
  "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
  "last_scan": {
   "at": "15:30",
