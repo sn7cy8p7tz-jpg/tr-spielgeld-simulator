@@ -11809,7 +11809,7 @@
    "target": 468.73,
    "risk_eur": 48.34,
    "status": "open",
-   "last_bid": 460.3,
+   "last_bid": 460.75,
    "last_time": "",
    "stop_usd": 478.38,
    "target_usd": 499.53,
@@ -11880,7 +11880,7 @@
    "target": 242.87,
    "risk_eur": 24.35,
    "status": "open",
-   "last_bid": 241.55,
+   "last_bid": 241.7,
    "last_time": "",
    "stop_usd": 255.18,
    "target_usd": 259.95,
@@ -11954,7 +11954,7 @@
    "target": 363.71,
    "risk_eur": 47.9,
    "status": "open",
-   "last_bid": 354.8,
+   "last_bid": 355.9,
    "last_time": "",
    "stop_usd": 371.37,
    "target_usd": 387.69,
@@ -12024,7 +12024,7 @@
    "target": 144.19,
    "risk_eur": 29.82,
    "status": "open",
-   "last_bid": 142.7,
+   "last_bid": 142.38,
    "last_time": "",
    "stop_usd": 150.97,
    "target_usd": 154.42,
@@ -12162,7 +12162,7 @@
    "target": 233.16,
    "risk_eur": 47.5,
    "status": "open",
-   "last_bid": 225.7,
+   "last_bid": 225.4,
    "last_time": "",
    "stop_usd": 237.65,
    "target_usd": 248.87,
@@ -12499,7 +12499,7 @@
    "target": 259.46,
    "risk_eur": 38.54,
    "status": "open",
-   "last_bid": 255.7,
+   "last_bid": 255.8,
    "last_time": "",
    "stop_usd": 272.39,
    "target_usd": 280.85,
@@ -12778,7 +12778,7 @@
    "target": 56.01,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 53.92,
+   "last_bid": 54.09,
    "last_time": "",
    "stop_usd": 56.0,
    "target_usd": 59.81,
@@ -12828,6 +12828,7 @@
   }
  ],
  "log": [
+  "17.12. 18:16:02  Scan 12:15 NY: 45 Ausbrueche bisher, 0 neu",
   "17.12. 18:11:33  Scan 12:10 NY: 88 Ausbrueche bisher, 0 neu",
   "17.12. 18:06:13  Scan 12:05 NY: 52 Ausbrueche bisher, 0 neu",
   "17.12. 18:04:08  VERKAUF 44 COIN zu 86.55 EUR (Ziel): +72.80 EUR nach Gebuehren",
@@ -13026,8 +13027,7 @@
   "16.12. 16:16:34  KAUF 75 PYPL zu 49.52 EUR (Brief), Stop 49.27, Ziel 50.03, Risiko 21.12 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 33 % / Stop 61 %, Ø +0.07 R",
   "16.12. 16:16:31  KAUF 5 GS zu 733.40 EUR (Brief), Stop 730.34, Ziel 739.53, Risiko 17.30 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 72 %, Ø -0.17 R",
   "16.12. 16:16:27  KAUF 60 CRWV zu 42.08 EUR (Brief), Stop 41.28, Ziel 43.68, Risiko 50.00 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 28 % / Stop 61 %, Ø -0.01 R",
-  "16.12. 16:16:23  COST uebersprungen: Stop zu eng fuer den Spread (4.00 EUR Risiko, 3.10 EUR Spread)",
-  "16.12. 16:16:21  ZM uebersprungen: Stop zu eng fuer den Spread (0.81 EUR Risiko, 0.60 EUR Spread)"
+  "16.12. 16:16:23  COST uebersprungen: Stop zu eng fuer den Spread (4.00 EUR Risiko, 3.10 EUR Spread)"
  ],
  "rejected": [
   {
@@ -13380,11 +13380,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-17 12:12:55",
+ "clock_ny": "2026-12-17 12:18:26",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:10",
-  "hits": 88,
+  "at": "12:15",
+  "hits": 45,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
