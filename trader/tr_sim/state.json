@@ -11809,7 +11809,7 @@
    "target": 468.73,
    "risk_eur": 48.34,
    "status": "open",
-   "last_bid": 461.55,
+   "last_bid": 462.4,
    "last_time": "",
    "stop_usd": 478.38,
    "target_usd": 499.53,
@@ -11880,7 +11880,7 @@
    "target": 242.87,
    "risk_eur": 24.35,
    "status": "open",
-   "last_bid": 241.85,
+   "last_bid": 242.2,
    "last_time": "",
    "stop_usd": 255.18,
    "target_usd": 259.95,
@@ -11954,7 +11954,7 @@
    "target": 363.71,
    "risk_eur": 47.9,
    "status": "open",
-   "last_bid": 355.4,
+   "last_bid": 356.35,
    "last_time": "",
    "stop_usd": 371.37,
    "target_usd": 387.69,
@@ -12024,7 +12024,7 @@
    "target": 144.19,
    "risk_eur": 29.82,
    "status": "open",
-   "last_bid": 141.88,
+   "last_bid": 141.7,
    "last_time": "",
    "stop_usd": 150.97,
    "target_usd": 154.42,
@@ -12162,7 +12162,7 @@
    "target": 233.16,
    "risk_eur": 47.5,
    "status": "open",
-   "last_bid": 225.3,
+   "last_bid": 225.45,
    "last_time": "",
    "stop_usd": 237.65,
    "target_usd": 248.87,
@@ -12571,7 +12571,7 @@
    "target": 765.34,
    "risk_eur": 15.48,
    "status": "open",
-   "last_bid": 762.0,
+   "last_bid": 762.2,
    "last_time": "",
    "stop_usd": 807.02,
    "target_usd": 817.82,
@@ -12778,7 +12778,7 @@
    "target": 56.01,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 53.84,
+   "last_bid": 53.95,
    "last_time": "",
    "stop_usd": 56.0,
    "target_usd": 59.81,
@@ -12828,6 +12828,7 @@
   }
  ],
  "log": [
+  "17.12. 18:31:29  Scan 12:30 NY: 85 Ausbrueche bisher, 0 neu",
   "17.12. 18:25:41  Scan 12:25 NY: 0 Ausbrueche bisher, 0 neu",
   "17.12. 18:21:29  Scan 12:20 NY: 85 Ausbrueche bisher, 0 neu",
   "17.12. 18:16:02  Scan 12:15 NY: 45 Ausbrueche bisher, 0 neu",
@@ -13026,8 +13027,7 @@
   "16.12. 16:21:39  KAUF 5 META zu 633.60 EUR (Brief), Stop 626.52, Ziel 647.76, Risiko 37.40 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 13 % / Stop 46 %, Ø -0.05 R",
   "16.12. 16:21:36  COST uebersprungen: Stop zu eng fuer den Spread (3.99 EUR Risiko, 2.50 EUR Spread)",
   "16.12. 16:21:34  Scan 10:20 NY: 24 Ausbrueche bisher, 3 neu",
-  "16.12. 16:16:34  KAUF 75 PYPL zu 49.52 EUR (Brief), Stop 49.27, Ziel 50.03, Risiko 21.12 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 33 % / Stop 61 %, Ø +0.07 R",
-  "16.12. 16:16:31  KAUF 5 GS zu 733.40 EUR (Brief), Stop 730.34, Ziel 739.53, Risiko 17.30 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 72 %, Ø -0.17 R"
+  "16.12. 16:16:34  KAUF 75 PYPL zu 49.52 EUR (Brief), Stop 49.27, Ziel 50.03, Risiko 21.12 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 33 % / Stop 61 %, Ø +0.07 R"
  ],
  "rejected": [
   {
@@ -13380,11 +13380,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-17 12:29:06",
+ "clock_ny": "2026-12-17 12:34:22",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:25",
-  "hits": 0,
+  "at": "12:30",
+  "hits": 85,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
