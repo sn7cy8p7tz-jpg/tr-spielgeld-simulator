@@ -11809,7 +11809,7 @@
    "target": 468.73,
    "risk_eur": 48.34,
    "status": "open",
-   "last_bid": 466.25,
+   "last_bid": 465.65,
    "last_time": "",
    "stop_usd": 478.38,
    "target_usd": 499.53,
@@ -11880,7 +11880,7 @@
    "target": 242.87,
    "risk_eur": 24.35,
    "status": "open",
-   "last_bid": 241.9,
+   "last_bid": 241.65,
    "last_time": "",
    "stop_usd": 255.18,
    "target_usd": 259.95,
@@ -11954,7 +11954,7 @@
    "target": 363.71,
    "risk_eur": 47.9,
    "status": "open",
-   "last_bid": 358.8,
+   "last_bid": 357.7,
    "last_time": "",
    "stop_usd": 371.37,
    "target_usd": 387.69,
@@ -12024,7 +12024,7 @@
    "target": 144.19,
    "risk_eur": 29.82,
    "status": "open",
-   "last_bid": 142.16,
+   "last_bid": 141.9,
    "last_time": "",
    "stop_usd": 150.97,
    "target_usd": 154.42,
@@ -12162,7 +12162,7 @@
    "target": 233.16,
    "risk_eur": 47.5,
    "status": "open",
-   "last_bid": 224.35,
+   "last_bid": 224.55,
    "last_time": "",
    "stop_usd": 237.65,
    "target_usd": 248.87,
@@ -12499,7 +12499,7 @@
    "target": 259.46,
    "risk_eur": 38.54,
    "status": "open",
-   "last_bid": 257.0,
+   "last_bid": 257.15,
    "last_time": "",
    "stop_usd": 272.39,
    "target_usd": 280.85,
@@ -12571,7 +12571,7 @@
    "target": 765.34,
    "risk_eur": 15.48,
    "status": "open",
-   "last_bid": 760.2,
+   "last_bid": 760.0,
    "last_time": "",
    "stop_usd": 807.02,
    "target_usd": 817.82,
@@ -12778,7 +12778,7 @@
    "target": 56.01,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 53.97,
+   "last_bid": 53.78,
    "last_time": "",
    "stop_usd": 56.0,
    "target_usd": 59.81,
@@ -12828,6 +12828,7 @@
   }
  ],
  "log": [
+  "17.12. 20:30:58  Scan 14:30 NY: 25 Ausbrueche bisher, 0 neu",
   "17.12. 20:26:35  Scan 14:25 NY: 80 Ausbrueche bisher, 0 neu",
   "17.12. 20:21:16  Scan 14:20 NY: 81 Ausbrueche bisher, 0 neu",
   "17.12. 20:15:59  Scan 14:15 NY: 35 Ausbrueche bisher, 0 neu",
@@ -13026,8 +13027,7 @@
   "16.12. 17:11:25  VERKAUF 4 GEV zu 694.00 EUR (Stop): -49.20 EUR nach Gebuehren",
   "16.12. 17:11:01  Scan 11:10 NY: 35 Ausbrueche bisher, 0 neu",
   "16.12. 17:06:09  Scan 11:05 NY: 35 Ausbrueche bisher, 2 neu",
-  "16.12. 17:01:19  Scan 11:00 NY: 34 Ausbrueche bisher, 3 neu",
-  "16.12. 17:00:51  VERKAUF 6 PANW zu 419.60 EUR (Stop): -58.10 EUR nach Gebuehren"
+  "16.12. 17:01:19  Scan 11:00 NY: 34 Ausbrueche bisher, 3 neu"
  ],
  "rejected": [
   {
@@ -13380,11 +13380,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-17 14:25:48",
+ "clock_ny": "2026-12-17 14:31:49",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:25",
-  "hits": 80,
+  "at": "14:30",
+  "hits": 25,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -13437,8 +13437,8 @@
    "realized": -102.33,
    "cash": 13.73,
    "invested": 383.94,
-   "equity": 395.79,
-   "return_pct": -20.84,
+   "equity": 395.28,
+   "return_pct": -20.94,
    "risk_eur": 3.98,
    "open": 2,
    "cfg": {
@@ -13467,8 +13467,8 @@
    "realized": -424.03,
    "cash": 18.63,
    "invested": 4557.34,
-   "equity": 4648.59,
-   "return_pct": -7.03,
+   "equity": 4642.98,
+   "return_pct": -7.14,
    "risk_eur": 45.76,
    "open": 3,
    "cfg": {
@@ -13497,8 +13497,8 @@
    "realized": -746.38,
    "cash": 68.38,
    "invested": 9185.24,
-   "equity": 9413.49,
-   "return_pct": -5.87,
+   "equity": 9402.18,
+   "return_pct": -5.98,
    "risk_eur": 92.54,
    "open": 3,
    "cfg": {
@@ -13578,8 +13578,8 @@
    "pf": 0.3
   }
  },
- "now_de": "17.12.2026 20:26:55",
- "now_ny": "14:26:55",
+ "now_de": "17.12.2026 20:32:20",
+ "now_ny": "14:32:20",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
