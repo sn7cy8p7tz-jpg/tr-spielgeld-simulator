@@ -11808,8 +11808,8 @@
    "stop": 448.88,
    "target": 468.73,
    "risk_eur": 48.34,
-   "status": "open",
-   "last_bid": 467.4,
+   "status": "closed",
+   "last_bid": 468.85,
    "last_time": "",
    "stop_usd": 478.38,
    "target_usd": 499.53,
@@ -11851,14 +11851,23 @@
     "5.000 EUR": {
      "in": true,
      "qty": 6,
-     "risk": 41.72
+     "risk": 41.72,
+     "pnl": 78.1,
+     "r": 1.87
     },
     "10.000 EUR": {
      "in": true,
      "qty": 13,
-     "risk": 88.06
+     "risk": 88.06,
+     "pnl": 171.55,
+     "r": 1.95
     }
-   }
+   },
+   "exit": 468.85,
+   "exit_reason": "Ziel",
+   "exit_time": "21:11:51",
+   "pnl": 91.45,
+   "r": 1.89
   },
   {
    "id": "20261217-AMZN",
@@ -11880,7 +11889,7 @@
    "target": 242.87,
    "risk_eur": 24.35,
    "status": "open",
-   "last_bid": 242.2,
+   "last_bid": 241.9,
    "last_time": "",
    "stop_usd": 255.18,
    "target_usd": 259.95,
@@ -11954,7 +11963,7 @@
    "target": 363.71,
    "risk_eur": 47.9,
    "status": "open",
-   "last_bid": 359.35,
+   "last_bid": 360.9,
    "last_time": "",
    "stop_usd": 371.37,
    "target_usd": 387.69,
@@ -12024,7 +12033,7 @@
    "target": 144.19,
    "risk_eur": 29.82,
    "status": "open",
-   "last_bid": 142.06,
+   "last_bid": 142.18,
    "last_time": "",
    "stop_usd": 150.97,
    "target_usd": 154.42,
@@ -12162,7 +12171,7 @@
    "target": 233.16,
    "risk_eur": 47.5,
    "status": "open",
-   "last_bid": 224.2,
+   "last_bid": 224.65,
    "last_time": "",
    "stop_usd": 237.65,
    "target_usd": 248.87,
@@ -12504,7 +12513,7 @@
    "target": 259.46,
    "risk_eur": 38.54,
    "status": "open",
-   "last_bid": 257.2,
+   "last_bid": 256.95,
    "last_time": "",
    "stop_usd": 272.39,
    "target_usd": 280.85,
@@ -12576,7 +12585,7 @@
    "target": 765.34,
    "risk_eur": 15.48,
    "status": "open",
-   "last_bid": 759.2,
+   "last_bid": 759.0,
    "last_time": "",
    "stop_usd": 807.02,
    "target_usd": 817.82,
@@ -12783,7 +12792,7 @@
    "target": 56.01,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 53.98,
+   "last_bid": 54.08,
    "last_time": "",
    "stop_usd": 56.0,
    "target_usd": 59.81,
@@ -12833,6 +12842,8 @@
   }
  ],
  "log": [
+  "17.12. 21:11:51  VERKAUF 7 AMD zu 468.85 EUR (Ziel): +91.45 EUR nach Gebuehren",
+  "17.12. 21:11:30  Scan 15:10 NY: 81 Ausbrueche bisher, 1 neu",
   "17.12. 21:06:38  Scan 15:05 NY: 78 Ausbrueche bisher, 0 neu",
   "17.12. 21:01:18  Scan 15:00 NY: 78 Ausbrueche bisher, 0 neu",
   "17.12. 20:56:30  Scan 14:55 NY: 79 Ausbrueche bisher, 0 neu",
@@ -13030,9 +13041,7 @@
   "16.12. 17:46:01  Scan 11:45 NY: 38 Ausbrueche bisher, 2 neu",
   "16.12. 17:44:44  VERKAUF 20 ADBE zu 187.56 EUR (Ziel): +54.00 EUR nach Gebuehren",
   "16.12. 17:41:03  Scan 11:40 NY: 36 Ausbrueche bisher, 0 neu",
-  "16.12. 17:36:04  Scan 11:35 NY: 36 Ausbrueche bisher, 0 neu",
-  "16.12. 17:31:05  Scan 11:30 NY: 37 Ausbrueche bisher, 0 neu",
-  "16.12. 17:26:04  Scan 11:25 NY: 37 Ausbrueche bisher, 1 neu"
+  "16.12. 17:36:04  Scan 11:35 NY: 36 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -13385,25 +13394,25 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-17 15:08:35",
+ "clock_ny": "2026-12-17 15:13:52",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:05",
-  "hits": 78,
-  "fresh": 0,
+  "at": "15:10",
+  "hits": 81,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 172,
-  "wins": 37,
-  "winrate": 21.5,
-  "targets": 15,
+  "n": 173,
+  "wins": 38,
+  "winrate": 22.0,
+  "targets": 16,
   "stops": 115,
   "flat": 42,
-  "pnl": -3658.17,
-  "fees": 344.0,
-  "avg_r": -0.55,
-  "pf": 0.32
+  "pnl": -3566.72,
+  "fees": 346.0,
+  "avg_r": -0.54,
+  "pf": 0.34
  },
  "konten": [
   {
@@ -13442,8 +13451,8 @@
    "realized": -102.33,
    "cash": 13.73,
    "invested": 383.94,
-   "equity": 395.99,
-   "return_pct": -20.8,
+   "equity": 395.81,
+   "return_pct": -20.84,
    "risk_eur": 3.98,
    "open": 2,
    "cfg": {
@@ -13469,13 +13478,13 @@
   {
    "name": "5.000 EUR",
    "start": 5000.0,
-   "realized": -424.03,
-   "cash": 18.63,
-   "invested": 4557.34,
-   "equity": 4657.49,
-   "return_pct": -6.85,
-   "risk_eur": 45.76,
-   "open": 3,
+   "realized": -345.93,
+   "cash": 2830.73,
+   "invested": 1823.34,
+   "equity": 4664.21,
+   "return_pct": -6.72,
+   "risk_eur": 46.54,
+   "open": 2,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -13484,28 +13493,28 @@
     "startkapital_eur": 5000
    },
    "stats": {
-    "n": 32,
-    "wins": 4,
-    "winrate": 12.5,
-    "targets": 1,
+    "n": 33,
+    "wins": 5,
+    "winrate": 15.2,
+    "targets": 2,
     "stops": 22,
     "flat": 9,
-    "pnl": -424.03,
-    "fees": 64.0,
-    "avg_r": -0.71,
-    "pf": 0.23
+    "pnl": -345.93,
+    "fees": 66.0,
+    "avg_r": -0.63,
+    "pf": 0.37
    }
   },
   {
    "name": "10.000 EUR",
    "start": 10000.0,
-   "realized": -746.38,
-   "cash": 68.38,
-   "invested": 9185.24,
-   "equity": 9432.24,
-   "return_pct": -5.68,
-   "risk_eur": 92.54,
-   "open": 3,
+   "realized": -574.83,
+   "cash": 6162.43,
+   "invested": 3262.74,
+   "equity": 9447.31,
+   "return_pct": -5.53,
+   "risk_eur": 94.25,
+   "open": 2,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -13514,27 +13523,27 @@
     "startkapital_eur": 10000
    },
    "stats": {
-    "n": 32,
-    "wins": 4,
-    "winrate": 12.5,
-    "targets": 1,
+    "n": 33,
+    "wins": 5,
+    "winrate": 15.2,
+    "targets": 2,
     "stops": 23,
     "flat": 8,
-    "pnl": -746.38,
-    "fees": 64.0,
-    "avg_r": -0.73,
-    "pf": 0.27
+    "pnl": -574.83,
+    "fees": 66.0,
+    "avg_r": -0.65,
+    "pf": 0.44
    }
   }
  ],
  "forecast_eval": {
-  "n": 172,
+  "n": 173,
   "pred_target": 15.8,
-  "real_target": 8.7,
-  "pred_stop": 49.0,
-  "real_stop": 66.9,
+  "real_target": 9.2,
+  "pred_stop": 49.1,
+  "real_stop": 66.5,
   "pred_r": -0.06,
-  "real_r": -0.55,
+  "real_r": -0.54,
   "buckets": [
    {
     "range": "0–20 %",
@@ -13545,10 +13554,10 @@
    },
    {
     "range": "20–30 %",
-    "n": 59,
-    "pred": 25.4,
-    "real": 10.2,
-    "pnl": -1519.34
+    "n": 60,
+    "pred": 25.3,
+    "real": 11.7,
+    "pnl": -1427.89
    },
    {
     "range": "30–40 %",
@@ -13571,20 +13580,20 @@
    "pf": 0.4
   },
   "tm_neg": {
-   "n": 125,
-   "wins": 25,
-   "winrate": 20.0,
-   "targets": 11,
+   "n": 126,
+   "wins": 26,
+   "winrate": 20.6,
+   "targets": 12,
    "stops": 90,
    "flat": 24,
-   "pnl": -2945.97,
-   "fees": 250.0,
-   "avg_r": -0.59,
-   "pf": 0.3
+   "pnl": -2854.52,
+   "fees": 252.0,
+   "avg_r": -0.57,
+   "pf": 0.32
   }
  },
- "now_de": "17.12.2026 21:09:06",
- "now_ny": "15:09:06",
+ "now_de": "17.12.2026 21:14:22",
+ "now_ny": "15:14:22",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
