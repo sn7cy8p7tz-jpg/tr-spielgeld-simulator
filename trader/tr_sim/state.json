@@ -11809,7 +11809,7 @@
    "target": 468.73,
    "risk_eur": 48.34,
    "status": "open",
-   "last_bid": 462.9,
+   "last_bid": 463.25,
    "last_time": "",
    "stop_usd": 478.38,
    "target_usd": 499.53,
@@ -11880,7 +11880,7 @@
    "target": 242.87,
    "risk_eur": 24.35,
    "status": "open",
-   "last_bid": 242.75,
+   "last_bid": 242.4,
    "last_time": "",
    "stop_usd": 255.18,
    "target_usd": 259.95,
@@ -11954,7 +11954,7 @@
    "target": 363.71,
    "risk_eur": 47.9,
    "status": "open",
-   "last_bid": 357.8,
+   "last_bid": 357.55,
    "last_time": "",
    "stop_usd": 371.37,
    "target_usd": 387.69,
@@ -12024,7 +12024,7 @@
    "target": 144.19,
    "risk_eur": 29.82,
    "status": "open",
-   "last_bid": 142.24,
+   "last_bid": 142.22,
    "last_time": "",
    "stop_usd": 150.97,
    "target_usd": 154.42,
@@ -12162,7 +12162,7 @@
    "target": 233.16,
    "risk_eur": 47.5,
    "status": "open",
-   "last_bid": 225.2,
+   "last_bid": 225.25,
    "last_time": "",
    "stop_usd": 237.65,
    "target_usd": 248.87,
@@ -12499,7 +12499,7 @@
    "target": 259.46,
    "risk_eur": 38.54,
    "status": "open",
-   "last_bid": 255.95,
+   "last_bid": 255.75,
    "last_time": "",
    "stop_usd": 272.39,
    "target_usd": 280.85,
@@ -12571,7 +12571,7 @@
    "target": 765.34,
    "risk_eur": 15.48,
    "status": "open",
-   "last_bid": 763.0,
+   "last_bid": 763.2,
    "last_time": "",
    "stop_usd": 807.02,
    "target_usd": 817.82,
@@ -12778,7 +12778,7 @@
    "target": 56.01,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 54.12,
+   "last_bid": 54.14,
    "last_time": "",
    "stop_usd": 56.0,
    "target_usd": 59.81,
@@ -12828,6 +12828,7 @@
   }
  ],
  "log": [
+  "17.12. 18:56:36  Scan 12:55 NY: 85 Ausbrueche bisher, 1 neu",
   "17.12. 18:51:19  Scan 12:50 NY: 86 Ausbrueche bisher, 2 neu",
   "17.12. 18:46:33  Scan 12:45 NY: 84 Ausbrueche bisher, 1 neu",
   "17.12. 18:41:45  Scan 12:40 NY: 84 Ausbrueche bisher, 1 neu",
@@ -13026,8 +13027,7 @@
   "16.12. 16:28:17  Kurs META nicht lesbar: could not convert string to float: '-'",
   "16.12. 16:26:22  Scan 10:25 NY: 25 Ausbrueche bisher, 1 neu",
   "16.12. 16:25:48  VERKAUF 21 PLTR zu 168.80 EUR (Stop): -41.48 EUR nach Gebuehren",
-  "16.12. 16:25:40  VERKAUF 12 DELL zu 293.65 EUR (Stop): -38.60 EUR nach Gebuehren",
-  "16.12. 16:21:43  KAUF 9 V zu 390.35 EUR (Brief), Stop 388.18, Ziel 394.69, Risiko 21.53 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 15 % / Stop 44 %, Ø +0.04 R"
+  "16.12. 16:25:40  VERKAUF 12 DELL zu 293.65 EUR (Stop): -38.60 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -13380,12 +13380,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-17 12:50:29",
+ "clock_ny": "2026-12-17 12:55:47",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:50",
-  "hits": 86,
-  "fresh": 2,
+  "at": "12:55",
+  "hits": 85,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
