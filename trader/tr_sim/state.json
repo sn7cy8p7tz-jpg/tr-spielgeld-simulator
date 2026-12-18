@@ -12985,7 +12985,7 @@
    "target": 176.41,
    "risk_eur": 39.17,
    "status": "open",
-   "last_bid": 171.72,
+   "last_bid": 172.02,
    "last_time": "",
    "stop_usd": 182.34,
    "target_usd": 188.01,
@@ -13124,7 +13124,7 @@
    "target": 477.74,
    "risk_eur": 49.55,
    "status": "open",
-   "last_bid": 452.95,
+   "last_bid": 454.1,
    "last_time": "",
    "stop_usd": 458.51,
    "target_usd": 509.18,
@@ -13190,7 +13190,7 @@
    "target": 104.39,
    "risk_eur": 26.84,
    "status": "open",
-   "last_bid": 103.28,
+   "last_bid": 103.3,
    "last_time": "",
    "stop_usd": 109.31,
    "target_usd": 111.53,
@@ -13258,7 +13258,7 @@
    "target": 125.78,
    "risk_eur": 49.84,
    "status": "open",
-   "last_bid": 122.86,
+   "last_bid": 122.68,
    "last_time": "",
    "stop_usd": 127.57,
    "target_usd": 134.23,
@@ -13325,7 +13325,7 @@
    "target": 77.41,
    "risk_eur": 38.26,
    "status": "open",
-   "last_bid": 76.14,
+   "last_bid": 76.04,
    "last_time": "",
    "stop_usd": 80.09,
    "target_usd": 82.46,
@@ -13454,7 +13454,7 @@
    "target": 141.9,
    "risk_eur": 34.5,
    "status": "open",
-   "last_bid": 138.8,
+   "last_bid": 139.0,
    "last_time": "",
    "stop_usd": 147.02,
    "target_usd": 151.01,
@@ -13583,7 +13583,7 @@
    "target": 84.15,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 79.55,
+   "last_bid": 79.54,
    "last_time": "",
    "stop_usd": 83.44,
    "target_usd": 89.71,
@@ -13721,7 +13721,7 @@
    "target": 619.17,
    "risk_eur": 23.48,
    "status": "open",
-   "last_bid": 614.0,
+   "last_bid": 614.2,
    "last_time": "",
    "stop_usd": 650.13,
    "target_usd": 661.62,
@@ -13855,7 +13855,7 @@
    "target": 18.6,
    "risk_eur": 49.78,
    "status": "open",
-   "last_bid": 18.242,
+   "last_bid": 18.204,
    "last_time": "",
    "stop_usd": 18.68,
    "target_usd": 19.85,
@@ -13900,6 +13900,7 @@
   }
  ],
  "log": [
+  "18.12. 20:06:35  Scan 14:05 NY: 87 Ausbrueche bisher, 0 neu",
   "18.12. 20:01:24  Scan 14:00 NY: 79 Ausbrueche bisher, 0 neu",
   "18.12. 19:56:51  Scan 13:55 NY: 85 Ausbrueche bisher, 0 neu",
   "18.12. 19:51:42  Scan 13:50 NY: 87 Ausbrueche bisher, 0 neu",
@@ -14098,8 +14099,7 @@
   "17.12. 16:15:39  Kurs COIN nicht lesbar: could not convert string to float: '-'",
   "17.12. 16:15:04  Kurs COIN nicht lesbar: could not convert string to float: '-'",
   "17.12. 16:15:00  Kurs AMD nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:13:11  Kurs AMD nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:12:37  Kurs AMD nicht lesbar: could not convert string to float: '-'"
+  "17.12. 16:13:11  Kurs AMD nicht lesbar: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -14470,11 +14470,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-18 14:03:54",
+ "clock_ny": "2026-12-18 14:09:02",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:00",
-  "hits": 79,
+  "at": "14:05",
+  "hits": 87,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
