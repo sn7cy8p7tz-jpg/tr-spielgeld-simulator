@@ -13441,8 +13441,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-18 09:28:06",
- "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
+ "clock_ny": "2026-12-18 09:33:08",
+ "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
  "last_scan": {
   "at": "15:30",
   "hits": 81,
