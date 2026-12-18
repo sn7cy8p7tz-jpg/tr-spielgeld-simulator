@@ -12985,7 +12985,7 @@
    "target": 176.41,
    "risk_eur": 39.17,
    "status": "open",
-   "last_bid": 172.3,
+   "last_bid": 171.94,
    "last_time": "",
    "stop_usd": 182.34,
    "target_usd": 188.01,
@@ -13047,7 +13047,7 @@
    "target": 67.53,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 64.93,
+   "last_bid": 64.79,
    "last_time": "",
    "stop_usd": 68.97,
    "target_usd": 71.97,
@@ -13113,7 +13113,7 @@
    "target": 477.74,
    "risk_eur": 49.55,
    "status": "open",
-   "last_bid": 451.7,
+   "last_bid": 450.6,
    "last_time": "",
    "stop_usd": 458.51,
    "target_usd": 509.18,
@@ -13179,7 +13179,7 @@
    "target": 104.39,
    "risk_eur": 26.84,
    "status": "open",
-   "last_bid": 103.0,
+   "last_bid": 103.2,
    "last_time": "",
    "stop_usd": 109.31,
    "target_usd": 111.53,
@@ -13247,7 +13247,7 @@
    "target": 125.78,
    "risk_eur": 49.84,
    "status": "open",
-   "last_bid": 121.76,
+   "last_bid": 121.88,
    "last_time": "",
    "stop_usd": 127.57,
    "target_usd": 134.23,
@@ -13314,7 +13314,7 @@
    "target": 77.41,
    "risk_eur": 38.26,
    "status": "open",
-   "last_bid": 75.73,
+   "last_bid": 75.83,
    "last_time": "",
    "stop_usd": 80.09,
    "target_usd": 82.46,
@@ -13375,8 +13375,8 @@
    "stop": 118.51,
    "target": 120.7,
    "risk_eur": 24.63,
-   "status": "open",
-   "last_bid": 120.34,
+   "status": "closed",
+   "last_bid": 120.7,
    "last_time": "",
    "stop_usd": 126.29,
    "target_usd": 128.63,
@@ -13416,7 +13416,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 120.7,
+   "exit_reason": "Ziel",
+   "exit_time": "16:40:25",
+   "pnl": 43.26,
+   "r": 1.76
   },
   {
    "id": "20261218-FSLR",
@@ -13438,7 +13443,7 @@
    "target": 141.9,
    "risk_eur": 34.5,
    "status": "open",
-   "last_bid": 139.6,
+   "last_bid": 139.2,
    "last_time": "",
    "stop_usd": 147.02,
    "target_usd": 151.01,
@@ -13567,7 +13572,7 @@
    "target": 84.15,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 79.32,
+   "last_bid": 79.22,
    "last_time": "",
    "stop_usd": 83.44,
    "target_usd": 89.71,
@@ -13705,7 +13710,7 @@
    "target": 619.17,
    "risk_eur": 23.48,
    "status": "open",
-   "last_bid": 616.0,
+   "last_bid": 615.6,
    "last_time": "",
    "stop_usd": 650.13,
    "target_usd": 661.62,
@@ -13839,7 +13844,7 @@
    "target": 18.6,
    "risk_eur": 49.78,
    "status": "open",
-   "last_bid": 18.108,
+   "last_bid": 18.124,
    "last_time": "",
    "stop_usd": 18.68,
    "target_usd": 19.85,
@@ -13884,6 +13889,8 @@
   }
  ],
  "log": [
+  "18.12. 16:41:56  Scan 10:40 NY: 80 Ausbrueche bisher, 3 neu",
+  "18.12. 16:40:25  VERKAUF 31 DIS zu 120.70 EUR (Ziel): +43.26 EUR nach Gebuehren",
   "18.12. 16:36:56  Scan 10:35 NY: 74 Ausbrueche bisher, 1 neu",
   "18.12. 16:32:03  Scan 10:30 NY: 77 Ausbrueche bisher, 6 neu",
   "18.12. 16:27:05  Scan 10:25 NY: 77 Ausbrueche bisher, 12 neu",
@@ -14081,9 +14088,7 @@
   "17.12. 15:51:05  AFRM uebersprungen: Stop zu eng fuer den Spread (0.50 EUR Risiko, 0.47 EUR Spread)",
   "17.12. 15:51:05  Scan 09:50 NY: 33 Ausbrueche bisher, 33 neu",
   "17.12. 14:57:18  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "16.12. 22:05:09  Cloud-Lauf beendet.",
-  "16.12. 21:55:06  VERKAUF 9 V zu 393.05 EUR (Glattstellen 15:55 NY): +22.30 EUR nach Gebuehren",
-  "16.12. 21:31:14  Scan 15:30 NY: 56 Ausbrueche bisher, 2 neu"
+  "16.12. 22:05:09  Cloud-Lauf beendet."
  ],
  "rejected": [
   {
@@ -14454,12 +14459,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-18 10:35:52",
+ "clock_ny": "2026-12-18 10:42:16",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:35",
-  "hits": 74,
-  "fresh": 1,
+  "at": "10:40",
+  "hits": 80,
+  "fresh": 3,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }

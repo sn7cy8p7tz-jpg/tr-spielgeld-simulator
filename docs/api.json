@@ -12985,7 +12985,7 @@
    "target": 176.41,
    "risk_eur": 39.17,
    "status": "open",
-   "last_bid": 172.3,
+   "last_bid": 171.94,
    "last_time": "",
    "stop_usd": 182.34,
    "target_usd": 188.01,
@@ -13047,7 +13047,7 @@
    "target": 67.53,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 64.93,
+   "last_bid": 64.79,
    "last_time": "",
    "stop_usd": 68.97,
    "target_usd": 71.97,
@@ -13113,7 +13113,7 @@
    "target": 477.74,
    "risk_eur": 49.55,
    "status": "open",
-   "last_bid": 451.7,
+   "last_bid": 450.6,
    "last_time": "",
    "stop_usd": 458.51,
    "target_usd": 509.18,
@@ -13179,7 +13179,7 @@
    "target": 104.39,
    "risk_eur": 26.84,
    "status": "open",
-   "last_bid": 103.0,
+   "last_bid": 103.2,
    "last_time": "",
    "stop_usd": 109.31,
    "target_usd": 111.53,
@@ -13247,7 +13247,7 @@
    "target": 125.78,
    "risk_eur": 49.84,
    "status": "open",
-   "last_bid": 121.76,
+   "last_bid": 121.88,
    "last_time": "",
    "stop_usd": 127.57,
    "target_usd": 134.23,
@@ -13314,7 +13314,7 @@
    "target": 77.41,
    "risk_eur": 38.26,
    "status": "open",
-   "last_bid": 75.73,
+   "last_bid": 75.83,
    "last_time": "",
    "stop_usd": 80.09,
    "target_usd": 82.46,
@@ -13375,8 +13375,8 @@
    "stop": 118.51,
    "target": 120.7,
    "risk_eur": 24.63,
-   "status": "open",
-   "last_bid": 120.34,
+   "status": "closed",
+   "last_bid": 120.7,
    "last_time": "",
    "stop_usd": 126.29,
    "target_usd": 128.63,
@@ -13416,7 +13416,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 120.7,
+   "exit_reason": "Ziel",
+   "exit_time": "16:40:25",
+   "pnl": 43.26,
+   "r": 1.76
   },
   {
    "id": "20261218-FSLR",
@@ -13438,7 +13443,7 @@
    "target": 141.9,
    "risk_eur": 34.5,
    "status": "open",
-   "last_bid": 139.6,
+   "last_bid": 139.2,
    "last_time": "",
    "stop_usd": 147.02,
    "target_usd": 151.01,
@@ -13567,7 +13572,7 @@
    "target": 84.15,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 79.32,
+   "last_bid": 79.22,
    "last_time": "",
    "stop_usd": 83.44,
    "target_usd": 89.71,
@@ -13705,7 +13710,7 @@
    "target": 619.17,
    "risk_eur": 23.48,
    "status": "open",
-   "last_bid": 616.0,
+   "last_bid": 615.6,
    "last_time": "",
    "stop_usd": 650.13,
    "target_usd": 661.62,
@@ -13839,7 +13844,7 @@
    "target": 18.6,
    "risk_eur": 49.78,
    "status": "open",
-   "last_bid": 18.108,
+   "last_bid": 18.124,
    "last_time": "",
    "stop_usd": 18.68,
    "target_usd": 19.85,
@@ -13884,6 +13889,8 @@
   }
  ],
  "log": [
+  "18.12. 16:41:56  Scan 10:40 NY: 80 Ausbrueche bisher, 3 neu",
+  "18.12. 16:40:25  VERKAUF 31 DIS zu 120.70 EUR (Ziel): +43.26 EUR nach Gebuehren",
   "18.12. 16:36:56  Scan 10:35 NY: 74 Ausbrueche bisher, 1 neu",
   "18.12. 16:32:03  Scan 10:30 NY: 77 Ausbrueche bisher, 6 neu",
   "18.12. 16:27:05  Scan 10:25 NY: 77 Ausbrueche bisher, 12 neu",
@@ -14081,9 +14088,7 @@
   "17.12. 15:51:05  AFRM uebersprungen: Stop zu eng fuer den Spread (0.50 EUR Risiko, 0.47 EUR Spread)",
   "17.12. 15:51:05  Scan 09:50 NY: 33 Ausbrueche bisher, 33 neu",
   "17.12. 14:57:18  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "16.12. 22:05:09  Cloud-Lauf beendet.",
-  "16.12. 21:55:06  VERKAUF 9 V zu 393.05 EUR (Glattstellen 15:55 NY): +22.30 EUR nach Gebuehren",
-  "16.12. 21:31:14  Scan 15:30 NY: 56 Ausbrueche bisher, 2 neu"
+  "16.12. 22:05:09  Cloud-Lauf beendet."
  ],
  "rejected": [
   {
@@ -14454,25 +14459,25 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-18 10:35:52",
+ "clock_ny": "2026-12-18 10:42:16",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:35",
-  "hits": 74,
-  "fresh": 1,
+  "at": "10:40",
+  "hits": 80,
+  "fresh": 3,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 184,
-  "wins": 43,
-  "winrate": 23.4,
-  "targets": 17,
+  "n": 185,
+  "wins": 44,
+  "winrate": 23.8,
+  "targets": 18,
   "stops": 119,
   "flat": 48,
-  "pnl": -3550.16,
-  "fees": 368.0,
-  "avg_r": -0.5,
-  "pf": 0.36
+  "pnl": -3506.9,
+  "fees": 370.0,
+  "avg_r": -0.49,
+  "pf": 0.37
  },
  "konten": [
   {
@@ -14511,8 +14516,8 @@
    "realized": -108.26,
    "cash": 151.23,
    "invested": 240.51,
-   "equity": 386.46,
-   "return_pct": -22.71,
+   "equity": 385.96,
+   "return_pct": -22.81,
    "risk_eur": 3.92,
    "open": 2,
    "cfg": {
@@ -14541,8 +14546,8 @@
    "realized": -382.54,
    "cash": 2821.21,
    "invested": 1796.25,
-   "equity": 4607.14,
-   "return_pct": -7.86,
+   "equity": 4603.4,
+   "return_pct": -7.93,
    "risk_eur": 46.17,
    "open": 2,
    "cfg": {
@@ -14571,8 +14576,8 @@
    "realized": -647.38,
    "cash": 5762.12,
    "invested": 3590.5,
-   "equity": 9335.98,
-   "return_pct": -6.64,
+   "equity": 9328.5,
+   "return_pct": -6.72,
    "risk_eur": 93.53,
    "open": 2,
    "cfg": {
@@ -14597,13 +14602,13 @@
   }
  ],
  "forecast_eval": {
-  "n": 184,
-  "pred_target": 16.1,
-  "real_target": 9.2,
-  "pred_stop": 49.8,
-  "real_stop": 64.7,
+  "n": 185,
+  "pred_target": 16.2,
+  "real_target": 9.7,
+  "pred_stop": 49.9,
+  "real_stop": 64.3,
   "pred_r": -0.06,
-  "real_r": -0.5,
+  "real_r": -0.49,
   "buckets": [
    {
     "range": "0–20 %",
@@ -14614,10 +14619,10 @@
    },
    {
     "range": "20–30 %",
-    "n": 66,
+    "n": 67,
     "pred": 25.3,
-    "real": 10.6,
-    "pnl": -1498.84
+    "real": 11.9,
+    "pnl": -1455.58
    },
    {
     "range": "30–40 %",
@@ -14628,16 +14633,16 @@
    }
   ],
   "tm_pos": {
-   "n": 50,
-   "wins": 13,
-   "winrate": 26.0,
-   "targets": 5,
+   "n": 51,
+   "wins": 14,
+   "winrate": 27.5,
+   "targets": 6,
    "stops": 26,
    "flat": 19,
-   "pnl": -726.6,
-   "fees": 100.0,
-   "avg_r": -0.41,
-   "pf": 0.41
+   "pnl": -683.34,
+   "fees": 102.0,
+   "avg_r": -0.37,
+   "pf": 0.45
   },
   "tm_neg": {
    "n": 134,
@@ -14652,8 +14657,8 @@
    "pf": 0.35
   }
  },
- "now_de": "18.12.2026 16:37:16",
- "now_ny": "10:37:16",
+ "now_de": "18.12.2026 16:42:49",
+ "now_ny": "10:42:49",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
