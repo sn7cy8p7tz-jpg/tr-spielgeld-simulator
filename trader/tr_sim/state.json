@@ -12985,7 +12985,7 @@
    "target": 176.41,
    "risk_eur": 39.17,
    "status": "open",
-   "last_bid": 171.6,
+   "last_bid": 171.82,
    "last_time": "",
    "stop_usd": 182.34,
    "target_usd": 188.01,
@@ -13124,7 +13124,7 @@
    "target": 477.74,
    "risk_eur": 49.55,
    "status": "open",
-   "last_bid": 452.25,
+   "last_bid": 452.95,
    "last_time": "",
    "stop_usd": 458.51,
    "target_usd": 509.18,
@@ -13190,7 +13190,7 @@
    "target": 104.39,
    "risk_eur": 26.84,
    "status": "open",
-   "last_bid": 103.2,
+   "last_bid": 103.26,
    "last_time": "",
    "stop_usd": 109.31,
    "target_usd": 111.53,
@@ -13258,7 +13258,7 @@
    "target": 125.78,
    "risk_eur": 49.84,
    "status": "open",
-   "last_bid": 122.48,
+   "last_bid": 122.3,
    "last_time": "",
    "stop_usd": 127.57,
    "target_usd": 134.23,
@@ -13325,7 +13325,7 @@
    "target": 77.41,
    "risk_eur": 38.26,
    "status": "open",
-   "last_bid": 76.55,
+   "last_bid": 76.6,
    "last_time": "",
    "stop_usd": 80.09,
    "target_usd": 82.46,
@@ -13583,7 +13583,7 @@
    "target": 84.15,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 79.53,
+   "last_bid": 79.55,
    "last_time": "",
    "stop_usd": 83.44,
    "target_usd": 89.71,
@@ -13721,7 +13721,7 @@
    "target": 619.17,
    "risk_eur": 23.48,
    "status": "open",
-   "last_bid": 614.2,
+   "last_bid": 614.4,
    "last_time": "",
    "stop_usd": 650.13,
    "target_usd": 661.62,
@@ -13855,7 +13855,7 @@
    "target": 18.6,
    "risk_eur": 49.78,
    "status": "open",
-   "last_bid": 18.22,
+   "last_bid": 18.25,
    "last_time": "",
    "stop_usd": 18.68,
    "target_usd": 19.85,
@@ -13900,6 +13900,7 @@
   }
  ],
  "log": [
+  "18.12. 19:41:50  Scan 13:40 NY: 88 Ausbrueche bisher, 0 neu",
   "18.12. 19:36:35  Scan 13:35 NY: 87 Ausbrueche bisher, 1 neu",
   "18.12. 19:31:58  Scan 13:30 NY: 91 Ausbrueche bisher, 2 neu",
   "18.12. 19:26:41  Scan 13:25 NY: 88 Ausbrueche bisher, 1 neu",
@@ -14098,8 +14099,7 @@
   "17.12. 16:12:01  Kurs AMD nicht lesbar: could not convert string to float: '-'",
   "17.12. 16:11:40  Scan 10:10 NY: 71 Ausbrueche bisher, 17 neu",
   "17.12. 16:09:00  Kurs AMD nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:06:52  Scan 10:05 NY: 64 Ausbrueche bisher, 23 neu",
-  "17.12. 16:05:21  Kurs AMZN nicht lesbar: could not convert string to float: '-'"
+  "17.12. 16:06:52  Scan 10:05 NY: 64 Ausbrueche bisher, 23 neu"
  ],
  "rejected": [
   {
@@ -14470,12 +14470,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-18 13:38:00",
+ "clock_ny": "2026-12-18 13:43:18",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:35",
-  "hits": 87,
-  "fresh": 1,
+  "at": "13:40",
+  "hits": 88,
+  "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
