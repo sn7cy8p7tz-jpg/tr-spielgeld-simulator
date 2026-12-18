@@ -12984,8 +12984,8 @@
    "stop": 171.09,
    "target": 176.41,
    "risk_eur": 39.17,
-   "status": "open",
-   "last_bid": 171.7,
+   "status": "closed",
+   "last_bid": 171.08,
    "last_time": "",
    "stop_usd": 182.34,
    "target_usd": 188.01,
@@ -13013,19 +13013,30 @@
     "500 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 3.77
+     "risk": 3.77,
+     "pnl": -3.78,
+     "r": -1.0
     },
     "5.000 EUR": {
      "in": true,
      "qty": 10,
-     "risk": 19.7
+     "risk": 19.7,
+     "pnl": -19.8,
+     "r": -1.01
     },
     "10.000 EUR": {
      "in": true,
      "qty": 20,
-     "risk": 37.4
+     "risk": 37.4,
+     "pnl": -37.6,
+     "r": -1.01
     }
-   }
+   },
+   "exit": 171.08,
+   "exit_reason": "Stop",
+   "exit_time": "21:51:40",
+   "pnl": -39.38,
+   "r": -1.01
   },
   {
    "id": "20261218-AFRM",
@@ -13124,7 +13135,7 @@
    "target": 477.74,
    "risk_eur": 49.55,
    "status": "open",
-   "last_bid": 461.05,
+   "last_bid": 459.1,
    "last_time": "",
    "stop_usd": 458.51,
    "target_usd": 509.18,
@@ -13190,7 +13201,7 @@
    "target": 104.39,
    "risk_eur": 26.84,
    "status": "open",
-   "last_bid": 103.64,
+   "last_bid": 103.44,
    "last_time": "",
    "stop_usd": 109.31,
    "target_usd": 111.53,
@@ -13258,7 +13269,7 @@
    "target": 125.78,
    "risk_eur": 49.84,
    "status": "open",
-   "last_bid": 122.38,
+   "last_bid": 122.5,
    "last_time": "",
    "stop_usd": 127.57,
    "target_usd": 134.23,
@@ -13325,7 +13336,7 @@
    "target": 77.41,
    "risk_eur": 38.26,
    "status": "open",
-   "last_bid": 76.54,
+   "last_bid": 76.27,
    "last_time": "",
    "stop_usd": 80.09,
    "target_usd": 82.46,
@@ -13454,7 +13465,7 @@
    "target": 141.9,
    "risk_eur": 34.5,
    "status": "open",
-   "last_bid": 138.8,
+   "last_bid": 139.6,
    "last_time": "",
    "stop_usd": 147.02,
    "target_usd": 151.01,
@@ -13583,7 +13594,7 @@
    "target": 84.15,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 80.24,
+   "last_bid": 80.06,
    "last_time": "",
    "stop_usd": 83.44,
    "target_usd": 89.71,
@@ -13721,7 +13732,7 @@
    "target": 619.17,
    "risk_eur": 23.48,
    "status": "open",
-   "last_bid": 612.0,
+   "last_bid": 612.6,
    "last_time": "",
    "stop_usd": 650.13,
    "target_usd": 661.62,
@@ -13855,7 +13866,7 @@
    "target": 18.6,
    "risk_eur": 49.78,
    "status": "open",
-   "last_bid": 18.348,
+   "last_bid": 18.354,
    "last_time": "",
    "stop_usd": 18.68,
    "target_usd": 19.85,
@@ -13900,6 +13911,7 @@
   }
  ],
  "log": [
+  "18.12. 21:51:40  VERKAUF 21 ABNB zu 171.08 EUR (Stop): -39.38 EUR nach Gebuehren",
   "18.12. 21:31:33  Scan 15:30 NY: 82 Ausbrueche bisher, 0 neu",
   "18.12. 21:26:24  Scan 15:25 NY: 80 Ausbrueche bisher, 0 neu",
   "18.12. 21:21:49  Scan 15:20 NY: 83 Ausbrueche bisher, 1 neu",
@@ -14098,8 +14110,7 @@
   "17.12. 16:30:37  Kurs AMD nicht lesbar: could not convert string to float: '-'",
   "17.12. 16:29:26  Kurs AMD nicht lesbar: could not convert string to float: '-'",
   "17.12. 16:28:50  Kurs AMD nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:27:39  Kurs AMD nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:27:07  Kurs AVGO nicht lesbar: could not convert string to float: '-'"
+  "17.12. 16:27:39  Kurs AMD nicht lesbar: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -14470,7 +14481,7 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-18 15:46:11",
+ "clock_ny": "2026-12-18 15:51:40",
  "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
  "last_scan": {
   "at": "15:30",
