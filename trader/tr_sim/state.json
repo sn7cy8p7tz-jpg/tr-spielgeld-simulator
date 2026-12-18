@@ -12906,8 +12906,8 @@
    "stop": 11.33,
    "target": 11.87,
    "risk_eur": 49.87,
-   "status": "open",
-   "last_bid": 11.402,
+   "status": "closed",
+   "last_bid": 11.324,
    "last_time": "",
    "stop_usd": 12.07,
    "target_usd": 12.64,
@@ -12940,19 +12940,30 @@
     "500 EUR": {
      "in": true,
      "qty": 10,
-     "risk": 3.82
+     "risk": 3.82,
+     "pnl": -3.88,
+     "r": -1.02
     },
     "5.000 EUR": {
      "in": true,
      "qty": 245,
-     "risk": 46.59
+     "risk": 46.59,
+     "pnl": -48.06,
+     "r": -1.03
     },
     "10.000 EUR": {
      "in": true,
      "qty": 508,
-     "risk": 94.46
+     "risk": 94.46,
+     "pnl": -97.5,
+     "r": -1.03
     }
-   }
+   },
+   "exit": 11.324,
+   "exit_reason": "Stop",
+   "exit_time": "16:18:10",
+   "pnl": -51.44,
+   "r": -1.03
   },
   {
    "id": "20261218-ABNB",
@@ -12974,7 +12985,7 @@
    "target": 176.41,
    "risk_eur": 39.17,
    "status": "open",
-   "last_bid": 172.04,
+   "last_bid": 172.14,
    "last_time": "",
    "stop_usd": 182.34,
    "target_usd": 188.01,
@@ -13036,7 +13047,7 @@
    "target": 67.53,
    "risk_eur": 49.94,
    "status": "open",
-   "last_bid": 65.16,
+   "last_bid": 64.99,
    "last_time": "",
    "stop_usd": 68.97,
    "target_usd": 71.97,
@@ -13102,7 +13113,7 @@
    "target": 477.74,
    "risk_eur": 49.55,
    "status": "open",
-   "last_bid": 447.95,
+   "last_bid": 447.45,
    "last_time": "",
    "stop_usd": 458.51,
    "target_usd": 509.18,
@@ -13168,7 +13179,7 @@
    "target": 104.39,
    "risk_eur": 26.84,
    "status": "open",
-   "last_bid": 102.9,
+   "last_bid": 102.82,
    "last_time": "",
    "stop_usd": 109.31,
    "target_usd": 111.53,
@@ -13236,7 +13247,7 @@
    "target": 125.78,
    "risk_eur": 49.84,
    "status": "open",
-   "last_bid": 121.36,
+   "last_bid": 121.66,
    "last_time": "",
    "stop_usd": 127.57,
    "target_usd": 134.23,
@@ -13303,7 +13314,7 @@
    "target": 77.41,
    "risk_eur": 38.26,
    "status": "open",
-   "last_bid": 75.45,
+   "last_bid": 75.31,
    "last_time": "",
    "stop_usd": 80.09,
    "target_usd": 82.46,
@@ -13365,7 +13376,7 @@
    "target": 120.7,
    "risk_eur": 24.63,
    "status": "open",
-   "last_bid": 119.98,
+   "last_bid": 120.14,
    "last_time": "",
    "stop_usd": 126.29,
    "target_usd": 128.63,
@@ -13427,7 +13438,7 @@
    "target": 141.9,
    "risk_eur": 34.5,
    "status": "open",
-   "last_bid": 139.2,
+   "last_bid": 139.0,
    "last_time": "",
    "stop_usd": 147.02,
    "target_usd": 151.01,
@@ -13556,7 +13567,7 @@
    "target": 84.15,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 79.51,
+   "last_bid": 79.23,
    "last_time": "",
    "stop_usd": 83.44,
    "target_usd": 89.71,
@@ -13621,8 +13632,8 @@
    "stop": 257.82,
    "target": 262.12,
    "risk_eur": 22.02,
-   "status": "open",
-   "last_bid": 261.05,
+   "status": "closed",
+   "last_bid": 262.2,
    "last_time": "",
    "stop_usd": 275.25,
    "target_usd": 279.84,
@@ -13667,7 +13678,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 262.2,
+   "exit_reason": "Ziel",
+   "exit_time": "16:15:46",
+   "pnl": 39.3,
+   "r": 1.78
   },
   {
    "id": "20261218-MA",
@@ -13823,7 +13839,7 @@
    "target": 18.6,
    "risk_eur": 49.78,
    "status": "open",
-   "last_bid": 18.094,
+   "last_bid": 18.138,
    "last_time": "",
    "stop_usd": 18.68,
    "target_usd": 19.85,
@@ -13868,6 +13884,9 @@
   }
  ],
  "log": [
+  "18.12. 16:18:10  VERKAUF 263 AAL zu 11.32 EUR (Stop): -51.44 EUR nach Gebuehren",
+  "18.12. 16:16:37  Scan 10:15 NY: 64 Ausbrueche bisher, 17 neu",
+  "18.12. 16:15:46  VERKAUF 14 IBM zu 262.20 EUR (Ziel): +39.30 EUR nach Gebuehren",
   "18.12. 16:11:25  Scan 10:10 NY: 56 Ausbrueche bisher, 16 neu",
   "18.12. 16:08:09  Kurs IBM nicht lesbar: could not convert string to float: '-'",
   "18.12. 16:06:56  Scan 10:05 NY: 47 Ausbrueche bisher, 7 neu",
@@ -14064,10 +14083,7 @@
   "16.12. 21:26:02  Scan 15:25 NY: 55 Ausbrueche bisher, 2 neu",
   "16.12. 21:21:14  Scan 15:20 NY: 54 Ausbrueche bisher, 1 neu",
   "16.12. 21:16:04  Scan 15:15 NY: 53 Ausbrueche bisher, 0 neu",
-  "16.12. 21:11:16  Scan 15:10 NY: 55 Ausbrueche bisher, 1 neu",
-  "16.12. 21:06:03  Scan 15:05 NY: 56 Ausbrueche bisher, 1 neu",
-  "16.12. 21:01:14  Scan 15:00 NY: 55 Ausbrueche bisher, 0 neu",
-  "16.12. 20:56:03  Scan 14:55 NY: 56 Ausbrueche bisher, 0 neu"
+  "16.12. 21:11:16  Scan 15:10 NY: 55 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -14438,12 +14454,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-18 10:14:17",
+ "clock_ny": "2026-12-18 10:19:20",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:10",
-  "hits": 56,
-  "fresh": 16,
+  "at": "10:15",
+  "hits": 64,
+  "fresh": 17,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
