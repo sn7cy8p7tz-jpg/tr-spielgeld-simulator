@@ -12985,7 +12985,7 @@
    "target": 176.41,
    "risk_eur": 39.17,
    "status": "open",
-   "last_bid": 172.02,
+   "last_bid": 171.78,
    "last_time": "",
    "stop_usd": 182.34,
    "target_usd": 188.01,
@@ -13124,7 +13124,7 @@
    "target": 477.74,
    "risk_eur": 49.55,
    "status": "open",
-   "last_bid": 449.55,
+   "last_bid": 450.65,
    "last_time": "",
    "stop_usd": 458.51,
    "target_usd": 509.18,
@@ -13190,7 +13190,7 @@
    "target": 104.39,
    "risk_eur": 26.84,
    "status": "open",
-   "last_bid": 103.42,
+   "last_bid": 103.3,
    "last_time": "",
    "stop_usd": 109.31,
    "target_usd": 111.53,
@@ -13325,7 +13325,7 @@
    "target": 77.41,
    "risk_eur": 38.26,
    "status": "open",
-   "last_bid": 76.45,
+   "last_bid": 76.44,
    "last_time": "",
    "stop_usd": 80.09,
    "target_usd": 82.46,
@@ -13583,7 +13583,7 @@
    "target": 84.15,
    "risk_eur": 49.04,
    "status": "open",
-   "last_bid": 79.65,
+   "last_bid": 79.54,
    "last_time": "",
    "stop_usd": 83.44,
    "target_usd": 89.71,
@@ -13855,7 +13855,7 @@
    "target": 18.6,
    "risk_eur": 49.78,
    "status": "open",
-   "last_bid": 18.122,
+   "last_bid": 18.182,
    "last_time": "",
    "stop_usd": 18.68,
    "target_usd": 19.85,
@@ -13900,6 +13900,7 @@
   }
  ],
  "log": [
+  "18.12. 19:11:35  Scan 13:10 NY: 84 Ausbrueche bisher, 1 neu",
   "18.12. 19:06:58  Scan 13:05 NY: 92 Ausbrueche bisher, 1 neu",
   "18.12. 19:01:12  Scan 13:00 NY: 50 Ausbrueche bisher, 0 neu",
   "18.12. 18:56:54  Scan 12:55 NY: 91 Ausbrueche bisher, 0 neu",
@@ -14098,8 +14099,7 @@
   "17.12. 16:04:47  Kurs AVGO nicht lesbar: could not convert string to float: '-'",
   "17.12. 16:04:45  Kurs AMD nicht lesbar: could not convert string to float: '-'",
   "17.12. 16:04:17  VERKAUF 20 CVX zu 182.46 EUR (Stop): -20.40 EUR nach Gebuehren",
-  "17.12. 16:02:53  Kurs AMD nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:01:56  Scan 10:00 NY: 57 Ausbrueche bisher, 25 neu"
+  "17.12. 16:02:53  Kurs AMD nicht lesbar: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -14470,11 +14470,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-18 13:05:51",
+ "clock_ny": "2026-12-18 13:11:55",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:05",
-  "hits": 92,
+  "at": "13:10",
+  "hits": 84,
   "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
