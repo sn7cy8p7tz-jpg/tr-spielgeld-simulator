@@ -14049,7 +14049,7 @@
    "stop": 536.55,
    "target": 545.7,
    "risk_eur": 20.3,
-   "status": "open",
+   "status": "closed",
    "last_bid": 541.6,
    "last_time": "",
    "stop_usd": 575.0,
@@ -14086,14 +14086,23 @@
     "5.000 EUR": {
      "in": true,
      "qty": 2,
-     "risk": 8.1
+     "risk": 8.1,
+     "pnl": 2.0,
+     "r": 0.25
     },
     "10.000 EUR": {
      "in": true,
      "qty": 4,
-     "risk": 14.2
+     "risk": 14.2,
+     "pnl": 6.0,
+     "r": 0.42
     }
-   }
+   },
+   "exit": 541.6,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:08",
+   "pnl": 10.0,
+   "r": 0.49
   },
   {
    "id": "20261221-COP",
@@ -14114,8 +14123,8 @@
    "stop": 122.02,
    "target": 124.91,
    "risk_eur": 30.8,
-   "status": "open",
-   "last_bid": 124.04,
+   "status": "closed",
+   "last_bid": 123.92,
    "last_time": "",
    "stop_usd": 130.43,
    "target_usd": 133.52,
@@ -14145,7 +14154,9 @@
     "500 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 2.96
+     "risk": 2.96,
+     "pnl": -1.06,
+     "r": -0.36
     },
     "5.000 EUR": {
      "in": false,
@@ -14154,9 +14165,16 @@
     "10.000 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 2.96
+     "risk": 2.96,
+     "pnl": -1.06,
+     "r": -0.36
     }
-   }
+   },
+   "exit": 123.92,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:09",
+   "pnl": 26.2,
+   "r": 0.85
   },
   {
    "id": "20261221-CVX",
@@ -14177,8 +14195,8 @@
    "stop": 187.88,
    "target": 191.13,
    "risk_eur": 22.52,
-   "status": "open",
-   "last_bid": 190.88,
+   "status": "closed",
+   "last_bid": 190.86,
    "last_time": "",
    "stop_usd": 201.11,
    "target_usd": 204.59,
@@ -14220,7 +14238,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 190.86,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:11",
+   "pnl": 34.1,
+   "r": 1.51
   },
   {
    "id": "20261221-GE",
@@ -14241,8 +14264,8 @@
    "stop": 320.68,
    "target": 332.29,
    "risk_eur": 44.57,
-   "status": "open",
-   "last_bid": 325.75,
+   "status": "closed",
+   "last_bid": 325.95,
    "last_time": "",
    "stop_usd": 343.12,
    "target_usd": 355.54,
@@ -14279,7 +14302,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 325.95,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:13",
+   "pnl": 13.4,
+   "r": 0.3
   },
   {
    "id": "20261221-HAL",
@@ -14300,8 +14328,8 @@
    "stop": 27.79,
    "target": 28.46,
    "risk_eur": 31.26,
-   "status": "open",
-   "last_bid": 28.15,
+   "status": "closed",
+   "last_bid": 28.13,
    "last_time": "",
    "stop_usd": 29.74,
    "target_usd": 30.46,
@@ -14335,13 +14363,20 @@
     "5.000 EUR": {
      "in": true,
      "qty": 4,
-     "risk": 2.88
+     "risk": 2.88,
+     "pnl": -1.52,
+     "r": -0.53
     },
     "10.000 EUR": {
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 28.13,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:14",
+   "pnl": 13.96,
+   "r": 0.45
   },
   {
    "id": "20261221-LMT",
@@ -14432,8 +14467,8 @@
    "stop": 47.06,
    "target": 47.96,
    "risk_eur": 25.7,
-   "status": "open",
-   "last_bid": 47.665,
+   "status": "closed",
+   "last_bid": 47.615,
    "last_time": "",
    "stop_usd": 50.35,
    "target_usd": 51.31,
@@ -14475,7 +14510,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 47.615,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:16",
+   "pnl": 18.15,
+   "r": 0.71
   },
   {
    "id": "20261221-RTX",
@@ -14496,8 +14536,8 @@
    "stop": 189.33,
    "target": 194.8,
    "risk_eur": 36.58,
-   "status": "open",
-   "last_bid": 192.45,
+   "status": "closed",
+   "last_bid": 192.5,
    "last_time": "",
    "stop_usd": 202.37,
    "target_usd": 208.22,
@@ -14534,7 +14574,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 192.5,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:18",
+   "pnl": 23.65,
+   "r": 0.65
   },
   {
    "id": "20261221-F",
@@ -14693,8 +14738,8 @@
    "stop": 126.29,
    "target": 127.89,
    "risk_eur": 17.37,
-   "status": "open",
-   "last_bid": 127.46,
+   "status": "closed",
+   "last_bid": 127.44,
    "last_time": "",
    "stop_usd": 135.16,
    "target_usd": 136.87,
@@ -14741,7 +14786,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 127.44,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:19",
+   "pnl": 15.98,
+   "r": 0.92
   },
   {
    "id": "20261221-NFLX",
@@ -14762,8 +14812,8 @@
    "stop": 57.96,
    "target": 60.48,
    "risk_eur": 49.88,
-   "status": "open",
-   "last_bid": 58.95,
+   "status": "closed",
+   "last_bid": 58.97,
    "last_time": "",
    "stop_usd": 61.95,
    "target_usd": 64.65,
@@ -14806,7 +14856,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 58.97,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:21",
+   "pnl": 7.69,
+   "r": 0.15
   },
   {
    "id": "20261221-SNAP",
@@ -14827,7 +14882,7 @@
    "stop": 5.35,
    "target": 5.69,
    "risk_eur": 49.96,
-   "status": "open",
+   "status": "closed",
    "last_bid": 5.44,
    "last_time": "",
    "stop_usd": 5.7,
@@ -14865,7 +14920,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 5.44,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:23",
+   "pnl": -10.72,
+   "r": -0.21
   },
   {
    "id": "20261221-RBLX",
@@ -14886,7 +14946,7 @@
    "stop": 70.28,
    "target": 76.94,
    "risk_eur": 48.62,
-   "status": "open",
+   "status": "closed",
    "last_bid": 73.0,
    "last_time": "",
    "stop_usd": 75.0,
@@ -14926,10 +14986,26 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 73.0,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:24",
+   "pnl": 8.5,
+   "r": 0.17
   }
  ],
  "log": [
+  "21.12. 21:55:24  VERKAUF 21 RBLX zu 73.00 EUR (Glattstellen 15:55 NY): +8.50 EUR nach Gebuehren",
+  "21.12. 21:55:23  VERKAUF 436 SNAP zu 5.44 EUR (Glattstellen 15:55 NY): -10.72 EUR nach Gebuehren",
+  "21.12. 21:55:21  VERKAUF 57 NFLX zu 58.97 EUR (Glattstellen 15:55 NY): +7.69 EUR nach Gebuehren",
+  "21.12. 21:55:19  VERKAUF 29 MRK zu 127.44 EUR (Glattstellen 15:55 NY): +15.98 EUR nach Gebuehren",
+  "21.12. 21:55:18  VERKAUF 19 RTX zu 192.50 EUR (Glattstellen 15:55 NY): +23.65 EUR nach Gebuehren",
+  "21.12. 21:55:16  VERKAUF 79 OXY zu 47.62 EUR (Glattstellen 15:55 NY): +18.15 EUR nach Gebuehren",
+  "21.12. 21:55:14  VERKAUF 133 HAL zu 28.13 EUR (Glattstellen 15:55 NY): +13.96 EUR nach Gebuehren",
+  "21.12. 21:55:13  VERKAUF 11 GE zu 325.95 EUR (Glattstellen 15:55 NY): +13.40 EUR nach Gebuehren",
+  "21.12. 21:55:11  VERKAUF 19 CVX zu 190.86 EUR (Glattstellen 15:55 NY): +34.10 EUR nach Gebuehren",
+  "21.12. 21:55:09  VERKAUF 30 COP zu 123.92 EUR (Glattstellen 15:55 NY): +26.20 EUR nach Gebuehren",
+  "21.12. 21:55:08  VERKAUF 6 CAT zu 541.60 EUR (Glattstellen 15:55 NY): +10.00 EUR nach Gebuehren",
   "21.12. 21:52:43  VERKAUF 328 F zu 11.70 EUR (Ziel): +93.12 EUR nach Gebuehren",
   "21.12. 21:31:11  Scan 15:30 NY: 41 Ausbrueche bisher, 0 neu",
   "21.12. 21:26:46  Scan 15:25 NY: 41 Ausbrueche bisher, 0 neu",
@@ -15118,18 +15194,7 @@
   "18.12. 15:52:12  KAUF 132 NCLH zu 17.87 EUR (Brief), Stop 17.51, Ziel 18.60, Risiko 49.78 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 6 % / Stop 27 %, Ø +0.09 R",
   "18.12. 15:52:08  KAUF 8 MSFT zu 418.85 EUR (Brief), Stop 416.39, Ziel 423.76, Risiko 21.68 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 22 % / Stop 71 %, Ø -0.23 R",
   "18.12. 15:52:04  KAUF 6 MA zu 612.00 EUR (Brief), Stop 608.42, Ziel 619.17, Risiko 23.48 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 20 % / Stop 48 %, Ø +0.07 R",
-  "18.12. 15:52:01  LI uebersprungen: Stop zu eng fuer den Spread (0.08 EUR Risiko, 0.05 EUR Spread)",
-  "18.12. 15:51:59  KAUF 14 IBM zu 259.25 EUR (Brief), Stop 257.82, Ziel 262.12, Risiko 22.02 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 33 % / Stop 65 %, Ø +0.01 R",
-  "18.12. 15:51:56  KAUF 24 GM zu 80.23 EUR (Brief), Stop 78.27, Ziel 84.15, Risiko 49.04 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 0 % / Stop 11 %, Ø -0.02 R",
-  "18.12. 15:51:52  KAUF 11 GE zu 313.35 EUR (Brief), Stop 311.03, Ziel 317.99, Risiko 27.52 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 29 % / Stop 58 %, Ø +0.07 R",
-  "18.12. 15:51:48  KAUF 26 FSLR zu 139.40 EUR (Brief), Stop 138.15, Ziel 141.90, Risiko 34.50 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 25 % / Stop 74 %, Ø -0.24 R",
-  "18.12. 15:51:45  F uebersprungen: Stop zu eng fuer den Spread (0.06 EUR Risiko, 0.04 EUR Spread)",
-  "18.12. 15:51:43  KAUF 31 DIS zu 119.24 EUR (Brief), Stop 118.51, Ziel 120.70, Risiko 24.63 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 54 %, Ø +0.06 R",
-  "18.12. 15:51:39  DE uebersprungen: Stop zu eng fuer den Spread (3.46 EUR Risiko, 2.20 EUR Spread)",
-  "18.12. 15:51:38  KAUF 49 DAL zu 75.93 EUR (Brief), Stop 75.19, Ziel 77.41, Risiko 38.26 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 18 % / Stop 59 %, Ø -0.11 R",
-  "18.12. 15:51:34  KAUF 23 CSCO zu 121.62 EUR (Brief), Stop 119.54, Ziel 125.78, Risiko 49.84 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 3 % / Stop 26 %, Ø +0.00 R",
-  "18.12. 15:51:30  KAUF 36 C zu 103.00 EUR (Brief), Stop 102.31, Ziel 104.39, Risiko 26.84 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 20 % / Stop 70 %, Ø -0.26 R",
-  "18.12. 15:51:26  KAUF 3 APP zu 446.05 EUR (Brief), Stop 430.20, Ziel 477.74, Risiko 49.55 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 2 % / Stop 20 %, Ø -0.05 R"
+  "18.12. 15:52:01  LI uebersprungen: Stop zu eng fuer den Spread (0.08 EUR Risiko, 0.05 EUR Spread)"
  ],
  "rejected": [
   {
@@ -15548,7 +15613,7 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-21 15:53:48",
+ "clock_ny": "2026-12-21 15:59:25",
  "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
  "last_scan": {
   "at": "15:30",
