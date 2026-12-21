@@ -14521,8 +14521,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-21 09:25:39",
- "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
+ "clock_ny": "2026-12-21 09:30:40",
+ "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
  "last_scan": {
   "at": "15:30",
   "hits": 82,
@@ -14719,8 +14719,8 @@
    "pf": 0.37
   }
  },
- "now_de": "21.12.2026 15:25:59",
- "now_ny": "09:25:59",
+ "now_de": "21.12.2026 15:31:00",
+ "now_ny": "09:31:00",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
