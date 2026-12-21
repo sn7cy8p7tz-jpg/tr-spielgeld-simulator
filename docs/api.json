@@ -14050,7 +14050,7 @@
    "target": 545.7,
    "risk_eur": 20.3,
    "status": "open",
-   "last_bid": 540.4,
+   "last_bid": 540.2,
    "last_time": "",
    "stop_usd": 575.0,
    "target_usd": 584.81,
@@ -14115,7 +14115,7 @@
    "target": 124.91,
    "risk_eur": 30.8,
    "status": "open",
-   "last_bid": 123.2,
+   "last_bid": 123.26,
    "last_time": "",
    "stop_usd": 130.43,
    "target_usd": 133.52,
@@ -14242,7 +14242,7 @@
    "target": 332.29,
    "risk_eur": 44.57,
    "status": "open",
-   "last_bid": 323.8,
+   "last_bid": 323.7,
    "last_time": "",
    "stop_usd": 343.12,
    "target_usd": 355.54,
@@ -14433,7 +14433,7 @@
    "target": 47.96,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 47.575,
+   "last_bid": 47.59,
    "last_time": "",
    "stop_usd": 50.35,
    "target_usd": 51.31,
@@ -14556,7 +14556,7 @@
    "target": 11.69,
    "risk_eur": 49.56,
    "status": "open",
-   "last_bid": 11.48,
+   "last_bid": 11.5,
    "last_time": "",
    "stop_usd": 12.04,
    "target_usd": 12.49,
@@ -14689,7 +14689,7 @@
    "target": 127.89,
    "risk_eur": 17.37,
    "status": "open",
-   "last_bid": 126.84,
+   "last_bid": 126.96,
    "last_time": "",
    "stop_usd": 135.16,
    "target_usd": 136.87,
@@ -14758,7 +14758,7 @@
    "target": 60.48,
    "risk_eur": 49.88,
    "status": "open",
-   "last_bid": 58.74,
+   "last_bid": 58.72,
    "last_time": "",
    "stop_usd": 61.95,
    "target_usd": 64.65,
@@ -14925,6 +14925,7 @@
   }
  ],
  "log": [
+  "21.12. 19:21:47  Scan 13:20 NY: 50 Ausbrueche bisher, 1 neu",
   "21.12. 19:16:36  Scan 13:15 NY: 50 Ausbrueche bisher, 2 neu",
   "21.12. 19:11:21  Scan 13:10 NY: 47 Ausbrueche bisher, 2 neu",
   "21.12. 19:06:47  Scan 13:05 NY: 48 Ausbrueche bisher, 1 neu",
@@ -15123,8 +15124,7 @@
   "17.12. 20:56:30  Scan 14:55 NY: 79 Ausbrueche bisher, 0 neu",
   "17.12. 20:53:13  VERKAUF 165 DKNG zu 15.70 EUR (Ziel): +97.00 EUR nach Gebuehren",
   "17.12. 20:51:38  Scan 14:50 NY: 80 Ausbrueche bisher, 1 neu",
-  "17.12. 20:48:51  Scan 14:45 NY: 80 Ausbrueche bisher, 0 neu",
-  "17.12. 20:48:00  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar."
+  "17.12. 20:48:51  Scan 14:45 NY: 80 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -15543,12 +15543,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-21 13:18:17",
+ "clock_ny": "2026-12-21 13:23:27",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:15",
+  "at": "13:20",
   "hits": 50,
-  "fresh": 2,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -15600,8 +15600,8 @@
    "realized": -113.9,
    "cash": 262.12,
    "invested": 123.98,
-   "equity": 384.32,
-   "return_pct": -23.14,
+   "equity": 384.38,
+   "return_pct": -23.12,
    "risk_eur": 3.86,
    "open": 1,
    "cfg": {
@@ -15630,8 +15630,8 @@
    "realized": -365.77,
    "cash": 3440.99,
    "invested": 1193.24,
-   "equity": 4631.87,
-   "return_pct": -7.36,
+   "equity": 4631.47,
+   "return_pct": -7.37,
    "risk_eur": 46.34,
    "open": 2,
    "cfg": {
@@ -15660,7 +15660,7 @@
    "realized": -605.95,
    "cash": 7110.67,
    "invested": 2283.38,
-   "equity": 9393.47,
+   "equity": 9392.73,
    "return_pct": -6.07,
    "risk_eur": 93.94,
    "open": 2,
@@ -15741,8 +15741,8 @@
    "pf": 0.4
   }
  },
- "now_de": "21.12.2026 19:18:57",
- "now_ny": "13:18:57",
+ "now_de": "21.12.2026 19:24:07",
+ "now_ny": "13:24:07",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
