@@ -14115,7 +14115,7 @@
    "target": 124.91,
    "risk_eur": 30.8,
    "status": "open",
-   "last_bid": 122.84,
+   "last_bid": 122.8,
    "last_time": "",
    "stop_usd": 130.43,
    "target_usd": 133.52,
@@ -14178,7 +14178,7 @@
    "target": 191.13,
    "risk_eur": 22.52,
    "status": "open",
-   "last_bid": 189.88,
+   "last_bid": 189.9,
    "last_time": "",
    "stop_usd": 201.11,
    "target_usd": 204.59,
@@ -14242,7 +14242,7 @@
    "target": 332.29,
    "risk_eur": 44.57,
    "status": "open",
-   "last_bid": 325.2,
+   "last_bid": 324.65,
    "last_time": "",
    "stop_usd": 343.12,
    "target_usd": 355.54,
@@ -14301,7 +14301,7 @@
    "target": 28.46,
    "risk_eur": 31.26,
    "status": "open",
-   "last_bid": 28.05,
+   "last_bid": 28.03,
    "last_time": "",
    "stop_usd": 29.74,
    "target_usd": 30.46,
@@ -14433,7 +14433,7 @@
    "target": 47.96,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 47.49,
+   "last_bid": 47.51,
    "last_time": "",
    "stop_usd": 50.35,
    "target_usd": 51.31,
@@ -14497,7 +14497,7 @@
    "target": 194.8,
    "risk_eur": 36.58,
    "status": "open",
-   "last_bid": 191.4,
+   "last_bid": 191.3,
    "last_time": "",
    "stop_usd": 202.37,
    "target_usd": 208.22,
@@ -14689,7 +14689,7 @@
    "target": 127.89,
    "risk_eur": 17.37,
    "status": "open",
-   "last_bid": 126.92,
+   "last_bid": 126.86,
    "last_time": "",
    "stop_usd": 135.16,
    "target_usd": 136.87,
@@ -14758,7 +14758,7 @@
    "target": 60.48,
    "risk_eur": 49.88,
    "status": "open",
-   "last_bid": 58.89,
+   "last_bid": 58.77,
    "last_time": "",
    "stop_usd": 61.95,
    "target_usd": 64.65,
@@ -14882,7 +14882,7 @@
    "target": 76.94,
    "risk_eur": 48.62,
    "status": "open",
-   "last_bid": 74.0,
+   "last_bid": 73.5,
    "last_time": "",
    "stop_usd": 75.0,
    "target_usd": 82.11,
@@ -14925,6 +14925,7 @@
   }
  ],
  "log": [
+  "21.12. 18:51:18  Scan 12:50 NY: 51 Ausbrueche bisher, 2 neu",
   "21.12. 18:46:48  Scan 12:45 NY: 50 Ausbrueche bisher, 1 neu",
   "21.12. 18:41:35  Scan 12:40 NY: 49 Ausbrueche bisher, 0 neu",
   "21.12. 18:37:36  VERKAUF 45 GM zu 83.47 EUR (Ziel): +58.75 EUR nach Gebuehren",
@@ -15123,8 +15124,7 @@
   "17.12. 20:21:16  Scan 14:20 NY: 81 Ausbrueche bisher, 0 neu",
   "17.12. 20:15:59  Scan 14:15 NY: 35 Ausbrueche bisher, 0 neu",
   "17.12. 20:11:36  Scan 14:10 NY: 81 Ausbrueche bisher, 0 neu",
-  "17.12. 20:06:21  Scan 14:05 NY: 81 Ausbrueche bisher, 0 neu",
-  "17.12. 20:01:05  Scan 14:00 NY: 61 Ausbrueche bisher, 0 neu"
+  "17.12. 20:06:21  Scan 14:05 NY: 81 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -15543,12 +15543,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-21 12:47:08",
+ "clock_ny": "2026-12-21 12:52:18",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:45",
-  "hits": 50,
-  "fresh": 1,
+  "at": "12:50",
+  "hits": 51,
+  "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
