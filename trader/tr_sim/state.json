@@ -14178,7 +14178,7 @@
    "target": 191.13,
    "risk_eur": 22.52,
    "status": "open",
-   "last_bid": 190.36,
+   "last_bid": 190.34,
    "last_time": "",
    "stop_usd": 201.11,
    "target_usd": 204.59,
@@ -14242,7 +14242,7 @@
    "target": 332.29,
    "risk_eur": 44.57,
    "status": "open",
-   "last_bid": 323.7,
+   "last_bid": 324.0,
    "last_time": "",
    "stop_usd": 343.12,
    "target_usd": 355.54,
@@ -14301,7 +14301,7 @@
    "target": 28.46,
    "risk_eur": 31.26,
    "status": "open",
-   "last_bid": 28.01,
+   "last_bid": 28.04,
    "last_time": "",
    "stop_usd": 29.74,
    "target_usd": 30.46,
@@ -14433,7 +14433,7 @@
    "target": 47.96,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 47.635,
+   "last_bid": 47.655,
    "last_time": "",
    "stop_usd": 50.35,
    "target_usd": 51.31,
@@ -14497,7 +14497,7 @@
    "target": 194.8,
    "risk_eur": 36.58,
    "status": "open",
-   "last_bid": 190.75,
+   "last_bid": 190.95,
    "last_time": "",
    "stop_usd": 202.37,
    "target_usd": 208.22,
@@ -14556,7 +14556,7 @@
    "target": 11.69,
    "risk_eur": 49.56,
    "status": "open",
-   "last_bid": 11.475,
+   "last_bid": 11.465,
    "last_time": "",
    "stop_usd": 12.04,
    "target_usd": 12.49,
@@ -14689,7 +14689,7 @@
    "target": 127.89,
    "risk_eur": 17.37,
    "status": "open",
-   "last_bid": 126.84,
+   "last_bid": 126.86,
    "last_time": "",
    "stop_usd": 135.16,
    "target_usd": 136.87,
@@ -14758,7 +14758,7 @@
    "target": 60.48,
    "risk_eur": 49.88,
    "status": "open",
-   "last_bid": 58.75,
+   "last_bid": 58.78,
    "last_time": "",
    "stop_usd": 61.95,
    "target_usd": 64.65,
@@ -14925,6 +14925,7 @@
   }
  ],
  "log": [
+  "21.12. 19:46:19  Scan 13:45 NY: 49 Ausbrueche bisher, 2 neu",
   "21.12. 19:41:51  Scan 13:40 NY: 47 Ausbrueche bisher, 0 neu",
   "21.12. 19:36:36  Scan 13:35 NY: 48 Ausbrueche bisher, 0 neu",
   "21.12. 19:31:27  Scan 13:30 NY: 49 Ausbrueche bisher, 0 neu",
@@ -15123,8 +15124,7 @@
   "17.12. 21:16:39  Scan 15:15 NY: 80 Ausbrueche bisher, 1 neu",
   "17.12. 21:11:51  VERKAUF 7 AMD zu 468.85 EUR (Ziel): +91.45 EUR nach Gebuehren",
   "17.12. 21:11:30  Scan 15:10 NY: 81 Ausbrueche bisher, 1 neu",
-  "17.12. 21:06:38  Scan 15:05 NY: 78 Ausbrueche bisher, 0 neu",
-  "17.12. 21:01:18  Scan 15:00 NY: 78 Ausbrueche bisher, 0 neu"
+  "17.12. 21:06:38  Scan 15:05 NY: 78 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -15543,12 +15543,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-21 13:44:12",
+ "clock_ny": "2026-12-21 13:49:22",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:40",
-  "hits": 47,
-  "fresh": 0,
+  "at": "13:45",
+  "hits": 49,
+  "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
