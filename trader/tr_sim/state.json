@@ -13948,9 +13948,591 @@
    "exit_time": "15:00:53",
    "pnl": 19.65,
    "r": 0.39
+  },
+  {
+   "id": "20261221-BMY",
+   "day": "2026-12-21",
+   "symbol": "BMY",
+   "name": "BRISTOL-MYERS SQUIBBDL-10",
+   "isin": "US1101221083",
+   "ls_id": 45476,
+   "link": "/de/aktie/bristol-meyers-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 55.15,
+   "or_high": 55.07,
+   "or_low": 54.55,
+   "qty": 72,
+   "entry": 51.48,
+   "entry_time": "15:50:44",
+   "spread_entry": 0.14,
+   "stop": 51.16,
+   "target": 52.11,
+   "risk_eur": 25.04,
+   "status": "open",
+   "last_bid": 51.34,
+   "last_time": "",
+   "stop_usd": 54.81,
+   "target_usd": 55.83,
+   "forecast": {
+    "p_target": 0.2681,
+    "p_stop": 0.6474,
+    "p_neither": 0.0845,
+    "avg_r": -0.067,
+    "hist_triggered": 31,
+    "hist_target": 6,
+    "hist_stop": 15,
+    "hist_avg_r": 0.103,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 29 % (target first 26.8 % vs stop first 64.7 %)."
+   },
+   "news": {
+    "count": 5,
+    "tags": [
+     "capital",
+     "earnings",
+     "regulatory"
+    ],
+    "top": [
+     "US Orphan Cancer Drug Market Opportunity Exceeds $100 Billion as More Than 400 Pipeline Candidates Advance, Profiling Bristol-Myers Squibb, Novartis, Pfizer & 37 Other Key Players",
+     "Monday’s Biggest Dividend Stock Calls From Wall Street: Nike, Darden, Dollar General and More",
+     "BMY vs. MRK: Bristol-Myers edges out Merck on value and income"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 5,
+     "risk": 3.6
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 66,
+     "risk": 23.12
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 135,
+     "risk": 45.2
+    }
+   }
+  },
+  {
+   "id": "20261221-CAT",
+   "day": "2026-12-21",
+   "symbol": "CAT",
+   "name": "CATERPILLAR INC. DL 1",
+   "isin": "US1491231015",
+   "ls_id": 49055,
+   "link": "/de/aktie/caterpillar-dl-1-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 578.27,
+   "or_high": 578.01,
+   "or_low": 572.0,
+   "qty": 6,
+   "entry": 539.6,
+   "entry_time": "15:50:48",
+   "spread_entry": 1.2,
+   "stop": 536.55,
+   "target": 545.7,
+   "risk_eur": 20.3,
+   "status": "open",
+   "last_bid": 538.4,
+   "last_time": "",
+   "stop_usd": 575.0,
+   "target_usd": 584.81,
+   "forecast": {
+    "p_target": 0.2841,
+    "p_stop": 0.7091,
+    "p_neither": 0.0068,
+    "avg_r": -0.138,
+    "hist_triggered": 28,
+    "hist_target": 3,
+    "hist_stop": 12,
+    "hist_avg_r": -0.12,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 29 % (target first 28.4 % vs stop first 70.9 %)."
+   },
+   "news": {
+    "count": 1,
+    "tags": [
+     "macro"
+    ],
+    "top": [
+     "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "3.85 EUR Risiko reichen nicht fuer 1 Stueck (3.05 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 2,
+     "risk": 8.1
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 4,
+     "risk": 14.2
+    }
+   }
+  },
+  {
+   "id": "20261221-COP",
+   "day": "2026-12-21",
+   "symbol": "COP",
+   "name": "CONOCOPHILLIPS",
+   "isin": "US20825C1045",
+   "ls_id": 45398,
+   "link": "/de/aktie/conocophillips-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 131.46,
+   "or_high": 131.15,
+   "or_low": 129.7,
+   "qty": 30,
+   "entry": 122.98,
+   "entry_time": "15:50:53",
+   "spread_entry": 0.38,
+   "stop": 122.02,
+   "target": 124.91,
+   "risk_eur": 30.8,
+   "status": "open",
+   "last_bid": 122.6,
+   "last_time": "",
+   "stop_usd": 130.43,
+   "target_usd": 133.52,
+   "forecast": {
+    "p_target": 0.1718,
+    "p_stop": 0.5406,
+    "p_neither": 0.2876,
+    "avg_r": -0.083,
+    "hist_triggered": 38,
+    "hist_target": 1,
+    "hist_stop": 14,
+    "hist_avg_r": -0.049,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 24 % (target first 17.2 % vs stop first 54.1 %)."
+   },
+   "news": {
+    "count": 1,
+    "tags": [],
+    "top": [
+     "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 2.96
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (115.77 EUR frei, 1 Stueck kostet 122.98 EUR)"
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 2.96
+    }
+   }
+  },
+  {
+   "id": "20261221-CVX",
+   "day": "2026-12-21",
+   "symbol": "CVX",
+   "name": "CHEVRON",
+   "isin": "US1667641005",
+   "ls_id": 45695,
+   "link": "/de/aktie/chevron-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 202.27,
+   "or_high": 201.81,
+   "or_low": 200.41,
+   "qty": 19,
+   "entry": 188.96,
+   "entry_time": "15:50:56",
+   "spread_entry": 0.2,
+   "stop": 187.88,
+   "target": 191.13,
+   "risk_eur": 22.52,
+   "status": "open",
+   "last_bid": 188.76,
+   "last_time": "",
+   "stop_usd": 201.11,
+   "target_usd": 204.59,
+   "forecast": {
+    "p_target": 0.1893,
+    "p_stop": 0.5741,
+    "p_neither": 0.2366,
+    "avg_r": -0.097,
+    "hist_triggered": 34,
+    "hist_target": 6,
+    "hist_stop": 17,
+    "hist_avg_r": 0.032,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 25 % (target first 18.9 % vs stop first 57.4 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [
+     "macro"
+    ],
+    "top": [
+     "Should You Buy Occidental Petroleum Stock At This Price?",
+     "3 U.S. Oil Stocks With Cash Flow Leverage to Higher Oil Prices"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (2.57 EUR frei, 1 Stueck kostet 188.96 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (115.77 EUR frei, 1 Stueck kostet 188.96 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261221-GE",
+   "day": "2026-12-21",
+   "symbol": "GE",
+   "name": "GE AEROSPACE      DL -,06",
+   "isin": "US3696043013",
+   "ls_id": 1503866,
+   "link": "/de/aktie/1503866",
+   "signal_at": "9:50 AM",
+   "signal_usd": 347.26,
+   "or_high": 346.24,
+   "or_low": 340.0,
+   "qty": 11,
+   "entry": 324.55,
+   "entry_time": "15:51:01",
+   "spread_entry": 1.0,
+   "stop": 320.68,
+   "target": 332.29,
+   "risk_eur": 44.57,
+   "status": "open",
+   "last_bid": 323.55,
+   "last_time": "",
+   "stop_usd": 343.12,
+   "target_usd": 355.54,
+   "forecast": {
+    "p_target": 0.1233,
+    "p_stop": 0.3854,
+    "p_neither": 0.4913,
+    "avg_r": 0.087,
+    "hist_triggered": 32,
+    "hist_target": 6,
+    "hist_stop": 12,
+    "hist_avg_r": 0.27,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 24 % (target first 12.3 % vs stop first 38.5 %)."
+   },
+   "news": {
+    "count": 0,
+    "tags": [],
+    "top": []
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "3.85 EUR Risiko reichen nicht fuer 1 Stueck (3.87 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (115.77 EUR frei, 1 Stueck kostet 324.55 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261221-HAL",
+   "day": "2026-12-21",
+   "symbol": "HAL",
+   "name": "HALLIBURTON CO",
+   "isin": "US4062161017",
+   "ls_id": 46580,
+   "link": "/de/aktie/halliburton-co-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 29.98,
+   "or_high": 29.98,
+   "or_low": 29.5,
+   "qty": 133,
+   "entry": 28.01,
+   "entry_time": "15:51:04",
+   "spread_entry": 0.08,
+   "stop": 27.79,
+   "target": 28.46,
+   "risk_eur": 31.26,
+   "status": "open",
+   "last_bid": 27.93,
+   "last_time": "",
+   "stop_usd": 29.74,
+   "target_usd": 30.46,
+   "forecast": {
+    "p_target": 0.2608,
+    "p_stop": 0.6149,
+    "p_neither": 0.1243,
+    "avg_r": -0.039,
+    "hist_triggered": 34,
+    "hist_target": 5,
+    "hist_stop": 15,
+    "hist_avg_r": 0.038,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 30 % (target first 26.1 % vs stop first 61.5 %)."
+   },
+   "news": {
+    "count": 1,
+    "tags": [],
+    "top": [
+     "3 Oil Stocks to Watch as Brent Holds Above $90"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (2.57 EUR frei, 1 Stueck kostet 28.01 EUR)"
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 4,
+     "risk": 2.88
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261221-LMT",
+   "day": "2026-12-21",
+   "symbol": "LMT",
+   "name": "LOCKHEED MARTIN    DL 1",
+   "isin": "US5398301094",
+   "ls_id": 42698,
+   "link": "/de/aktie/lockheed-martin-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 610.49,
+   "or_high": 609.58,
+   "or_low": 603.82,
+   "qty": 6,
+   "entry": 570.0,
+   "entry_time": "15:51:10",
+   "spread_entry": 1.0,
+   "stop": 566.46,
+   "target": 577.08,
+   "risk_eur": 23.24,
+   "status": "open",
+   "last_bid": 569.0,
+   "last_time": "",
+   "stop_usd": 606.7,
+   "target_usd": 618.07,
+   "forecast": {
+    "p_target": 0.3373,
+    "p_stop": 0.5455,
+    "p_neither": 0.1172,
+    "avg_r": 0.19,
+    "hist_triggered": 34,
+    "hist_target": 10,
+    "hist_stop": 15,
+    "hist_avg_r": 0.271,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 38 % (target first 33.7 % vs stop first 54.5 %)."
+   },
+   "news": {
+    "count": 3,
+    "tags": [
+     "deal"
+    ],
+    "top": [
+     "Karman Space & Defense Secures Four Long-Term Agreements Valued at Approximately $950 Million in 2026",
+     "Can AVAV's Directed Energy Business Become a Key Growth Driver?",
+     "Can RKLB's $591M Contract Expand Its Satellite Manufacturing Business?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "3.85 EUR Risiko reichen nicht fuer 1 Stueck (3.54 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261221-OXY",
+   "day": "2026-12-21",
+   "symbol": "OXY",
+   "name": "OCCIDENTAL PET.    DL-,20",
+   "isin": "US6745991058",
+   "ls_id": 43163,
+   "link": "/de/aktie/occidential-petroleum-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 50.67,
+   "or_high": 50.55,
+   "or_low": 50.15,
+   "qty": 79,
+   "entry": 47.36,
+   "entry_time": "15:51:14",
+   "spread_entry": 0.08,
+   "stop": 47.06,
+   "target": 47.96,
+   "risk_eur": 25.7,
+   "status": "open",
+   "last_bid": 47.28,
+   "last_time": "",
+   "stop_usd": 50.35,
+   "target_usd": 51.31,
+   "forecast": {
+    "p_target": 0.2446,
+    "p_stop": 0.6368,
+    "p_neither": 0.1186,
+    "avg_r": -0.102,
+    "hist_triggered": 34,
+    "hist_target": 5,
+    "hist_stop": 21,
+    "hist_avg_r": -0.286,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 24.5 % vs stop first 63.7 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [
+     "macro"
+    ],
+    "top": [
+     "Should You Buy Occidental Petroleum Stock At This Price?",
+     "3 U.S. Oil Stocks With Cash Flow Leverage to Higher Oil Prices"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (2.57 EUR frei, 1 Stueck kostet 47.36 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261221-RTX",
+   "day": "2026-12-21",
+   "symbol": "RTX",
+   "name": "RTX CORP.            -,01",
+   "isin": "US75513E1010",
+   "ls_id": 1124527,
+   "link": "/de/aktie/1124527",
+   "signal_at": "9:50 AM",
+   "signal_usd": 204.32,
+   "or_high": 203.65,
+   "or_low": 201.09,
+   "qty": 19,
+   "entry": 191.15,
+   "entry_time": "15:51:19",
+   "spread_entry": 0.65,
+   "stop": 189.33,
+   "target": 194.8,
+   "risk_eur": 36.58,
+   "status": "open",
+   "last_bid": 190.5,
+   "last_time": "",
+   "stop_usd": 202.37,
+   "target_usd": 208.22,
+   "forecast": {
+    "p_target": 0.115,
+    "p_stop": 0.4268,
+    "p_neither": 0.4582,
+    "avg_r": 0.01,
+    "hist_triggered": 34,
+    "hist_target": 6,
+    "hist_stop": 15,
+    "hist_avg_r": -0.029,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 21 % (target first 11.5 % vs stop first 42.7 %)."
+   },
+   "news": {
+    "count": 0,
+    "tags": [],
+    "top": []
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (2.57 EUR frei, 1 Stueck kostet 191.15 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "21.12. 15:51:19  KAUF 19 RTX zu 191.15 EUR (Brief), Stop 189.33, Ziel 194.80, Risiko 36.58 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 12 % / Stop 43 %, Ø +0.01 R",
+  "21.12. 15:51:14  KAUF 79 OXY zu 47.36 EUR (Brief), Stop 47.06, Ziel 47.96, Risiko 25.70 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 64 %, Ø -0.10 R",
+  "21.12. 15:51:10  KAUF 6 LMT zu 570.00 EUR (Brief), Stop 566.46, Ziel 577.08, Risiko 23.24 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 34 % / Stop 55 %, Ø +0.19 R",
+  "21.12. 15:51:06  HON uebersprungen: Stop zu eng fuer den Spread (1.43 EUR Risiko, 1.00 EUR Spread)",
+  "21.12. 15:51:04  KAUF 133 HAL zu 28.01 EUR (Brief), Stop 27.79, Ziel 28.46, Risiko 31.26 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 4 Stk, 10.000 EUR: nein | Prognose: Ziel 26 % / Stop 61 %, Ø -0.04 R",
+  "21.12. 15:51:01  KAUF 11 GE zu 324.55 EUR (Brief), Stop 320.68, Ziel 332.29, Risiko 44.57 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 12 % / Stop 39 %, Ø +0.09 R",
+  "21.12. 15:50:56  KAUF 19 CVX zu 188.96 EUR (Brief), Stop 187.88, Ziel 191.13, Risiko 22.52 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 19 % / Stop 57 %, Ø -0.10 R",
+  "21.12. 15:50:53  KAUF 30 COP zu 122.98 EUR (Brief), Stop 122.02, Ziel 124.91, Risiko 30.80 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: 1 Stk | Prognose: Ziel 17 % / Stop 54 %, Ø -0.08 R",
+  "21.12. 15:50:48  KAUF 6 CAT zu 539.60 EUR (Brief), Stop 536.55, Ziel 545.70, Risiko 20.30 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 2 Stk, 10.000 EUR: 4 Stk | Prognose: Ziel 28 % / Stop 71 %, Ø -0.14 R",
+  "21.12. 15:50:44  KAUF 72 BMY zu 51.48 EUR (Brief), Stop 51.16, Ziel 52.11, Risiko 25.04 EUR, 200 EUR: nein, 500 EUR: 5 Stk, 5.000 EUR: 66 Stk, 10.000 EUR: 135 Stk | Prognose: Ziel 27 % / Stop 65 %, Ø -0.07 R",
+  "21.12. 15:50:40  Scan 09:50 NY: 10 Ausbrueche bisher, 10 neu",
   "21.12. 15:00:53  VERKAUF 132 NCLH zu 18.04 EUR (Glattstellen 15:55 NY): +19.65 EUR nach Gebuehren",
   "21.12. 15:00:51  VERKAUF 6 MA zu 611.60 EUR (Glattstellen 15:55 NY): -4.40 EUR nach Gebuehren",
   "21.12. 15:00:49  VERKAUF 24 GM zu 79.89 EUR (Glattstellen 15:55 NY): -10.16 EUR nach Gebuehren",
@@ -14139,20 +14721,15 @@
   "17.12. 16:51:25  Scan 10:50 NY: 92 Ausbrueche bisher, 4 neu",
   "17.12. 16:48:04  Kurs AMD nicht lesbar: could not convert string to float: '-'",
   "17.12. 16:46:52  Kurs AMD nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:46:31  Scan 10:45 NY: 77 Ausbrueche bisher, 2 neu",
-  "17.12. 16:45:03  Kurs AMD nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:44:29  Kurs AMD nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:43:54  Kurs AMD nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:43:19  Kurs AMD nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:42:43  Kurs AMD nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:42:08  Kurs AMD nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:41:46  Scan 10:40 NY: 88 Ausbrueche bisher, 2 neu",
-  "17.12. 16:39:37  Kurs AMD nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:39:02  Kurs AMD nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:36:18  Scan 10:35 NY: 71 Ausbrueche bisher, 4 neu",
-  "17.12. 16:35:28  Kurs AMD nicht lesbar: could not convert string to float: '-'"
+  "17.12. 16:46:31  Scan 10:45 NY: 77 Ausbrueche bisher, 2 neu"
  ],
  "rejected": [
+  {
+   "day": "2026-12-21",
+   "symbol": "HON",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (1.43 EUR Risiko, 1.00 EUR Spread)"
+  },
   {
    "day": "2026-12-18",
    "symbol": "LI",
@@ -14521,12 +15098,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-21 09:45:47",
- "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
+ "clock_ny": "2026-12-21 09:50:28",
+ "status": "Handel offen",
  "last_scan": {
-  "at": "15:30",
-  "hits": 82,
-  "fresh": 0,
+  "at": "09:50",
+  "hits": 10,
+  "fresh": 10,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
