@@ -13969,7 +13969,7 @@
    "target": 52.11,
    "risk_eur": 25.04,
    "status": "open",
-   "last_bid": 51.34,
+   "last_bid": 51.41,
    "last_time": "",
    "stop_usd": 54.81,
    "target_usd": 55.83,
@@ -14104,7 +14104,7 @@
    "target": 124.91,
    "risk_eur": 30.8,
    "status": "open",
-   "last_bid": 122.6,
+   "last_bid": 122.5,
    "last_time": "",
    "stop_usd": 130.43,
    "target_usd": 133.52,
@@ -14167,7 +14167,7 @@
    "target": 191.13,
    "risk_eur": 22.52,
    "status": "open",
-   "last_bid": 188.76,
+   "last_bid": 188.72,
    "last_time": "",
    "stop_usd": 201.11,
    "target_usd": 204.59,
@@ -14231,7 +14231,7 @@
    "target": 332.29,
    "risk_eur": 44.57,
    "status": "open",
-   "last_bid": 323.55,
+   "last_bid": 323.65,
    "last_time": "",
    "stop_usd": 343.12,
    "target_usd": 355.54,
@@ -14290,7 +14290,7 @@
    "target": 28.46,
    "risk_eur": 31.26,
    "status": "open",
-   "last_bid": 27.93,
+   "last_bid": 27.89,
    "last_time": "",
    "stop_usd": 29.74,
    "target_usd": 30.46,
@@ -14417,7 +14417,7 @@
    "target": 47.96,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 47.28,
+   "last_bid": 47.135,
    "last_time": "",
    "stop_usd": 50.35,
    "target_usd": 51.31,
@@ -14481,7 +14481,7 @@
    "target": 194.8,
    "risk_eur": 36.58,
    "status": "open",
-   "last_bid": 190.5,
+   "last_bid": 190.75,
    "last_time": "",
    "stop_usd": 202.37,
    "target_usd": 208.22,
@@ -14522,6 +14522,11 @@
   }
  ],
  "log": [
+  "21.12. 15:56:24  SPOT uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "21.12. 15:56:23  SCHW uebersprungen: Stop zu eng fuer den Spread (0.35 EUR Risiko, 0.26 EUR Spread)",
+  "21.12. 15:56:21  NOC uebersprungen: Stop zu eng fuer den Spread (3.08 EUR Risiko, 2.60 EUR Spread)",
+  "21.12. 15:56:19  HON uebersprungen: Stop zu eng fuer den Spread (1.43 EUR Risiko, 0.85 EUR Spread)",
+  "21.12. 15:56:18  Scan 09:55 NY: 13 Ausbrueche bisher, 4 neu",
   "21.12. 15:51:19  KAUF 19 RTX zu 191.15 EUR (Brief), Stop 189.33, Ziel 194.80, Risiko 36.58 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 12 % / Stop 43 %, Ø +0.01 R",
   "21.12. 15:51:14  KAUF 79 OXY zu 47.36 EUR (Brief), Stop 47.06, Ziel 47.96, Risiko 25.70 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 64 %, Ø -0.10 R",
   "21.12. 15:51:10  KAUF 6 LMT zu 570.00 EUR (Brief), Stop 566.46, Ziel 577.08, Risiko 23.24 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 34 % / Stop 55 %, Ø +0.19 R",
@@ -14716,14 +14721,33 @@
   "17.12. 16:59:03  Kurs AMD nicht lesbar: could not convert string to float: '-'",
   "17.12. 16:57:15  Kurs AMD nicht lesbar: could not convert string to float: '-'",
   "17.12. 16:56:55  Scan 10:55 NY: 90 Ausbrueche bisher, 2 neu",
-  "17.12. 16:54:56  Kurs GOOGL nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:53:35  Kurs AMD nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:51:25  Scan 10:50 NY: 92 Ausbrueche bisher, 4 neu",
-  "17.12. 16:48:04  Kurs AMD nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:46:52  Kurs AMD nicht lesbar: could not convert string to float: '-'",
-  "17.12. 16:46:31  Scan 10:45 NY: 77 Ausbrueche bisher, 2 neu"
+  "17.12. 16:54:56  Kurs GOOGL nicht lesbar: could not convert string to float: '-'"
  ],
  "rejected": [
+  {
+   "day": "2026-12-21",
+   "symbol": "SPOT",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-21",
+   "symbol": "SCHW",
+   "at": "9:55 AM",
+   "reason": "Stop zu eng fuer den Spread (0.35 EUR Risiko, 0.26 EUR Spread)"
+  },
+  {
+   "day": "2026-12-21",
+   "symbol": "NOC",
+   "at": "9:55 AM",
+   "reason": "Stop zu eng fuer den Spread (3.08 EUR Risiko, 2.60 EUR Spread)"
+  },
+  {
+   "day": "2026-12-21",
+   "symbol": "HON",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (1.43 EUR Risiko, 0.85 EUR Spread)"
+  },
   {
    "day": "2026-12-21",
    "symbol": "HON",
@@ -15098,12 +15122,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-21 09:50:28",
+ "clock_ny": "2026-12-21 09:55:47",
  "status": "Handel offen",
  "last_scan": {
-  "at": "09:50",
-  "hits": 10,
-  "fresh": 10,
+  "at": "09:55",
+  "hits": 13,
+  "fresh": 4,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -15155,8 +15179,8 @@
    "realized": -115.05,
    "cash": 2.57,
    "invested": 382.38,
-   "equity": 379.87,
-   "return_pct": -24.03,
+   "equity": 380.12,
+   "return_pct": -23.98,
    "risk_eur": 3.85,
    "open": 2,
    "cfg": {
@@ -15185,8 +15209,8 @@
    "realized": -405.35,
    "cash": 2.73,
    "invested": 4591.92,
-   "equity": 4576.69,
-   "return_pct": -8.47,
+   "equity": 4581.15,
+   "return_pct": -8.38,
    "risk_eur": 45.95,
    "open": 3,
    "cfg": {
@@ -15215,8 +15239,8 @@
    "realized": -689.0,
    "cash": 76.82,
    "invested": 9234.18,
-   "equity": 9280.92,
-   "return_pct": -7.19,
+   "equity": 9290.27,
+   "return_pct": -7.1,
    "risk_eur": 93.11,
    "open": 3,
    "cfg": {
@@ -15296,8 +15320,8 @@
    "pf": 0.37
   }
  },
- "now_de": "21.12.2026 15:51:40",
- "now_ny": "09:51:40",
+ "now_de": "21.12.2026 15:56:45",
+ "now_ny": "09:56:45",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
