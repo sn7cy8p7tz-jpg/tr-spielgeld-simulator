@@ -14050,7 +14050,7 @@
    "target": 545.7,
    "risk_eur": 20.3,
    "status": "open",
-   "last_bid": 540.6,
+   "last_bid": 540.4,
    "last_time": "",
    "stop_usd": 575.0,
    "target_usd": 584.81,
@@ -14115,7 +14115,7 @@
    "target": 124.91,
    "risk_eur": 30.8,
    "status": "open",
-   "last_bid": 123.08,
+   "last_bid": 123.2,
    "last_time": "",
    "stop_usd": 130.43,
    "target_usd": 133.52,
@@ -14242,7 +14242,7 @@
    "target": 332.29,
    "risk_eur": 44.57,
    "status": "open",
-   "last_bid": 324.0,
+   "last_bid": 323.8,
    "last_time": "",
    "stop_usd": 343.12,
    "target_usd": 355.54,
@@ -14301,7 +14301,7 @@
    "target": 28.46,
    "risk_eur": 31.26,
    "status": "open",
-   "last_bid": 28.03,
+   "last_bid": 28.02,
    "last_time": "",
    "stop_usd": 29.74,
    "target_usd": 30.46,
@@ -14433,7 +14433,7 @@
    "target": 47.96,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 47.56,
+   "last_bid": 47.575,
    "last_time": "",
    "stop_usd": 50.35,
    "target_usd": 51.31,
@@ -14689,7 +14689,7 @@
    "target": 127.89,
    "risk_eur": 17.37,
    "status": "open",
-   "last_bid": 127.1,
+   "last_bid": 126.84,
    "last_time": "",
    "stop_usd": 135.16,
    "target_usd": 136.87,
@@ -14758,7 +14758,7 @@
    "target": 60.48,
    "risk_eur": 49.88,
    "status": "open",
-   "last_bid": 58.64,
+   "last_bid": 58.74,
    "last_time": "",
    "stop_usd": 61.95,
    "target_usd": 64.65,
@@ -14823,7 +14823,7 @@
    "target": 5.69,
    "risk_eur": 49.96,
    "status": "open",
-   "last_bid": 5.41,
+   "last_bid": 5.42,
    "last_time": "",
    "stop_usd": 5.7,
    "target_usd": 6.06,
@@ -14925,6 +14925,7 @@
   }
  ],
  "log": [
+  "21.12. 19:16:36  Scan 13:15 NY: 50 Ausbrueche bisher, 2 neu",
   "21.12. 19:11:21  Scan 13:10 NY: 47 Ausbrueche bisher, 2 neu",
   "21.12. 19:06:47  Scan 13:05 NY: 48 Ausbrueche bisher, 1 neu",
   "21.12. 19:01:40  Scan 13:00 NY: 48 Ausbrueche bisher, 0 neu",
@@ -15123,8 +15124,7 @@
   "17.12. 20:53:13  VERKAUF 165 DKNG zu 15.70 EUR (Ziel): +97.00 EUR nach Gebuehren",
   "17.12. 20:51:38  Scan 14:50 NY: 80 Ausbrueche bisher, 1 neu",
   "17.12. 20:48:51  Scan 14:45 NY: 80 Ausbrueche bisher, 0 neu",
-  "17.12. 20:48:00  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "17.12. 20:26:35  Scan 14:25 NY: 80 Ausbrueche bisher, 0 neu"
+  "17.12. 20:48:00  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar."
  ],
  "rejected": [
   {
@@ -15543,11 +15543,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-21 13:13:04",
+ "clock_ny": "2026-12-21 13:18:17",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:10",
-  "hits": 47,
+  "at": "13:15",
+  "hits": 50,
   "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
