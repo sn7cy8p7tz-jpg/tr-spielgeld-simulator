@@ -14115,7 +14115,7 @@
    "target": 124.91,
    "risk_eur": 30.8,
    "status": "open",
-   "last_bid": 123.96,
+   "last_bid": 124.04,
    "last_time": "",
    "stop_usd": 130.43,
    "target_usd": 133.52,
@@ -14178,7 +14178,7 @@
    "target": 191.13,
    "risk_eur": 22.52,
    "status": "open",
-   "last_bid": 190.94,
+   "last_bid": 190.92,
    "last_time": "",
    "stop_usd": 201.11,
    "target_usd": 204.59,
@@ -14242,7 +14242,7 @@
    "target": 332.29,
    "risk_eur": 44.57,
    "status": "open",
-   "last_bid": 325.0,
+   "last_bid": 324.75,
    "last_time": "",
    "stop_usd": 343.12,
    "target_usd": 355.54,
@@ -14301,7 +14301,7 @@
    "target": 28.46,
    "risk_eur": 31.26,
    "status": "open",
-   "last_bid": 28.01,
+   "last_bid": 28.04,
    "last_time": "",
    "stop_usd": 29.74,
    "target_usd": 30.46,
@@ -14433,7 +14433,7 @@
    "target": 47.96,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 47.705,
+   "last_bid": 47.675,
    "last_time": "",
    "stop_usd": 50.35,
    "target_usd": 51.31,
@@ -14497,7 +14497,7 @@
    "target": 194.8,
    "risk_eur": 36.58,
    "status": "open",
-   "last_bid": 192.15,
+   "last_bid": 192.4,
    "last_time": "",
    "stop_usd": 202.37,
    "target_usd": 208.22,
@@ -14556,7 +14556,7 @@
    "target": 11.69,
    "risk_eur": 49.56,
    "status": "open",
-   "last_bid": 11.61,
+   "last_bid": 11.66,
    "last_time": "",
    "stop_usd": 12.04,
    "target_usd": 12.49,
@@ -14689,7 +14689,7 @@
    "target": 127.89,
    "risk_eur": 17.37,
    "status": "open",
-   "last_bid": 127.28,
+   "last_bid": 127.18,
    "last_time": "",
    "stop_usd": 135.16,
    "target_usd": 136.87,
@@ -14758,7 +14758,7 @@
    "target": 60.48,
    "risk_eur": 49.88,
    "status": "open",
-   "last_bid": 58.79,
+   "last_bid": 58.91,
    "last_time": "",
    "stop_usd": 61.95,
    "target_usd": 64.65,
@@ -14925,6 +14925,7 @@
   }
  ],
  "log": [
+  "21.12. 21:31:11  Scan 15:30 NY: 41 Ausbrueche bisher, 0 neu",
   "21.12. 21:26:46  Scan 15:25 NY: 41 Ausbrueche bisher, 0 neu",
   "21.12. 21:21:40  Scan 15:20 NY: 43 Ausbrueche bisher, 0 neu",
   "21.12. 21:16:31  Scan 15:15 NY: 43 Ausbrueche bisher, 0 neu",
@@ -15123,8 +15124,7 @@
   "18.12. 15:51:34  KAUF 23 CSCO zu 121.62 EUR (Brief), Stop 119.54, Ziel 125.78, Risiko 49.84 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 3 % / Stop 26 %, Ø +0.00 R",
   "18.12. 15:51:30  KAUF 36 C zu 103.00 EUR (Brief), Stop 102.31, Ziel 104.39, Risiko 26.84 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 20 % / Stop 70 %, Ø -0.26 R",
   "18.12. 15:51:26  KAUF 3 APP zu 446.05 EUR (Brief), Stop 430.20, Ziel 477.74, Risiko 49.55 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 2 % / Stop 20 %, Ø -0.05 R",
-  "18.12. 15:51:23  KAUF 51 AFRM zu 65.65 EUR (Brief), Stop 64.71, Ziel 67.53, Risiko 49.94 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: 1 Stk, 10.000 EUR: 2 Stk | Prognose: Ziel 20 % / Stop 64 %, Ø -0.15 R",
-  "18.12. 15:51:19  KAUF 21 ABNB zu 172.86 EUR (Brief), Stop 171.09, Ziel 176.41, Risiko 39.17 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: 10 Stk, 10.000 EUR: 20 Stk | Prognose: Ziel 19 % / Stop 50 %, Ø -0.01 R"
+  "18.12. 15:51:23  KAUF 51 AFRM zu 65.65 EUR (Brief), Stop 64.71, Ziel 67.53, Risiko 49.94 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: 1 Stk, 10.000 EUR: 2 Stk | Prognose: Ziel 20 % / Stop 64 %, Ø -0.15 R"
  ],
  "rejected": [
   {
@@ -15543,10 +15543,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-21 15:27:06",
+ "clock_ny": "2026-12-21 15:32:11",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:25",
+  "at": "15:30",
   "hits": 41,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
@@ -15600,8 +15600,8 @@
    "realized": -113.9,
    "cash": 262.12,
    "invested": 123.98,
-   "equity": 385.08,
-   "return_pct": -22.98,
+   "equity": 385.16,
+   "return_pct": -22.97,
    "risk_eur": 3.86,
    "open": 1,
    "cfg": {
@@ -15630,7 +15630,7 @@
    "realized": -365.77,
    "cash": 3440.99,
    "invested": 1193.24,
-   "equity": 4633.43,
+   "equity": 4633.55,
    "return_pct": -7.33,
    "risk_eur": 46.34,
    "open": 2,
@@ -15660,8 +15660,8 @@
    "realized": -605.95,
    "cash": 7110.67,
    "invested": 2283.38,
-   "equity": 9397.43,
-   "return_pct": -6.03,
+   "equity": 9397.51,
+   "return_pct": -6.02,
    "risk_eur": 93.94,
    "open": 2,
    "cfg": {
@@ -15741,8 +15741,8 @@
    "pf": 0.4
   }
  },
- "now_de": "21.12.2026 21:27:45",
- "now_ny": "15:27:45",
+ "now_de": "21.12.2026 21:32:52",
+ "now_ny": "15:32:52",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
