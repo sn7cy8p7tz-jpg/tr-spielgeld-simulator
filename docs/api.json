@@ -15013,7 +15013,7 @@
    "target": 79.14,
    "risk_eur": 24.09,
    "status": "open",
-   "last_bid": 78.0,
+   "last_bid": 78.2,
    "last_time": "",
    "stop_usd": 83.1,
    "target_usd": 84.6,
@@ -15081,7 +15081,7 @@
    "target": 128.96,
    "risk_eur": 30.42,
    "status": "open",
-   "last_bid": 126.42,
+   "last_bid": 126.7,
    "last_time": "",
    "stop_usd": 134.75,
    "target_usd": 137.9,
@@ -15147,7 +15147,7 @@
    "target": 49.54,
    "risk_eur": 24.8,
    "status": "open",
-   "last_bid": 48.725,
+   "last_bid": 48.74,
    "last_time": "",
    "stop_usd": 51.95,
    "target_usd": 52.91,
@@ -15338,7 +15338,7 @@
    "target": 331.17,
    "risk_eur": 32.69,
    "status": "open",
-   "last_bid": 324.9,
+   "last_bid": 324.65,
    "last_time": "",
    "stop_usd": 345.19,
    "target_usd": 354.13,
@@ -15397,7 +15397,7 @@
    "target": 129.48,
    "risk_eur": 36.8,
    "status": "open",
-   "last_bid": 126.6,
+   "last_bid": 126.5,
    "last_time": "",
    "stop_usd": 135.06,
    "target_usd": 138.93,
@@ -15443,9 +15443,148 @@
      "note": "schon 3 Trades heute"
     }
    }
+  },
+  {
+   "id": "20261222-SNAP",
+   "day": "2026-12-22",
+   "symbol": "SNAP",
+   "name": "SNAP INC. CL.A DL-,00001",
+   "isin": "US83304A1060",
+   "ls_id": 358272,
+   "link": "/de/aktie/358272",
+   "signal_at": "10:05 AM",
+   "signal_usd": 5.84,
+   "or_high": 5.83,
+   "or_low": 5.74,
+   "qty": 686,
+   "entry": 5.46,
+   "entry_time": "16:11:20",
+   "spread_entry": 0.02,
+   "stop": 5.41,
+   "target": 5.55,
+   "risk_eur": 36.3,
+   "status": "open",
+   "last_bid": 5.44,
+   "last_time": "",
+   "stop_usd": 5.79,
+   "target_usd": 5.94,
+   "forecast": {
+    "p_target": 0.306,
+    "p_stop": 0.6911,
+    "p_neither": 0.0029,
+    "avg_r": -0.078,
+    "hist_triggered": 44,
+    "hist_target": 18,
+    "hist_stop": 24,
+    "hist_avg_r": 0.286,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 31 % (target first 30.6 % vs stop first 69.1 %)."
+   },
+   "news": {
+    "count": 3,
+    "tags": [
+     "analyst"
+    ],
+    "top": [
+     "Meta Is Up 18% in a Month and Has 55 Buy Ratings With Just One Sell. Here’s What Wall Street Expects",
+     "“Nobody Really Is Buying” Vision Pro, per Mark Gurman. Apple’s Wearables Line Needs Its Next Hit From Glasses",
+     "53% Upside for Reddit? Truist Thinks So, and Here’s How"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 3,
+     "risk": 2.15
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 8,
+     "risk": 2.4
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261222-MSTR",
+   "day": "2026-12-22",
+   "symbol": "MSTR",
+   "name": "STRATEGY     A NEW DL-001",
+   "isin": "US5949724083",
+   "ls_id": 338643,
+   "link": "/de/aktie/338643",
+   "signal_at": "10:10 AM",
+   "signal_usd": 59.74,
+   "or_high": 59.22,
+   "or_low": 57.92,
+   "qty": 43,
+   "entry": 55.97,
+   "entry_time": "16:11:24",
+   "spread_entry": 0.14,
+   "stop": 54.87,
+   "target": 58.16,
+   "risk_eur": 49.3,
+   "status": "open",
+   "last_bid": 55.83,
+   "last_time": "",
+   "stop_usd": 58.57,
+   "target_usd": 62.08,
+   "forecast": {
+    "p_target": 0.1738,
+    "p_stop": 0.593,
+    "p_neither": 0.2332,
+    "avg_r": -0.15,
+    "hist_triggered": 32,
+    "hist_target": 5,
+    "hist_stop": 16,
+    "hist_avg_r": -0.087,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 23 % (target first 17.4 % vs stop first 59.3 %)."
+   },
+   "news": {
+    "count": 9,
+    "tags": [
+     "deal",
+     "macro"
+    ],
+    "top": [
+     "Strategy Sees BTC Yield Decline: Can It Reverse the Trend?",
+     "Robinhood Trades Like Bitcoin. Crypto Is 9% Of Sales",
+     "Bitmine’s $20 Billion Ethereum Buying Spree Is Over"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "22.12. 16:11:25  PINS uebersprungen: Stop zu eng fuer den Spread (0.19 EUR Risiko, 0.30 EUR Spread)",
+  "22.12. 16:11:24  KAUF 43 MSTR zu 55.97 EUR (Brief), Stop 54.87, Ziel 58.16, Risiko 49.30 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 17 % / Stop 59 %, Ø -0.15 R",
+  "22.12. 16:11:20  KAUF 686 SNAP zu 5.46 EUR (Brief), Stop 5.41, Ziel 5.55, Risiko 36.30 EUR, 200 EUR: nein, 500 EUR: 3 Stk, 5.000 EUR: 8 Stk, 10.000 EUR: nein | Prognose: Ziel 31 % / Stop 69 %, Ø -0.08 R",
+  "22.12. 16:11:17  LYFT uebersprungen: Stop zu eng fuer den Spread (0.08 EUR Risiko, 0.05 EUR Spread)",
+  "22.12. 16:11:15  BIDU uebersprungen: Stop zu eng fuer den Spread (0.32 EUR Risiko, 0.40 EUR Spread)",
+  "22.12. 16:11:14  Scan 10:10 NY: 16 Ausbrueche bisher, 5 neu",
   "22.12. 16:06:13  SNAP uebersprungen: Stop zu eng fuer den Spread (0.05 EUR Risiko, 0.03 EUR Spread)",
   "22.12. 16:06:11  LYFT uebersprungen: Stop zu eng fuer den Spread (0.08 EUR Risiko, 0.10 EUR Spread)",
   "22.12. 16:06:10  BIDU uebersprungen: Stop zu eng fuer den Spread (0.24 EUR Risiko, 0.30 EUR Spread)",
@@ -15639,15 +15778,27 @@
   "18.12. 17:51:39  Scan 11:50 NY: 85 Ausbrueche bisher, 6 neu",
   "18.12. 17:47:01  Scan 11:45 NY: 90 Ausbrueche bisher, 4 neu",
   "18.12. 17:41:45  Scan 11:40 NY: 89 Ausbrueche bisher, 3 neu",
-  "18.12. 17:37:04  Scan 11:35 NY: 87 Ausbrueche bisher, 2 neu",
-  "18.12. 17:31:50  Scan 11:30 NY: 85 Ausbrueche bisher, 0 neu",
-  "18.12. 17:26:36  Scan 11:25 NY: 81 Ausbrueche bisher, 0 neu",
-  "18.12. 17:21:55  Scan 11:20 NY: 86 Ausbrueche bisher, 0 neu",
-  "18.12. 17:18:08  VERKAUF 51 AFRM zu 64.64 EUR (Stop): -53.51 EUR nach Gebuehren",
-  "18.12. 17:16:38  Scan 11:15 NY: 86 Ausbrueche bisher, 0 neu",
-  "18.12. 17:11:47  Scan 11:10 NY: 80 Ausbrueche bisher, 0 neu"
+  "18.12. 17:37:04  Scan 11:35 NY: 87 Ausbrueche bisher, 2 neu"
  ],
  "rejected": [
+  {
+   "day": "2026-12-22",
+   "symbol": "PINS",
+   "at": "10:10 AM",
+   "reason": "Stop zu eng fuer den Spread (0.19 EUR Risiko, 0.30 EUR Spread)"
+  },
+  {
+   "day": "2026-12-22",
+   "symbol": "LYFT",
+   "at": "10:05 AM",
+   "reason": "Stop zu eng fuer den Spread (0.08 EUR Risiko, 0.05 EUR Spread)"
+  },
+  {
+   "day": "2026-12-22",
+   "symbol": "BIDU",
+   "at": "10:05 AM",
+   "reason": "Stop zu eng fuer den Spread (0.32 EUR Risiko, 0.40 EUR Spread)"
+  },
   {
    "day": "2026-12-22",
    "symbol": "SNAP",
@@ -16130,12 +16281,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 10:05:41",
+ "clock_ny": "2026-12-22 10:10:43",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:05",
-  "hits": 14,
-  "fresh": 3,
+  "at": "10:10",
+  "hits": 16,
+  "fresh": 5,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -16185,12 +16336,12 @@
    "name": "500 EUR",
    "start": 500.0,
    "realized": -114.96,
-   "cash": 21.44,
-   "invested": 363.6,
-   "equity": 379.86,
-   "return_pct": -24.03,
+   "cash": 4.06,
+   "invested": 380.98,
+   "equity": 378.68,
+   "return_pct": -24.26,
    "risk_eur": 3.85,
-   "open": 2,
+   "open": 3,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -16215,12 +16366,12 @@
    "name": "5.000 EUR",
    "start": 5000.0,
    "realized": -365.29,
-   "cash": 48.91,
-   "invested": 4585.8,
-   "equity": 4616.69,
-   "return_pct": -7.67,
+   "cash": 4.23,
+   "invested": 4630.48,
+   "equity": 4625.85,
+   "return_pct": -7.48,
    "risk_eur": 46.35,
-   "open": 2,
+   "open": 3,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -16247,8 +16398,8 @@
    "realized": -601.01,
    "cash": 23.05,
    "invested": 9375.94,
-   "equity": 9364.33,
-   "return_pct": -6.36,
+   "equity": 9387.39,
+   "return_pct": -6.13,
    "risk_eur": 93.99,
    "open": 3,
    "cfg": {
@@ -16328,8 +16479,8 @@
    "pf": 0.45
   }
  },
- "now_de": "22.12.2026 16:06:33",
- "now_ny": "10:06:33",
+ "now_de": "22.12.2026 16:11:45",
+ "now_ny": "10:11:45",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
