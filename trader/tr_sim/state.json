@@ -15092,7 +15092,7 @@
    "target": 128.96,
    "risk_eur": 30.42,
    "status": "open",
-   "last_bid": 126.6,
+   "last_bid": 126.68,
    "last_time": "",
    "stop_usd": 134.75,
    "target_usd": 137.9,
@@ -15356,7 +15356,7 @@
    "target": 331.17,
    "risk_eur": 32.69,
    "status": "open",
-   "last_bid": 324.9,
+   "last_bid": 324.95,
    "last_time": "",
    "stop_usd": 345.19,
    "target_usd": 354.13,
@@ -15775,7 +15775,7 @@
    "target": 414.04,
    "risk_eur": 18.11,
    "status": "open",
-   "last_bid": 408.85,
+   "last_bid": 408.95,
    "last_time": "",
    "stop_usd": 437.19,
    "target_usd": 442.95,
@@ -16019,6 +16019,7 @@
   }
  ],
  "log": [
+  "22.12. 19:26:10  Scan 13:25 NY: 32 Ausbrueche bisher, 0 neu",
   "22.12. 19:21:18  Scan 13:20 NY: 40 Ausbrueche bisher, 0 neu",
   "22.12. 19:16:21  Scan 13:15 NY: 39 Ausbrueche bisher, 0 neu",
   "22.12. 19:10:52  Scan 13:10 NY: 27 Ausbrueche bisher, 1 neu",
@@ -16217,8 +16218,7 @@
   "21.12. 15:51:04  KAUF 133 HAL zu 28.01 EUR (Brief), Stop 27.79, Ziel 28.46, Risiko 31.26 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 4 Stk, 10.000 EUR: nein | Prognose: Ziel 26 % / Stop 61 %, Ø -0.04 R",
   "21.12. 15:51:01  KAUF 11 GE zu 324.55 EUR (Brief), Stop 320.68, Ziel 332.29, Risiko 44.57 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 12 % / Stop 39 %, Ø +0.09 R",
   "21.12. 15:50:56  KAUF 19 CVX zu 188.96 EUR (Brief), Stop 187.88, Ziel 191.13, Risiko 22.52 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 19 % / Stop 57 %, Ø -0.10 R",
-  "21.12. 15:50:53  KAUF 30 COP zu 122.98 EUR (Brief), Stop 122.02, Ziel 124.91, Risiko 30.80 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: 1 Stk | Prognose: Ziel 17 % / Stop 54 %, Ø -0.08 R",
-  "21.12. 15:50:48  KAUF 6 CAT zu 539.60 EUR (Brief), Stop 536.55, Ziel 545.70, Risiko 20.30 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 2 Stk, 10.000 EUR: 4 Stk | Prognose: Ziel 28 % / Stop 71 %, Ø -0.14 R"
+  "21.12. 15:50:53  KAUF 30 COP zu 122.98 EUR (Brief), Stop 122.02, Ziel 124.91, Risiko 30.80 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: 1 Stk | Prognose: Ziel 17 % / Stop 54 %, Ø -0.08 R"
  ],
  "rejected": [
   {
@@ -16757,11 +16757,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 13:24:43",
+ "clock_ny": "2026-12-22 13:30:01",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:20",
-  "hits": 40,
+  "at": "13:25",
+  "hits": 32,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
