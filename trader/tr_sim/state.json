@@ -15092,7 +15092,7 @@
    "target": 128.96,
    "risk_eur": 30.42,
    "status": "open",
-   "last_bid": 126.7,
+   "last_bid": 126.62,
    "last_time": "",
    "stop_usd": 134.75,
    "target_usd": 137.9,
@@ -15293,7 +15293,7 @@
    "target": 630.35,
    "risk_eur": 21.02,
    "status": "open",
-   "last_bid": 624.0,
+   "last_bid": 623.6,
    "last_time": "",
    "stop_usd": 665.0,
    "target_usd": 675.2,
@@ -15356,7 +15356,7 @@
    "target": 331.17,
    "risk_eur": 32.69,
    "status": "open",
-   "last_bid": 324.6,
+   "last_bid": 324.8,
    "last_time": "",
    "stop_usd": 345.19,
    "target_usd": 354.13,
@@ -15775,7 +15775,7 @@
    "target": 414.04,
    "risk_eur": 18.11,
    "status": "open",
-   "last_bid": 409.05,
+   "last_bid": 408.95,
    "last_time": "",
    "stop_usd": 437.19,
    "target_usd": 442.95,
@@ -16019,6 +16019,7 @@
   }
  ],
  "log": [
+  "22.12. 19:16:21  Scan 13:15 NY: 39 Ausbrueche bisher, 0 neu",
   "22.12. 19:10:52  Scan 13:10 NY: 27 Ausbrueche bisher, 1 neu",
   "22.12. 19:06:31  Scan 13:05 NY: 40 Ausbrueche bisher, 1 neu",
   "22.12. 19:01:30  Scan 13:00 NY: 39 Ausbrueche bisher, 0 neu",
@@ -16217,8 +16218,7 @@
   "21.12. 15:50:56  KAUF 19 CVX zu 188.96 EUR (Brief), Stop 187.88, Ziel 191.13, Risiko 22.52 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 19 % / Stop 57 %, Ø -0.10 R",
   "21.12. 15:50:53  KAUF 30 COP zu 122.98 EUR (Brief), Stop 122.02, Ziel 124.91, Risiko 30.80 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: 1 Stk | Prognose: Ziel 17 % / Stop 54 %, Ø -0.08 R",
   "21.12. 15:50:48  KAUF 6 CAT zu 539.60 EUR (Brief), Stop 536.55, Ziel 545.70, Risiko 20.30 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 2 Stk, 10.000 EUR: 4 Stk | Prognose: Ziel 28 % / Stop 71 %, Ø -0.14 R",
-  "21.12. 15:50:44  KAUF 72 BMY zu 51.48 EUR (Brief), Stop 51.16, Ziel 52.11, Risiko 25.04 EUR, 200 EUR: nein, 500 EUR: 5 Stk, 5.000 EUR: 66 Stk, 10.000 EUR: 135 Stk | Prognose: Ziel 27 % / Stop 65 %, Ø -0.07 R",
-  "21.12. 15:50:40  Scan 09:50 NY: 10 Ausbrueche bisher, 10 neu"
+  "21.12. 15:50:44  KAUF 72 BMY zu 51.48 EUR (Brief), Stop 51.16, Ziel 52.11, Risiko 25.04 EUR, 200 EUR: nein, 500 EUR: 5 Stk, 5.000 EUR: 66 Stk, 10.000 EUR: 135 Stk | Prognose: Ziel 27 % / Stop 65 %, Ø -0.07 R"
  ],
  "rejected": [
   {
@@ -16757,12 +16757,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 13:14:17",
+ "clock_ny": "2026-12-22 13:19:19",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:10",
-  "hits": 27,
-  "fresh": 1,
+  "at": "13:15",
+  "hits": 39,
+  "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
