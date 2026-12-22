@@ -15092,7 +15092,7 @@
    "target": 128.96,
    "risk_eur": 30.42,
    "status": "open",
-   "last_bid": 126.84,
+   "last_bid": 126.66,
    "last_time": "",
    "stop_usd": 134.75,
    "target_usd": 137.9,
@@ -15293,7 +15293,7 @@
    "target": 630.35,
    "risk_eur": 21.02,
    "status": "open",
-   "last_bid": 623.4,
+   "last_bid": 623.2,
    "last_time": "",
    "stop_usd": 665.0,
    "target_usd": 675.2,
@@ -15356,7 +15356,7 @@
    "target": 331.17,
    "risk_eur": 32.69,
    "status": "open",
-   "last_bid": 324.9,
+   "last_bid": 324.6,
    "last_time": "",
    "stop_usd": 345.19,
    "target_usd": 354.13,
@@ -15774,8 +15774,8 @@
    "stop": 408.66,
    "target": 414.04,
    "risk_eur": 18.11,
-   "status": "open",
-   "last_bid": 408.75,
+   "status": "closed",
+   "last_bid": 408.65,
    "last_time": "",
    "stop_usd": 437.19,
    "target_usd": 442.95,
@@ -15818,7 +15818,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 408.65,
+   "exit_reason": "Stop",
+   "exit_time": "20:01:54",
+   "pnl": -18.2,
+   "r": -1.0
   },
   {
    "id": "20261222-AMZN",
@@ -16019,6 +16024,8 @@
   }
  ],
  "log": [
+  "22.12. 20:06:14  Scan 14:05 NY: 44 Ausbrueche bisher, 1 neu",
+  "22.12. 20:01:54  VERKAUF 9 V zu 408.65 EUR (Stop): -18.20 EUR nach Gebuehren",
   "22.12. 20:01:27  Scan 14:00 NY: 43 Ausbrueche bisher, 1 neu",
   "22.12. 19:56:24  Scan 13:55 NY: 44 Ausbrueche bisher, 1 neu",
   "22.12. 19:51:21  Scan 13:50 NY: 43 Ausbrueche bisher, 3 neu",
@@ -16216,9 +16223,7 @@
   "21.12. 15:56:24  SPOT uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "21.12. 15:56:23  SCHW uebersprungen: Stop zu eng fuer den Spread (0.35 EUR Risiko, 0.26 EUR Spread)",
   "21.12. 15:56:21  NOC uebersprungen: Stop zu eng fuer den Spread (3.08 EUR Risiko, 2.60 EUR Spread)",
-  "21.12. 15:56:19  HON uebersprungen: Stop zu eng fuer den Spread (1.43 EUR Risiko, 0.85 EUR Spread)",
-  "21.12. 15:56:18  Scan 09:55 NY: 13 Ausbrueche bisher, 4 neu",
-  "21.12. 15:51:19  KAUF 19 RTX zu 191.15 EUR (Brief), Stop 189.33, Ziel 194.80, Risiko 36.58 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 12 % / Stop 43 %, Ø +0.01 R"
+  "21.12. 15:56:19  HON uebersprungen: Stop zu eng fuer den Spread (1.43 EUR Risiko, 0.85 EUR Spread)"
  ],
  "rejected": [
   {
@@ -16757,23 +16762,23 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 14:00:45",
+ "clock_ny": "2026-12-22 14:06:34",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:00",
-  "hits": 43,
+  "at": "14:05",
+  "hits": 44,
   "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 220,
+  "n": 221,
   "wins": 64,
-  "winrate": 29.1,
+  "winrate": 29.0,
   "targets": 22,
-  "stops": 131,
+  "stops": 132,
   "flat": 67,
-  "pnl": -3336.61,
-  "fees": 440.0,
+  "pnl": -3354.81,
+  "fees": 442.0,
   "avg_r": -0.39,
   "pf": 0.44
  },
@@ -16814,8 +16819,8 @@
    "realized": -120.19,
    "cash": 251.81,
    "invested": 128.0,
-   "equity": 377.65,
-   "return_pct": -24.47,
+   "equity": 377.47,
+   "return_pct": -24.51,
    "risk_eur": 3.8,
    "open": 1,
    "cfg": {
@@ -16844,8 +16849,8 @@
    "realized": -390.57,
    "cash": 3465.43,
    "invested": 1144.0,
-   "equity": 4605.99,
-   "return_pct": -7.88,
+   "equity": 4604.37,
+   "return_pct": -7.91,
    "risk_eur": 46.09,
    "open": 1,
    "cfg": {
@@ -16874,8 +16879,8 @@
    "realized": -650.31,
    "cash": 7062.69,
    "invested": 2287.0,
-   "equity": 9344.81,
-   "return_pct": -6.55,
+   "equity": 9341.57,
+   "return_pct": -6.58,
    "risk_eur": 93.5,
    "open": 1,
    "cfg": {
@@ -16900,11 +16905,11 @@
   }
  ],
  "forecast_eval": {
-  "n": 220,
-  "pred_target": 16.6,
+  "n": 221,
+  "pred_target": 16.7,
   "real_target": 10.0,
   "pred_stop": 50.6,
-  "real_stop": 59.5,
+  "real_stop": 59.7,
   "pred_r": -0.06,
   "real_r": -0.39,
   "buckets": [
@@ -16917,10 +16922,10 @@
    },
    {
     "range": "20–30 %",
-    "n": 82,
+    "n": 83,
     "pred": 25.2,
-    "real": 12.2,
-    "pnl": -1524.69
+    "real": 12.0,
+    "pnl": -1542.89
    },
    {
     "range": "30–40 %",
@@ -16931,15 +16936,15 @@
    }
   ],
   "tm_pos": {
-   "n": 60,
+   "n": 61,
    "wins": 19,
-   "winrate": 31.7,
+   "winrate": 31.1,
    "targets": 6,
-   "stops": 29,
+   "stops": 30,
    "flat": 25,
-   "pnl": -719.66,
-   "fees": 120.0,
-   "avg_r": -0.34,
+   "pnl": -737.86,
+   "fees": 122.0,
+   "avg_r": -0.35,
    "pf": 0.46
   },
   "tm_neg": {
@@ -16955,8 +16960,8 @@
    "pf": 0.44
   }
  },
- "now_de": "22.12.2026 20:01:47",
- "now_ny": "14:01:47",
+ "now_de": "22.12.2026 20:07:00",
+ "now_ny": "14:07:00",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
