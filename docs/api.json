@@ -15092,7 +15092,7 @@
    "target": 128.96,
    "risk_eur": 30.42,
    "status": "open",
-   "last_bid": 127.8,
+   "last_bid": 127.7,
    "last_time": "",
    "stop_usd": 134.75,
    "target_usd": 137.9,
@@ -15158,7 +15158,7 @@
    "target": 49.54,
    "risk_eur": 24.8,
    "status": "open",
-   "last_bid": 49.0,
+   "last_bid": 48.935,
    "last_time": "",
    "stop_usd": 51.95,
    "target_usd": 52.91,
@@ -15286,7 +15286,7 @@
    "target": 630.35,
    "risk_eur": 21.02,
    "status": "open",
-   "last_bid": 624.0,
+   "last_bid": 624.4,
    "last_time": "",
    "stop_usd": 665.0,
    "target_usd": 675.2,
@@ -15349,7 +15349,7 @@
    "target": 331.17,
    "risk_eur": 32.69,
    "status": "open",
-   "last_bid": 324.2,
+   "last_bid": 324.25,
    "last_time": "",
    "stop_usd": 345.19,
    "target_usd": 354.13,
@@ -15408,7 +15408,7 @@
    "target": 129.48,
    "risk_eur": 36.8,
    "status": "open",
-   "last_bid": 126.5,
+   "last_bid": 126.42,
    "last_time": "",
    "stop_usd": 135.06,
    "target_usd": 138.93,
@@ -15550,8 +15550,8 @@
    "stop": 54.87,
    "target": 58.16,
    "risk_eur": 49.3,
-   "status": "open",
-   "last_bid": 54.92,
+   "status": "closed",
+   "last_bid": 54.87,
    "last_time": "",
    "stop_usd": 58.57,
    "target_usd": 62.08,
@@ -15595,7 +15595,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 54.87,
+   "exit_reason": "Stop",
+   "exit_time": "17:12:23",
+   "pnl": -49.3,
+   "r": -1.0
   },
   {
    "id": "20261222-IBM",
@@ -15617,7 +15622,7 @@
    "target": 267.23,
    "risk_eur": 23.84,
    "status": "open",
-   "last_bid": 264.3,
+   "last_bid": 263.95,
    "last_time": "",
    "stop_usd": 280.5,
    "target_usd": 285.51,
@@ -15753,7 +15758,7 @@
    "target": 414.04,
    "risk_eur": 18.11,
    "status": "open",
-   "last_bid": 410.05,
+   "last_bid": 410.25,
    "last_time": "",
    "stop_usd": 437.19,
    "target_usd": 442.95,
@@ -15818,7 +15823,7 @@
    "target": 255.67,
    "risk_eur": 14.04,
    "status": "open",
-   "last_bid": 253.75,
+   "last_bid": 253.6,
    "last_time": "",
    "stop_usd": 270.76,
    "target_usd": 273.52,
@@ -15884,7 +15889,7 @@
    "target": 478.32,
    "risk_eur": 42.08,
    "status": "open",
-   "last_bid": 463.8,
+   "last_bid": 464.6,
    "last_time": "",
    "stop_usd": 495.84,
    "target_usd": 511.92,
@@ -15987,6 +15992,8 @@
   }
  ],
  "log": [
+  "22.12. 17:16:24  Scan 11:15 NY: 42 Ausbrueche bisher, 0 neu",
+  "22.12. 17:12:23  VERKAUF 43 MSTR zu 54.87 EUR (Stop): -49.30 EUR nach Gebuehren",
   "22.12. 17:11:19  Scan 11:10 NY: 41 Ausbrueche bisher, 0 neu",
   "22.12. 17:06:42  Scan 11:05 NY: 42 Ausbrueche bisher, 0 neu",
   "22.12. 17:00:52  Scan 11:00 NY: 9 Ausbrueche bisher, 0 neu",
@@ -16184,9 +16191,7 @@
   "18.12. 20:16:52  Scan 14:15 NY: 86 Ausbrueche bisher, 0 neu",
   "18.12. 20:11:43  Scan 14:10 NY: 86 Ausbrueche bisher, 0 neu",
   "18.12. 20:06:35  Scan 14:05 NY: 87 Ausbrueche bisher, 0 neu",
-  "18.12. 20:01:24  Scan 14:00 NY: 79 Ausbrueche bisher, 0 neu",
-  "18.12. 19:56:51  Scan 13:55 NY: 85 Ausbrueche bisher, 0 neu",
-  "18.12. 19:51:42  Scan 13:50 NY: 87 Ausbrueche bisher, 0 neu"
+  "18.12. 20:01:24  Scan 14:00 NY: 79 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -16725,24 +16730,24 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 11:11:39",
+ "clock_ny": "2026-12-22 11:16:44",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:10",
-  "hits": 41,
+  "at": "11:15",
+  "hits": 42,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 214,
+  "n": 215,
   "wins": 64,
-  "winrate": 29.9,
+  "winrate": 29.8,
   "targets": 22,
-  "stops": 125,
+  "stops": 126,
   "flat": 67,
-  "pnl": -3130.87,
-  "fees": 428.0,
-  "avg_r": -0.37,
+  "pnl": -3180.17,
+  "fees": 430.0,
+  "avg_r": -0.38,
   "pf": 0.46
  },
  "konten": [
@@ -16782,8 +16787,8 @@
    "realized": -120.19,
    "cash": 251.81,
    "invested": 128.0,
-   "equity": 378.61,
-   "return_pct": -24.28,
+   "equity": 378.51,
+   "return_pct": -24.3,
    "risk_eur": 3.8,
    "open": 1,
    "cfg": {
@@ -16812,8 +16817,8 @@
    "realized": -390.57,
    "cash": 3465.43,
    "invested": 1144.0,
-   "equity": 4614.63,
-   "return_pct": -7.71,
+   "equity": 4613.73,
+   "return_pct": -7.73,
    "risk_eur": 46.09,
    "open": 1,
    "cfg": {
@@ -16842,8 +16847,8 @@
    "realized": -648.01,
    "cash": 7015.05,
    "invested": 2336.94,
-   "equity": 9362.45,
-   "return_pct": -6.38,
+   "equity": 9360.58,
+   "return_pct": -6.39,
    "risk_eur": 93.52,
    "open": 2,
    "cfg": {
@@ -16868,20 +16873,20 @@
   }
  ],
  "forecast_eval": {
-  "n": 214,
+  "n": 215,
   "pred_target": 16.4,
-  "real_target": 10.3,
+  "real_target": 10.2,
   "pred_stop": 50.2,
-  "real_stop": 58.4,
+  "real_stop": 58.6,
   "pred_r": -0.06,
-  "real_r": -0.37,
+  "real_r": -0.38,
   "buckets": [
    {
     "range": "0–20 %",
-    "n": 124,
-    "pred": 9.3,
-    "real": 6.5,
-    "pnl": -1753.97
+    "n": 125,
+    "pred": 9.4,
+    "real": 6.4,
+    "pnl": -1803.27
    },
    {
     "range": "20–30 %",
@@ -16911,20 +16916,20 @@
    "pf": 0.47
   },
   "tm_neg": {
-   "n": 155,
+   "n": 156,
    "wins": 45,
-   "winrate": 29.0,
+   "winrate": 28.8,
    "targets": 16,
-   "stops": 97,
+   "stops": 98,
    "flat": 42,
-   "pnl": -2439.11,
-   "fees": 310.0,
+   "pnl": -2488.41,
+   "fees": 312.0,
    "avg_r": -0.39,
    "pf": 0.45
   }
  },
- "now_de": "22.12.2026 17:12:14",
- "now_ny": "11:12:14",
+ "now_de": "22.12.2026 17:17:17",
+ "now_ny": "11:17:17",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
