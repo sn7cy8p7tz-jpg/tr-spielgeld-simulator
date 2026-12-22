@@ -15092,7 +15092,7 @@
    "target": 128.96,
    "risk_eur": 30.42,
    "status": "open",
-   "last_bid": 126.54,
+   "last_bid": 126.5,
    "last_time": "",
    "stop_usd": 134.75,
    "target_usd": 137.9,
@@ -15293,7 +15293,7 @@
    "target": 630.35,
    "risk_eur": 21.02,
    "status": "open",
-   "last_bid": 623.6,
+   "last_bid": 623.4,
    "last_time": "",
    "stop_usd": 665.0,
    "target_usd": 675.2,
@@ -15356,7 +15356,7 @@
    "target": 331.17,
    "risk_eur": 32.69,
    "status": "open",
-   "last_bid": 323.6,
+   "last_bid": 323.85,
    "last_time": "",
    "stop_usd": 345.19,
    "target_usd": 354.13,
@@ -16024,6 +16024,7 @@
   }
  ],
  "log": [
+  "22.12. 21:06:05  Scan 15:05 NY: 40 Ausbrueche bisher, 0 neu",
   "22.12. 21:01:13  Scan 15:00 NY: 42 Ausbrueche bisher, 0 neu",
   "22.12. 20:56:17  Scan 14:55 NY: 42 Ausbrueche bisher, 0 neu",
   "22.12. 20:51:25  Scan 14:50 NY: 42 Ausbrueche bisher, 0 neu",
@@ -16222,8 +16223,7 @@
   "21.12. 16:01:38  KAUF 45 GM zu 82.12 EUR (Brief), Stop 81.46, Ziel 83.45, Risiko 31.70 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 22 % / Stop 57 %, Ø -0.03 R",
   "21.12. 16:01:33  KAUF 328 F zu 11.40 EUR (Brief), Stop 11.26, Ziel 11.69, Risiko 49.56 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 7 % / Stop 44 %, Ø -0.11 R",
   "21.12. 16:01:30  SPOT uebersprungen: Stop zu eng fuer den Spread (4.78 EUR Risiko, 3.00 EUR Spread)",
-  "21.12. 16:01:28  SCHW uebersprungen: Stop zu eng fuer den Spread (0.36 EUR Risiko, 0.26 EUR Spread)",
-  "21.12. 16:01:26  NOC uebersprungen: Stop zu eng fuer den Spread (2.98 EUR Risiko, 2.80 EUR Spread)"
+  "21.12. 16:01:28  SCHW uebersprungen: Stop zu eng fuer den Spread (0.36 EUR Risiko, 0.26 EUR Spread)"
  ],
  "rejected": [
   {
@@ -16762,11 +16762,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 15:01:33",
+ "clock_ny": "2026-12-22 15:06:52",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:00",
-  "hits": 42,
+  "at": "15:05",
+  "hits": 40,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
