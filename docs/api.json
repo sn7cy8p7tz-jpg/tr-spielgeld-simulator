@@ -15092,7 +15092,7 @@
    "target": 128.96,
    "risk_eur": 30.42,
    "status": "open",
-   "last_bid": 126.58,
+   "last_bid": 126.64,
    "last_time": "",
    "stop_usd": 134.75,
    "target_usd": 137.9,
@@ -15356,7 +15356,7 @@
    "target": 331.17,
    "risk_eur": 32.69,
    "status": "open",
-   "last_bid": 324.1,
+   "last_bid": 324.3,
    "last_time": "",
    "stop_usd": 345.19,
    "target_usd": 354.13,
@@ -16762,7 +16762,7 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 15:38:47",
+ "clock_ny": "2026-12-22 15:44:08",
  "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
  "last_scan": {
   "at": "15:30",
@@ -16819,8 +16819,8 @@
    "realized": -120.19,
    "cash": 251.81,
    "invested": 128.0,
-   "equity": 377.39,
-   "return_pct": -24.52,
+   "equity": 377.45,
+   "return_pct": -24.51,
    "risk_eur": 3.8,
    "open": 1,
    "cfg": {
@@ -16849,8 +16849,8 @@
    "realized": -390.57,
    "cash": 3465.43,
    "invested": 1144.0,
-   "equity": 4603.65,
-   "return_pct": -7.93,
+   "equity": 4604.19,
+   "return_pct": -7.92,
    "risk_eur": 46.09,
    "open": 1,
    "cfg": {
@@ -16879,8 +16879,8 @@
    "realized": -650.31,
    "cash": 7062.69,
    "invested": 2287.0,
-   "equity": 9340.13,
-   "return_pct": -6.6,
+   "equity": 9341.21,
+   "return_pct": -6.59,
    "risk_eur": 93.5,
    "open": 1,
    "cfg": {
@@ -16960,8 +16960,8 @@
    "pf": 0.44
   }
  },
- "now_de": "22.12.2026 21:39:14",
- "now_ny": "15:39:14",
+ "now_de": "22.12.2026 21:44:35",
+ "now_ny": "15:44:35",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
