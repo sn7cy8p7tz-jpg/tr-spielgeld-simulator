@@ -15081,7 +15081,7 @@
    "target": 128.96,
    "risk_eur": 30.42,
    "status": "open",
-   "last_bid": 126.7,
+   "last_bid": 126.8,
    "last_time": "",
    "stop_usd": 134.75,
    "target_usd": 137.9,
@@ -15147,7 +15147,7 @@
    "target": 49.54,
    "risk_eur": 24.8,
    "status": "open",
-   "last_bid": 48.74,
+   "last_bid": 48.755,
    "last_time": "",
    "stop_usd": 51.95,
    "target_usd": 52.91,
@@ -15275,7 +15275,7 @@
    "target": 630.35,
    "risk_eur": 21.02,
    "status": "open",
-   "last_bid": 623.0,
+   "last_bid": 624.4,
    "last_time": "",
    "stop_usd": 665.0,
    "target_usd": 675.2,
@@ -15338,7 +15338,7 @@
    "target": 331.17,
    "risk_eur": 32.69,
    "status": "open",
-   "last_bid": 324.65,
+   "last_bid": 325.85,
    "last_time": "",
    "stop_usd": 345.19,
    "target_usd": 354.13,
@@ -15397,7 +15397,7 @@
    "target": 129.48,
    "risk_eur": 36.8,
    "status": "open",
-   "last_bid": 126.5,
+   "last_bid": 126.36,
    "last_time": "",
    "stop_usd": 135.06,
    "target_usd": 138.93,
@@ -15464,7 +15464,7 @@
    "target": 5.55,
    "risk_eur": 36.3,
    "status": "open",
-   "last_bid": 5.44,
+   "last_bid": 5.47,
    "last_time": "",
    "stop_usd": 5.79,
    "target_usd": 5.94,
@@ -15531,7 +15531,7 @@
    "target": 58.16,
    "risk_eur": 49.3,
    "status": "open",
-   "last_bid": 55.83,
+   "last_bid": 56.28,
    "last_time": "",
    "stop_usd": 58.57,
    "target_usd": 62.08,
@@ -15576,9 +15576,212 @@
      "note": "schon 3 Trades heute"
     }
    }
+  },
+  {
+   "id": "20261222-IBM",
+   "day": "2026-12-22",
+   "symbol": "IBM",
+   "name": "INTL BUS. MACH.    DL-,20",
+   "isin": "US4592001014",
+   "ls_id": 42107,
+   "link": "/de/aktie/intl-bus-mach-dl-20-aktie",
+   "signal_at": "10:15 AM",
+   "signal_usd": 282.17,
+   "or_high": 281.99,
+   "or_low": 279.01,
+   "qty": 14,
+   "entry": 264.1,
+   "entry_time": "16:16:36",
+   "spread_entry": 0.4,
+   "stop": 262.54,
+   "target": 267.23,
+   "risk_eur": 23.84,
+   "status": "open",
+   "last_bid": 263.7,
+   "last_time": "",
+   "stop_usd": 280.5,
+   "target_usd": 285.51,
+   "forecast": {
+    "p_target": 0.3124,
+    "p_stop": 0.6342,
+    "p_neither": 0.0534,
+    "avg_r": 0.018,
+    "hist_triggered": 35,
+    "hist_target": 9,
+    "hist_stop": 15,
+    "hist_avg_r": 0.204,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 33 % (target first 31.2 % vs stop first 63.4 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [
+     "capital"
+    ],
+    "top": [
+     "The Dogs of the Dow Buys the Dow’s 10 Highest Yielders Once a Year and Ignores Everything Else. Would That Pay a Retiree Enough on $300,000?",
+     "Is The TDIV Dividend ETF Safe When Stocks Fall?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261222-MSFT",
+   "day": "2026-12-22",
+   "symbol": "MSFT",
+   "name": "MICROSOFT    DL-,00000625",
+   "isin": "US5949181045",
+   "ls_id": 42026,
+   "link": "/de/aktie/microsoft-dl-001-aktie",
+   "signal_at": "10:15 AM",
+   "signal_usd": 460.97,
+   "or_high": 460.68,
+   "or_low": 456.83,
+   "qty": 8,
+   "entry": 431.25,
+   "entry_time": "16:16:41",
+   "spread_entry": 0.25,
+   "stop": 429.17,
+   "target": 435.4,
+   "risk_eur": 18.64,
+   "status": "open",
+   "last_bid": 431.0,
+   "last_time": "",
+   "stop_usd": 458.75,
+   "target_usd": 465.41,
+   "forecast": {
+    "p_target": 0.2399,
+    "p_stop": 0.7155,
+    "p_neither": 0.0446,
+    "avg_r": -0.215,
+    "hist_triggered": 32,
+    "hist_target": 2,
+    "hist_stop": 13,
+    "hist_avg_r": -0.261,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 25 % (target first 24.0 % vs stop first 71.5 %)."
+   },
+   "news": {
+    "count": 17,
+    "tags": [
+     "deal",
+     "earnings",
+     "people"
+    ],
+    "top": [
+     "Cloudflare Stock Has Doubled in 2026 and Is $2 From $400. Time to Take Profits?",
+     "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 5.",
+     "S&P 500 Outlook: Is the AI Exit Overdone, or Are Defensives the Trap?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261222-V",
+   "day": "2026-12-22",
+   "symbol": "V",
+   "name": "VISA",
+   "isin": "US92826C8394",
+   "ls_id": 46382,
+   "link": "/de/aktie/visa-aktie",
+   "signal_at": "10:15 AM",
+   "signal_usd": 439.11,
+   "or_high": 438.88,
+   "or_low": 435.5,
+   "qty": 9,
+   "entry": 410.45,
+   "entry_time": "16:16:44",
+   "spread_entry": 0.45,
+   "stop": 408.66,
+   "target": 414.04,
+   "risk_eur": 18.11,
+   "status": "open",
+   "last_bid": 410.0,
+   "last_time": "",
+   "stop_usd": 437.19,
+   "target_usd": 442.95,
+   "forecast": {
+    "p_target": 0.268,
+    "p_stop": 0.5025,
+    "p_neither": 0.2295,
+    "avg_r": 0.142,
+    "hist_triggered": 36,
+    "hist_target": 11,
+    "hist_stop": 10,
+    "hist_avg_r": 0.425,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 35 % (target first 26.8 % vs stop first 50.2 %)."
+   },
+   "news": {
+    "count": 5,
+    "tags": [
+     "capital"
+    ],
+    "top": [
+     "Visa: Holiday sales up 5% early this holiday season as falling gas prices give Americans wiggle room",
+     "US holiday retail spending rose 5% as online sales picked up, Visa says",
+     "What's in the World's Shopping Cart? Visa Finds U.S. Holiday Spending Grew 5.0%"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "22.12. 16:16:44  KAUF 9 V zu 410.45 EUR (Brief), Stop 408.66, Ziel 414.04, Risiko 18.11 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 50 %, Ø +0.14 R",
+  "22.12. 16:16:41  KAUF 8 MSFT zu 431.25 EUR (Brief), Stop 429.17, Ziel 435.40, Risiko 18.64 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 72 %, Ø -0.21 R",
+  "22.12. 16:16:37  LMT uebersprungen: Stop zu eng fuer den Spread (2.73 EUR Risiko, 1.40 EUR Spread)",
+  "22.12. 16:16:36  KAUF 14 IBM zu 264.10 EUR (Brief), Stop 262.54, Ziel 267.23, Risiko 23.84 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 31 % / Stop 63 %, Ø +0.02 R",
+  "22.12. 16:16:32  DASH uebersprungen: Stop zu eng fuer den Spread (0.66 EUR Risiko, 0.84 EUR Spread)",
+  "22.12. 16:16:31  PINS uebersprungen: Stop zu eng fuer den Spread (0.19 EUR Risiko, 0.30 EUR Spread)",
+  "22.12. 16:16:30  Scan 10:15 NY: 21 Ausbrueche bisher, 6 neu",
   "22.12. 16:11:25  PINS uebersprungen: Stop zu eng fuer den Spread (0.19 EUR Risiko, 0.30 EUR Spread)",
   "22.12. 16:11:24  KAUF 43 MSTR zu 55.97 EUR (Brief), Stop 54.87, Ziel 58.16, Risiko 49.30 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 17 % / Stop 59 %, Ø -0.15 R",
   "22.12. 16:11:20  KAUF 686 SNAP zu 5.46 EUR (Brief), Stop 5.41, Ziel 5.55, Risiko 36.30 EUR, 200 EUR: nein, 500 EUR: 3 Stk, 5.000 EUR: 8 Stk, 10.000 EUR: nein | Prognose: Ziel 31 % / Stop 69 %, Ø -0.08 R",
@@ -15771,16 +15974,27 @@
   "18.12. 18:26:30  Scan 12:25 NY: 84 Ausbrueche bisher, 0 neu",
   "18.12. 18:21:19  Scan 12:20 NY: 65 Ausbrueche bisher, 0 neu",
   "18.12. 18:16:52  Scan 12:15 NY: 100 Ausbrueche bisher, 0 neu",
-  "18.12. 18:10:59  Scan 12:10 NY: 13 Ausbrueche bisher, 0 neu",
-  "18.12. 18:06:56  Scan 12:05 NY: 101 Ausbrueche bisher, 3 neu",
-  "18.12. 18:01:35  Scan 12:00 NY: 82 Ausbrueche bisher, 2 neu",
-  "18.12. 17:56:57  Scan 11:55 NY: 99 Ausbrueche bisher, 7 neu",
-  "18.12. 17:51:39  Scan 11:50 NY: 85 Ausbrueche bisher, 6 neu",
-  "18.12. 17:47:01  Scan 11:45 NY: 90 Ausbrueche bisher, 4 neu",
-  "18.12. 17:41:45  Scan 11:40 NY: 89 Ausbrueche bisher, 3 neu",
-  "18.12. 17:37:04  Scan 11:35 NY: 87 Ausbrueche bisher, 2 neu"
+  "18.12. 18:10:59  Scan 12:10 NY: 13 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
+  {
+   "day": "2026-12-22",
+   "symbol": "LMT",
+   "at": "10:15 AM",
+   "reason": "Stop zu eng fuer den Spread (2.73 EUR Risiko, 1.40 EUR Spread)"
+  },
+  {
+   "day": "2026-12-22",
+   "symbol": "DASH",
+   "at": "10:15 AM",
+   "reason": "Stop zu eng fuer den Spread (0.66 EUR Risiko, 0.84 EUR Spread)"
+  },
+  {
+   "day": "2026-12-22",
+   "symbol": "PINS",
+   "at": "10:10 AM",
+   "reason": "Stop zu eng fuer den Spread (0.19 EUR Risiko, 0.30 EUR Spread)"
+  },
   {
    "day": "2026-12-22",
    "symbol": "PINS",
@@ -16281,12 +16495,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 10:10:43",
+ "clock_ny": "2026-12-22 10:15:49",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:10",
-  "hits": 16,
-  "fresh": 5,
+  "at": "10:15",
+  "hits": 21,
+  "fresh": 6,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -16338,8 +16552,8 @@
    "realized": -114.96,
    "cash": 4.06,
    "invested": 380.98,
-   "equity": 378.68,
-   "return_pct": -24.26,
+   "equity": 378.87,
+   "return_pct": -24.23,
    "risk_eur": 3.85,
    "open": 3,
    "cfg": {
@@ -16368,8 +16582,8 @@
    "realized": -365.29,
    "cash": 4.23,
    "invested": 4630.48,
-   "equity": 4625.85,
-   "return_pct": -7.48,
+   "equity": 4626.99,
+   "return_pct": -7.46,
    "risk_eur": 46.35,
    "open": 3,
    "cfg": {
@@ -16398,8 +16612,8 @@
    "realized": -601.01,
    "cash": 23.05,
    "invested": 9375.94,
-   "equity": 9387.39,
-   "return_pct": -6.13,
+   "equity": 9389.2,
+   "return_pct": -6.11,
    "risk_eur": 93.99,
    "open": 3,
    "cfg": {
@@ -16479,8 +16693,8 @@
    "pf": 0.45
   }
  },
- "now_de": "22.12.2026 16:11:45",
- "now_ny": "10:11:45",
+ "now_de": "22.12.2026 16:17:04",
+ "now_ny": "10:17:04",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
