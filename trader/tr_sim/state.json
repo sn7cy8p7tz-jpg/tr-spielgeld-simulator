@@ -15092,7 +15092,7 @@
    "target": 128.96,
    "risk_eur": 30.42,
    "status": "open",
-   "last_bid": 126.68,
+   "last_bid": 126.8,
    "last_time": "",
    "stop_usd": 134.75,
    "target_usd": 137.9,
@@ -15293,7 +15293,7 @@
    "target": 630.35,
    "risk_eur": 21.02,
    "status": "open",
-   "last_bid": 623.2,
+   "last_bid": 623.6,
    "last_time": "",
    "stop_usd": 665.0,
    "target_usd": 675.2,
@@ -15356,7 +15356,7 @@
    "target": 331.17,
    "risk_eur": 32.69,
    "status": "open",
-   "last_bid": 324.85,
+   "last_bid": 324.9,
    "last_time": "",
    "stop_usd": 345.19,
    "target_usd": 354.13,
@@ -15775,7 +15775,7 @@
    "target": 414.04,
    "risk_eur": 18.11,
    "status": "open",
-   "last_bid": 408.75,
+   "last_bid": 408.85,
    "last_time": "",
    "stop_usd": 437.19,
    "target_usd": 442.95,
@@ -15975,7 +15975,7 @@
    "target": 169.24,
    "risk_eur": 48.64,
    "status": "open",
-   "last_bid": 163.0,
+   "last_bid": 164.0,
    "last_time": "",
    "stop_usd": 184.27,
    "target_usd": 191.47,
@@ -16019,6 +16019,8 @@
   }
  ],
  "log": [
+  "22.12. 19:41:13  Scan 13:40 NY: 40 Ausbrueche bisher, 1 neu",
+  "22.12. 19:36:13  Scan 13:35 NY: 40 Ausbrueche bisher, 0 neu",
   "22.12. 19:31:13  Scan 13:30 NY: 40 Ausbrueche bisher, 0 neu",
   "22.12. 19:26:10  Scan 13:25 NY: 32 Ausbrueche bisher, 0 neu",
   "22.12. 19:21:18  Scan 13:20 NY: 40 Ausbrueche bisher, 0 neu",
@@ -16216,9 +16218,7 @@
   "21.12. 15:51:14  KAUF 79 OXY zu 47.36 EUR (Brief), Stop 47.06, Ziel 47.96, Risiko 25.70 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 64 %, Ø -0.10 R",
   "21.12. 15:51:10  KAUF 6 LMT zu 570.00 EUR (Brief), Stop 566.46, Ziel 577.08, Risiko 23.24 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 34 % / Stop 55 %, Ø +0.19 R",
   "21.12. 15:51:06  HON uebersprungen: Stop zu eng fuer den Spread (1.43 EUR Risiko, 1.00 EUR Spread)",
-  "21.12. 15:51:04  KAUF 133 HAL zu 28.01 EUR (Brief), Stop 27.79, Ziel 28.46, Risiko 31.26 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 4 Stk, 10.000 EUR: nein | Prognose: Ziel 26 % / Stop 61 %, Ø -0.04 R",
-  "21.12. 15:51:01  KAUF 11 GE zu 324.55 EUR (Brief), Stop 320.68, Ziel 332.29, Risiko 44.57 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 12 % / Stop 39 %, Ø +0.09 R",
-  "21.12. 15:50:56  KAUF 19 CVX zu 188.96 EUR (Brief), Stop 187.88, Ziel 191.13, Risiko 22.52 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 19 % / Stop 57 %, Ø -0.10 R"
+  "21.12. 15:51:04  KAUF 133 HAL zu 28.01 EUR (Brief), Stop 27.79, Ziel 28.46, Risiko 31.26 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 4 Stk, 10.000 EUR: nein | Prognose: Ziel 26 % / Stop 61 %, Ø -0.04 R"
  ],
  "rejected": [
   {
@@ -16757,12 +16757,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 13:35:05",
+ "clock_ny": "2026-12-22 13:40:31",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:30",
+  "at": "13:40",
   "hits": 40,
-  "fresh": 0,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
