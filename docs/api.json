@@ -15293,7 +15293,7 @@
    "target": 630.35,
    "risk_eur": 21.02,
    "status": "open",
-   "last_bid": 622.8,
+   "last_bid": 623.0,
    "last_time": "",
    "stop_usd": 665.0,
    "target_usd": 675.2,
@@ -15356,7 +15356,7 @@
    "target": 331.17,
    "risk_eur": 32.69,
    "status": "open",
-   "last_bid": 324.35,
+   "last_bid": 324.4,
    "last_time": "",
    "stop_usd": 345.19,
    "target_usd": 354.13,
@@ -16024,6 +16024,7 @@
   }
  ],
  "log": [
+  "22.12. 20:16:15  Scan 14:15 NY: 44 Ausbrueche bisher, 1 neu",
   "22.12. 20:11:26  Scan 14:10 NY: 45 Ausbrueche bisher, 2 neu",
   "22.12. 20:06:14  Scan 14:05 NY: 44 Ausbrueche bisher, 1 neu",
   "22.12. 20:01:54  VERKAUF 9 V zu 408.65 EUR (Stop): -18.20 EUR nach Gebuehren",
@@ -16222,8 +16223,7 @@
   "21.12. 15:58:41  Kurs LMT nicht lesbar: could not convert string to float: '-'",
   "21.12. 15:58:07  Kurs LMT nicht lesbar: could not convert string to float: '-'",
   "21.12. 15:56:24  SPOT uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "21.12. 15:56:23  SCHW uebersprungen: Stop zu eng fuer den Spread (0.35 EUR Risiko, 0.26 EUR Spread)",
-  "21.12. 15:56:21  NOC uebersprungen: Stop zu eng fuer den Spread (3.08 EUR Risiko, 2.60 EUR Spread)"
+  "21.12. 15:56:23  SCHW uebersprungen: Stop zu eng fuer den Spread (0.35 EUR Risiko, 0.26 EUR Spread)"
  ],
  "rejected": [
   {
@@ -16762,12 +16762,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 14:11:46",
+ "clock_ny": "2026-12-22 14:17:01",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:10",
-  "hits": 45,
-  "fresh": 2,
+  "at": "14:15",
+  "hits": 44,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -16960,8 +16960,8 @@
    "pf": 0.44
   }
  },
- "now_de": "22.12.2026 20:12:11",
- "now_ny": "14:12:11",
+ "now_de": "22.12.2026 20:17:26",
+ "now_ny": "14:17:26",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
