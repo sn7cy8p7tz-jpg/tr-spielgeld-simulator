@@ -15092,7 +15092,7 @@
    "target": 128.96,
    "risk_eur": 30.42,
    "status": "open",
-   "last_bid": 127.4,
+   "last_bid": 127.52,
    "last_time": "",
    "stop_usd": 134.75,
    "target_usd": 137.9,
@@ -15158,7 +15158,7 @@
    "target": 49.54,
    "risk_eur": 24.8,
    "status": "open",
-   "last_bid": 48.86,
+   "last_bid": 48.85,
    "last_time": "",
    "stop_usd": 51.95,
    "target_usd": 52.91,
@@ -15286,7 +15286,7 @@
    "target": 630.35,
    "risk_eur": 21.02,
    "status": "open",
-   "last_bid": 624.6,
+   "last_bid": 624.4,
    "last_time": "",
    "stop_usd": 665.0,
    "target_usd": 675.2,
@@ -15349,7 +15349,7 @@
    "target": 331.17,
    "risk_eur": 32.69,
    "status": "open",
-   "last_bid": 324.15,
+   "last_bid": 323.8,
    "last_time": "",
    "stop_usd": 345.19,
    "target_usd": 354.13,
@@ -15408,7 +15408,7 @@
    "target": 129.48,
    "risk_eur": 36.8,
    "status": "open",
-   "last_bid": 126.54,
+   "last_bid": 126.36,
    "last_time": "",
    "stop_usd": 135.06,
    "target_usd": 138.93,
@@ -15622,7 +15622,7 @@
    "target": 267.23,
    "risk_eur": 23.84,
    "status": "open",
-   "last_bid": 263.6,
+   "last_bid": 263.45,
    "last_time": "",
    "stop_usd": 280.5,
    "target_usd": 285.51,
@@ -15758,7 +15758,7 @@
    "target": 414.04,
    "risk_eur": 18.11,
    "status": "open",
-   "last_bid": 410.25,
+   "last_bid": 410.15,
    "last_time": "",
    "stop_usd": 437.19,
    "target_usd": 442.95,
@@ -15823,7 +15823,7 @@
    "target": 255.67,
    "risk_eur": 14.04,
    "status": "open",
-   "last_bid": 253.55,
+   "last_bid": 253.4,
    "last_time": "",
    "stop_usd": 270.76,
    "target_usd": 273.52,
@@ -15953,7 +15953,7 @@
    "target": 169.24,
    "risk_eur": 48.64,
    "status": "open",
-   "last_bid": 164.0,
+   "last_bid": 163.0,
    "last_time": "",
    "stop_usd": 184.27,
    "target_usd": 191.47,
@@ -15997,6 +15997,7 @@
   }
  ],
  "log": [
+  "22.12. 17:31:02  Scan 11:30 NY: 22 Ausbrueche bisher, 1 neu",
   "22.12. 17:26:26  Scan 11:25 NY: 42 Ausbrueche bisher, 1 neu",
   "22.12. 17:23:43  VERKAUF 8 APP zu 463.10 EUR (Stop): -43.60 EUR nach Gebuehren",
   "22.12. 17:21:30  Scan 11:20 NY: 43 Ausbrueche bisher, 1 neu",
@@ -16195,8 +16196,7 @@
   "18.12. 20:44:46  Scan 14:40 NY: 83 Ausbrueche bisher, 0 neu",
   "18.12. 20:43:46  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "18.12. 20:26:38  Scan 14:25 NY: 85 Ausbrueche bisher, 0 neu",
-  "18.12. 20:21:27  Scan 14:20 NY: 84 Ausbrueche bisher, 0 neu",
-  "18.12. 20:16:52  Scan 14:15 NY: 86 Ausbrueche bisher, 0 neu"
+  "18.12. 20:21:27  Scan 14:20 NY: 84 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -16735,11 +16735,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 11:27:18",
+ "clock_ny": "2026-12-22 11:32:26",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:25",
-  "hits": 42,
+  "at": "11:30",
+  "hits": 22,
   "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -16792,8 +16792,8 @@
    "realized": -120.19,
    "cash": 251.81,
    "invested": 128.0,
-   "equity": 378.21,
-   "return_pct": -24.36,
+   "equity": 378.33,
+   "return_pct": -24.33,
    "risk_eur": 3.8,
    "open": 1,
    "cfg": {
@@ -16822,8 +16822,8 @@
    "realized": -390.57,
    "cash": 3465.43,
    "invested": 1144.0,
-   "equity": 4611.03,
-   "return_pct": -7.78,
+   "equity": 4612.11,
+   "return_pct": -7.76,
    "risk_eur": 46.09,
    "open": 1,
    "cfg": {
@@ -16852,8 +16852,8 @@
    "realized": -648.01,
    "cash": 7015.05,
    "invested": 2336.94,
-   "equity": 9355.11,
-   "return_pct": -6.45,
+   "equity": 9357.26,
+   "return_pct": -6.43,
    "risk_eur": 93.52,
    "open": 2,
    "cfg": {
@@ -16933,8 +16933,8 @@
    "pf": 0.45
   }
  },
- "now_de": "22.12.2026 17:27:50",
- "now_ny": "11:27:50",
+ "now_de": "22.12.2026 17:32:58",
+ "now_ny": "11:32:58",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
