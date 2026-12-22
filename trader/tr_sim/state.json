@@ -15092,7 +15092,7 @@
    "target": 128.96,
    "risk_eur": 30.42,
    "status": "open",
-   "last_bid": 126.74,
+   "last_bid": 126.76,
    "last_time": "",
    "stop_usd": 134.75,
    "target_usd": 137.9,
@@ -15356,7 +15356,7 @@
    "target": 331.17,
    "risk_eur": 32.69,
    "status": "open",
-   "last_bid": 324.2,
+   "last_bid": 324.05,
    "last_time": "",
    "stop_usd": 345.19,
    "target_usd": 354.13,
@@ -15980,7 +15980,7 @@
    "target": 169.24,
    "risk_eur": 48.64,
    "status": "open",
-   "last_bid": 164.0,
+   "last_bid": 163.0,
    "last_time": "",
    "stop_usd": 184.27,
    "target_usd": 191.47,
@@ -16024,6 +16024,7 @@
   }
  ],
  "log": [
+  "22.12. 20:26:14  Scan 14:25 NY: 42 Ausbrueche bisher, 0 neu",
   "22.12. 20:21:25  Scan 14:20 NY: 42 Ausbrueche bisher, 0 neu",
   "22.12. 20:16:15  Scan 14:15 NY: 44 Ausbrueche bisher, 1 neu",
   "22.12. 20:11:26  Scan 14:10 NY: 45 Ausbrueche bisher, 2 neu",
@@ -16222,8 +16223,7 @@
   "21.12. 15:59:50  Kurs LMT nicht lesbar: could not convert string to float: '-'",
   "21.12. 15:59:16  Kurs LMT nicht lesbar: could not convert string to float: '-'",
   "21.12. 15:58:41  Kurs LMT nicht lesbar: could not convert string to float: '-'",
-  "21.12. 15:58:07  Kurs LMT nicht lesbar: could not convert string to float: '-'",
-  "21.12. 15:56:24  SPOT uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  "21.12. 15:58:07  Kurs LMT nicht lesbar: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -16762,10 +16762,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 14:22:10",
+ "clock_ny": "2026-12-22 14:27:25",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:20",
+  "at": "14:25",
   "hits": 42,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
