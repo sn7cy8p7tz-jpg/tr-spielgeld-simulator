@@ -15092,7 +15092,7 @@
    "target": 128.96,
    "risk_eur": 30.42,
    "status": "open",
-   "last_bid": 126.96,
+   "last_bid": 126.84,
    "last_time": "",
    "stop_usd": 134.75,
    "target_usd": 137.9,
@@ -15293,7 +15293,7 @@
    "target": 630.35,
    "risk_eur": 21.02,
    "status": "open",
-   "last_bid": 624.0,
+   "last_bid": 624.2,
    "last_time": "",
    "stop_usd": 665.0,
    "target_usd": 675.2,
@@ -15356,7 +15356,7 @@
    "target": 331.17,
    "risk_eur": 32.69,
    "status": "open",
-   "last_bid": 324.5,
+   "last_bid": 324.4,
    "last_time": "",
    "stop_usd": 345.19,
    "target_usd": 354.13,
@@ -15775,7 +15775,7 @@
    "target": 414.04,
    "risk_eur": 18.11,
    "status": "open",
-   "last_bid": 409.35,
+   "last_bid": 409.4,
    "last_time": "",
    "stop_usd": 437.19,
    "target_usd": 442.95,
@@ -16019,6 +16019,7 @@
   }
  ],
  "log": [
+  "22.12. 18:51:31  Scan 12:50 NY: 41 Ausbrueche bisher, 0 neu",
   "22.12. 18:46:29  Scan 12:45 NY: 42 Ausbrueche bisher, 0 neu",
   "22.12. 18:41:31  Scan 12:40 NY: 41 Ausbrueche bisher, 0 neu",
   "22.12. 18:36:30  Scan 12:35 NY: 43 Ausbrueche bisher, 0 neu",
@@ -16217,8 +16218,7 @@
   "21.12. 15:00:53  VERKAUF 132 NCLH zu 18.04 EUR (Glattstellen 15:55 NY): +19.65 EUR nach Gebuehren",
   "21.12. 15:00:51  VERKAUF 6 MA zu 611.60 EUR (Glattstellen 15:55 NY): -4.40 EUR nach Gebuehren",
   "21.12. 15:00:49  VERKAUF 24 GM zu 79.89 EUR (Glattstellen 15:55 NY): -10.16 EUR nach Gebuehren",
-  "21.12. 15:00:47  VERKAUF 26 FSLR zu 140.80 EUR (Glattstellen 15:55 NY): +34.40 EUR nach Gebuehren",
-  "21.12. 15:00:46  VERKAUF 49 DAL zu 77.15 EUR (Glattstellen 15:55 NY): +57.78 EUR nach Gebuehren"
+  "21.12. 15:00:47  VERKAUF 26 FSLR zu 140.80 EUR (Glattstellen 15:55 NY): +34.40 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -16757,11 +16757,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 12:48:08",
+ "clock_ny": "2026-12-22 12:53:10",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:45",
-  "hits": 42,
+  "at": "12:50",
+  "hits": 41,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -16814,8 +16814,8 @@
    "realized": -120.19,
    "cash": 251.81,
    "invested": 128.0,
-   "equity": 377.77,
-   "return_pct": -24.45,
+   "equity": 377.65,
+   "return_pct": -24.47,
    "risk_eur": 3.8,
    "open": 1,
    "cfg": {
@@ -16844,8 +16844,8 @@
    "realized": -390.57,
    "cash": 3465.43,
    "invested": 1144.0,
-   "equity": 4607.07,
-   "return_pct": -7.86,
+   "equity": 4605.99,
+   "return_pct": -7.88,
    "risk_eur": 46.09,
    "open": 1,
    "cfg": {
@@ -16874,8 +16874,8 @@
    "realized": -650.31,
    "cash": 7062.69,
    "invested": 2287.0,
-   "equity": 9346.97,
-   "return_pct": -6.53,
+   "equity": 9344.81,
+   "return_pct": -6.55,
    "risk_eur": 93.5,
    "open": 1,
    "cfg": {
@@ -16955,8 +16955,8 @@
    "pf": 0.44
   }
  },
- "now_de": "22.12.2026 18:48:35",
- "now_ny": "12:48:35",
+ "now_de": "22.12.2026 18:53:37",
+ "now_ny": "12:53:37",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
