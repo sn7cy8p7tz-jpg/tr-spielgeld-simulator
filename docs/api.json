@@ -15092,7 +15092,7 @@
    "target": 128.96,
    "risk_eur": 30.42,
    "status": "open",
-   "last_bid": 126.72,
+   "last_bid": 126.76,
    "last_time": "",
    "stop_usd": 134.75,
    "target_usd": 137.9,
@@ -15293,7 +15293,7 @@
    "target": 630.35,
    "risk_eur": 21.02,
    "status": "open",
-   "last_bid": 623.2,
+   "last_bid": 623.6,
    "last_time": "",
    "stop_usd": 665.0,
    "target_usd": 675.2,
@@ -15356,7 +15356,7 @@
    "target": 331.17,
    "risk_eur": 32.69,
    "status": "open",
-   "last_bid": 323.9,
+   "last_bid": 324.5,
    "last_time": "",
    "stop_usd": 345.19,
    "target_usd": 354.13,
@@ -15775,7 +15775,7 @@
    "target": 414.04,
    "risk_eur": 18.11,
    "status": "open",
-   "last_bid": 408.8,
+   "last_bid": 408.85,
    "last_time": "",
    "stop_usd": 437.19,
    "target_usd": 442.95,
@@ -16019,6 +16019,7 @@
   }
  ],
  "log": [
+  "22.12. 19:06:31  Scan 13:05 NY: 40 Ausbrueche bisher, 1 neu",
   "22.12. 19:01:30  Scan 13:00 NY: 39 Ausbrueche bisher, 0 neu",
   "22.12. 18:56:29  Scan 12:55 NY: 41 Ausbrueche bisher, 0 neu",
   "22.12. 18:51:31  Scan 12:50 NY: 41 Ausbrueche bisher, 0 neu",
@@ -16217,8 +16218,7 @@
   "21.12. 15:50:48  KAUF 6 CAT zu 539.60 EUR (Brief), Stop 536.55, Ziel 545.70, Risiko 20.30 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 2 Stk, 10.000 EUR: 4 Stk | Prognose: Ziel 28 % / Stop 71 %, Ø -0.14 R",
   "21.12. 15:50:44  KAUF 72 BMY zu 51.48 EUR (Brief), Stop 51.16, Ziel 52.11, Risiko 25.04 EUR, 200 EUR: nein, 500 EUR: 5 Stk, 5.000 EUR: 66 Stk, 10.000 EUR: 135 Stk | Prognose: Ziel 27 % / Stop 65 %, Ø -0.07 R",
   "21.12. 15:50:40  Scan 09:50 NY: 10 Ausbrueche bisher, 10 neu",
-  "21.12. 15:00:53  VERKAUF 132 NCLH zu 18.04 EUR (Glattstellen 15:55 NY): +19.65 EUR nach Gebuehren",
-  "21.12. 15:00:51  VERKAUF 6 MA zu 611.60 EUR (Glattstellen 15:55 NY): -4.40 EUR nach Gebuehren"
+  "21.12. 15:00:53  VERKAUF 132 NCLH zu 18.04 EUR (Glattstellen 15:55 NY): +19.65 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -16757,12 +16757,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 13:04:02",
+ "clock_ny": "2026-12-22 13:09:03",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:00",
-  "hits": 39,
-  "fresh": 0,
+  "at": "13:05",
+  "hits": 40,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -16814,7 +16814,7 @@
    "realized": -120.19,
    "cash": 251.81,
    "invested": 128.0,
-   "equity": 377.53,
+   "equity": 377.57,
    "return_pct": -24.49,
    "risk_eur": 3.8,
    "open": 1,
@@ -16844,8 +16844,8 @@
    "realized": -390.57,
    "cash": 3465.43,
    "invested": 1144.0,
-   "equity": 4604.91,
-   "return_pct": -7.9,
+   "equity": 4605.27,
+   "return_pct": -7.89,
    "risk_eur": 46.09,
    "open": 1,
    "cfg": {
@@ -16874,7 +16874,7 @@
    "realized": -650.31,
    "cash": 7062.69,
    "invested": 2287.0,
-   "equity": 9342.65,
+   "equity": 9343.37,
    "return_pct": -6.57,
    "risk_eur": 93.5,
    "open": 1,
@@ -16955,8 +16955,8 @@
    "pf": 0.44
   }
  },
- "now_de": "22.12.2026 19:04:28",
- "now_ny": "13:04:28",
+ "now_de": "22.12.2026 19:09:29",
+ "now_ny": "13:09:29",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
