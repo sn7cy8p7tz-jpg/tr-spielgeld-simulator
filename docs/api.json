@@ -15092,7 +15092,7 @@
    "target": 128.96,
    "risk_eur": 30.42,
    "status": "open",
-   "last_bid": 126.86,
+   "last_bid": 126.84,
    "last_time": "",
    "stop_usd": 134.75,
    "target_usd": 137.9,
@@ -15356,7 +15356,7 @@
    "target": 331.17,
    "risk_eur": 32.69,
    "status": "open",
-   "last_bid": 324.0,
+   "last_bid": 324.15,
    "last_time": "",
    "stop_usd": 345.19,
    "target_usd": 354.13,
@@ -15633,8 +15633,8 @@
    "stop": 262.54,
    "target": 267.23,
    "risk_eur": 23.84,
-   "status": "open",
-   "last_bid": 262.7,
+   "status": "closed",
+   "last_bid": 262.25,
    "last_time": "",
    "stop_usd": 280.5,
    "target_usd": 285.51,
@@ -15676,7 +15676,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 262.25,
+   "exit_reason": "Stop",
+   "exit_time": "18:18:16",
+   "pnl": -27.9,
+   "r": -1.17
   },
   {
    "id": "20261222-MSFT",
@@ -15770,7 +15775,7 @@
    "target": 414.04,
    "risk_eur": 18.11,
    "status": "open",
-   "last_bid": 409.6,
+   "last_bid": 409.5,
    "last_time": "",
    "stop_usd": 437.19,
    "target_usd": 442.95,
@@ -16014,6 +16019,8 @@
   }
  ],
  "log": [
+  "22.12. 18:21:09  Scan 12:20 NY: 44 Ausbrueche bisher, 0 neu",
+  "22.12. 18:18:16  VERKAUF 14 IBM zu 262.25 EUR (Stop): -27.90 EUR nach Gebuehren",
   "22.12. 18:16:26  Scan 12:15 NY: 44 Ausbrueche bisher, 0 neu",
   "22.12. 18:15:20  VERKAUF 76 OXY zu 48.63 EUR (Stop): -25.18 EUR nach Gebuehren",
   "22.12. 18:11:06  Scan 12:10 NY: 9 Ausbrueche bisher, 0 neu",
@@ -16211,9 +16218,7 @@
   "21.12. 15:00:42  VERKAUF 36 C zu 103.44 EUR (Glattstellen 15:55 NY): +13.84 EUR nach Gebuehren",
   "21.12. 15:00:40  VERKAUF 3 APP zu 465.60 EUR (Glattstellen 15:55 NY): +56.65 EUR nach Gebuehren",
   "21.12. 15:00:37  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "18.12. 21:51:40  VERKAUF 21 ABNB zu 171.08 EUR (Stop): -39.38 EUR nach Gebuehren",
-  "18.12. 21:31:33  Scan 15:30 NY: 82 Ausbrueche bisher, 0 neu",
-  "18.12. 21:26:24  Scan 15:25 NY: 80 Ausbrueche bisher, 0 neu"
+  "18.12. 21:51:40  VERKAUF 21 ABNB zu 171.08 EUR (Stop): -39.38 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -16752,25 +16757,25 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 12:15:46",
+ "clock_ny": "2026-12-22 12:21:29",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:15",
+  "at": "12:20",
   "hits": 44,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 219,
+  "n": 220,
   "wins": 64,
-  "winrate": 29.2,
+  "winrate": 29.1,
   "targets": 22,
-  "stops": 130,
+  "stops": 131,
   "flat": 67,
-  "pnl": -3308.71,
-  "fees": 438.0,
+  "pnl": -3336.61,
+  "fees": 440.0,
   "avg_r": -0.39,
-  "pf": 0.45
+  "pf": 0.44
  },
  "konten": [
   {
@@ -16809,7 +16814,7 @@
    "realized": -120.19,
    "cash": 251.81,
    "invested": 128.0,
-   "equity": 377.67,
+   "equity": 377.65,
    "return_pct": -24.47,
    "risk_eur": 3.8,
    "open": 1,
@@ -16839,7 +16844,7 @@
    "realized": -390.57,
    "cash": 3465.43,
    "invested": 1144.0,
-   "equity": 4606.17,
+   "equity": 4605.99,
    "return_pct": -7.88,
    "risk_eur": 46.09,
    "open": 1,
@@ -16869,7 +16874,7 @@
    "realized": -650.31,
    "cash": 7062.69,
    "invested": 2287.0,
-   "equity": 9345.17,
+   "equity": 9344.81,
    "return_pct": -6.55,
    "risk_eur": 93.5,
    "open": 1,
@@ -16895,11 +16900,11 @@
   }
  ],
  "forecast_eval": {
-  "n": 219,
+  "n": 220,
   "pred_target": 16.6,
   "real_target": 10.0,
-  "pred_stop": 50.5,
-  "real_stop": 59.4,
+  "pred_stop": 50.6,
+  "real_stop": 59.5,
   "pred_r": -0.06,
   "real_r": -0.39,
   "buckets": [
@@ -16919,23 +16924,23 @@
    },
    {
     "range": "30–40 %",
-    "n": 12,
-    "pred": 32.1,
-    "real": 33.3,
-    "pnl": 19.25
+    "n": 13,
+    "pred": 32.0,
+    "real": 30.8,
+    "pnl": -8.65
    }
   ],
   "tm_pos": {
-   "n": 59,
+   "n": 60,
    "wins": 19,
-   "winrate": 32.2,
+   "winrate": 31.7,
    "targets": 6,
-   "stops": 28,
+   "stops": 29,
    "flat": 25,
-   "pnl": -691.76,
-   "fees": 118.0,
-   "avg_r": -0.33,
-   "pf": 0.47
+   "pnl": -719.66,
+   "fees": 120.0,
+   "avg_r": -0.34,
+   "pf": 0.46
   },
   "tm_neg": {
    "n": 160,
@@ -16950,8 +16955,8 @@
    "pf": 0.44
   }
  },
- "now_de": "22.12.2026 18:16:46",
- "now_ny": "12:16:46",
+ "now_de": "22.12.2026 18:21:55",
+ "now_ny": "12:21:55",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
