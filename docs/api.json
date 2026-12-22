@@ -16050,6 +16050,7 @@
   }
  ],
  "log": [
+  "22.12. 22:05:04  Cloud-Lauf beendet.",
   "22.12. 21:55:22  VERKAUF 22 ARM zu 164.00 EUR (Glattstellen 15:55 NY): -24.00 EUR nach Gebuehren",
   "22.12. 21:55:20  VERKAUF 11 GE zu 324.75 EUR (Glattstellen 15:55 NY): -11.35 EUR nach Gebuehren",
   "22.12. 21:55:18  VERKAUF 6 MA zu 626.20 EUR (Glattstellen 15:55 NY): +11.20 EUR nach Gebuehren",
@@ -16248,8 +16249,7 @@
   "21.12. 16:26:25  Scan 10:25 NY: 31 Ausbrueche bisher, 3 neu",
   "21.12. 16:21:37  Scan 10:20 NY: 31 Ausbrueche bisher, 8 neu",
   "21.12. 16:16:49  Scan 10:15 NY: 28 Ausbrueche bisher, 9 neu",
-  "21.12. 16:11:17  Scan 10:10 NY: 23 Ausbrueche bisher, 4 neu",
-  "21.12. 16:06:30  KAUF 21 RBLX zu 72.50 EUR (Brief), Stop 70.28, Ziel 76.94, Risiko 48.62 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 3 % / Stop 23 %, Ø +0.09 R"
+  "21.12. 16:11:17  Scan 10:10 NY: 23 Ausbrueche bisher, 4 neu"
  ],
  "rejected": [
   {
@@ -16788,8 +16788,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 16:00:02",
- "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
+ "clock_ny": "2026-12-22 16:04:44",
+ "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
  "last_scan": {
   "at": "15:30",
   "hits": 41,
@@ -16986,8 +16986,8 @@
    "pf": 0.43
   }
  },
- "now_de": "22.12.2026 22:00:22",
- "now_ny": "16:00:22",
+ "now_de": "22.12.2026 22:05:04",
+ "now_ny": "16:05:04",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
