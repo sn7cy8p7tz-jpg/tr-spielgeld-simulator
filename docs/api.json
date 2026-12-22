@@ -15092,7 +15092,7 @@
    "target": 128.96,
    "risk_eur": 30.42,
    "status": "open",
-   "last_bid": 126.68,
+   "last_bid": 126.74,
    "last_time": "",
    "stop_usd": 134.75,
    "target_usd": 137.9,
@@ -15293,7 +15293,7 @@
    "target": 630.35,
    "risk_eur": 21.02,
    "status": "open",
-   "last_bid": 623.0,
+   "last_bid": 622.8,
    "last_time": "",
    "stop_usd": 665.0,
    "target_usd": 675.2,
@@ -15356,7 +15356,7 @@
    "target": 331.17,
    "risk_eur": 32.69,
    "status": "open",
-   "last_bid": 324.4,
+   "last_bid": 324.2,
    "last_time": "",
    "stop_usd": 345.19,
    "target_usd": 354.13,
@@ -16024,6 +16024,7 @@
   }
  ],
  "log": [
+  "22.12. 20:21:25  Scan 14:20 NY: 42 Ausbrueche bisher, 0 neu",
   "22.12. 20:16:15  Scan 14:15 NY: 44 Ausbrueche bisher, 1 neu",
   "22.12. 20:11:26  Scan 14:10 NY: 45 Ausbrueche bisher, 2 neu",
   "22.12. 20:06:14  Scan 14:05 NY: 44 Ausbrueche bisher, 1 neu",
@@ -16222,8 +16223,7 @@
   "21.12. 15:59:16  Kurs LMT nicht lesbar: could not convert string to float: '-'",
   "21.12. 15:58:41  Kurs LMT nicht lesbar: could not convert string to float: '-'",
   "21.12. 15:58:07  Kurs LMT nicht lesbar: could not convert string to float: '-'",
-  "21.12. 15:56:24  SPOT uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "21.12. 15:56:23  SCHW uebersprungen: Stop zu eng fuer den Spread (0.35 EUR Risiko, 0.26 EUR Spread)"
+  "21.12. 15:56:24  SPOT uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -16762,12 +16762,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 14:17:01",
+ "clock_ny": "2026-12-22 14:22:10",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:15",
-  "hits": 44,
-  "fresh": 1,
+  "at": "14:20",
+  "hits": 42,
+  "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -16819,8 +16819,8 @@
    "realized": -120.19,
    "cash": 251.81,
    "invested": 128.0,
-   "equity": 377.49,
-   "return_pct": -24.5,
+   "equity": 377.55,
+   "return_pct": -24.49,
    "risk_eur": 3.8,
    "open": 1,
    "cfg": {
@@ -16849,8 +16849,8 @@
    "realized": -390.57,
    "cash": 3465.43,
    "invested": 1144.0,
-   "equity": 4604.55,
-   "return_pct": -7.91,
+   "equity": 4605.09,
+   "return_pct": -7.9,
    "risk_eur": 46.09,
    "open": 1,
    "cfg": {
@@ -16879,8 +16879,8 @@
    "realized": -650.31,
    "cash": 7062.69,
    "invested": 2287.0,
-   "equity": 9341.93,
-   "return_pct": -6.58,
+   "equity": 9343.01,
+   "return_pct": -6.57,
    "risk_eur": 93.5,
    "open": 1,
    "cfg": {
@@ -16960,8 +16960,8 @@
    "pf": 0.44
   }
  },
- "now_de": "22.12.2026 20:17:26",
- "now_ny": "14:17:26",
+ "now_de": "22.12.2026 20:22:35",
+ "now_ny": "14:22:35",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
