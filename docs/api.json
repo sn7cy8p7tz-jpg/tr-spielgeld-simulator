@@ -14995,6 +14995,7 @@
   }
  ],
  "log": [
+  "22.12. 15:00:13  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "21.12. 22:05:08  Cloud-Lauf beendet.",
   "21.12. 21:55:24  VERKAUF 21 RBLX zu 73.00 EUR (Glattstellen 15:55 NY): +8.50 EUR nach Gebuehren",
   "21.12. 21:55:23  VERKAUF 436 SNAP zu 5.44 EUR (Glattstellen 15:55 NY): -10.72 EUR nach Gebuehren",
@@ -15193,8 +15194,7 @@
   "18.12. 16:01:33  Scan 10:00 NY: 37 Ausbrueche bisher, 6 neu",
   "18.12. 15:56:52  Scan 09:55 NY: 41 Ausbrueche bisher, 26 neu",
   "18.12. 15:52:12  KAUF 132 NCLH zu 17.87 EUR (Brief), Stop 17.51, Ziel 18.60, Risiko 49.78 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 6 % / Stop 27 %, Ø +0.09 R",
-  "18.12. 15:52:08  KAUF 8 MSFT zu 418.85 EUR (Brief), Stop 416.39, Ziel 423.76, Risiko 21.68 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 22 % / Stop 71 %, Ø -0.23 R",
-  "18.12. 15:52:04  KAUF 6 MA zu 612.00 EUR (Brief), Stop 608.42, Ziel 619.17, Risiko 23.48 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 20 % / Stop 48 %, Ø +0.07 R"
+  "18.12. 15:52:08  KAUF 8 MSFT zu 418.85 EUR (Brief), Stop 416.39, Ziel 423.76, Risiko 21.68 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 22 % / Stop 71 %, Ø -0.23 R"
  ],
  "rejected": [
   {
@@ -15613,8 +15613,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-21 16:04:46",
- "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
+ "clock_ny": "2026-12-22 09:04:55",
+ "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
  "last_scan": {
   "at": "15:30",
   "hits": 41,
@@ -15811,8 +15811,8 @@
    "pf": 0.45
   }
  },
- "now_de": "22.12.2026 15:00:13",
- "now_ny": "09:00:13",
+ "now_de": "22.12.2026 15:05:15",
+ "now_ny": "09:05:15",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
