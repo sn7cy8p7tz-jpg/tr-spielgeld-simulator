@@ -15012,8 +15012,8 @@
    "stop": 77.73,
    "target": 79.14,
    "risk_eur": 24.09,
-   "status": "open",
-   "last_bid": 77.9,
+   "status": "closed",
+   "last_bid": 77.7,
    "last_time": "",
    "stop_usd": 83.1,
    "target_usd": 84.6,
@@ -15047,19 +15047,30 @@
     "500 EUR": {
      "in": true,
      "qty": 3,
-     "risk": 3.41
+     "risk": 3.41,
+     "pnl": -3.5,
+     "r": -1.03
     },
     "5.000 EUR": {
      "in": true,
      "qty": 44,
-     "risk": 22.68
+     "risk": 22.68,
+     "pnl": -24.0,
+     "r": -1.06
     },
     "10.000 EUR": {
      "in": true,
      "qty": 90,
-     "risk": 44.3
+     "risk": 44.3,
+     "pnl": -47.0,
+     "r": -1.06
     }
-   }
+   },
+   "exit": 77.7,
+   "exit_reason": "Stop",
+   "exit_time": "16:59:16",
+   "pnl": -25.5,
+   "r": -1.06
   },
   {
    "id": "20261222-COP",
@@ -15147,7 +15158,7 @@
    "target": 49.54,
    "risk_eur": 24.8,
    "status": "open",
-   "last_bid": 48.84,
+   "last_bid": 48.985,
    "last_time": "",
    "stop_usd": 51.95,
    "target_usd": 52.91,
@@ -15275,7 +15286,7 @@
    "target": 630.35,
    "risk_eur": 21.02,
    "status": "open",
-   "last_bid": 624.4,
+   "last_bid": 624.0,
    "last_time": "",
    "stop_usd": 665.0,
    "target_usd": 675.2,
@@ -15338,7 +15349,7 @@
    "target": 331.17,
    "risk_eur": 32.69,
    "status": "open",
-   "last_bid": 324.45,
+   "last_bid": 324.35,
    "last_time": "",
    "stop_usd": 345.19,
    "target_usd": 354.13,
@@ -15397,7 +15408,7 @@
    "target": 129.48,
    "risk_eur": 36.8,
    "status": "open",
-   "last_bid": 126.72,
+   "last_bid": 126.56,
    "last_time": "",
    "stop_usd": 135.06,
    "target_usd": 138.93,
@@ -15540,7 +15551,7 @@
    "target": 58.16,
    "risk_eur": 49.3,
    "status": "open",
-   "last_bid": 55.55,
+   "last_bid": 55.42,
    "last_time": "",
    "stop_usd": 58.57,
    "target_usd": 62.08,
@@ -15606,7 +15617,7 @@
    "target": 267.23,
    "risk_eur": 23.84,
    "status": "open",
-   "last_bid": 264.35,
+   "last_bid": 264.3,
    "last_time": "",
    "stop_usd": 280.5,
    "target_usd": 285.51,
@@ -15742,7 +15753,7 @@
    "target": 414.04,
    "risk_eur": 18.11,
    "status": "open",
-   "last_bid": 410.2,
+   "last_bid": 410.1,
    "last_time": "",
    "stop_usd": 437.19,
    "target_usd": 442.95,
@@ -15873,7 +15884,7 @@
    "target": 478.32,
    "risk_eur": 42.08,
    "status": "open",
-   "last_bid": 467.45,
+   "last_bid": 466.95,
    "last_time": "",
    "stop_usd": 495.84,
    "target_usd": 511.92,
@@ -15976,6 +15987,9 @@
   }
  ],
  "log": [
+  "22.12. 17:00:52  Scan 11:00 NY: 9 Ausbrueche bisher, 0 neu",
+  "22.12. 16:59:16  VERKAUF 47 BABA zu 77.70 EUR (Stop): -25.50 EUR nach Gebuehren",
+  "22.12. 16:56:32  Scan 10:55 NY: 42 Ausbrueche bisher, 1 neu",
   "22.12. 16:51:46  Scan 10:50 NY: 42 Ausbrueche bisher, 1 neu",
   "22.12. 16:49:48  VERKAUF 8 MSFT zu 429.00 EUR (Stop): -20.00 EUR nach Gebuehren",
   "22.12. 16:46:48  Scan 10:45 NY: 41 Ausbrueche bisher, 1 neu",
@@ -16172,10 +16186,7 @@
   "18.12. 19:56:51  Scan 13:55 NY: 85 Ausbrueche bisher, 0 neu",
   "18.12. 19:51:42  Scan 13:50 NY: 87 Ausbrueche bisher, 0 neu",
   "18.12. 19:46:02  Scan 13:45 NY: 36 Ausbrueche bisher, 0 neu",
-  "18.12. 19:41:50  Scan 13:40 NY: 88 Ausbrueche bisher, 0 neu",
-  "18.12. 19:36:35  Scan 13:35 NY: 87 Ausbrueche bisher, 1 neu",
-  "18.12. 19:31:58  Scan 13:30 NY: 91 Ausbrueche bisher, 2 neu",
-  "18.12. 19:26:41  Scan 13:25 NY: 88 Ausbrueche bisher, 1 neu"
+  "18.12. 19:41:50  Scan 13:40 NY: 88 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -16714,12 +16725,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 10:55:05",
+ "clock_ny": "2026-12-22 11:00:26",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:50",
-  "hits": 42,
-  "fresh": 1,
+  "at": "11:00",
+  "hits": 9,
+  "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
