@@ -15293,7 +15293,7 @@
    "target": 630.35,
    "risk_eur": 21.02,
    "status": "open",
-   "last_bid": 623.6,
+   "last_bid": 623.8,
    "last_time": "",
    "stop_usd": 665.0,
    "target_usd": 675.2,
@@ -15356,7 +15356,7 @@
    "target": 331.17,
    "risk_eur": 32.69,
    "status": "open",
-   "last_bid": 324.35,
+   "last_bid": 324.7,
    "last_time": "",
    "stop_usd": 345.19,
    "target_usd": 354.13,
@@ -15775,7 +15775,7 @@
    "target": 414.04,
    "risk_eur": 18.11,
    "status": "open",
-   "last_bid": 409.1,
+   "last_bid": 409.15,
    "last_time": "",
    "stop_usd": 437.19,
    "target_usd": 442.95,
@@ -16019,6 +16019,7 @@
   }
  ],
  "log": [
+  "22.12. 18:41:31  Scan 12:40 NY: 41 Ausbrueche bisher, 0 neu",
   "22.12. 18:36:30  Scan 12:35 NY: 43 Ausbrueche bisher, 0 neu",
   "22.12. 18:31:01  Scan 12:30 NY: 38 Ausbrueche bisher, 0 neu",
   "22.12. 18:26:06  Scan 12:25 NY: 43 Ausbrueche bisher, 0 neu",
@@ -16217,8 +16218,7 @@
   "21.12. 15:00:49  VERKAUF 24 GM zu 79.89 EUR (Glattstellen 15:55 NY): -10.16 EUR nach Gebuehren",
   "21.12. 15:00:47  VERKAUF 26 FSLR zu 140.80 EUR (Glattstellen 15:55 NY): +34.40 EUR nach Gebuehren",
   "21.12. 15:00:46  VERKAUF 49 DAL zu 77.15 EUR (Glattstellen 15:55 NY): +57.78 EUR nach Gebuehren",
-  "21.12. 15:00:44  VERKAUF 23 CSCO zu 121.80 EUR (Glattstellen 15:55 NY): +2.14 EUR nach Gebuehren",
-  "21.12. 15:00:42  VERKAUF 36 C zu 103.44 EUR (Glattstellen 15:55 NY): +13.84 EUR nach Gebuehren"
+  "21.12. 15:00:44  VERKAUF 23 CSCO zu 121.80 EUR (Glattstellen 15:55 NY): +2.14 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -16757,11 +16757,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 12:37:16",
+ "clock_ny": "2026-12-22 12:42:44",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:35",
-  "hits": 43,
+  "at": "12:40",
+  "hits": 41,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -16955,8 +16955,8 @@
    "pf": 0.44
   }
  },
- "now_de": "22.12.2026 18:37:43",
- "now_ny": "12:37:43",
+ "now_de": "22.12.2026 18:43:10",
+ "now_ny": "12:43:10",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
