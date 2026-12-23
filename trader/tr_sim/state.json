@@ -16068,7 +16068,7 @@
    "target": 323.98,
    "risk_eur": 15.97,
    "status": "open",
-   "last_bid": 321.05,
+   "last_bid": 320.8,
    "last_time": "",
    "stop_usd": 341.67,
    "target_usd": 345.72,
@@ -16138,7 +16138,7 @@
    "target": 59.95,
    "risk_eur": 49.73,
    "status": "open",
-   "last_bid": 57.12,
+   "last_bid": 57.0,
    "last_time": "",
    "stop_usd": 59.8,
    "target_usd": 63.91,
@@ -16189,6 +16189,7 @@
   }
  ],
  "log": [
+  "23.12. 20:51:01  Scan 14:50 NY: 46 Ausbrueche bisher, 0 neu",
   "23.12. 20:46:05  Scan 14:45 NY: 38 Ausbrueche bisher, 0 neu",
   "23.12. 20:41:14  Scan 14:40 NY: 46 Ausbrueche bisher, 0 neu",
   "23.12. 20:37:49  KAUF 37 MSTR zu 57.38 EUR (Brief), Stop 56.09, Ziel 59.95, Risiko 49.73 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: 24 Stk, 10.000 EUR: 45 Stk | Prognose: Ziel 0 % / Stop 7 %, Ø +0.01 R",
@@ -16387,8 +16388,7 @@
   "21.12. 17:06:47  Scan 11:05 NY: 54 Ausbrueche bisher, 6 neu",
   "21.12. 17:01:52  Scan 11:00 NY: 51 Ausbrueche bisher, 4 neu",
   "21.12. 16:57:00  Scan 10:55 NY: 50 Ausbrueche bisher, 5 neu",
-  "21.12. 16:51:23  Scan 10:50 NY: 49 Ausbrueche bisher, 7 neu",
-  "21.12. 16:46:31  Scan 10:45 NY: 45 Ausbrueche bisher, 7 neu"
+  "21.12. 16:51:23  Scan 10:50 NY: 49 Ausbrueche bisher, 7 neu"
  ],
  "rejected": [
   {
@@ -16927,11 +16927,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-23 14:47:10",
+ "clock_ny": "2026-12-23 14:52:27",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:45",
-  "hits": 38,
+  "at": "14:50",
+  "hits": 46,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
