@@ -16047,9 +16047,153 @@
    "exit_time": "21:55:22",
    "pnl": -24.0,
    "r": -0.49
+  },
+  {
+   "id": "20261223-AAPL",
+   "day": "2026-12-23",
+   "symbol": "AAPL",
+   "name": "Apple Inc.",
+   "isin": "US0378331005",
+   "ls_id": 41780,
+   "link": "/de/aktie/apple-aktie",
+   "signal_at": "2:35 PM",
+   "signal_usd": 343.02,
+   "or_high": 342.96,
+   "or_low": 340.38,
+   "qty": 11,
+   "entry": 321.45,
+   "entry_time": "20:37:46",
+   "spread_entry": 0.1,
+   "stop": 320.18,
+   "target": 323.98,
+   "risk_eur": 15.97,
+   "status": "open",
+   "last_bid": 321.4,
+   "last_time": "",
+   "stop_usd": 341.67,
+   "target_usd": 345.72,
+   "forecast": {
+    "p_target": 0.0592,
+    "p_stop": 0.3573,
+    "p_neither": 0.5835,
+    "avg_r": -0.013,
+    "hist_triggered": 25,
+    "hist_target": 6,
+    "hist_stop": 13,
+    "hist_avg_r": 0.111,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 14 % (target first 5.9 % vs stop first 35.7 %)."
+   },
+   "news": {
+    "count": 18,
+    "tags": [
+     "analyst",
+     "earnings",
+     "macro",
+     "regulatory"
+    ],
+    "top": [
+     "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
+     "Here’s What Fueled Apple’s (AAPL) Outperformance in Q3",
+     "1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (377.31 EUR frei, 1 Stueck kostet 321.45 EUR)"
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 10,
+     "risk": 14.7
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 21,
+     "risk": 28.67
+    }
+   }
+  },
+  {
+   "id": "20261223-MSTR",
+   "day": "2026-12-23",
+   "symbol": "MSTR",
+   "name": "STRATEGY     A NEW DL-001",
+   "isin": "US5949724083",
+   "ls_id": 338643,
+   "link": "/de/aktie/338643",
+   "signal_at": "2:35 PM",
+   "signal_usd": 61.17,
+   "or_high": 61.15,
+   "or_low": 58.46,
+   "qty": 37,
+   "entry": 57.38,
+   "entry_time": "20:37:49",
+   "spread_entry": 0.06,
+   "stop": 56.09,
+   "target": 59.95,
+   "risk_eur": 49.73,
+   "status": "open",
+   "last_bid": 57.32,
+   "last_time": "",
+   "stop_usd": 59.8,
+   "target_usd": 63.91,
+   "forecast": {
+    "p_target": 0.0029,
+    "p_stop": 0.0667,
+    "p_neither": 0.9304,
+    "avg_r": 0.011,
+    "hist_triggered": 33,
+    "hist_target": 7,
+    "hist_stop": 18,
+    "hist_avg_r": -0.096,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 4 % (target first 0.3 % vs stop first 6.7 %)."
+   },
+   "news": {
+    "count": 9,
+    "tags": [
+     "earnings",
+     "macro"
+    ],
+    "top": [
+     "Strategy Eliminated eBay (EBAY) Position as Stock Reaches Valuation Targets",
+     "Crypto Stock Jumps as Anthropic AI Research Triggers Fresh Bitcoin Buying",
+     "US Stock Market Today: S&P 500 Futures Edge Higher On Core PCE Inflation Test"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 3.29
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 24,
+     "risk": 32.96
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 45,
+     "risk": 60.05
+    }
+   }
   }
  ],
  "log": [
+  "23.12. 20:41:14  Scan 14:40 NY: 46 Ausbrueche bisher, 0 neu",
+  "23.12. 20:37:49  KAUF 37 MSTR zu 57.38 EUR (Brief), Stop 56.09, Ziel 59.95, Risiko 49.73 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: 24 Stk, 10.000 EUR: 45 Stk | Prognose: Ziel 0 % / Stop 7 %, Ø +0.01 R",
+  "23.12. 20:37:46  KAUF 11 AAPL zu 321.45 EUR (Brief), Stop 320.18, Ziel 323.98, Risiko 15.97 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 10 Stk, 10.000 EUR: 21 Stk | Prognose: Ziel 6 % / Stop 36 %, Ø -0.01 R",
+  "23.12. 20:37:44  Scan 14:35 NY: 45 Ausbrueche bisher, 2 neu",
+  "23.12. 20:37:15  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "23.12. 14:59:13  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "22.12. 22:05:04  Cloud-Lauf beendet.",
   "22.12. 21:55:22  VERKAUF 22 ARM zu 164.00 EUR (Glattstellen 15:55 NY): -24.00 EUR nach Gebuehren",
@@ -16244,12 +16388,7 @@
   "21.12. 16:57:00  Scan 10:55 NY: 50 Ausbrueche bisher, 5 neu",
   "21.12. 16:51:23  Scan 10:50 NY: 49 Ausbrueche bisher, 7 neu",
   "21.12. 16:46:31  Scan 10:45 NY: 45 Ausbrueche bisher, 7 neu",
-  "21.12. 16:41:40  Scan 10:40 NY: 42 Ausbrueche bisher, 8 neu",
-  "21.12. 16:36:49  Scan 10:35 NY: 38 Ausbrueche bisher, 6 neu",
-  "21.12. 16:31:13  Scan 10:30 NY: 34 Ausbrueche bisher, 3 neu",
-  "21.12. 16:26:25  Scan 10:25 NY: 31 Ausbrueche bisher, 3 neu",
-  "21.12. 16:21:37  Scan 10:20 NY: 31 Ausbrueche bisher, 8 neu",
-  "21.12. 16:16:49  Scan 10:15 NY: 28 Ausbrueche bisher, 9 neu"
+  "21.12. 16:41:40  Scan 10:40 NY: 42 Ausbrueche bisher, 8 neu"
  ],
  "rejected": [
   {
@@ -16788,12 +16927,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-23 09:08:56",
- "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
+ "clock_ny": "2026-12-23 14:41:56",
+ "status": "Handel offen",
  "last_scan": {
-  "at": "15:30",
-  "hits": 41,
-  "fresh": 2,
+  "at": "14:40",
+  "hits": 46,
+  "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
