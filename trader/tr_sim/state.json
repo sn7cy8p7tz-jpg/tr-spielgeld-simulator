@@ -16138,7 +16138,7 @@
    "target": 59.95,
    "risk_eur": 49.73,
    "status": "open",
-   "last_bid": 57.09,
+   "last_bid": 57.22,
    "last_time": "",
    "stop_usd": 59.8,
    "target_usd": 63.91,
@@ -16186,9 +16186,80 @@
      "risk": 60.05
     }
    }
+  },
+  {
+   "id": "20261223-ORCL",
+   "day": "2026-12-23",
+   "symbol": "ORCL",
+   "name": "ORACLE CORP.       DL-,01",
+   "isin": "US68389X1054",
+   "ls_id": 41996,
+   "link": "/de/aktie/oracle-dl-01-aktie",
+   "signal_at": "3:00 PM",
+   "signal_usd": 118.4,
+   "or_high": 118.33,
+   "or_low": 115.61,
+   "qty": 33,
+   "entry": 110.88,
+   "entry_time": "21:01:16",
+   "spread_entry": 0.14,
+   "stop": 109.54,
+   "target": 113.56,
+   "risk_eur": 46.22,
+   "status": "open",
+   "last_bid": 110.68,
+   "last_time": "",
+   "stop_usd": 116.97,
+   "target_usd": 121.26,
+   "forecast": {
+    "p_target": 0.0016,
+    "p_stop": 0.1337,
+    "p_neither": 0.8647,
+    "avg_r": -0.026,
+    "hist_triggered": 31,
+    "hist_target": 3,
+    "hist_stop": 15,
+    "hist_avg_r": -0.257,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 1 % (target first 0.2 % vs stop first 13.4 %)."
+   },
+   "news": {
+    "count": 19,
+    "tags": [
+     "capital",
+     "earnings",
+     "macro",
+     "people"
+    ],
+    "top": [
+     "Cathie Wood’s ARK Holds Anthropic in Four Funds. Today ANT Is Jumping 10% as VanEck’s Matthew Sigel Ties It to a $5.2 Billion Data Center Lease",
+     "Why Alphabet And Meta’s Cash Matters In AI Spending",
+     "‘Oracle Could Fail, Yes,’ Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something ‘Catastrophically Stupid’"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 3.34
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (9.31 EUR frei, 1 Stueck kostet 110.88 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (4.14 EUR frei, 1 Stueck kostet 110.88 EUR)"
+    }
+   }
   }
  ],
  "log": [
+  "23.12. 21:01:16  KAUF 33 ORCL zu 110.88 EUR (Brief), Stop 109.54, Ziel 113.56, Risiko 46.22 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 0 % / Stop 13 %, Ø -0.03 R",
+  "23.12. 21:01:14  Scan 15:00 NY: 47 Ausbrueche bisher, 1 neu",
   "23.12. 20:55:56  Scan 14:55 NY: 45 Ausbrueche bisher, 0 neu",
   "23.12. 20:51:01  Scan 14:50 NY: 46 Ausbrueche bisher, 0 neu",
   "23.12. 20:46:05  Scan 14:45 NY: 38 Ausbrueche bisher, 0 neu",
@@ -16386,9 +16457,7 @@
   "21.12. 17:16:32  Scan 11:15 NY: 55 Ausbrueche bisher, 0 neu",
   "21.12. 17:12:48  VERKAUF 72 BMY zu 52.11 EUR (Ziel): +43.36 EUR nach Gebuehren",
   "21.12. 17:11:43  Scan 11:10 NY: 55 Ausbrueche bisher, 3 neu",
-  "21.12. 17:06:47  Scan 11:05 NY: 54 Ausbrueche bisher, 6 neu",
-  "21.12. 17:01:52  Scan 11:00 NY: 51 Ausbrueche bisher, 4 neu",
-  "21.12. 16:57:00  Scan 10:55 NY: 50 Ausbrueche bisher, 5 neu"
+  "21.12. 17:06:47  Scan 11:05 NY: 54 Ausbrueche bisher, 6 neu"
  ],
  "rejected": [
   {
@@ -16927,12 +16996,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-23 14:57:44",
+ "clock_ny": "2026-12-23 15:02:46",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:55",
-  "hits": 45,
-  "fresh": 0,
+  "at": "15:00",
+  "hits": 47,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
