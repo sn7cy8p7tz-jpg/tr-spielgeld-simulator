@@ -16285,6 +16285,7 @@
   }
  ],
  "log": [
+  "23.12. 22:05:12  Cloud-Lauf beendet.",
   "23.12. 21:55:08  VERKAUF 33 ORCL zu 110.34 EUR (Glattstellen 15:55 NY): -19.82 EUR nach Gebuehren",
   "23.12. 21:55:07  VERKAUF 37 MSTR zu 57.14 EUR (Glattstellen 15:55 NY): -10.88 EUR nach Gebuehren",
   "23.12. 21:55:06  VERKAUF 11 AAPL zu 320.30 EUR (Glattstellen 15:55 NY): -14.65 EUR nach Gebuehren",
@@ -16483,8 +16484,7 @@
   "21.12. 18:06:34  Scan 12:05 NY: 51 Ausbrueche bisher, 0 neu",
   "21.12. 18:01:52  Scan 12:00 NY: 50 Ausbrueche bisher, 0 neu",
   "21.12. 17:56:26  Scan 11:55 NY: 52 Ausbrueche bisher, 0 neu",
-  "21.12. 17:51:43  Scan 11:50 NY: 51 Ausbrueche bisher, 0 neu",
-  "21.12. 17:46:18  Scan 11:45 NY: 53 Ausbrueche bisher, 1 neu"
+  "21.12. 17:51:43  Scan 11:50 NY: 51 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -17023,8 +17023,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-23 16:04:11",
- "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
+ "clock_ny": "2026-12-23 16:04:52",
+ "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
  "last_scan": {
   "at": "15:30",
   "hits": 45,
@@ -17221,8 +17221,8 @@
    "pf": 0.43
   }
  },
- "now_de": "23.12.2026 22:04:31",
- "now_ny": "16:04:31",
+ "now_de": "23.12.2026 22:05:12",
+ "now_ny": "16:05:12",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
