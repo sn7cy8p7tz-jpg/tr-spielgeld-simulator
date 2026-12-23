@@ -16138,7 +16138,7 @@
    "target": 59.95,
    "risk_eur": 49.73,
    "status": "open",
-   "last_bid": 57.34,
+   "last_bid": 57.31,
    "last_time": "",
    "stop_usd": 59.8,
    "target_usd": 63.91,
@@ -16207,7 +16207,7 @@
    "target": 113.56,
    "risk_eur": 46.22,
    "status": "open",
-   "last_bid": 110.68,
+   "last_bid": 110.86,
    "last_time": "",
    "stop_usd": 116.97,
    "target_usd": 121.26,
@@ -16258,6 +16258,7 @@
   }
  ],
  "log": [
+  "23.12. 21:11:10  Scan 15:10 NY: 47 Ausbrueche bisher, 0 neu",
   "23.12. 21:06:01  Scan 15:05 NY: 47 Ausbrueche bisher, 0 neu",
   "23.12. 21:01:16  KAUF 33 ORCL zu 110.88 EUR (Brief), Stop 109.54, Ziel 113.56, Risiko 46.22 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 0 % / Stop 13 %, Ø -0.03 R",
   "23.12. 21:01:14  Scan 15:00 NY: 47 Ausbrueche bisher, 1 neu",
@@ -16456,8 +16457,7 @@
   "21.12. 17:26:42  Scan 11:25 NY: 53 Ausbrueche bisher, 0 neu",
   "21.12. 17:21:58  Scan 11:20 NY: 55 Ausbrueche bisher, 0 neu",
   "21.12. 17:16:32  Scan 11:15 NY: 55 Ausbrueche bisher, 0 neu",
-  "21.12. 17:12:48  VERKAUF 72 BMY zu 52.11 EUR (Ziel): +43.36 EUR nach Gebuehren",
-  "21.12. 17:11:43  Scan 11:10 NY: 55 Ausbrueche bisher, 3 neu"
+  "21.12. 17:12:48  VERKAUF 72 BMY zu 52.11 EUR (Ziel): +43.36 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -16996,10 +16996,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-23 15:07:54",
+ "clock_ny": "2026-12-23 15:13:03",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:05",
+  "at": "15:10",
   "hits": 47,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
