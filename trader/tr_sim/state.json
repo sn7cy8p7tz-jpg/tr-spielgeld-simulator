@@ -16067,8 +16067,8 @@
    "stop": 320.18,
    "target": 323.98,
    "risk_eur": 15.97,
-   "status": "open",
-   "last_bid": 320.5,
+   "status": "closed",
+   "last_bid": 320.3,
    "last_time": "",
    "stop_usd": 341.67,
    "target_usd": 345.72,
@@ -16109,14 +16109,23 @@
     "5.000 EUR": {
      "in": true,
      "qty": 10,
-     "risk": 14.7
+     "risk": 14.7,
+     "pnl": -13.5,
+     "r": -0.92
     },
     "10.000 EUR": {
      "in": true,
      "qty": 21,
-     "risk": 28.67
+     "risk": 28.67,
+     "pnl": -26.15,
+     "r": -0.91
     }
-   }
+   },
+   "exit": 320.3,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:06",
+   "pnl": -14.65,
+   "r": -0.92
   },
   {
    "id": "20261223-MSTR",
@@ -16137,8 +16146,8 @@
    "stop": 56.09,
    "target": 59.95,
    "risk_eur": 49.73,
-   "status": "open",
-   "last_bid": 57.0,
+   "status": "closed",
+   "last_bid": 57.14,
    "last_time": "",
    "stop_usd": 59.8,
    "target_usd": 63.91,
@@ -16173,19 +16182,30 @@
     "500 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 3.29
+     "risk": 3.29,
+     "pnl": -2.24,
+     "r": -0.68
     },
     "5.000 EUR": {
      "in": true,
      "qty": 24,
-     "risk": 32.96
+     "risk": 32.96,
+     "pnl": -7.76,
+     "r": -0.24
     },
     "10.000 EUR": {
      "in": true,
      "qty": 45,
-     "risk": 60.05
+     "risk": 60.05,
+     "pnl": -12.8,
+     "r": -0.21
     }
-   }
+   },
+   "exit": 57.14,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:07",
+   "pnl": -10.88,
+   "r": -0.22
   },
   {
    "id": "20261223-ORCL",
@@ -16206,8 +16226,8 @@
    "stop": 109.54,
    "target": 113.56,
    "risk_eur": 46.22,
-   "status": "open",
-   "last_bid": 110.3,
+   "status": "closed",
+   "last_bid": 110.34,
    "last_time": "",
    "stop_usd": 116.97,
    "target_usd": 121.26,
@@ -16244,7 +16264,9 @@
     "500 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 3.34
+     "risk": 3.34,
+     "pnl": -2.54,
+     "r": -0.76
     },
     "5.000 EUR": {
      "in": false,
@@ -16254,10 +16276,18 @@
      "in": false,
      "note": "nicht genug freies Geld (4.14 EUR frei, 1 Stueck kostet 110.88 EUR)"
     }
-   }
+   },
+   "exit": 110.34,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:08",
+   "pnl": -19.82,
+   "r": -0.43
   }
  ],
  "log": [
+  "23.12. 21:55:08  VERKAUF 33 ORCL zu 110.34 EUR (Glattstellen 15:55 NY): -19.82 EUR nach Gebuehren",
+  "23.12. 21:55:07  VERKAUF 37 MSTR zu 57.14 EUR (Glattstellen 15:55 NY): -10.88 EUR nach Gebuehren",
+  "23.12. 21:55:06  VERKAUF 11 AAPL zu 320.30 EUR (Glattstellen 15:55 NY): -14.65 EUR nach Gebuehren",
   "23.12. 21:30:57  Scan 15:30 NY: 45 Ausbrueche bisher, 0 neu",
   "23.12. 21:26:13  Scan 15:25 NY: 46 Ausbrueche bisher, 0 neu",
   "23.12. 21:21:03  Scan 15:20 NY: 47 Ausbrueche bisher, 0 neu",
@@ -16454,10 +16484,7 @@
   "21.12. 18:01:52  Scan 12:00 NY: 50 Ausbrueche bisher, 0 neu",
   "21.12. 17:56:26  Scan 11:55 NY: 52 Ausbrueche bisher, 0 neu",
   "21.12. 17:51:43  Scan 11:50 NY: 51 Ausbrueche bisher, 0 neu",
-  "21.12. 17:46:18  Scan 11:45 NY: 53 Ausbrueche bisher, 1 neu",
-  "21.12. 17:41:33  Scan 11:40 NY: 51 Ausbrueche bisher, 1 neu",
-  "21.12. 17:36:49  Scan 11:35 NY: 50 Ausbrueche bisher, 0 neu",
-  "21.12. 17:31:25  Scan 11:30 NY: 53 Ausbrueche bisher, 0 neu"
+  "21.12. 17:46:18  Scan 11:45 NY: 53 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -16996,7 +17023,7 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-23 15:53:54",
+ "clock_ny": "2026-12-23 15:59:09",
  "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
  "last_scan": {
   "at": "15:30",
