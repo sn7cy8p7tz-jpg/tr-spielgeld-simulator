@@ -16050,6 +16050,7 @@
   }
  ],
  "log": [
+  "23.12. 14:59:13  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "22.12. 22:05:04  Cloud-Lauf beendet.",
   "22.12. 21:55:22  VERKAUF 22 ARM zu 164.00 EUR (Glattstellen 15:55 NY): -24.00 EUR nach Gebuehren",
   "22.12. 21:55:20  VERKAUF 11 GE zu 324.75 EUR (Glattstellen 15:55 NY): -11.35 EUR nach Gebuehren",
@@ -16248,8 +16249,7 @@
   "21.12. 16:31:13  Scan 10:30 NY: 34 Ausbrueche bisher, 3 neu",
   "21.12. 16:26:25  Scan 10:25 NY: 31 Ausbrueche bisher, 3 neu",
   "21.12. 16:21:37  Scan 10:20 NY: 31 Ausbrueche bisher, 8 neu",
-  "21.12. 16:16:49  Scan 10:15 NY: 28 Ausbrueche bisher, 9 neu",
-  "21.12. 16:11:17  Scan 10:10 NY: 23 Ausbrueche bisher, 4 neu"
+  "21.12. 16:16:49  Scan 10:15 NY: 28 Ausbrueche bisher, 9 neu"
  ],
  "rejected": [
   {
@@ -16788,8 +16788,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-22 16:04:44",
- "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
+ "clock_ny": "2026-12-23 09:03:54",
+ "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
  "last_scan": {
   "at": "15:30",
   "hits": 41,
@@ -16986,8 +16986,8 @@
    "pf": 0.43
   }
  },
- "now_de": "23.12.2026 14:59:13",
- "now_ny": "08:59:13",
+ "now_de": "23.12.2026 15:04:14",
+ "now_ny": "09:04:14",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
