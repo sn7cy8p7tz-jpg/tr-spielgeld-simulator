@@ -17145,6 +17145,7 @@
   }
  ],
  "log": [
+  "24.12. 19:05:47  Scan 13:05 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 19:01:05  Scan 13:00 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 18:57:04  Scan 12:55 NY: 77 Ausbrueche bisher, 2 neu",
   "24.12. 18:51:28  Scan 12:50 NY: 57 Ausbrueche bisher, 1 neu",
@@ -17343,8 +17344,7 @@
   "22.12. 15:56:34  VERKAUF 22 SHOP zu 162.06 EUR (Stop): -47.76 EUR nach Gebuehren",
   "22.12. 15:56:09  KAUF 6 MA zu 624.00 EUR (Brief), Stop 620.83, Ziel 630.35, Risiko 21.02 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 23 % / Stop 52 %, Ø +0.04 R",
   "22.12. 15:56:05  ZM uebersprungen: Stop zu eng fuer den Spread (0.63 EUR Risiko, 0.45 EUR Spread)",
-  "22.12. 15:56:04  PDD uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "22.12. 15:56:03  JD uebersprungen: Stop zu eng fuer den Spread (0.09 EUR Risiko, 0.10 EUR Spread)"
+  "22.12. 15:56:04  PDD uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -17985,10 +17985,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 13:02:05",
+ "clock_ny": "2026-12-24 13:07:26",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:00",
+  "at": "13:05",
   "hits": 0,
   "fresh": 0,
   "note": "scan.py: The market closed at 1:00 PM ET on Thu 2026-12-24. Replay the session with --at 10:15."
@@ -18183,8 +18183,8 @@
    "pf": 0.43
   }
  },
- "now_de": "24.12.2026 19:02:45",
- "now_ny": "13:02:45",
+ "now_de": "24.12.2026 19:08:06",
+ "now_ny": "13:08:06",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
