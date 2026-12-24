@@ -17145,6 +17145,7 @@
   }
  ],
  "log": [
+  "24.12. 18:57:04  Scan 12:55 NY: 77 Ausbrueche bisher, 2 neu",
   "24.12. 18:51:28  Scan 12:50 NY: 57 Ausbrueche bisher, 1 neu",
   "24.12. 18:46:51  Scan 12:45 NY: 77 Ausbrueche bisher, 0 neu",
   "24.12. 18:41:59  Scan 12:40 NY: 77 Ausbrueche bisher, 0 neu",
@@ -17343,8 +17344,7 @@
   "22.12. 15:56:05  ZM uebersprungen: Stop zu eng fuer den Spread (0.63 EUR Risiko, 0.45 EUR Spread)",
   "22.12. 15:56:04  PDD uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "22.12. 15:56:03  JD uebersprungen: Stop zu eng fuer den Spread (0.09 EUR Risiko, 0.10 EUR Spread)",
-  "22.12. 15:56:01  FSLR uebersprungen: Stop zu eng fuer den Spread (1.32 EUR Risiko, 1.20 EUR Spread)",
-  "22.12. 15:56:00  Scan 09:55 NY: 9 Ausbrueche bisher, 5 neu"
+  "22.12. 15:56:01  FSLR uebersprungen: Stop zu eng fuer den Spread (1.32 EUR Risiko, 1.20 EUR Spread)"
  ],
  "rejected": [
   {
@@ -17985,12 +17985,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 12:50:31",
+ "clock_ny": "2026-12-24 12:55:53",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:50",
-  "hits": 57,
-  "fresh": 1,
+  "at": "12:55",
+  "hits": 77,
+  "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
