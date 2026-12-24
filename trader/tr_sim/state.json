@@ -17145,6 +17145,7 @@
   }
  ],
  "log": [
+  "24.12. 21:25:51  Scan 15:25 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 21:21:07  Scan 15:20 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 21:16:22  Scan 15:15 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 21:10:58  Scan 15:10 NY: 0 Ausbrueche bisher, 0 neu",
@@ -17343,8 +17344,7 @@
   "22.12. 16:21:26  KAUF 14 AMZN zu 253.95 EUR (Brief), Stop 253.09, Ziel 255.67, Risiko 14.04 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 30 % / Stop 70 %, Ø -0.09 R",
   "22.12. 16:21:22  NOC uebersprungen: Stop zu eng fuer den Spread (2.13 EUR Risiko, 2.20 EUR Spread)",
   "22.12. 16:21:21  LMT uebersprungen: Stop zu eng fuer den Spread (2.74 EUR Risiko, 1.40 EUR Spread)",
-  "22.12. 16:21:20  DASH uebersprungen: Stop zu eng fuer den Spread (0.66 EUR Risiko, 0.86 EUR Spread)",
-  "22.12. 16:21:19  Scan 10:20 NY: 35 Ausbrueche bisher, 16 neu"
+  "22.12. 16:21:20  DASH uebersprungen: Stop zu eng fuer den Spread (0.66 EUR Risiko, 0.86 EUR Spread)"
  ],
  "rejected": [
   {
@@ -17985,10 +17985,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 15:22:07",
+ "clock_ny": "2026-12-24 15:27:31",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:20",
+  "at": "15:25",
   "hits": 0,
   "fresh": 0,
   "note": "scan.py: The market closed at 1:00 PM ET on Thu 2026-12-24. Replay the session with --at 10:15."
