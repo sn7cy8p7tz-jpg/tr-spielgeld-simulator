@@ -17145,6 +17145,8 @@
   }
  ],
  "log": [
+  "24.12. 18:01:46  Scan 12:00 NY: 67 Ausbrueche bisher, 1 neu",
+  "24.12. 17:56:59  Scan 11:55 NY: 75 Ausbrueche bisher, 0 neu",
   "24.12. 17:51:27  Scan 11:50 NY: 52 Ausbrueche bisher, 0 neu",
   "24.12. 17:46:52  Scan 11:45 NY: 75 Ausbrueche bisher, 1 neu",
   "24.12. 17:41:19  Scan 11:40 NY: 40 Ausbrueche bisher, 0 neu",
@@ -17342,9 +17344,7 @@
   "22.12. 15:50:51  KAUF 29 COP zu 127.00 EUR (Brief), Stop 126.02, Ziel 128.96, Risiko 30.42 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: 9 Stk, 10.000 EUR: 18 Stk | Prognose: Ziel 18 % / Stop 52 %, Ø -0.03 R",
   "22.12. 15:50:47  KAUF 47 BABA zu 78.20 EUR (Brief), Stop 77.73, Ziel 79.14, Risiko 24.09 EUR, 200 EUR: nein, 500 EUR: 3 Stk, 5.000 EUR: 44 Stk, 10.000 EUR: 90 Stk | Prognose: Ziel 21 % / Stop 69 %, Ø -0.23 R",
   "22.12. 15:50:44  Scan 09:50 NY: 8 Ausbrueche bisher, 8 neu",
-  "22.12. 15:00:13  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "21.12. 22:05:08  Cloud-Lauf beendet.",
-  "21.12. 21:55:24  VERKAUF 21 RBLX zu 73.00 EUR (Glattstellen 15:55 NY): +8.50 EUR nach Gebuehren"
+  "22.12. 15:00:13  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar."
  ],
  "rejected": [
   {
@@ -17985,12 +17985,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 11:55:06",
+ "clock_ny": "2026-12-24 12:00:39",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:50",
-  "hits": 52,
-  "fresh": 0,
+  "at": "12:00",
+  "hits": 67,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
