@@ -16637,9 +16637,534 @@
      "risk": 2.43
     }
    }
+  },
+  {
+   "id": "20261224-CRWD",
+   "day": "2026-12-24",
+   "symbol": "CRWD",
+   "name": "CROWDSTRIKE HLD. DL-,0005",
+   "isin": "US22788C1053",
+   "ls_id": 886944,
+   "link": "/de/aktie/886944",
+   "signal_at": "9:55 AM",
+   "signal_usd": 261.5,
+   "or_high": 261.0,
+   "or_low": 258.02,
+   "qty": 15,
+   "entry": 241.35,
+   "entry_time": "15:56:41",
+   "spread_entry": 0.45,
+   "stop": 239.51,
+   "target": 245.02,
+   "risk_eur": 29.6,
+   "status": "open",
+   "last_bid": 240.9,
+   "last_time": "",
+   "stop_usd": 259.51,
+   "target_usd": 265.48,
+   "forecast": {
+    "error": "timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "news": {
+    "count": 4,
+    "tags": [
+     "earnings",
+     "people"
+    ],
+    "top": [
+     "S&P 500 At 8,000 In Early 2027? Fund Manager Names NVDA, AVGO, AMZN Among Top Picks",
+     "The Zacks Analyst Blog Highlights Amazon, Texas, CrowdStrike, High Roller and Natural Alternatives",
+     "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261224-CRWV",
+   "day": "2026-12-24",
+   "symbol": "CRWV",
+   "name": "COREWEAVE INC. A DL-,0001",
+   "isin": "US21873S1087",
+   "ls_id": 3776584,
+   "link": "/de/aktie/3776584",
+   "signal_at": "9:55 AM",
+   "signal_usd": 56.84,
+   "or_high": 56.6,
+   "or_low": 54.9,
+   "qty": 47,
+   "entry": 52.46,
+   "entry_time": "15:56:44",
+   "spread_entry": 0.1,
+   "stop": 51.45,
+   "target": 54.47,
+   "risk_eur": 49.47,
+   "status": "open",
+   "last_bid": 52.36,
+   "last_time": "",
+   "stop_usd": 55.75,
+   "target_usd": 59.02,
+   "forecast": {
+    "error": "timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "news": {
+    "count": 9,
+    "tags": [
+     "macro"
+    ],
+    "top": [
+     "CoreWeave's $846 Million Interest Bill Decides Its Recovery",
+     "A $90 Billion Computing Bill Could Push OpenAI Into Its IPO",
+     "US Stock Market Today: S&P 500 Futures Edge Up On Steady Core PCE And Fed Path"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261224-MA",
+   "day": "2026-12-24",
+   "symbol": "MA",
+   "name": "MASTERCARD INC.A DL-,0001",
+   "isin": "US57636Q1040",
+   "ls_id": 49796,
+   "link": "/de/aktie/mastercard-aktie",
+   "signal_at": "9:55 AM",
+   "signal_usd": 681.41,
+   "or_high": 680.63,
+   "or_low": 675.03,
+   "qty": 5,
+   "entry": 632.0,
+   "entry_time": "15:56:50",
+   "spread_entry": 1.2,
+   "stop": 628.68,
+   "target": 638.64,
+   "risk_eur": 18.6,
+   "status": "open",
+   "last_bid": 630.8,
+   "last_time": "",
+   "stop_usd": 677.83,
+   "target_usd": 688.57,
+   "forecast": {
+    "error": "timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "news": {
+    "count": 2,
+    "tags": [],
+    "top": [
+     "Visa Sees Canadian E-Commerce Growth Outpace U.S.: A Growth Catalyst?",
+     "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261224-ORCL",
+   "day": "2026-12-24",
+   "symbol": "ORCL",
+   "name": "ORACLE CORP.       DL-,01",
+   "isin": "US68389X1054",
+   "ls_id": 41996,
+   "link": "/de/aktie/oracle-dl-01-aktie",
+   "signal_at": "9:55 AM",
+   "signal_usd": 120.67,
+   "or_high": 120.57,
+   "or_low": 118.9,
+   "qty": 33,
+   "entry": 110.88,
+   "entry_time": "15:56:52",
+   "spread_entry": 0.22,
+   "stop": 110.02,
+   "target": 112.61,
+   "risk_eur": 30.38,
+   "status": "open",
+   "last_bid": 110.66,
+   "last_time": "",
+   "stop_usd": 119.73,
+   "target_usd": 122.55,
+   "forecast": {
+    "error": "timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "news": {
+    "count": 7,
+    "tags": [
+     "analyst",
+     "deal",
+     "earnings"
+    ],
+    "top": [
+     "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
+     "Is HPE Stock Paying You Enough For Its Swings?",
+     "A $90 Billion Computing Bill Could Push OpenAI Into Its IPO"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261224-PANW",
+   "day": "2026-12-24",
+   "symbol": "PANW",
+   "name": "PALO ALTO NETWKS DL-,0001",
+   "isin": "US6974351057",
+   "ls_id": 56456,
+   "link": "/de/aktie/palo-alto-networks-aktie",
+   "signal_at": "9:55 AM",
+   "signal_usd": 505.42,
+   "or_high": 504.84,
+   "or_low": 496.8,
+   "qty": 8,
+   "entry": 465.4,
+   "entry_time": "15:56:56",
+   "spread_entry": 0.95,
+   "stop": 461.16,
+   "target": 473.87,
+   "risk_eur": 35.92,
+   "status": "open",
+   "last_bid": 464.45,
+   "last_time": "",
+   "stop_usd": 500.82,
+   "target_usd": 514.62,
+   "forecast": {
+    "error": "timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "news": {
+    "count": 5,
+    "tags": [
+     "analyst",
+     "earnings"
+    ],
+    "top": [
+     "Governments Warn of AI-Driven Disruption - Code Blue Urges Organizations to Prepare for the First 72 Minutes",
+     "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
+     "Yorkville Ives maintains 'outperform' rating on Palo Alto Networks on AI threats and quantum security"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261224-PLTR",
+   "day": "2026-12-24",
+   "symbol": "PLTR",
+   "name": "PALANTIR TECHNOLOGIES INC",
+   "isin": "US69608A1088",
+   "ls_id": 1241119,
+   "link": "/de/aktie/1241119",
+   "signal_at": "9:55 AM",
+   "signal_usd": 209.36,
+   "or_high": 209.35,
+   "or_low": 206.94,
+   "qty": 19,
+   "entry": 194.46,
+   "entry_time": "15:57:00",
+   "spread_entry": 0.26,
+   "stop": 193.33,
+   "target": 196.73,
+   "risk_eur": 23.47,
+   "status": "open",
+   "last_bid": 194.2,
+   "last_time": "",
+   "stop_usd": 208.14,
+   "target_usd": 211.8,
+   "forecast": {
+    "error": "timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "news": {
+    "count": 3,
+    "tags": [
+     "deal"
+    ],
+    "top": [
+     "Nebius Eyes Pre-Tax Breakeven by 2027: The Funding Shift Bulls Watch",
+     "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
+     "What Palantir Technologies (PLTR) Doubters Overlooked"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261224-QCOM",
+   "day": "2026-12-24",
+   "symbol": "QCOM",
+   "name": "QUALCOMM INC.    DL-,0001",
+   "isin": "US7475251036",
+   "ls_id": 41753,
+   "link": "/de/aktie/qualcomm-dl-0001-aktie",
+   "signal_at": "9:55 AM",
+   "signal_usd": 165.23,
+   "or_high": 164.98,
+   "or_low": 163.02,
+   "qty": 24,
+   "entry": 153.94,
+   "entry_time": "15:57:03",
+   "spread_entry": 0.3,
+   "stop": 152.79,
+   "target": 156.23,
+   "risk_eur": 29.6,
+   "status": "open",
+   "last_bid": 153.64,
+   "last_time": "",
+   "stop_usd": 164.0,
+   "target_usd": 167.69,
+   "forecast": {
+    "error": "timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "news": {
+    "count": 5,
+    "tags": [],
+    "top": [
+     "Should Qualcomm Stock Holders Sell Over A Halved Number?",
+     "This Chip Stock Could Benefit as AI Moves Beyond the Data Center",
+     "Can Intel's Upcoming D270 GPU Meet the Growing AI Inference Demand?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261224-SNOW",
+   "day": "2026-12-24",
+   "symbol": "SNOW",
+   "name": "SNOWFLAKE INC. A DL-,0001",
+   "isin": "US8334451098",
+   "ls_id": 1231791,
+   "link": "/de/aktie/1231791",
+   "signal_at": "9:55 AM",
+   "signal_usd": 297.52,
+   "or_high": 295.89,
+   "or_low": 293.03,
+   "qty": 13,
+   "entry": 275.0,
+   "entry_time": "15:57:06",
+   "spread_entry": 0.5,
+   "stop": 272.17,
+   "target": 280.66,
+   "risk_eur": 38.79,
+   "status": "open",
+   "last_bid": 274.5,
+   "last_time": "",
+   "stop_usd": 294.46,
+   "target_usd": 303.64,
+   "forecast": {
+    "error": "timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "news": {
+    "count": 1,
+    "tags": [],
+    "top": [
+     "Nebius Eyes Pre-Tax Breakeven by 2027: The Funding Shift Bulls Watch"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
+  },
+  {
+   "id": "20261224-TXN",
+   "day": "2026-12-24",
+   "symbol": "TXN",
+   "name": "TEXAS INSTR.         DL 1",
+   "isin": "US8825081040",
+   "ls_id": 41963,
+   "link": "/de/aktie/texas-instr-dl-1-aktie",
+   "signal_at": "9:55 AM",
+   "signal_usd": 296.57,
+   "or_high": 295.45,
+   "or_low": 292.46,
+   "qty": 13,
+   "entry": 276.35,
+   "entry_time": "15:57:09",
+   "spread_entry": 0.55,
+   "stop": 273.91,
+   "target": 281.23,
+   "risk_eur": 33.72,
+   "status": "open",
+   "last_bid": 275.8,
+   "last_time": "",
+   "stop_usd": 293.95,
+   "target_usd": 301.81,
+   "forecast": {
+    "error": "timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "news": {
+    "count": 2,
+    "tags": [],
+    "top": [
+     "Wall Street Analysts See Texas Instruments (TXN) as a Buy: Should You Invest?",
+     "The Zacks Analyst Blog Highlights Amazon, Texas, CrowdStrike, High Roller and Natural Alternatives"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "24.12. 15:57:09  KAUF 13 TXN zu 276.35 EUR (Brief), Stop 273.91, Ziel 281.23, Risiko 33.72 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
+  "24.12. 15:57:06  KAUF 13 SNOW zu 275.00 EUR (Brief), Stop 272.17, Ziel 280.66, Risiko 38.79 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
+  "24.12. 15:57:03  KAUF 24 QCOM zu 153.94 EUR (Brief), Stop 152.79, Ziel 156.23, Risiko 29.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
+  "24.12. 15:57:00  KAUF 19 PLTR zu 194.46 EUR (Brief), Stop 193.33, Ziel 196.73, Risiko 23.47 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
+  "24.12. 15:56:57  PEP uebersprungen: Stop zu eng fuer den Spread (0.45 EUR Risiko, 0.92 EUR Spread)",
+  "24.12. 15:56:56  KAUF 8 PANW zu 465.40 EUR (Brief), Stop 461.16, Ziel 473.87, Risiko 35.92 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
+  "24.12. 15:56:52  KAUF 33 ORCL zu 110.88 EUR (Brief), Stop 110.02, Ziel 112.61, Risiko 30.38 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
+  "24.12. 15:56:50  KAUF 5 MA zu 632.00 EUR (Brief), Stop 628.68, Ziel 638.64, Risiko 18.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
+  "24.12. 15:56:47  GE uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "24.12. 15:56:45  CVS uebersprungen: Stop zu eng fuer den Spread (0.35 EUR Risiko, 0.64 EUR Spread)",
+  "24.12. 15:56:44  KAUF 47 CRWV zu 52.46 EUR (Brief), Stop 51.45, Ziel 54.47, Risiko 49.47 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
+  "24.12. 15:56:41  KAUF 15 CRWD zu 241.35 EUR (Brief), Stop 239.51, Ziel 245.02, Risiko 29.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
+  "24.12. 15:56:38  BABA uebersprungen: Stop zu eng fuer den Spread (0.28 EUR Risiko, 0.20 EUR Spread)",
+  "24.12. 15:56:36  LYFT uebersprungen: Stop zu eng fuer den Spread (0.16 EUR Risiko, 0.10 EUR Spread)",
+  "24.12. 15:56:35  JPM uebersprungen: Stop zu eng fuer den Spread (0.62 EUR Risiko, 0.95 EUR Spread)",
+  "24.12. 15:56:34  GEV uebersprungen: Stop zu eng fuer den Spread (4.59 EUR Risiko, 5.40 EUR Spread)",
+  "24.12. 15:56:33  F uebersprungen: Stop zu eng fuer den Spread (0.03 EUR Risiko, 0.02 EUR Spread)",
+  "24.12. 15:56:31  DKNG uebersprungen: Stop zu eng fuer den Spread (0.13 EUR Risiko, 0.15 EUR Spread)",
+  "24.12. 15:56:30  C uebersprungen: Stop zu eng fuer den Spread (0.24 EUR Risiko, 0.72 EUR Spread)",
+  "24.12. 15:56:29  Scan 09:55 NY: 26 Ausbrueche bisher, 20 neu",
   "24.12. 15:51:16  KAUF 111 SMCI zu 25.84 EUR (Brief), Stop 25.41, Ziel 26.69, Risiko 49.73 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: 1 Stk | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
   "24.12. 15:51:12  KAUF 25 NVDA zu 131.82 EUR (Brief), Stop 129.90, Ziel 135.67, Risiko 50.00 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
   "24.12. 15:51:09  KAUF 62 MSTR zu 57.45 EUR (Brief), Stop 56.68, Ziel 58.99, Risiko 49.74 EUR, 200 EUR: nein, 500 EUR: 2 Stk, 5.000 EUR: 1 Stk, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
@@ -16819,29 +17344,69 @@
   "21.12. 20:52:14  Scan 14:50 NY: 43 Ausbrueche bisher, 0 neu",
   "21.12. 20:51:28  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "21.12. 20:31:11  Scan 14:30 NY: 45 Ausbrueche bisher, 0 neu",
-  "21.12. 20:26:44  Scan 14:25 NY: 45 Ausbrueche bisher, 0 neu",
-  "21.12. 20:21:37  Scan 14:20 NY: 45 Ausbrueche bisher, 0 neu",
-  "21.12. 20:16:30  Scan 14:15 NY: 45 Ausbrueche bisher, 0 neu",
-  "21.12. 20:11:23  Scan 14:10 NY: 46 Ausbrueche bisher, 0 neu",
-  "21.12. 20:06:14  Scan 14:05 NY: 47 Ausbrueche bisher, 0 neu",
-  "21.12. 20:01:47  Scan 14:00 NY: 48 Ausbrueche bisher, 0 neu",
-  "21.12. 19:56:37  Scan 13:55 NY: 48 Ausbrueche bisher, 0 neu",
-  "21.12. 19:51:29  Scan 13:50 NY: 48 Ausbrueche bisher, 2 neu",
-  "21.12. 19:46:19  Scan 13:45 NY: 49 Ausbrueche bisher, 2 neu",
-  "21.12. 19:41:51  Scan 13:40 NY: 47 Ausbrueche bisher, 0 neu",
-  "21.12. 19:36:36  Scan 13:35 NY: 48 Ausbrueche bisher, 0 neu",
-  "21.12. 19:31:27  Scan 13:30 NY: 49 Ausbrueche bisher, 0 neu",
-  "21.12. 19:26:16  Scan 13:25 NY: 47 Ausbrueche bisher, 0 neu",
-  "21.12. 19:21:47  Scan 13:20 NY: 50 Ausbrueche bisher, 1 neu",
-  "21.12. 19:16:36  Scan 13:15 NY: 50 Ausbrueche bisher, 2 neu",
-  "21.12. 19:11:21  Scan 13:10 NY: 47 Ausbrueche bisher, 2 neu",
-  "21.12. 19:06:47  Scan 13:05 NY: 48 Ausbrueche bisher, 1 neu",
-  "21.12. 19:01:40  Scan 13:00 NY: 48 Ausbrueche bisher, 0 neu",
-  "21.12. 18:56:28  Scan 12:55 NY: 49 Ausbrueche bisher, 1 neu",
-  "21.12. 18:51:18  Scan 12:50 NY: 51 Ausbrueche bisher, 2 neu",
-  "21.12. 18:46:48  Scan 12:45 NY: 50 Ausbrueche bisher, 1 neu"
+  "21.12. 20:26:44  Scan 14:25 NY: 45 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
+  {
+   "day": "2026-12-24",
+   "symbol": "PEP",
+   "at": "9:55 AM",
+   "reason": "Stop zu eng fuer den Spread (0.45 EUR Risiko, 0.92 EUR Spread)"
+  },
+  {
+   "day": "2026-12-24",
+   "symbol": "GE",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-24",
+   "symbol": "CVS",
+   "at": "9:55 AM",
+   "reason": "Stop zu eng fuer den Spread (0.35 EUR Risiko, 0.64 EUR Spread)"
+  },
+  {
+   "day": "2026-12-24",
+   "symbol": "BABA",
+   "at": "9:55 AM",
+   "reason": "Stop zu eng fuer den Spread (0.28 EUR Risiko, 0.20 EUR Spread)"
+  },
+  {
+   "day": "2026-12-24",
+   "symbol": "LYFT",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (0.16 EUR Risiko, 0.10 EUR Spread)"
+  },
+  {
+   "day": "2026-12-24",
+   "symbol": "JPM",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (0.62 EUR Risiko, 0.95 EUR Spread)"
+  },
+  {
+   "day": "2026-12-24",
+   "symbol": "GEV",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (4.59 EUR Risiko, 5.40 EUR Spread)"
+  },
+  {
+   "day": "2026-12-24",
+   "symbol": "F",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (0.03 EUR Risiko, 0.02 EUR Spread)"
+  },
+  {
+   "day": "2026-12-24",
+   "symbol": "DKNG",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (0.13 EUR Risiko, 0.15 EUR Spread)"
+  },
+  {
+   "day": "2026-12-24",
+   "symbol": "C",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (0.24 EUR Risiko, 0.72 EUR Spread)"
+  },
   {
    "day": "2026-12-24",
    "symbol": "LYFT",
@@ -17420,12 +17985,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 09:54:24",
+ "clock_ny": "2026-12-24 09:59:31",
  "status": "Handel offen",
  "last_scan": {
-  "at": "09:50",
-  "hits": 13,
-  "fresh": 13,
+  "at": "09:55",
+  "hits": 26,
+  "fresh": 20,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -17618,8 +18183,8 @@
    "pf": 0.43
   }
  },
- "now_de": "24.12.2026 15:54:52",
- "now_ny": "09:54:52",
+ "now_de": "24.12.2026 16:00:11",
+ "now_ny": "10:00:11",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
