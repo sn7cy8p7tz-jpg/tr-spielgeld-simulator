@@ -17145,11 +17145,8 @@
   }
  ],
  "log": [
-  "24.12. 20:49:57  Cloud-Lauf beendet.",
-  "24.12. 20:46:14  Scan 14:45 NY: 0 Ausbrueche bisher, 0 neu",
-  "24.12. 20:40:52  Scan 14:40 NY: 0 Ausbrueche bisher, 0 neu",
-  "24.12. 20:36:11  Scan 14:35 NY: 0 Ausbrueche bisher, 0 neu",
-  "24.12. 20:30:50  Scan 14:30 NY: 0 Ausbrueche bisher, 0 neu",
+  "24.12. 20:51:19  Scan 14:50 NY: 0 Ausbrueche bisher, 0 neu",
+  "24.12. 20:50:14  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "24.12. 20:26:08  Scan 14:25 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 20:20:47  Scan 14:20 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 20:16:05  Scan 14:15 NY: 0 Ausbrueche bisher, 0 neu",
@@ -17344,7 +17341,10 @@
   "22.12. 16:21:19  Scan 10:20 NY: 35 Ausbrueche bisher, 16 neu",
   "22.12. 16:16:44  KAUF 9 V zu 410.45 EUR (Brief), Stop 408.66, Ziel 414.04, Risiko 18.11 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 50 %, Ø +0.14 R",
   "22.12. 16:16:41  KAUF 8 MSFT zu 431.25 EUR (Brief), Stop 429.17, Ziel 435.40, Risiko 18.64 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 72 %, Ø -0.21 R",
-  "22.12. 16:16:37  LMT uebersprungen: Stop zu eng fuer den Spread (2.73 EUR Risiko, 1.40 EUR Spread)"
+  "22.12. 16:16:37  LMT uebersprungen: Stop zu eng fuer den Spread (2.73 EUR Risiko, 1.40 EUR Spread)",
+  "22.12. 16:16:36  KAUF 14 IBM zu 264.10 EUR (Brief), Stop 262.54, Ziel 267.23, Risiko 23.84 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 31 % / Stop 63 %, Ø +0.02 R",
+  "22.12. 16:16:32  DASH uebersprungen: Stop zu eng fuer den Spread (0.66 EUR Risiko, 0.84 EUR Spread)",
+  "22.12. 16:16:31  PINS uebersprungen: Stop zu eng fuer den Spread (0.19 EUR Risiko, 0.30 EUR Spread)"
  ],
  "rejected": [
   {
@@ -17985,10 +17985,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 14:49:16",
- "status": "Cloud-Lauf pausiert, der naechste Lauf uebernimmt",
+ "clock_ny": "2026-12-24 14:55:00",
+ "status": "Handel offen",
  "last_scan": {
-  "at": "14:45",
+  "at": "14:50",
   "hits": 0,
   "fresh": 0,
   "note": "scan.py: The market closed at 1:00 PM ET on Thu 2026-12-24. Replay the session with --at 10:15."
@@ -18183,8 +18183,8 @@
    "pf": 0.43
   }
  },
- "now_de": "24.12.2026 20:50:14",
- "now_ny": "14:50:14",
+ "now_de": "24.12.2026 20:55:41",
+ "now_ny": "14:55:41",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
