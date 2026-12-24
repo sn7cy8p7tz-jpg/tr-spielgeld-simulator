@@ -17145,6 +17145,7 @@
   }
  ],
  "log": [
+  "24.12. 17:46:52  Scan 11:45 NY: 75 Ausbrueche bisher, 1 neu",
   "24.12. 17:41:19  Scan 11:40 NY: 40 Ausbrueche bisher, 0 neu",
   "24.12. 17:36:49  Scan 11:35 NY: 67 Ausbrueche bisher, 2 neu",
   "24.12. 17:31:59  Scan 11:30 NY: 70 Ausbrueche bisher, 2 neu",
@@ -17343,8 +17344,7 @@
   "22.12. 15:00:13  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "21.12. 22:05:08  Cloud-Lauf beendet.",
   "21.12. 21:55:24  VERKAUF 21 RBLX zu 73.00 EUR (Glattstellen 15:55 NY): +8.50 EUR nach Gebuehren",
-  "21.12. 21:55:23  VERKAUF 436 SNAP zu 5.44 EUR (Glattstellen 15:55 NY): -10.72 EUR nach Gebuehren",
-  "21.12. 21:55:21  VERKAUF 57 NFLX zu 58.97 EUR (Glattstellen 15:55 NY): +7.69 EUR nach Gebuehren"
+  "21.12. 21:55:23  VERKAUF 436 SNAP zu 5.44 EUR (Glattstellen 15:55 NY): -10.72 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -17985,12 +17985,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 11:44:18",
+ "clock_ny": "2026-12-24 11:49:51",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:40",
-  "hits": 40,
-  "fresh": 0,
+  "at": "11:45",
+  "hits": 75,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
