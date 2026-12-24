@@ -17145,6 +17145,7 @@
   }
  ],
  "log": [
+  "24.12. 17:31:59  Scan 11:30 NY: 70 Ausbrueche bisher, 2 neu",
   "24.12. 17:27:08  Scan 11:25 NY: 73 Ausbrueche bisher, 2 neu",
   "24.12. 17:21:35  Scan 11:20 NY: 59 Ausbrueche bisher, 1 neu",
   "24.12. 17:16:51  Scan 11:15 NY: 68 Ausbrueche bisher, 1 neu",
@@ -17343,8 +17344,7 @@
   "21.12. 21:55:23  VERKAUF 436 SNAP zu 5.44 EUR (Glattstellen 15:55 NY): -10.72 EUR nach Gebuehren",
   "21.12. 21:55:21  VERKAUF 57 NFLX zu 58.97 EUR (Glattstellen 15:55 NY): +7.69 EUR nach Gebuehren",
   "21.12. 21:55:19  VERKAUF 29 MRK zu 127.44 EUR (Glattstellen 15:55 NY): +15.98 EUR nach Gebuehren",
-  "21.12. 21:55:18  VERKAUF 19 RTX zu 192.50 EUR (Glattstellen 15:55 NY): +23.65 EUR nach Gebuehren",
-  "21.12. 21:55:16  VERKAUF 79 OXY zu 47.62 EUR (Glattstellen 15:55 NY): +18.15 EUR nach Gebuehren"
+  "21.12. 21:55:18  VERKAUF 19 RTX zu 192.50 EUR (Glattstellen 15:55 NY): +23.65 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -17985,11 +17985,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 11:28:08",
+ "clock_ny": "2026-12-24 11:33:39",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:25",
-  "hits": 73,
+  "at": "11:30",
+  "hits": 70,
   "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -18183,8 +18183,8 @@
    "pf": 0.43
   }
  },
- "now_de": "24.12.2026 17:28:48",
- "now_ny": "11:28:48",
+ "now_de": "24.12.2026 17:34:19",
+ "now_ny": "11:34:19",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
