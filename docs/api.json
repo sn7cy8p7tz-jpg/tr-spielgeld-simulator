@@ -17145,6 +17145,8 @@
   }
  ],
  "log": [
+  "24.12. 16:16:42  Scan 10:15 NY: 51 Ausbrueche bisher, 4 neu",
+  "24.12. 16:12:01  Scan 10:10 NY: 54 Ausbrueche bisher, 16 neu",
   "24.12. 16:06:34  Scan 10:05 NY: 48 Ausbrueche bisher, 23 neu",
   "24.12. 16:01:52  Scan 10:00 NY: 37 Ausbrueche bisher, 16 neu",
   "24.12. 15:57:09  KAUF 13 TXN zu 276.35 EUR (Brief), Stop 273.91, Ziel 281.23, Risiko 33.72 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
@@ -17342,9 +17344,7 @@
   "21.12. 21:11:22  Scan 15:10 NY: 43 Ausbrueche bisher, 0 neu",
   "21.12. 21:06:15  Scan 15:05 NY: 44 Ausbrueche bisher, 1 neu",
   "21.12. 21:01:49  Scan 15:00 NY: 43 Ausbrueche bisher, 1 neu",
-  "21.12. 20:56:40  Scan 14:55 NY: 43 Ausbrueche bisher, 0 neu",
-  "21.12. 20:52:14  Scan 14:50 NY: 43 Ausbrueche bisher, 0 neu",
-  "21.12. 20:51:28  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar."
+  "21.12. 20:56:40  Scan 14:55 NY: 43 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -17985,12 +17985,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 10:10:14",
+ "clock_ny": "2026-12-24 10:15:41",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:05",
-  "hits": 48,
-  "fresh": 23,
+  "at": "10:15",
+  "hits": 51,
+  "fresh": 4,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -18183,8 +18183,8 @@
    "pf": 0.43
   }
  },
- "now_de": "24.12.2026 16:10:53",
- "now_ny": "10:10:53",
+ "now_de": "24.12.2026 16:17:02",
+ "now_ny": "10:17:02",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
