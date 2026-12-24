@@ -17145,6 +17145,7 @@
   }
  ],
  "log": [
+  "24.12. 16:51:48  Scan 10:50 NY: 70 Ausbrueche bisher, 3 neu",
   "24.12. 16:46:55  Scan 10:45 NY: 68 Ausbrueche bisher, 1 neu",
   "24.12. 16:41:23  Scan 10:40 NY: 48 Ausbrueche bisher, 2 neu",
   "24.12. 16:36:44  Scan 10:35 NY: 68 Ausbrueche bisher, 6 neu",
@@ -17343,8 +17344,7 @@
   "21.12. 21:55:09  VERKAUF 30 COP zu 123.92 EUR (Glattstellen 15:55 NY): +26.20 EUR nach Gebuehren",
   "21.12. 21:55:08  VERKAUF 6 CAT zu 541.60 EUR (Glattstellen 15:55 NY): +10.00 EUR nach Gebuehren",
   "21.12. 21:52:43  VERKAUF 328 F zu 11.70 EUR (Ziel): +93.12 EUR nach Gebuehren",
-  "21.12. 21:31:11  Scan 15:30 NY: 41 Ausbrueche bisher, 0 neu",
-  "21.12. 21:26:46  Scan 15:25 NY: 41 Ausbrueche bisher, 0 neu"
+  "21.12. 21:31:11  Scan 15:30 NY: 41 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -17985,12 +17985,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 10:49:15",
+ "clock_ny": "2026-12-24 10:54:48",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:45",
-  "hits": 68,
-  "fresh": 1,
+  "at": "10:50",
+  "hits": 70,
+  "fresh": 3,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -18183,8 +18183,8 @@
    "pf": 0.43
   }
  },
- "now_de": "24.12.2026 16:49:54",
- "now_ny": "10:49:54",
+ "now_de": "24.12.2026 16:55:28",
+ "now_ny": "10:55:28",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
