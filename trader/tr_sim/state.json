@@ -17145,6 +17145,7 @@
   }
  ],
  "log": [
+  "24.12. 16:31:52  Scan 10:30 NY: 66 Ausbrueche bisher, 7 neu",
   "24.12. 16:26:59  Scan 10:25 NY: 60 Ausbrueche bisher, 7 neu",
   "24.12. 16:21:26  Scan 10:20 NY: 51 Ausbrueche bisher, 5 neu",
   "24.12. 16:16:42  Scan 10:15 NY: 51 Ausbrueche bisher, 4 neu",
@@ -17343,8 +17344,7 @@
   "21.12. 21:26:46  Scan 15:25 NY: 41 Ausbrueche bisher, 0 neu",
   "21.12. 21:21:40  Scan 15:20 NY: 43 Ausbrueche bisher, 0 neu",
   "21.12. 21:16:31  Scan 15:15 NY: 43 Ausbrueche bisher, 0 neu",
-  "21.12. 21:11:22  Scan 15:10 NY: 43 Ausbrueche bisher, 0 neu",
-  "21.12. 21:06:15  Scan 15:05 NY: 44 Ausbrueche bisher, 1 neu"
+  "21.12. 21:11:22  Scan 15:10 NY: 43 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -17985,11 +17985,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 10:27:19",
+ "clock_ny": "2026-12-24 10:32:52",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:25",
-  "hits": 60,
+  "at": "10:30",
+  "hits": 66,
   "fresh": 7,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
