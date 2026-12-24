@@ -17145,6 +17145,7 @@
   }
  ],
  "log": [
+  "24.12. 19:41:15  Scan 13:40 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 19:35:54  Scan 13:35 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 19:31:13  Scan 13:30 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 19:25:52  Scan 13:25 NY: 0 Ausbrueche bisher, 0 neu",
@@ -17343,8 +17344,7 @@
   "22.12. 16:06:13  SNAP uebersprungen: Stop zu eng fuer den Spread (0.05 EUR Risiko, 0.03 EUR Spread)",
   "22.12. 16:06:11  LYFT uebersprungen: Stop zu eng fuer den Spread (0.08 EUR Risiko, 0.10 EUR Spread)",
   "22.12. 16:06:10  BIDU uebersprungen: Stop zu eng fuer den Spread (0.24 EUR Risiko, 0.30 EUR Spread)",
-  "22.12. 16:06:09  Scan 10:05 NY: 14 Ausbrueche bisher, 3 neu",
-  "22.12. 16:01:12  KAUF 29 NVDA zu 127.08 EUR (Brief), Stop 125.88, Ziel 129.48, Risiko 36.80 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 23 % / Stop 71 %, Ø -0.23 R"
+  "22.12. 16:06:09  Scan 10:05 NY: 14 Ausbrueche bisher, 3 neu"
  ],
  "rejected": [
   {
@@ -17985,10 +17985,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 13:39:34",
+ "clock_ny": "2026-12-24 13:44:58",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:35",
+  "at": "13:40",
   "hits": 0,
   "fresh": 0,
   "note": "scan.py: The market closed at 1:00 PM ET on Thu 2026-12-24. Replay the session with --at 10:15."
