@@ -17145,6 +17145,7 @@
   }
  ],
  "log": [
+  "24.12. 20:20:47  Scan 14:20 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 20:16:05  Scan 14:15 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 20:11:22  Scan 14:10 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 20:06:01  Scan 14:05 NY: 0 Ausbrueche bisher, 0 neu",
@@ -17343,8 +17344,7 @@
   "22.12. 16:16:31  PINS uebersprungen: Stop zu eng fuer den Spread (0.19 EUR Risiko, 0.30 EUR Spread)",
   "22.12. 16:16:30  Scan 10:15 NY: 21 Ausbrueche bisher, 6 neu",
   "22.12. 16:11:25  PINS uebersprungen: Stop zu eng fuer den Spread (0.19 EUR Risiko, 0.30 EUR Spread)",
-  "22.12. 16:11:24  KAUF 43 MSTR zu 55.97 EUR (Brief), Stop 54.87, Ziel 58.16, Risiko 49.30 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 17 % / Stop 59 %, Ø -0.15 R",
-  "22.12. 16:11:20  KAUF 686 SNAP zu 5.46 EUR (Brief), Stop 5.41, Ziel 5.55, Risiko 36.30 EUR, 200 EUR: nein, 500 EUR: 3 Stk, 5.000 EUR: 8 Stk, 10.000 EUR: nein | Prognose: Ziel 31 % / Stop 69 %, Ø -0.08 R"
+  "22.12. 16:11:24  KAUF 43 MSTR zu 55.97 EUR (Brief), Stop 54.87, Ziel 58.16, Risiko 49.30 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 17 % / Stop 59 %, Ø -0.15 R"
  ],
  "rejected": [
   {
@@ -17985,10 +17985,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 14:17:06",
+ "clock_ny": "2026-12-24 14:22:26",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:15",
+  "at": "14:20",
   "hits": 0,
   "fresh": 0,
   "note": "scan.py: The market closed at 1:00 PM ET on Thu 2026-12-24. Replay the session with --at 10:15."
@@ -18183,8 +18183,8 @@
    "pf": 0.43
   }
  },
- "now_de": "24.12.2026 20:17:46",
- "now_ny": "14:17:46",
+ "now_de": "24.12.2026 20:23:06",
+ "now_ny": "14:23:06",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
