@@ -17238,6 +17238,7 @@
   }
  ],
  "log": [
+  "24.12. 22:05:01  Cloud-Lauf beendet.",
   "24.12. 21:55:38  VERKAUF 13 TXN zu 275.80 EUR (Glattstellen 15:55 NY): -9.15 EUR nach Gebuehren",
   "24.12. 21:55:37  VERKAUF 13 SNOW zu 274.50 EUR (Glattstellen 15:55 NY): -8.50 EUR nach Gebuehren",
   "24.12. 21:55:36  VERKAUF 24 QCOM zu 153.64 EUR (Glattstellen 15:55 NY): -9.20 EUR nach Gebuehren",
@@ -17436,8 +17437,7 @@
   "22.12. 17:16:24  Scan 11:15 NY: 42 Ausbrueche bisher, 0 neu",
   "22.12. 17:12:23  VERKAUF 43 MSTR zu 54.87 EUR (Stop): -49.30 EUR nach Gebuehren",
   "22.12. 17:11:19  Scan 11:10 NY: 41 Ausbrueche bisher, 0 neu",
-  "22.12. 17:06:42  Scan 11:05 NY: 42 Ausbrueche bisher, 0 neu",
-  "22.12. 17:00:52  Scan 11:00 NY: 9 Ausbrueche bisher, 0 neu"
+  "22.12. 17:06:42  Scan 11:05 NY: 42 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -18078,8 +18078,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 15:59:59",
- "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
+ "clock_ny": "2026-12-24 16:04:41",
+ "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
  "last_scan": {
   "at": "15:30",
   "hits": 0,
