@@ -17145,6 +17145,7 @@
   }
  ],
  "log": [
+  "24.12. 21:21:07  Scan 15:20 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 21:16:22  Scan 15:15 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 21:10:58  Scan 15:10 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 21:06:12  Scan 15:05 NY: 0 Ausbrueche bisher, 0 neu",
@@ -17343,8 +17344,7 @@
   "22.12. 16:21:22  NOC uebersprungen: Stop zu eng fuer den Spread (2.13 EUR Risiko, 2.20 EUR Spread)",
   "22.12. 16:21:21  LMT uebersprungen: Stop zu eng fuer den Spread (2.74 EUR Risiko, 1.40 EUR Spread)",
   "22.12. 16:21:20  DASH uebersprungen: Stop zu eng fuer den Spread (0.66 EUR Risiko, 0.86 EUR Spread)",
-  "22.12. 16:21:19  Scan 10:20 NY: 35 Ausbrueche bisher, 16 neu",
-  "22.12. 16:16:44  KAUF 9 V zu 410.45 EUR (Brief), Stop 408.66, Ziel 414.04, Risiko 18.11 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 50 %, Ø +0.14 R"
+  "22.12. 16:21:19  Scan 10:20 NY: 35 Ausbrueche bisher, 16 neu"
  ],
  "rejected": [
   {
@@ -17985,10 +17985,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 15:16:42",
+ "clock_ny": "2026-12-24 15:22:07",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:15",
+  "at": "15:20",
   "hits": 0,
   "fresh": 0,
   "note": "scan.py: The market closed at 1:00 PM ET on Thu 2026-12-24. Replay the session with --at 10:15."
@@ -18183,8 +18183,8 @@
    "pf": 0.43
   }
  },
- "now_de": "24.12.2026 21:17:22",
- "now_ny": "15:17:22",
+ "now_de": "24.12.2026 21:22:47",
+ "now_ny": "15:22:47",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
