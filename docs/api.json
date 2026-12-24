@@ -17145,6 +17145,8 @@
   }
  ],
  "log": [
+  "24.12. 19:55:57  Scan 13:55 NY: 0 Ausbrueche bisher, 0 neu",
+  "24.12. 19:51:19  Scan 13:50 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 19:45:59  Scan 13:45 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 19:41:15  Scan 13:40 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 19:35:54  Scan 13:35 NY: 0 Ausbrueche bisher, 0 neu",
@@ -17342,9 +17344,7 @@
   "22.12. 16:11:17  LYFT uebersprungen: Stop zu eng fuer den Spread (0.08 EUR Risiko, 0.05 EUR Spread)",
   "22.12. 16:11:15  BIDU uebersprungen: Stop zu eng fuer den Spread (0.32 EUR Risiko, 0.40 EUR Spread)",
   "22.12. 16:11:14  Scan 10:10 NY: 16 Ausbrueche bisher, 5 neu",
-  "22.12. 16:06:13  SNAP uebersprungen: Stop zu eng fuer den Spread (0.05 EUR Risiko, 0.03 EUR Spread)",
-  "22.12. 16:06:11  LYFT uebersprungen: Stop zu eng fuer den Spread (0.08 EUR Risiko, 0.10 EUR Spread)",
-  "22.12. 16:06:10  BIDU uebersprungen: Stop zu eng fuer den Spread (0.24 EUR Risiko, 0.30 EUR Spread)"
+  "22.12. 16:06:13  SNAP uebersprungen: Stop zu eng fuer den Spread (0.05 EUR Risiko, 0.03 EUR Spread)"
  ],
  "rejected": [
   {
@@ -17985,10 +17985,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 13:50:18",
+ "clock_ny": "2026-12-24 13:55:38",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:45",
+  "at": "13:55",
   "hits": 0,
   "fresh": 0,
   "note": "scan.py: The market closed at 1:00 PM ET on Thu 2026-12-24. Replay the session with --at 10:15."
@@ -18183,8 +18183,8 @@
    "pf": 0.43
   }
  },
- "now_de": "24.12.2026 19:50:57",
- "now_ny": "13:50:57",
+ "now_de": "24.12.2026 19:56:17",
+ "now_ny": "13:56:17",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
