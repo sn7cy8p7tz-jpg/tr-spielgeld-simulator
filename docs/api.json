@@ -17145,6 +17145,7 @@
   }
  ],
  "log": [
+  "24.12. 18:41:59  Scan 12:40 NY: 77 Ausbrueche bisher, 0 neu",
   "24.12. 18:36:27  Scan 12:35 NY: 53 Ausbrueche bisher, 0 neu",
   "24.12. 18:31:50  Scan 12:30 NY: 72 Ausbrueche bisher, 1 neu",
   "24.12. 18:26:59  Scan 12:25 NY: 78 Ausbrueche bisher, 2 neu",
@@ -17343,8 +17344,7 @@
   "22.12. 15:56:01  FSLR uebersprungen: Stop zu eng fuer den Spread (1.32 EUR Risiko, 1.20 EUR Spread)",
   "22.12. 15:56:00  Scan 09:55 NY: 9 Ausbrueche bisher, 5 neu",
   "22.12. 15:51:04  ZM uebersprungen: Stop zu eng fuer den Spread (0.63 EUR Risiko, 0.53 EUR Spread)",
-  "22.12. 15:51:03  KAUF 22 SHOP zu 164.14 EUR (Brief), Stop 162.12, Ziel 168.17, Risiko 46.44 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 60 %, Ø +0.00 R",
-  "22.12. 15:51:00  PDD uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  "22.12. 15:51:03  KAUF 22 SHOP zu 164.14 EUR (Brief), Stop 162.12, Ziel 168.17, Risiko 46.44 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 60 %, Ø +0.00 R"
  ],
  "rejected": [
   {
@@ -17985,11 +17985,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 12:39:26",
+ "clock_ny": "2026-12-24 12:44:58",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:35",
-  "hits": 53,
+  "at": "12:40",
+  "hits": 77,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -18183,8 +18183,8 @@
    "pf": 0.43
   }
  },
- "now_de": "24.12.2026 18:40:06",
- "now_ny": "12:40:06",
+ "now_de": "24.12.2026 18:45:38",
+ "now_ny": "12:45:38",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
