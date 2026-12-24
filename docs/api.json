@@ -17145,6 +17145,7 @@
   }
  ],
  "log": [
+  "24.12. 17:12:00  Scan 11:10 NY: 72 Ausbrueche bisher, 1 neu",
   "24.12. 17:06:30  Scan 11:05 NY: 64 Ausbrueche bisher, 1 neu",
   "24.12. 17:01:46  Scan 11:00 NY: 72 Ausbrueche bisher, 2 neu",
   "24.12. 16:56:15  Scan 10:55 NY: 36 Ausbrueche bisher, 3 neu",
@@ -17343,8 +17344,7 @@
   "21.12. 21:55:16  VERKAUF 79 OXY zu 47.62 EUR (Glattstellen 15:55 NY): +18.15 EUR nach Gebuehren",
   "21.12. 21:55:14  VERKAUF 133 HAL zu 28.13 EUR (Glattstellen 15:55 NY): +13.96 EUR nach Gebuehren",
   "21.12. 21:55:13  VERKAUF 11 GE zu 325.95 EUR (Glattstellen 15:55 NY): +13.40 EUR nach Gebuehren",
-  "21.12. 21:55:11  VERKAUF 19 CVX zu 190.86 EUR (Glattstellen 15:55 NY): +34.10 EUR nach Gebuehren",
-  "21.12. 21:55:09  VERKAUF 30 COP zu 123.92 EUR (Glattstellen 15:55 NY): +26.20 EUR nach Gebuehren"
+  "21.12. 21:55:11  VERKAUF 19 CVX zu 190.86 EUR (Glattstellen 15:55 NY): +34.10 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -17985,11 +17985,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 11:05:25",
+ "clock_ny": "2026-12-24 11:10:50",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:05",
-  "hits": 64,
+  "at": "11:10",
+  "hits": 72,
   "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -18183,8 +18183,8 @@
    "pf": 0.43
   }
  },
- "now_de": "24.12.2026 17:06:50",
- "now_ny": "11:06:50",
+ "now_de": "24.12.2026 17:12:20",
+ "now_ny": "11:12:20",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
