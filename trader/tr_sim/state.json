@@ -16302,7 +16302,7 @@
    "stop": 453.95,
    "target": 464.3,
    "risk_eur": 29.6,
-   "status": "open",
+   "status": "closed",
    "last_bid": 456.85,
    "last_time": "",
    "stop_usd": 485.38,
@@ -16334,14 +16334,23 @@
     "5.000 EUR": {
      "in": true,
      "qty": 7,
-     "risk": 26.15
+     "risk": 26.15,
+     "pnl": -5.85,
+     "r": -0.22
     },
     "10.000 EUR": {
      "in": true,
      "qty": 15,
-     "risk": 53.75
+     "risk": 53.75,
+     "pnl": -10.25,
+     "r": -0.19
     }
-   }
+   },
+   "exit": 456.85,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:19",
+   "pnl": -6.4,
+   "r": -0.22
   },
   {
    "id": "20261224-ANET",
@@ -16362,7 +16371,7 @@
    "stop": 216.99,
    "target": 221.52,
    "risk_eur": 27.67,
-   "status": "open",
+   "status": "closed",
    "last_bid": 218.05,
    "last_time": "",
    "stop_usd": 232.62,
@@ -16386,19 +16395,30 @@
     "500 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 3.51
+     "risk": 3.51,
+     "pnl": -2.45,
+     "r": -0.7
     },
     "5.000 EUR": {
      "in": true,
      "qty": 6,
-     "risk": 11.06
+     "risk": 11.06,
+     "pnl": -4.7,
+     "r": -0.42
     },
     "10.000 EUR": {
      "in": true,
      "qty": 11,
-     "risk": 18.61
+     "risk": 18.61,
+     "pnl": -6.95,
+     "r": -0.37
     }
-   }
+   },
+   "exit": 218.05,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:21",
+   "pnl": -9.65,
+   "r": -0.35
   },
   {
    "id": "20261224-DELL",
@@ -16419,7 +16439,7 @@
    "stop": 333.16,
    "target": 349.62,
    "risk_eur": 45.92,
-   "status": "open",
+   "status": "closed",
    "last_bid": 338.0,
    "last_time": "",
    "stop_usd": 361.87,
@@ -16456,7 +16476,12 @@
      "in": false,
      "note": "nicht genug freies Geld (33.24 EUR frei, 1 Stueck kostet 338.65 EUR)"
     }
-   }
+   },
+   "exit": 338.0,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:22",
+   "pnl": -7.2,
+   "r": -0.16
   },
   {
    "id": "20261224-MSTR",
@@ -16477,7 +16502,7 @@
    "stop": 56.68,
    "target": 58.99,
    "risk_eur": 49.74,
-   "status": "open",
+   "status": "closed",
    "last_bid": 57.22,
    "last_time": "",
    "stop_usd": 63.32,
@@ -16505,18 +16530,27 @@
     "500 EUR": {
      "in": true,
      "qty": 2,
-     "risk": 3.54
+     "risk": 3.54,
+     "pnl": -2.46,
+     "r": -0.69
     },
     "5.000 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 2.77
+     "risk": 2.77,
+     "pnl": -2.23,
+     "r": -0.81
     },
     "10.000 EUR": {
      "in": false,
      "note": "nicht genug freies Geld (33.24 EUR frei, 1 Stueck kostet 57.45 EUR)"
     }
-   }
+   },
+   "exit": 57.22,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:24",
+   "pnl": -16.26,
+   "r": -0.33
   },
   {
    "id": "20261224-NVDA",
@@ -16537,7 +16571,7 @@
    "stop": 129.9,
    "target": 135.67,
    "risk_eur": 50.0,
-   "status": "open",
+   "status": "closed",
    "last_bid": 131.68,
    "last_time": "",
    "stop_usd": 141.12,
@@ -16576,7 +16610,12 @@
      "in": false,
      "note": "nicht genug freies Geld (33.24 EUR frei, 1 Stueck kostet 131.82 EUR)"
     }
-   }
+   },
+   "exit": 131.68,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:25",
+   "pnl": -5.5,
+   "r": -0.11
   },
   {
    "id": "20261224-SMCI",
@@ -16597,7 +16636,7 @@
    "stop": 25.41,
    "target": 26.69,
    "risk_eur": 49.73,
-   "status": "open",
+   "status": "closed",
    "last_bid": 25.66,
    "last_time": "",
    "stop_usd": 27.5,
@@ -16625,7 +16664,9 @@
     "500 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 2.43
+     "risk": 2.43,
+     "pnl": -2.18,
+     "r": -0.9
     },
     "5.000 EUR": {
      "in": false,
@@ -16634,9 +16675,16 @@
     "10.000 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 2.43
+     "risk": 2.43,
+     "pnl": -2.18,
+     "r": -0.9
     }
-   }
+   },
+   "exit": 25.66,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:26",
+   "pnl": -21.98,
+   "r": -0.44
   },
   {
    "id": "20261224-CRWD",
@@ -16657,7 +16705,7 @@
    "stop": 239.51,
    "target": 245.02,
    "risk_eur": 29.6,
-   "status": "open",
+   "status": "closed",
    "last_bid": 240.9,
    "last_time": "",
    "stop_usd": 259.51,
@@ -16694,7 +16742,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 240.9,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:27",
+   "pnl": -8.75,
+   "r": -0.3
   },
   {
    "id": "20261224-CRWV",
@@ -16715,7 +16768,7 @@
    "stop": 51.45,
    "target": 54.47,
    "risk_eur": 49.47,
-   "status": "open",
+   "status": "closed",
    "last_bid": 52.36,
    "last_time": "",
    "stop_usd": 55.75,
@@ -16751,7 +16804,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 52.36,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:29",
+   "pnl": -6.7,
+   "r": -0.14
   },
   {
    "id": "20261224-MA",
@@ -16772,7 +16830,7 @@
    "stop": 628.68,
    "target": 638.64,
    "risk_eur": 18.6,
-   "status": "open",
+   "status": "closed",
    "last_bid": 630.8,
    "last_time": "",
    "stop_usd": 677.83,
@@ -16805,7 +16863,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 630.8,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:30",
+   "pnl": -8.0,
+   "r": -0.43
   },
   {
    "id": "20261224-ORCL",
@@ -16826,7 +16889,7 @@
    "stop": 110.02,
    "target": 112.61,
    "risk_eur": 30.38,
-   "status": "open",
+   "status": "closed",
    "last_bid": 110.66,
    "last_time": "",
    "stop_usd": 119.73,
@@ -16864,7 +16927,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 110.66,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:32",
+   "pnl": -9.26,
+   "r": -0.3
   },
   {
    "id": "20261224-PANW",
@@ -16885,7 +16953,7 @@
    "stop": 461.16,
    "target": 473.87,
    "risk_eur": 35.92,
-   "status": "open",
+   "status": "closed",
    "last_bid": 464.45,
    "last_time": "",
    "stop_usd": 500.82,
@@ -16922,7 +16990,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 464.45,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:33",
+   "pnl": -9.6,
+   "r": -0.27
   },
   {
    "id": "20261224-PLTR",
@@ -16943,7 +17016,7 @@
    "stop": 193.33,
    "target": 196.73,
    "risk_eur": 23.47,
-   "status": "open",
+   "status": "closed",
    "last_bid": 194.2,
    "last_time": "",
    "stop_usd": 208.14,
@@ -16979,7 +17052,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 194.2,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:34",
+   "pnl": -6.94,
+   "r": -0.3
   },
   {
    "id": "20261224-QCOM",
@@ -17000,7 +17078,7 @@
    "stop": 152.79,
    "target": 156.23,
    "risk_eur": 29.6,
-   "status": "open",
+   "status": "closed",
    "last_bid": 153.64,
    "last_time": "",
    "stop_usd": 164.0,
@@ -17034,7 +17112,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 153.64,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:36",
+   "pnl": -9.2,
+   "r": -0.31
   },
   {
    "id": "20261224-SNOW",
@@ -17055,7 +17138,7 @@
    "stop": 272.17,
    "target": 280.66,
    "risk_eur": 38.79,
-   "status": "open",
+   "status": "closed",
    "last_bid": 274.5,
    "last_time": "",
    "stop_usd": 294.46,
@@ -17087,7 +17170,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 274.5,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:37",
+   "pnl": -8.5,
+   "r": -0.22
   },
   {
    "id": "20261224-TXN",
@@ -17108,7 +17196,7 @@
    "stop": 273.91,
    "target": 281.23,
    "risk_eur": 33.72,
-   "status": "open",
+   "status": "closed",
    "last_bid": 275.8,
    "last_time": "",
    "stop_usd": 293.95,
@@ -17141,10 +17229,30 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 275.8,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:38",
+   "pnl": -9.15,
+   "r": -0.27
   }
  ],
  "log": [
+  "24.12. 21:55:38  VERKAUF 13 TXN zu 275.80 EUR (Glattstellen 15:55 NY): -9.15 EUR nach Gebuehren",
+  "24.12. 21:55:37  VERKAUF 13 SNOW zu 274.50 EUR (Glattstellen 15:55 NY): -8.50 EUR nach Gebuehren",
+  "24.12. 21:55:36  VERKAUF 24 QCOM zu 153.64 EUR (Glattstellen 15:55 NY): -9.20 EUR nach Gebuehren",
+  "24.12. 21:55:34  VERKAUF 19 PLTR zu 194.20 EUR (Glattstellen 15:55 NY): -6.94 EUR nach Gebuehren",
+  "24.12. 21:55:33  VERKAUF 8 PANW zu 464.45 EUR (Glattstellen 15:55 NY): -9.60 EUR nach Gebuehren",
+  "24.12. 21:55:32  VERKAUF 33 ORCL zu 110.66 EUR (Glattstellen 15:55 NY): -9.26 EUR nach Gebuehren",
+  "24.12. 21:55:30  VERKAUF 5 MA zu 630.80 EUR (Glattstellen 15:55 NY): -8.00 EUR nach Gebuehren",
+  "24.12. 21:55:29  VERKAUF 47 CRWV zu 52.36 EUR (Glattstellen 15:55 NY): -6.70 EUR nach Gebuehren",
+  "24.12. 21:55:27  VERKAUF 15 CRWD zu 240.90 EUR (Glattstellen 15:55 NY): -8.75 EUR nach Gebuehren",
+  "24.12. 21:55:26  VERKAUF 111 SMCI zu 25.66 EUR (Glattstellen 15:55 NY): -21.98 EUR nach Gebuehren",
+  "24.12. 21:55:25  VERKAUF 25 NVDA zu 131.68 EUR (Glattstellen 15:55 NY): -5.50 EUR nach Gebuehren",
+  "24.12. 21:55:24  VERKAUF 62 MSTR zu 57.22 EUR (Glattstellen 15:55 NY): -16.26 EUR nach Gebuehren",
+  "24.12. 21:55:22  VERKAUF 8 DELL zu 338.00 EUR (Glattstellen 15:55 NY): -7.20 EUR nach Gebuehren",
+  "24.12. 21:55:21  VERKAUF 17 ANET zu 218.05 EUR (Glattstellen 15:55 NY): -9.65 EUR nach Gebuehren",
+  "24.12. 21:55:19  VERKAUF 8 AMD zu 456.85 EUR (Glattstellen 15:55 NY): -6.40 EUR nach Gebuehren",
   "24.12. 21:31:16  Scan 15:30 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 21:25:51  Scan 15:25 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 21:21:07  Scan 15:20 NY: 0 Ausbrueche bisher, 0 neu",
@@ -17329,22 +17437,7 @@
   "22.12. 17:12:23  VERKAUF 43 MSTR zu 54.87 EUR (Stop): -49.30 EUR nach Gebuehren",
   "22.12. 17:11:19  Scan 11:10 NY: 41 Ausbrueche bisher, 0 neu",
   "22.12. 17:06:42  Scan 11:05 NY: 42 Ausbrueche bisher, 0 neu",
-  "22.12. 17:00:52  Scan 11:00 NY: 9 Ausbrueche bisher, 0 neu",
-  "22.12. 16:59:16  VERKAUF 47 BABA zu 77.70 EUR (Stop): -25.50 EUR nach Gebuehren",
-  "22.12. 16:56:32  Scan 10:55 NY: 42 Ausbrueche bisher, 1 neu",
-  "22.12. 16:51:46  Scan 10:50 NY: 42 Ausbrueche bisher, 1 neu",
-  "22.12. 16:49:48  VERKAUF 8 MSFT zu 429.00 EUR (Stop): -20.00 EUR nach Gebuehren",
-  "22.12. 16:46:48  Scan 10:45 NY: 41 Ausbrueche bisher, 1 neu",
-  "22.12. 16:41:55  Scan 10:40 NY: 41 Ausbrueche bisher, 2 neu",
-  "22.12. 16:36:21  Scan 10:35 NY: 40 Ausbrueche bisher, 5 neu",
-  "22.12. 16:31:21  Scan 10:30 NY: 31 Ausbrueche bisher, 3 neu",
-  "22.12. 16:26:34  Scan 10:25 NY: 36 Ausbrueche bisher, 11 neu",
-  "22.12. 16:23:21  VERKAUF 686 SNAP zu 5.55 EUR (Ziel): +59.74 EUR nach Gebuehren",
-  "22.12. 16:21:33  KAUF 22 ARM zu 165.00 EUR (Brief), Stop 162.88, Ziel 169.24, Risiko 48.64 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 29 % / Stop 63 %, Ø -0.01 R",
-  "22.12. 16:21:29  KAUF 8 APP zu 468.30 EUR (Brief), Stop 463.29, Ziel 478.32, Risiko 42.08 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 28 % / Stop 64 %, Ø -0.05 R",
-  "22.12. 16:21:26  KAUF 14 AMZN zu 253.95 EUR (Brief), Stop 253.09, Ziel 255.67, Risiko 14.04 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 30 % / Stop 70 %, Ø -0.09 R",
-  "22.12. 16:21:22  NOC uebersprungen: Stop zu eng fuer den Spread (2.13 EUR Risiko, 2.20 EUR Spread)",
-  "22.12. 16:21:21  LMT uebersprungen: Stop zu eng fuer den Spread (2.74 EUR Risiko, 1.40 EUR Spread)"
+  "22.12. 17:00:52  Scan 11:00 NY: 9 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -17985,7 +18078,7 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-24 15:54:37",
+ "clock_ny": "2026-12-24 15:59:59",
  "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
  "last_scan": {
   "at": "15:30",
