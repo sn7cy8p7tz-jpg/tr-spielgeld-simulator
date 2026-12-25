@@ -17238,9 +17238,9 @@
   }
  ],
  "log": [
-  "25.12. 20:44:02  Cloud-Lauf beendet.",
-  "25.12. 20:40:40  Scan 14:40 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 20:35:38  Scan 14:35 NY: 0 Ausbrueche bisher, 0 neu",
+  "25.12. 20:45:39  Scan 14:45 NY: 0 Ausbrueche bisher, 0 neu",
+  "25.12. 20:44:19  Scan 14:40 NY: 0 Ausbrueche bisher, 0 neu",
+  "25.12. 20:44:16  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "25.12. 20:30:36  Scan 14:30 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 20:25:34  Scan 14:25 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 20:20:33  Scan 14:20 NY: 0 Ausbrueche bisher, 0 neu",
@@ -18078,10 +18078,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-25 14:43:42",
- "status": "Cloud-Lauf pausiert, der naechste Lauf uebernimmt",
+ "clock_ny": "2026-12-25 14:48:59",
+ "status": "Handel offen",
  "last_scan": {
-  "at": "14:40",
+  "at": "14:45",
   "hits": 0,
   "fresh": 0,
   "note": "scan.py: No session on Fri 2026-12-25 (NYSE holiday: Christmas Day): the market is closed. Run orb on a trading day after the opening range, or replay a past day with --offline."
