@@ -17238,6 +17238,7 @@
   }
  ],
  "log": [
+  "25.12. 20:25:34  Scan 14:25 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 20:20:33  Scan 14:20 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 20:15:31  Scan 14:15 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 20:10:29  Scan 14:10 NY: 0 Ausbrueche bisher, 0 neu",
@@ -17436,8 +17437,7 @@
   "22.12. 21:55:18  VERKAUF 6 MA zu 626.20 EUR (Glattstellen 15:55 NY): +11.20 EUR nach Gebuehren",
   "22.12. 21:55:17  VERKAUF 29 COP zu 126.50 EUR (Glattstellen 15:55 NY): -16.50 EUR nach Gebuehren",
   "22.12. 21:31:20  Scan 15:30 NY: 41 Ausbrueche bisher, 2 neu",
-  "22.12. 21:26:00  Scan 15:25 NY: 41 Ausbrueche bisher, 2 neu",
-  "22.12. 21:21:09  Scan 15:20 NY: 39 Ausbrueche bisher, 0 neu"
+  "22.12. 21:26:00  Scan 15:25 NY: 41 Ausbrueche bisher, 2 neu"
  ],
  "rejected": [
   {
@@ -18078,10 +18078,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-25 14:20:32",
+ "clock_ny": "2026-12-25 14:25:34",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:20",
+  "at": "14:25",
   "hits": 0,
   "fresh": 0,
   "note": "scan.py: No session on Fri 2026-12-25 (NYSE holiday: Christmas Day): the market is closed. Run orb on a trading day after the opening range, or replay a past day with --offline."
@@ -18276,8 +18276,8 @@
    "pf": 0.43
   }
  },
- "now_de": "25.12.2026 20:20:53",
- "now_ny": "14:20:53",
+ "now_de": "25.12.2026 20:25:54",
+ "now_ny": "14:25:54",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
