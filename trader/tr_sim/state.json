@@ -17238,6 +17238,7 @@
   }
  ],
  "log": [
+  "25.12. 21:00:44  Scan 15:00 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 20:55:42  Scan 14:55 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 20:50:40  Scan 14:50 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 20:45:39  Scan 14:45 NY: 0 Ausbrueche bisher, 0 neu",
@@ -17436,8 +17437,7 @@
   "23.12. 20:37:46  KAUF 11 AAPL zu 321.45 EUR (Brief), Stop 320.18, Ziel 323.98, Risiko 15.97 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 10 Stk, 10.000 EUR: 21 Stk | Prognose: Ziel 6 % / Stop 36 %, Ø -0.01 R",
   "23.12. 20:37:44  Scan 14:35 NY: 45 Ausbrueche bisher, 2 neu",
   "23.12. 20:37:15  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "23.12. 14:59:13  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "22.12. 22:05:04  Cloud-Lauf beendet."
+  "23.12. 14:59:13  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar."
  ],
  "rejected": [
   {
@@ -18078,10 +18078,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-25 14:59:02",
+ "clock_ny": "2026-12-25 15:04:04",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:55",
+  "at": "15:00",
   "hits": 0,
   "fresh": 0,
   "note": "scan.py: No session on Fri 2026-12-25 (NYSE holiday: Christmas Day): the market is closed. Run orb on a trading day after the opening range, or replay a past day with --offline."
