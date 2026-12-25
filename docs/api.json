@@ -17238,6 +17238,7 @@
   }
  ],
  "log": [
+  "25.12. 15:55:34  Scan 09:55 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 15:50:33  Scan 09:50 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 14:53:53  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "24.12. 22:05:01  Cloud-Lauf beendet.",
@@ -17436,8 +17437,7 @@
   "22.12. 17:26:26  Scan 11:25 NY: 42 Ausbrueche bisher, 1 neu",
   "22.12. 17:23:43  VERKAUF 8 APP zu 463.10 EUR (Stop): -43.60 EUR nach Gebuehren",
   "22.12. 17:21:30  Scan 11:20 NY: 43 Ausbrueche bisher, 1 neu",
-  "22.12. 17:16:24  Scan 11:15 NY: 42 Ausbrueche bisher, 0 neu",
-  "22.12. 17:12:23  VERKAUF 43 MSTR zu 54.87 EUR (Stop): -49.30 EUR nach Gebuehren"
+  "22.12. 17:16:24  Scan 11:15 NY: 42 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -18078,10 +18078,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-25 09:53:53",
+ "clock_ny": "2026-12-25 09:58:55",
  "status": "Handel offen",
  "last_scan": {
-  "at": "09:50",
+  "at": "09:55",
   "hits": 0,
   "fresh": 0,
   "note": "scan.py: No session on Fri 2026-12-25 (NYSE holiday: Christmas Day): the market is closed. Run orb on a trading day after the opening range, or replay a past day with --offline."
@@ -18276,8 +18276,8 @@
    "pf": 0.43
   }
  },
- "now_de": "25.12.2026 15:54:13",
- "now_ny": "09:54:13",
+ "now_de": "25.12.2026 15:59:15",
+ "now_ny": "09:59:15",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
