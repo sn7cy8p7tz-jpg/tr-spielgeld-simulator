@@ -17238,6 +17238,7 @@
   }
  ],
  "log": [
+  "25.12. 21:25:32  Scan 15:25 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 21:20:31  Scan 15:20 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 21:15:29  Scan 15:15 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 21:10:27  Scan 15:10 NY: 0 Ausbrueche bisher, 0 neu",
@@ -17436,8 +17437,7 @@
   "23.12. 20:55:56  Scan 14:55 NY: 45 Ausbrueche bisher, 0 neu",
   "23.12. 20:51:01  Scan 14:50 NY: 46 Ausbrueche bisher, 0 neu",
   "23.12. 20:46:05  Scan 14:45 NY: 38 Ausbrueche bisher, 0 neu",
-  "23.12. 20:41:14  Scan 14:40 NY: 46 Ausbrueche bisher, 0 neu",
-  "23.12. 20:37:49  KAUF 37 MSTR zu 57.38 EUR (Brief), Stop 56.09, Ziel 59.95, Risiko 49.73 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: 24 Stk, 10.000 EUR: 45 Stk | Prognose: Ziel 0 % / Stop 7 %, Ø +0.01 R"
+  "23.12. 20:41:14  Scan 14:40 NY: 46 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -18078,10 +18078,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-25 15:24:11",
+ "clock_ny": "2026-12-25 15:29:13",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:20",
+  "at": "15:25",
   "hits": 0,
   "fresh": 0,
   "note": "scan.py: No session on Fri 2026-12-25 (NYSE holiday: Christmas Day): the market is closed. Run orb on a trading day after the opening range, or replay a past day with --offline."
@@ -18276,8 +18276,8 @@
    "pf": 0.43
   }
  },
- "now_de": "25.12.2026 21:24:31",
- "now_ny": "15:24:31",
+ "now_de": "25.12.2026 21:29:33",
+ "now_ny": "15:29:33",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
