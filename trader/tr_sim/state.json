@@ -17256,7 +17256,7 @@
    "target": 102.4,
    "risk_eur": 24.94,
    "status": "open",
-   "last_bid": 100.84,
+   "last_bid": 101.26,
    "last_time": "",
    "stop_usd": 107.16,
    "target_usd": 109.14,
@@ -17318,7 +17318,7 @@
    "target": 20.67,
    "risk_eur": 45.47,
    "status": "open",
-   "last_bid": 20.165,
+   "last_bid": 20.265,
    "last_time": "",
    "stop_usd": 21.28,
    "target_usd": 22.03,
@@ -17439,7 +17439,7 @@
    "target": 285.63,
    "risk_eur": 38.92,
    "status": "open",
-   "last_bid": 279.45,
+   "last_bid": 280.85,
    "last_time": "",
    "stop_usd": 296.53,
    "target_usd": 305.65,
@@ -17504,7 +17504,7 @@
    "target": 174.43,
    "risk_eur": 48.07,
    "status": "open",
-   "last_bid": 168.0,
+   "last_bid": 167.0,
    "last_time": "",
    "stop_usd": 181.34,
    "target_usd": 190.22,
@@ -17563,7 +17563,7 @@
    "target": 134.0,
    "risk_eur": 48.54,
    "status": "open",
-   "last_bid": 129.94,
+   "last_bid": 130.7,
    "last_time": "",
    "stop_usd": 137.94,
    "target_usd": 143.7,
@@ -17624,7 +17624,7 @@
    "target": 174.37,
    "risk_eur": 47.8,
    "status": "open",
-   "last_bid": 169.52,
+   "last_bid": 171.54,
    "last_time": "",
    "stop_usd": 178.97,
    "target_usd": 186.32,
@@ -17686,7 +17686,7 @@
    "target": 707.74,
    "risk_eur": 39.85,
    "status": "open",
-   "last_bid": 693.9,
+   "last_bid": 694.5,
    "last_time": "",
    "stop_usd": 731.91,
    "target_usd": 756.18,
@@ -17820,7 +17820,7 @@
    "target": 200.05,
    "risk_eur": 14.6,
    "status": "open",
-   "last_bid": 198.44,
+   "last_bid": 198.38,
    "last_time": "",
    "stop_usd": 211.05,
    "target_usd": 213.3,
@@ -17887,7 +17887,7 @@
    "target": 17.56,
    "risk_eur": 49.88,
    "status": "open",
-   "last_bid": 16.8,
+   "last_bid": 16.9,
    "last_time": "",
    "stop_usd": 17.62,
    "target_usd": 18.76,
@@ -17947,7 +17947,7 @@
    "target": 693.69,
    "risk_eur": 25.45,
    "status": "open",
-   "last_bid": 683.6,
+   "last_bid": 682.1,
    "last_time": "",
    "stop_usd": 725.46,
    "target_usd": 740.49,
@@ -18012,7 +18012,7 @@
    "target": 32.34,
    "risk_eur": 49.72,
    "status": "open",
-   "last_bid": 31.47,
+   "last_bid": 31.49,
    "last_time": "",
    "stop_usd": 33.2,
    "target_usd": 34.52,
@@ -18076,7 +18076,7 @@
    "target": 196.67,
    "risk_eur": 32.4,
    "status": "open",
-   "last_bid": 193.26,
+   "last_bid": 193.24,
    "last_time": "",
    "stop_usd": 204.5,
    "target_usd": 209.6,
@@ -18118,9 +18118,89 @@
      "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 193.48 EUR)"
     }
    }
+  },
+  {
+   "id": "20261228-NVDA",
+   "day": "2026-12-28",
+   "symbol": "NVDA",
+   "name": "NVIDIA CORP.      DL-,001",
+   "isin": "US67066G1040",
+   "ls_id": 43763,
+   "link": "/de/aktie/nvidia-dl-01-aktie",
+   "signal_at": "10:05 AM",
+   "signal_usd": 139.79,
+   "or_high": 139.42,
+   "or_low": 137.71,
+   "qty": 28,
+   "entry": 130.68,
+   "entry_time": "16:06:46",
+   "spread_entry": 0.06,
+   "stop": 129.53,
+   "target": 132.98,
+   "risk_eur": 34.2,
+   "status": "open",
+   "last_bid": 130.68,
+   "last_time": "",
+   "stop_usd": 138.56,
+   "target_usd": 142.25,
+   "forecast": {
+    "p_target": 0.2329,
+    "p_stop": 0.7261,
+    "p_neither": 0.041,
+    "avg_r": -0.24,
+    "hist_triggered": 27,
+    "hist_target": 1,
+    "hist_stop": 11,
+    "hist_avg_r": -0.077,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 24 % (target first 23.3 % vs stop first 72.6 %)."
+   },
+   "news": {
+    "count": 19,
+    "tags": [
+     "earnings",
+     "macro",
+     "risk"
+    ],
+    "top": [
+     "Elon Musk is getting the Nvidia treatment that most companies can only dream of",
+     "‘A Weaker NVIDIA Is Good for Broadcom, and Makes Near-Term Hypergrowth More Likely,’ Says Michael Burry. Broadcom Has Soared 32% in a Month",
+     "Nvidia's $130 Billion Forecast Already Leaves Out Sales a New Chip Bill Covers"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (16.31 EUR frei, 1 Stueck kostet 130.68 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 130.68 EUR)"
+    }
+   }
   }
  ],
  "log": [
+  "28.12. 16:07:28  Kurs NKE nicht lesbar: could not convert string to float: '-'",
+  "28.12. 16:06:46  KAUF 28 NVDA zu 130.68 EUR (Brief), Stop 129.53, Ziel 132.98, Risiko 34.20 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 23 % / Stop 73 %, Ø -0.24 R",
+  "28.12. 16:06:43  ANET uebersprungen: Stop zu eng fuer den Spread (1.04 EUR Risiko, 0.75 EUR Spread)",
+  "28.12. 16:06:41  PDD uebersprungen: Stop zu eng fuer den Spread (0.52 EUR Risiko, 0.60 EUR Spread)",
+  "28.12. 16:06:40  JD uebersprungen: Stop zu eng fuer den Spread (0.12 EUR Risiko, 0.35 EUR Spread)",
+  "28.12. 16:06:38  Scan 10:05 NY: 23 Ausbrueche bisher, 4 neu",
+  "28.12. 16:06:04  Kurs MU nicht lesbar: could not convert string to float: '-'",
+  "28.12. 16:05:53  Kurs SBUX nicht lesbar: could not convert string to float: '-'",
+  "28.12. 16:05:30  Kurs NKE nicht lesbar: could not convert string to float: '-'",
+  "28.12. 16:05:23  Kurs MU nicht lesbar: could not convert string to float: '-'",
+  "28.12. 16:05:12  Kurs SBUX nicht lesbar: could not convert string to float: '-'",
+  "28.12. 16:04:41  Kurs MU nicht lesbar: could not convert string to float: '-'",
+  "28.12. 16:03:16  Kurs MU nicht lesbar: could not convert string to float: '-'",
   "28.12. 16:01:58  KAUF 19 PLTR zu 193.48 EUR (Brief), Stop 191.88, Ziel 196.67, Risiko 32.40 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 29 % / Stop 68 %, Ø -0.09 R",
   "28.12. 16:01:54  PDD uebersprungen: Stop zu eng fuer den Spread (0.52 EUR Risiko, 0.60 EUR Spread)",
   "28.12. 16:01:52  KAUF 115 NKE zu 31.52 EUR (Brief), Stop 31.10, Ziel 32.34, Risiko 49.72 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 9 % / Stop 40 %, Ø -0.02 R",
@@ -18307,22 +18387,27 @@
   "24.12. 16:12:01  Scan 10:10 NY: 54 Ausbrueche bisher, 16 neu",
   "24.12. 16:06:34  Scan 10:05 NY: 48 Ausbrueche bisher, 23 neu",
   "24.12. 16:01:52  Scan 10:00 NY: 37 Ausbrueche bisher, 16 neu",
-  "24.12. 15:57:09  KAUF 13 TXN zu 276.35 EUR (Brief), Stop 273.91, Ziel 281.23, Risiko 33.72 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
-  "24.12. 15:57:06  KAUF 13 SNOW zu 275.00 EUR (Brief), Stop 272.17, Ziel 280.66, Risiko 38.79 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
-  "24.12. 15:57:03  KAUF 24 QCOM zu 153.94 EUR (Brief), Stop 152.79, Ziel 156.23, Risiko 29.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
-  "24.12. 15:57:00  KAUF 19 PLTR zu 194.46 EUR (Brief), Stop 193.33, Ziel 196.73, Risiko 23.47 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
-  "24.12. 15:56:57  PEP uebersprungen: Stop zu eng fuer den Spread (0.45 EUR Risiko, 0.92 EUR Spread)",
-  "24.12. 15:56:56  KAUF 8 PANW zu 465.40 EUR (Brief), Stop 461.16, Ziel 473.87, Risiko 35.92 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
-  "24.12. 15:56:52  KAUF 33 ORCL zu 110.88 EUR (Brief), Stop 110.02, Ziel 112.61, Risiko 30.38 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
-  "24.12. 15:56:50  KAUF 5 MA zu 632.00 EUR (Brief), Stop 628.68, Ziel 638.64, Risiko 18.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
-  "24.12. 15:56:47  GE uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "24.12. 15:56:45  CVS uebersprungen: Stop zu eng fuer den Spread (0.35 EUR Risiko, 0.64 EUR Spread)",
-  "24.12. 15:56:44  KAUF 47 CRWV zu 52.46 EUR (Brief), Stop 51.45, Ziel 54.47, Risiko 49.47 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
-  "24.12. 15:56:41  KAUF 15 CRWD zu 241.35 EUR (Brief), Stop 239.51, Ziel 245.02, Risiko 29.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
-  "24.12. 15:56:38  BABA uebersprungen: Stop zu eng fuer den Spread (0.28 EUR Risiko, 0.20 EUR Spread)",
-  "24.12. 15:56:36  LYFT uebersprungen: Stop zu eng fuer den Spread (0.16 EUR Risiko, 0.10 EUR Spread)"
+  "24.12. 15:57:09  KAUF 13 TXN zu 276.35 EUR (Brief), Stop 273.91, Ziel 281.23, Risiko 33.72 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))"
  ],
  "rejected": [
+  {
+   "day": "2026-12-28",
+   "symbol": "ANET",
+   "at": "10:05 AM",
+   "reason": "Stop zu eng fuer den Spread (1.04 EUR Risiko, 0.75 EUR Spread)"
+  },
+  {
+   "day": "2026-12-28",
+   "symbol": "PDD",
+   "at": "10:00 AM",
+   "reason": "Stop zu eng fuer den Spread (0.52 EUR Risiko, 0.60 EUR Spread)"
+  },
+  {
+   "day": "2026-12-28",
+   "symbol": "JD",
+   "at": "10:00 AM",
+   "reason": "Stop zu eng fuer den Spread (0.12 EUR Risiko, 0.35 EUR Spread)"
+  },
   {
    "day": "2026-12-28",
    "symbol": "PDD",
@@ -19039,12 +19124,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-28 10:00:53",
+ "clock_ny": "2026-12-28 10:07:07",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:00",
-  "hits": 20,
-  "fresh": 9,
+  "at": "10:05",
+  "hits": 23,
+  "fresh": 4,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
