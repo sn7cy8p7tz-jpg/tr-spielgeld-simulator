@@ -17256,7 +17256,7 @@
    "target": 102.4,
    "risk_eur": 24.94,
    "status": "open",
-   "last_bid": 101.14,
+   "last_bid": 100.98,
    "last_time": "",
    "stop_usd": 107.16,
    "target_usd": 109.14,
@@ -17318,7 +17318,7 @@
    "target": 20.67,
    "risk_eur": 45.47,
    "status": "open",
-   "last_bid": 20.57,
+   "last_bid": 20.64,
    "last_time": "",
    "stop_usd": 21.28,
    "target_usd": 22.03,
@@ -17380,7 +17380,7 @@
    "target": 272.12,
    "risk_eur": 13.83,
    "status": "open",
-   "last_bid": 270.1,
+   "last_bid": 270.0,
    "last_time": "",
    "stop_usd": 287.15,
    "target_usd": 290.06,
@@ -17439,7 +17439,7 @@
    "target": 285.63,
    "risk_eur": 38.92,
    "status": "open",
-   "last_bid": 279.95,
+   "last_bid": 280.3,
    "last_time": "",
    "stop_usd": 296.53,
    "target_usd": 305.65,
@@ -17563,7 +17563,7 @@
    "target": 134.0,
    "risk_eur": 48.54,
    "status": "open",
-   "last_bid": 129.5,
+   "last_bid": 129.68,
    "last_time": "",
    "stop_usd": 137.94,
    "target_usd": 143.7,
@@ -17624,7 +17624,7 @@
    "target": 174.37,
    "risk_eur": 47.8,
    "status": "open",
-   "last_bid": 169.94,
+   "last_bid": 170.16,
    "last_time": "",
    "stop_usd": 178.97,
    "target_usd": 186.32,
@@ -17686,7 +17686,7 @@
    "target": 707.74,
    "risk_eur": 39.85,
    "status": "open",
-   "last_bid": 691.5,
+   "last_bid": 691.3,
    "last_time": "",
    "stop_usd": 731.91,
    "target_usd": 756.18,
@@ -17891,8 +17891,8 @@
    "stop": 16.49,
    "target": 17.56,
    "risk_eur": 49.88,
-   "status": "open",
-   "last_bid": 16.5,
+   "status": "closed",
+   "last_bid": 16.45,
    "last_time": "",
    "stop_usd": 17.62,
    "target_usd": 18.76,
@@ -17920,7 +17920,9 @@
     "500 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 2.36
+     "risk": 2.36,
+     "pnl": -2.4,
+     "r": -1.02
     },
     "5.000 EUR": {
      "in": false,
@@ -17930,7 +17932,12 @@
      "in": false,
      "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 16.85 EUR)"
     }
-   }
+   },
+   "exit": 16.45,
+   "exit_reason": "Stop",
+   "exit_time": "17:02:43",
+   "pnl": -55.2,
+   "r": -1.11
   },
   {
    "id": "20261228-META",
@@ -17951,8 +17958,8 @@
    "stop": 679.61,
    "target": 693.69,
    "risk_eur": 25.45,
-   "status": "open",
-   "last_bid": 679.9,
+   "status": "closed",
+   "last_bid": 679.0,
    "last_time": "",
    "stop_usd": 725.46,
    "target_usd": 740.49,
@@ -17995,7 +18002,12 @@
      "in": false,
      "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 684.30 EUR)"
     }
-   }
+   },
+   "exit": 679.0,
+   "exit_reason": "Stop",
+   "exit_time": "17:02:02",
+   "pnl": -28.5,
+   "r": -1.12
   },
   {
    "id": "20261228-NKE",
@@ -18017,7 +18029,7 @@
    "target": 32.34,
    "risk_eur": 49.72,
    "status": "open",
-   "last_bid": 31.345,
+   "last_bid": 31.25,
    "last_time": "",
    "stop_usd": 33.2,
    "target_usd": 34.52,
@@ -18081,7 +18093,7 @@
    "target": 196.67,
    "risk_eur": 32.4,
    "status": "open",
-   "last_bid": 192.3,
+   "last_bid": 192.44,
    "last_time": "",
    "stop_usd": 204.5,
    "target_usd": 209.6,
@@ -18144,7 +18156,7 @@
    "target": 132.98,
    "risk_eur": 34.2,
    "status": "open",
-   "last_bid": 130.76,
+   "last_bid": 130.9,
    "last_time": "",
    "stop_usd": 138.56,
    "target_usd": 142.25,
@@ -18193,6 +18205,12 @@
   }
  ],
  "log": [
+  "28.12. 17:02:43  VERKAUF 133 DKNG zu 16.45 EUR (Stop): -55.20 EUR nach Gebuehren",
+  "28.12. 17:02:02  VERKAUF 5 META zu 679.00 EUR (Stop): -28.50 EUR nach Gebuehren",
+  "28.12. 17:01:25  Scan 11:00 NY: 50 Ausbrueche bisher, 0 neu",
+  "28.12. 17:00:04  Kurs NKE nicht lesbar: could not convert string to float: '-'",
+  "28.12. 16:59:24  Kurs NVDA nicht lesbar: could not convert string to float: '-'",
+  "28.12. 16:59:22  Kurs NKE nicht lesbar: could not convert string to float: '-'",
   "28.12. 16:58:38  Kurs NKE nicht lesbar: could not convert string to float: '-'",
   "28.12. 16:57:56  Kurs NKE nicht lesbar: could not convert string to float: '-'",
   "28.12. 16:56:34  Scan 10:55 NY: 49 Ausbrueche bisher, 0 neu",
@@ -18386,13 +18404,7 @@
   "24.12. 20:56:03  Scan 14:55 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 20:51:19  Scan 14:50 NY: 0 Ausbrueche bisher, 0 neu",
   "24.12. 20:50:14  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "24.12. 20:26:08  Scan 14:25 NY: 0 Ausbrueche bisher, 0 neu",
-  "24.12. 20:20:47  Scan 14:20 NY: 0 Ausbrueche bisher, 0 neu",
-  "24.12. 20:16:05  Scan 14:15 NY: 0 Ausbrueche bisher, 0 neu",
-  "24.12. 20:11:22  Scan 14:10 NY: 0 Ausbrueche bisher, 0 neu",
-  "24.12. 20:06:01  Scan 14:05 NY: 0 Ausbrueche bisher, 0 neu",
-  "24.12. 20:01:20  Scan 14:00 NY: 0 Ausbrueche bisher, 0 neu",
-  "24.12. 19:55:57  Scan 13:55 NY: 0 Ausbrueche bisher, 0 neu"
+  "24.12. 20:26:08  Scan 14:25 NY: 0 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -19129,11 +19141,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-28 10:58:19",
+ "clock_ny": "2026-12-28 11:03:48",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:55",
-  "hits": 49,
+  "at": "11:00",
+  "hits": 50,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
