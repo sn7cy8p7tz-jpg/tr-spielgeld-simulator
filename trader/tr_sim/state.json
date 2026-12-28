@@ -17255,8 +17255,8 @@
    "stop": 100.54,
    "target": 102.4,
    "risk_eur": 24.94,
-   "status": "open",
-   "last_bid": 101.04,
+   "status": "closed",
+   "last_bid": 100.96,
    "last_time": "",
    "stop_usd": 107.16,
    "target_usd": 109.14,
@@ -17284,19 +17284,30 @@
     "500 EUR": {
      "in": true,
      "qty": 2,
-     "risk": 3.24
+     "risk": 3.24,
+     "pnl": -2.4,
+     "r": -0.74
     },
     "5.000 EUR": {
      "in": true,
      "qty": 33,
-     "risk": 22.46
+     "risk": 22.46,
+     "pnl": -8.6,
+     "r": -0.38
     },
     "10.000 EUR": {
      "in": true,
      "qty": 68,
-     "risk": 44.16
+     "risk": 44.16,
+     "pnl": -15.6,
+     "r": -0.35
     }
-   }
+   },
+   "exit": 100.96,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:06",
+   "pnl": -9.4,
+   "r": -0.38
   },
   {
    "id": "20261228-ENPH",
@@ -17390,7 +17401,7 @@
    "stop": 269.39,
    "target": 272.12,
    "risk_eur": 13.83,
-   "status": "open",
+   "status": "closed",
    "last_bid": 270.1,
    "last_time": "",
    "stop_usd": 287.15,
@@ -17428,7 +17439,12 @@
      "in": false,
      "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 270.30 EUR)"
     }
-   }
+   },
+   "exit": 270.1,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:08",
+   "pnl": -4.6,
+   "r": -0.33
   },
   {
    "id": "20261228-AMAT",
@@ -17449,8 +17465,8 @@
    "stop": 277.11,
    "target": 285.63,
    "risk_eur": 38.92,
-   "status": "open",
-   "last_bid": 283.3,
+   "status": "closed",
+   "last_bid": 284.35,
    "last_time": "",
    "stop_usd": 296.53,
    "target_usd": 305.65,
@@ -17493,7 +17509,12 @@
      "in": false,
      "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 279.95 EUR)"
     }
-   }
+   },
+   "exit": 284.35,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:09",
+   "pnl": 55.2,
+   "r": 1.42
   },
   {
    "id": "20261228-ARM",
@@ -17514,7 +17535,7 @@
    "stop": 166.29,
    "target": 174.43,
    "risk_eur": 48.07,
-   "status": "open",
+   "status": "closed",
    "last_bid": 167.0,
    "last_time": "",
    "stop_usd": 181.34,
@@ -17552,7 +17573,12 @@
      "in": false,
      "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 169.00 EUR)"
     }
-   }
+   },
+   "exit": 167.0,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:10",
+   "pnl": -36.0,
+   "r": -0.75
   },
   {
    "id": "20261228-KLAC",
@@ -17573,8 +17599,8 @@
    "stop": 128.63,
    "target": 134.0,
    "risk_eur": 48.54,
-   "status": "open",
-   "last_bid": 131.6,
+   "status": "closed",
+   "last_bid": 132.48,
    "last_time": "",
    "stop_usd": 137.94,
    "target_usd": 143.7,
@@ -17613,7 +17639,12 @@
      "in": false,
      "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 130.42 EUR)"
     }
-   }
+   },
+   "exit": 132.48,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:11",
+   "pnl": 51.56,
+   "r": 1.06
   },
   {
    "id": "20261228-LRCX",
@@ -17634,8 +17665,8 @@
    "stop": 167.49,
    "target": 174.37,
    "risk_eur": 47.8,
-   "status": "open",
-   "last_bid": 172.56,
+   "status": "closed",
+   "last_bid": 173.88,
    "last_time": "",
    "stop_usd": 178.97,
    "target_usd": 186.32,
@@ -17675,7 +17706,12 @@
      "in": false,
      "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 169.78 EUR)"
     }
-   }
+   },
+   "exit": 173.88,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:13",
+   "pnl": 80.0,
+   "r": 1.67
   },
   {
    "id": "20261228-MU",
@@ -17696,8 +17732,8 @@
    "stop": 685.03,
    "target": 707.74,
    "risk_eur": 39.85,
-   "status": "open",
-   "last_bid": 697.4,
+   "status": "closed",
+   "last_bid": 700.9,
    "last_time": "",
    "stop_usd": 731.91,
    "target_usd": 756.18,
@@ -17742,7 +17778,12 @@
      "in": false,
      "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 692.60 EUR)"
     }
-   }
+   },
+   "exit": 700.9,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:14",
+   "pnl": 39.5,
+   "r": 0.99
   },
   {
    "id": "20261228-MRVL",
@@ -17763,8 +17804,8 @@
    "stop": 147.0,
    "target": 153.54,
    "risk_eur": 49.96,
-   "status": "open",
-   "last_bid": 150.44,
+   "status": "closed",
+   "last_bid": 151.6,
    "last_time": "",
    "stop_usd": 157.28,
    "target_usd": 164.27,
@@ -17809,7 +17850,12 @@
      "in": false,
      "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 149.18 EUR)"
     }
-   }
+   },
+   "exit": 151.6,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:15",
+   "pnl": 51.24,
+   "r": 1.03
   },
   {
    "id": "20261228-CVX",
@@ -18039,8 +18085,8 @@
    "stop": 31.1,
    "target": 32.34,
    "risk_eur": 49.72,
-   "status": "open",
-   "last_bid": 31.565,
+   "status": "closed",
+   "last_bid": 31.57,
    "last_time": "",
    "stop_usd": 33.2,
    "target_usd": 34.52,
@@ -18082,7 +18128,12 @@
      "in": false,
      "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 31.52 EUR)"
     }
-   }
+   },
+   "exit": 31.57,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:16",
+   "pnl": 4.32,
+   "r": 0.09
   },
   {
    "id": "20261228-PLTR",
@@ -18103,8 +18154,8 @@
    "stop": 191.88,
    "target": 196.67,
    "risk_eur": 32.4,
-   "status": "open",
-   "last_bid": 193.68,
+   "status": "closed",
+   "last_bid": 193.64,
    "last_time": "",
    "stop_usd": 204.5,
    "target_usd": 209.6,
@@ -18145,7 +18196,12 @@
      "in": false,
      "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 193.48 EUR)"
     }
-   }
+   },
+   "exit": 193.64,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:17",
+   "pnl": 1.04,
+   "r": 0.03
   },
   {
    "id": "20261228-NVDA",
@@ -18221,6 +18277,16 @@
   }
  ],
  "log": [
+  "28.12. 21:55:17  VERKAUF 19 PLTR zu 193.64 EUR (Glattstellen 15:55 NY): +1.04 EUR nach Gebuehren",
+  "28.12. 21:55:16  VERKAUF 115 NKE zu 31.57 EUR (Glattstellen 15:55 NY): +4.32 EUR nach Gebuehren",
+  "28.12. 21:55:15  VERKAUF 22 MRVL zu 151.60 EUR (Glattstellen 15:55 NY): +51.24 EUR nach Gebuehren",
+  "28.12. 21:55:14  VERKAUF 5 MU zu 700.90 EUR (Glattstellen 15:55 NY): +39.50 EUR nach Gebuehren",
+  "28.12. 21:55:13  VERKAUF 20 LRCX zu 173.88 EUR (Glattstellen 15:55 NY): +80.00 EUR nach Gebuehren",
+  "28.12. 21:55:11  VERKAUF 26 KLAC zu 132.48 EUR (Glattstellen 15:55 NY): +51.56 EUR nach Gebuehren",
+  "28.12. 21:55:10  VERKAUF 17 ARM zu 167.00 EUR (Glattstellen 15:55 NY): -36.00 EUR nach Gebuehren",
+  "28.12. 21:55:09  VERKAUF 13 AMAT zu 284.35 EUR (Glattstellen 15:55 NY): +55.20 EUR nach Gebuehren",
+  "28.12. 21:55:08  VERKAUF 13 MCD zu 270.10 EUR (Glattstellen 15:55 NY): -4.60 EUR nach Gebuehren",
+  "28.12. 21:55:06  VERKAUF 37 SBUX zu 100.96 EUR (Glattstellen 15:55 NY): -9.40 EUR nach Gebuehren",
   "28.12. 21:31:09  Scan 15:30 NY: 48 Ausbrueche bisher, 1 neu",
   "28.12. 21:26:25  Scan 15:25 NY: 49 Ausbrueche bisher, 1 neu",
   "28.12. 21:21:09  Scan 15:20 NY: 50 Ausbrueche bisher, 1 neu",
@@ -18410,17 +18476,7 @@
   "25.12. 19:55:44  Scan 13:55 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 19:50:42  Scan 13:50 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 19:45:40  Scan 13:45 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 19:40:38  Scan 13:40 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 19:35:36  Scan 13:35 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 19:30:34  Scan 13:30 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 19:25:32  Scan 13:25 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 19:20:31  Scan 13:20 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 19:15:29  Scan 13:15 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 19:10:27  Scan 13:10 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 19:05:45  Scan 13:05 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 19:00:43  Scan 13:00 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 18:55:40  Scan 12:55 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 18:50:39  Scan 12:50 NY: 0 Ausbrueche bisher, 0 neu"
+  "25.12. 19:40:38  Scan 13:40 NY: 0 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -19157,7 +19213,7 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-28 15:49:43",
+ "clock_ny": "2026-12-28 15:55:06",
  "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
  "last_scan": {
   "at": "15:30",
