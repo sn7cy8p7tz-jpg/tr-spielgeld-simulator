@@ -18277,6 +18277,7 @@
   }
  ],
  "log": [
+  "28.12. 22:05:01  Cloud-Lauf beendet.",
   "28.12. 21:55:17  VERKAUF 19 PLTR zu 193.64 EUR (Glattstellen 15:55 NY): +1.04 EUR nach Gebuehren",
   "28.12. 21:55:16  VERKAUF 115 NKE zu 31.57 EUR (Glattstellen 15:55 NY): +4.32 EUR nach Gebuehren",
   "28.12. 21:55:15  VERKAUF 22 MRVL zu 151.60 EUR (Glattstellen 15:55 NY): +51.24 EUR nach Gebuehren",
@@ -18475,8 +18476,7 @@
   "25.12. 20:00:25  Scan 14:00 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 19:55:44  Scan 13:55 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 19:50:42  Scan 13:50 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 19:45:40  Scan 13:45 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 19:40:38  Scan 13:40 NY: 0 Ausbrueche bisher, 0 neu"
+  "25.12. 19:45:40  Scan 13:45 NY: 0 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -19213,8 +19213,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-28 16:00:19",
- "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
+ "clock_ny": "2026-12-28 16:04:41",
+ "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
  "last_scan": {
   "at": "15:30",
   "hits": 48,
