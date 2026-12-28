@@ -17391,7 +17391,7 @@
    "target": 272.12,
    "risk_eur": 13.83,
    "status": "open",
-   "last_bid": 271.4,
+   "last_bid": 271.5,
    "last_time": "",
    "stop_usd": 287.15,
    "target_usd": 290.06,
@@ -17450,7 +17450,7 @@
    "target": 285.63,
    "risk_eur": 38.92,
    "status": "open",
-   "last_bid": 279.55,
+   "last_bid": 279.2,
    "last_time": "",
    "stop_usd": 296.53,
    "target_usd": 305.65,
@@ -17574,7 +17574,7 @@
    "target": 134.0,
    "risk_eur": 48.54,
    "status": "open",
-   "last_bid": 129.32,
+   "last_bid": 129.3,
    "last_time": "",
    "stop_usd": 137.94,
    "target_usd": 143.7,
@@ -17635,7 +17635,7 @@
    "target": 174.37,
    "risk_eur": 47.8,
    "status": "open",
-   "last_bid": 169.04,
+   "last_bid": 168.86,
    "last_time": "",
    "stop_usd": 178.97,
    "target_usd": 186.32,
@@ -17697,7 +17697,7 @@
    "target": 707.74,
    "risk_eur": 39.85,
    "status": "open",
-   "last_bid": 692.0,
+   "last_bid": 691.9,
    "last_time": "",
    "stop_usd": 731.91,
    "target_usd": 756.18,
@@ -17764,7 +17764,7 @@
    "target": 153.54,
    "risk_eur": 49.96,
    "status": "open",
-   "last_bid": 148.18,
+   "last_bid": 148.14,
    "last_time": "",
    "stop_usd": 157.28,
    "target_usd": 164.27,
@@ -18104,7 +18104,7 @@
    "target": 196.67,
    "risk_eur": 32.4,
    "status": "open",
-   "last_bid": 192.76,
+   "last_bid": 192.86,
    "last_time": "",
    "stop_usd": 204.5,
    "target_usd": 209.6,
@@ -18167,7 +18167,7 @@
    "target": 132.98,
    "risk_eur": 34.2,
    "status": "open",
-   "last_bid": 131.06,
+   "last_bid": 131.04,
    "last_time": "",
    "stop_usd": 138.56,
    "target_usd": 142.25,
@@ -18216,6 +18216,7 @@
   }
  ],
  "log": [
+  "28.12. 18:56:19  Scan 12:55 NY: 53 Ausbrueche bisher, 1 neu",
   "28.12. 18:51:20  Scan 12:50 NY: 54 Ausbrueche bisher, 1 neu",
   "28.12. 18:46:54  Scan 12:45 NY: 53 Ausbrueche bisher, 0 neu",
   "28.12. 18:41:52  Scan 12:40 NY: 53 Ausbrueche bisher, 0 neu",
@@ -18414,8 +18415,7 @@
   "25.12. 16:40:30  Scan 10:40 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 16:35:28  Scan 10:35 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 16:30:27  Scan 10:30 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 16:25:25  Scan 10:25 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 16:20:43  Scan 10:20 NY: 0 Ausbrueche bisher, 0 neu"
+  "25.12. 16:25:25  Scan 10:25 NY: 0 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -19152,11 +19152,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-28 12:52:18",
+ "clock_ny": "2026-12-28 12:57:55",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:50",
-  "hits": 54,
+  "at": "12:55",
+  "hits": 53,
   "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
