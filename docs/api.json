@@ -17256,7 +17256,7 @@
    "target": 102.4,
    "risk_eur": 24.94,
    "status": "open",
-   "last_bid": 100.94,
+   "last_bid": 100.84,
    "last_time": "",
    "stop_usd": 107.16,
    "target_usd": 109.14,
@@ -17318,7 +17318,7 @@
    "target": 20.67,
    "risk_eur": 45.47,
    "status": "open",
-   "last_bid": 20.11,
+   "last_bid": 20.165,
    "last_time": "",
    "stop_usd": 21.28,
    "target_usd": 22.03,
@@ -17380,7 +17380,7 @@
    "target": 272.12,
    "risk_eur": 13.83,
    "status": "open",
-   "last_bid": 270.0,
+   "last_bid": 269.6,
    "last_time": "",
    "stop_usd": 287.15,
    "target_usd": 290.06,
@@ -17439,7 +17439,7 @@
    "target": 285.63,
    "risk_eur": 38.92,
    "status": "open",
-   "last_bid": 279.5,
+   "last_bid": 279.45,
    "last_time": "",
    "stop_usd": 296.53,
    "target_usd": 305.65,
@@ -17563,7 +17563,7 @@
    "target": 134.0,
    "risk_eur": 48.54,
    "status": "open",
-   "last_bid": 130.18,
+   "last_bid": 129.94,
    "last_time": "",
    "stop_usd": 137.94,
    "target_usd": 143.7,
@@ -17624,7 +17624,7 @@
    "target": 174.37,
    "risk_eur": 47.8,
    "status": "open",
-   "last_bid": 169.48,
+   "last_bid": 169.52,
    "last_time": "",
    "stop_usd": 178.97,
    "target_usd": 186.32,
@@ -17686,7 +17686,7 @@
    "target": 707.74,
    "risk_eur": 39.85,
    "status": "open",
-   "last_bid": 692.0,
+   "last_bid": 693.9,
    "last_time": "",
    "stop_usd": 731.91,
    "target_usd": 756.18,
@@ -17732,9 +17732,409 @@
      "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 692.60 EUR)"
     }
    }
+  },
+  {
+   "id": "20261228-MRVL",
+   "day": "2026-12-28",
+   "symbol": "MRVL",
+   "name": "MARVELL TECH. GRP DL-,002",
+   "isin": "US5738741041",
+   "ls_id": 1449099,
+   "link": "/de/aktie/1449099",
+   "signal_at": "9:55 AM",
+   "signal_usd": 159.61,
+   "or_high": 158.8,
+   "or_low": 155.76,
+   "qty": 22,
+   "entry": 149.18,
+   "entry_time": "16:01:35",
+   "spread_entry": 0.18,
+   "stop": 147.0,
+   "target": 153.54,
+   "risk_eur": 49.96,
+   "status": "open",
+   "last_bid": 149.0,
+   "last_time": "",
+   "stop_usd": 157.28,
+   "target_usd": 164.27,
+   "forecast": {
+    "p_target": 0.2441,
+    "p_stop": 0.7013,
+    "p_neither": 0.0546,
+    "avg_r": -0.186,
+    "hist_triggered": 29,
+    "hist_target": 6,
+    "hist_stop": 16,
+    "hist_avg_r": -0.022,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 26 % (target first 24.4 % vs stop first 70.1 %)."
+   },
+   "news": {
+    "count": 7,
+    "tags": [
+     "deal",
+     "earnings",
+     "macro"
+    ],
+    "top": [
+     "‘A Weaker NVIDIA Is Good for Broadcom, and Makes Near-Term Hypergrowth More Likely,’ Says Michael Burry. Broadcom Has Soared 32% in a Month",
+     "Three Reasons To Rethink Your Marvell Stock Position",
+     "Cerebras Stock's Biggest Risk Is Its OpenAI Delay"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "3.65 EUR Risiko reichen nicht fuer 1 Stueck (2.18 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (16.31 EUR frei, 1 Stueck kostet 149.18 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 149.18 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261228-CVX",
+   "day": "2026-12-28",
+   "symbol": "CVX",
+   "name": "CHEVRON",
+   "isin": "US1667641005",
+   "ls_id": 45695,
+   "link": "/de/aktie/chevron-aktie",
+   "signal_at": "10:00 AM",
+   "signal_usd": 211.8,
+   "or_high": 211.75,
+   "or_low": 210.34,
+   "qty": 18,
+   "entry": 198.64,
+   "entry_time": "16:01:39",
+   "spread_entry": 0.2,
+   "stop": 197.94,
+   "target": 200.05,
+   "risk_eur": 14.6,
+   "status": "open",
+   "last_bid": 198.44,
+   "last_time": "",
+   "stop_usd": 211.05,
+   "target_usd": 213.3,
+   "forecast": {
+    "p_target": 0.2853,
+    "p_stop": 0.6795,
+    "p_neither": 0.0352,
+    "avg_r": -0.093,
+    "hist_triggered": 33,
+    "hist_target": 10,
+    "hist_stop": 22,
+    "hist_avg_r": -0.065,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 30 % (target first 28.5 % vs stop first 68.0 %)."
+   },
+   "news": {
+    "count": 7,
+    "tags": [
+     "capital",
+     "deal",
+     "people"
+    ],
+    "top": [
+     "Berkshire Hathaway Will Crush the S&P 500 This Year—Warren Buffett’s 4 Favorite Dividend Stocks Will Help",
+     "These Blue Chip Dividend Stocks Have a Habit of Raising Payouts in January",
+     "Can Wisting's Integrated Gas Infrastructure Drive Growth for Equinor?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (19.69 EUR frei, 1 Stueck kostet 198.64 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (16.31 EUR frei, 1 Stueck kostet 198.64 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 198.64 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261228-DKNG",
+   "day": "2026-12-28",
+   "symbol": "DKNG",
+   "name": "DRAFTKINGS INC. A  -,0001",
+   "isin": "US26142V1052",
+   "ls_id": 1789860,
+   "link": "/de/aktie/1789860",
+   "signal_at": "10:00 AM",
+   "signal_usd": 18.0,
+   "or_high": 17.86,
+   "or_low": 17.38,
+   "qty": 133,
+   "entry": 16.85,
+   "entry_time": "16:01:43",
+   "spread_entry": 0.05,
+   "stop": 16.49,
+   "target": 17.56,
+   "risk_eur": 49.88,
+   "status": "open",
+   "last_bid": 16.8,
+   "last_time": "",
+   "stop_usd": 17.62,
+   "target_usd": 18.76,
+   "forecast": {
+    "p_target": 0.1266,
+    "p_stop": 0.427,
+    "p_neither": 0.4464,
+    "avg_r": 0.042,
+    "hist_triggered": 32,
+    "hist_target": 5,
+    "hist_stop": 17,
+    "hist_avg_r": -0.164,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 23 % (target first 12.7 % vs stop first 42.7 %)."
+   },
+   "news": {
+    "count": 0,
+    "tags": [],
+    "top": []
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 2.36
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (16.31 EUR frei, 1 Stueck kostet 16.85 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 16.85 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261228-META",
+   "day": "2026-12-28",
+   "symbol": "META",
+   "name": "META PLATF.  A DL-,000006",
+   "isin": "US30303M1027",
+   "ls_id": 41765,
+   "link": "/de/aktie/facebook-aktie",
+   "signal_at": "10:00 AM",
+   "signal_usd": 730.47,
+   "or_high": 728.92,
+   "or_low": 722.0,
+   "qty": 5,
+   "entry": 684.3,
+   "entry_time": "16:01:48",
+   "spread_entry": 0.7,
+   "stop": 679.61,
+   "target": 693.69,
+   "risk_eur": 25.45,
+   "status": "open",
+   "last_bid": 683.6,
+   "last_time": "",
+   "stop_usd": 725.46,
+   "target_usd": 740.49,
+   "forecast": {
+    "p_target": 0.2532,
+    "p_stop": 0.6945,
+    "p_neither": 0.0523,
+    "avg_r": -0.165,
+    "hist_triggered": 27,
+    "hist_target": 5,
+    "hist_stop": 16,
+    "hist_avg_r": -0.221,
+    "verdict": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 27 % (target first 25.3 % vs stop first 69.5 %)."
+   },
+   "news": {
+    "count": 10,
+    "tags": [
+     "earnings"
+    ],
+    "top": [
+     "Selling Old Apple Can Cost More Than It Protects",
+     "In 2027, we'll become bot bosses",
+     "META near-term technical setup: bullish trend, crowded oscillators"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (16.31 EUR frei, 1 Stueck kostet 684.30 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 684.30 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261228-NKE",
+   "day": "2026-12-28",
+   "symbol": "NKE",
+   "name": "NIKE INC CL B",
+   "isin": "US6541061031",
+   "ls_id": 41918,
+   "link": "/de/aktie/nike-cl-b-aktie",
+   "signal_at": "10:00 AM",
+   "signal_usd": 33.64,
+   "or_high": 33.51,
+   "or_low": 32.88,
+   "qty": 115,
+   "entry": 31.515,
+   "entry_time": "16:01:52",
+   "spread_entry": 0.045,
+   "stop": 31.1,
+   "target": 32.34,
+   "risk_eur": 49.72,
+   "status": "open",
+   "last_bid": 31.47,
+   "last_time": "",
+   "stop_usd": 33.2,
+   "target_usd": 34.52,
+   "forecast": {
+    "p_target": 0.0851,
+    "p_stop": 0.4033,
+    "p_neither": 0.5116,
+    "avg_r": -0.021,
+    "hist_triggered": 32,
+    "hist_target": 2,
+    "hist_stop": 10,
+    "hist_avg_r": 0.042,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 17 % (target first 8.5 % vs stop first 40.3 %)."
+   },
+   "news": {
+    "count": 1,
+    "tags": [
+     "capital",
+     "earnings"
+    ],
+    "top": [
+     "Better Dividend Stock for Retirees: Nike vs. Procter & Gamble"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (16.31 EUR frei, 1 Stueck kostet 31.52 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 31.52 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261228-PLTR",
+   "day": "2026-12-28",
+   "symbol": "PLTR",
+   "name": "PALANTIR TECHNOLOGIES INC",
+   "isin": "US69608A1088",
+   "ls_id": 1241119,
+   "link": "/de/aktie/1241119",
+   "signal_at": "10:00 AM",
+   "signal_usd": 206.2,
+   "or_high": 205.96,
+   "or_low": 203.05,
+   "qty": 19,
+   "entry": 193.48,
+   "entry_time": "16:01:58",
+   "spread_entry": 0.22,
+   "stop": 191.88,
+   "target": 196.67,
+   "risk_eur": 32.4,
+   "status": "open",
+   "last_bid": 193.26,
+   "last_time": "",
+   "stop_usd": 204.5,
+   "target_usd": 209.6,
+   "forecast": {
+    "p_target": 0.2868,
+    "p_stop": 0.6835,
+    "p_neither": 0.0297,
+    "avg_r": -0.094,
+    "hist_triggered": 30,
+    "hist_target": 2,
+    "hist_stop": 11,
+    "hist_avg_r": -0.11,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 30 % (target first 28.7 % vs stop first 68.3 %)."
+   },
+   "news": {
+    "count": 6,
+    "tags": [],
+    "top": [
+     "Buying Palantir Stock Is A Bet Its Growth Lasts",
+     "Can Innodata Make Physical AI Its Next Recurring Revenue Engine?",
+     "AppLovin And Shopify Lead Our Ranking Of Founders"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (16.31 EUR frei, 1 Stueck kostet 193.48 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 193.48 EUR)"
+    }
+   }
   }
  ],
  "log": [
+  "28.12. 16:01:58  KAUF 19 PLTR zu 193.48 EUR (Brief), Stop 191.88, Ziel 196.67, Risiko 32.40 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 29 % / Stop 68 %, Ø -0.09 R",
+  "28.12. 16:01:54  PDD uebersprungen: Stop zu eng fuer den Spread (0.52 EUR Risiko, 0.60 EUR Spread)",
+  "28.12. 16:01:52  KAUF 115 NKE zu 31.52 EUR (Brief), Stop 31.10, Ziel 32.34, Risiko 49.72 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 9 % / Stop 40 %, Ø -0.02 R",
+  "28.12. 16:01:48  KAUF 5 META zu 684.30 EUR (Brief), Stop 679.61, Ziel 693.69, Risiko 25.45 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 25 % / Stop 69 %, Ø -0.17 R",
+  "28.12. 16:01:44  JD uebersprungen: Stop zu eng fuer den Spread (0.12 EUR Risiko, 0.35 EUR Spread)",
+  "28.12. 16:01:43  KAUF 133 DKNG zu 16.85 EUR (Brief), Stop 16.49, Ziel 17.56, Risiko 49.88 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 13 % / Stop 43 %, Ø +0.04 R",
+  "28.12. 16:01:39  KAUF 18 CVX zu 198.64 EUR (Brief), Stop 197.94, Ziel 200.05, Risiko 14.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 29 % / Stop 68 %, Ø -0.09 R",
+  "28.12. 16:01:35  KAUF 22 MRVL zu 149.18 EUR (Brief), Stop 147.00, Ziel 153.54, Risiko 49.96 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 70 %, Ø -0.19 R",
+  "28.12. 16:01:31  FSLR uebersprungen: Stop zu eng fuer den Spread (0.96 EUR Risiko, 0.60 EUR Spread)",
+  "28.12. 16:01:30  Scan 10:00 NY: 20 Ausbrueche bisher, 9 neu",
+  "28.12. 16:00:54  Kurs SBUX nicht lesbar: could not convert string to float: '-'",
+  "28.12. 16:00:21  Kurs SBUX nicht lesbar: could not convert string to float: '-'",
+  "28.12. 15:59:48  Kurs SBUX nicht lesbar: could not convert string to float: '-'",
+  "28.12. 15:59:13  Kurs SBUX nicht lesbar: could not convert string to float: '-'",
   "28.12. 15:56:37  KAUF 5 MU zu 692.60 EUR (Brief), Stop 685.03, Ziel 707.74, Risiko 39.85 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 71 %, Ø -0.15 R",
   "28.12. 15:56:34  MRVL uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "28.12. 15:56:32  KAUF 20 LRCX zu 169.78 EUR (Brief), Stop 167.49, Ziel 174.37, Risiko 47.80 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 20 % / Stop 69 %, Ø -0.23 R",
@@ -17920,23 +18320,27 @@
   "24.12. 15:56:44  KAUF 47 CRWV zu 52.46 EUR (Brief), Stop 51.45, Ziel 54.47, Risiko 49.47 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
   "24.12. 15:56:41  KAUF 15 CRWD zu 241.35 EUR (Brief), Stop 239.51, Ziel 245.02, Risiko 29.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
   "24.12. 15:56:38  BABA uebersprungen: Stop zu eng fuer den Spread (0.28 EUR Risiko, 0.20 EUR Spread)",
-  "24.12. 15:56:36  LYFT uebersprungen: Stop zu eng fuer den Spread (0.16 EUR Risiko, 0.10 EUR Spread)",
-  "24.12. 15:56:35  JPM uebersprungen: Stop zu eng fuer den Spread (0.62 EUR Risiko, 0.95 EUR Spread)",
-  "24.12. 15:56:34  GEV uebersprungen: Stop zu eng fuer den Spread (4.59 EUR Risiko, 5.40 EUR Spread)",
-  "24.12. 15:56:33  F uebersprungen: Stop zu eng fuer den Spread (0.03 EUR Risiko, 0.02 EUR Spread)",
-  "24.12. 15:56:31  DKNG uebersprungen: Stop zu eng fuer den Spread (0.13 EUR Risiko, 0.15 EUR Spread)",
-  "24.12. 15:56:30  C uebersprungen: Stop zu eng fuer den Spread (0.24 EUR Risiko, 0.72 EUR Spread)",
-  "24.12. 15:56:29  Scan 09:55 NY: 26 Ausbrueche bisher, 20 neu",
-  "24.12. 15:51:16  KAUF 111 SMCI zu 25.84 EUR (Brief), Stop 25.41, Ziel 26.69, Risiko 49.73 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: 1 Stk | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
-  "24.12. 15:51:12  KAUF 25 NVDA zu 131.82 EUR (Brief), Stop 129.90, Ziel 135.67, Risiko 50.00 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
-  "24.12. 15:51:09  KAUF 62 MSTR zu 57.45 EUR (Brief), Stop 56.68, Ziel 58.99, Risiko 49.74 EUR, 200 EUR: nein, 500 EUR: 2 Stk, 5.000 EUR: 1 Stk, 10.000 EUR: nein | Prognose: keine (timemachine.py: --until must be on the 5-minute grid and no later than 1:00 PM (an early close))",
-  "24.12. 15:51:06  LYFT uebersprungen: Stop zu eng fuer den Spread (0.16 EUR Risiko, 0.10 EUR Spread)",
-  "24.12. 15:51:05  JPM uebersprungen: Stop zu eng fuer den Spread (0.62 EUR Risiko, 0.95 EUR Spread)",
-  "24.12. 15:51:03  GEV uebersprungen: Stop zu eng fuer den Spread (4.59 EUR Risiko, 5.40 EUR Spread)",
-  "24.12. 15:51:02  F uebersprungen: Stop zu eng fuer den Spread (0.03 EUR Risiko, 0.02 EUR Spread)",
-  "24.12. 15:51:00  DKNG uebersprungen: Stop zu eng fuer den Spread (0.13 EUR Risiko, 0.15 EUR Spread)"
+  "24.12. 15:56:36  LYFT uebersprungen: Stop zu eng fuer den Spread (0.16 EUR Risiko, 0.10 EUR Spread)"
  ],
  "rejected": [
+  {
+   "day": "2026-12-28",
+   "symbol": "PDD",
+   "at": "10:00 AM",
+   "reason": "Stop zu eng fuer den Spread (0.52 EUR Risiko, 0.60 EUR Spread)"
+  },
+  {
+   "day": "2026-12-28",
+   "symbol": "JD",
+   "at": "10:00 AM",
+   "reason": "Stop zu eng fuer den Spread (0.12 EUR Risiko, 0.35 EUR Spread)"
+  },
+  {
+   "day": "2026-12-28",
+   "symbol": "FSLR",
+   "at": "9:55 AM",
+   "reason": "Stop zu eng fuer den Spread (0.96 EUR Risiko, 0.60 EUR Spread)"
+  },
   {
    "day": "2026-12-28",
    "symbol": "MRVL",
@@ -18635,12 +19039,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-28 09:55:39",
+ "clock_ny": "2026-12-28 10:00:53",
  "status": "Handel offen",
  "last_scan": {
-  "at": "09:55",
-  "hits": 13,
-  "fresh": 12,
+  "at": "10:00",
+  "hits": 20,
+  "fresh": 9,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -18690,12 +19094,12 @@
    "name": "500 EUR",
    "start": 500.0,
    "realized": -134.56,
-   "cash": 19.69,
-   "invested": 345.75,
-   "equity": 360.34,
-   "return_pct": -27.93,
+   "cash": 1.83,
+   "invested": 363.61,
+   "equity": 358.47,
+   "return_pct": -28.31,
    "risk_eur": 3.65,
-   "open": 2,
+   "open": 3,
    "cfg": {
     "risiko_pro_trade_prozent": 1.0,
     "max_trades_pro_tag": 3,
@@ -18752,7 +19156,7 @@
    "realized": -719.64,
    "cash": 15.29,
    "invested": 9265.07,
-   "equity": 9250.19,
+   "equity": 9249.88,
    "return_pct": -7.5,
    "risk_eur": 92.8,
    "open": 2,
@@ -18833,8 +19237,8 @@
    "pf": 0.43
   }
  },
- "now_de": "28.12.2026 15:56:58",
- "now_ny": "09:56:58",
+ "now_de": "28.12.2026 16:02:18",
+ "now_ny": "10:02:18",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
