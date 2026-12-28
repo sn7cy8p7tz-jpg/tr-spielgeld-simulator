@@ -17256,7 +17256,7 @@
    "target": 102.4,
    "risk_eur": 24.94,
    "status": "open",
-   "last_bid": 101.08,
+   "last_bid": 101.14,
    "last_time": "",
    "stop_usd": 107.16,
    "target_usd": 109.14,
@@ -17391,7 +17391,7 @@
    "target": 272.12,
    "risk_eur": 13.83,
    "status": "open",
-   "last_bid": 271.2,
+   "last_bid": 271.4,
    "last_time": "",
    "stop_usd": 287.15,
    "target_usd": 290.06,
@@ -17450,7 +17450,7 @@
    "target": 285.63,
    "risk_eur": 38.92,
    "status": "open",
-   "last_bid": 279.8,
+   "last_bid": 279.55,
    "last_time": "",
    "stop_usd": 296.53,
    "target_usd": 305.65,
@@ -17574,7 +17574,7 @@
    "target": 134.0,
    "risk_eur": 48.54,
    "status": "open",
-   "last_bid": 129.48,
+   "last_bid": 129.32,
    "last_time": "",
    "stop_usd": 137.94,
    "target_usd": 143.7,
@@ -17635,7 +17635,7 @@
    "target": 174.37,
    "risk_eur": 47.8,
    "status": "open",
-   "last_bid": 169.34,
+   "last_bid": 169.04,
    "last_time": "",
    "stop_usd": 178.97,
    "target_usd": 186.32,
@@ -17697,7 +17697,7 @@
    "target": 707.74,
    "risk_eur": 39.85,
    "status": "open",
-   "last_bid": 692.9,
+   "last_bid": 692.0,
    "last_time": "",
    "stop_usd": 731.91,
    "target_usd": 756.18,
@@ -17764,7 +17764,7 @@
    "target": 153.54,
    "risk_eur": 49.96,
    "status": "open",
-   "last_bid": 148.38,
+   "last_bid": 148.18,
    "last_time": "",
    "stop_usd": 157.28,
    "target_usd": 164.27,
@@ -18040,7 +18040,7 @@
    "target": 32.34,
    "risk_eur": 49.72,
    "status": "open",
-   "last_bid": 31.4,
+   "last_bid": 31.405,
    "last_time": "",
    "stop_usd": 33.2,
    "target_usd": 34.52,
@@ -18104,7 +18104,7 @@
    "target": 196.67,
    "risk_eur": 32.4,
    "status": "open",
-   "last_bid": 192.9,
+   "last_bid": 192.76,
    "last_time": "",
    "stop_usd": 204.5,
    "target_usd": 209.6,
@@ -18167,7 +18167,7 @@
    "target": 132.98,
    "risk_eur": 34.2,
    "status": "open",
-   "last_bid": 131.14,
+   "last_bid": 131.06,
    "last_time": "",
    "stop_usd": 138.56,
    "target_usd": 142.25,
@@ -18216,6 +18216,7 @@
   }
  ],
  "log": [
+  "28.12. 18:51:20  Scan 12:50 NY: 54 Ausbrueche bisher, 1 neu",
   "28.12. 18:46:54  Scan 12:45 NY: 53 Ausbrueche bisher, 0 neu",
   "28.12. 18:41:52  Scan 12:40 NY: 53 Ausbrueche bisher, 0 neu",
   "28.12. 18:36:47  Scan 12:35 NY: 53 Ausbrueche bisher, 0 neu",
@@ -18414,8 +18415,7 @@
   "25.12. 16:35:28  Scan 10:35 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 16:30:27  Scan 10:30 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 16:25:25  Scan 10:25 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 16:20:43  Scan 10:20 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 16:15:41  Scan 10:15 NY: 0 Ausbrueche bisher, 0 neu"
+  "25.12. 16:20:43  Scan 10:20 NY: 0 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -19152,12 +19152,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-28 12:47:14",
+ "clock_ny": "2026-12-28 12:52:18",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:45",
-  "hits": 53,
-  "fresh": 0,
+  "at": "12:50",
+  "hits": 54,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -19209,8 +19209,8 @@
    "realized": -135.67,
    "cash": 161.01,
    "invested": 203.32,
-   "equity": 362.17,
-   "return_pct": -27.57,
+   "equity": 362.29,
+   "return_pct": -27.54,
    "risk_eur": 3.64,
    "open": 1,
    "cfg": {
@@ -19239,8 +19239,8 @@
    "realized": -404.91,
    "cash": 1255.81,
    "invested": 3339.28,
-   "equity": 4590.45,
-   "return_pct": -8.19,
+   "equity": 4592.43,
+   "return_pct": -8.15,
    "risk_eur": 45.95,
    "open": 1,
    "cfg": {
@@ -19269,8 +19269,8 @@
    "realized": -666.18,
    "cash": 2453.94,
    "invested": 6879.88,
-   "equity": 9326.38,
-   "return_pct": -6.74,
+   "equity": 9330.46,
+   "return_pct": -6.7,
    "risk_eur": 93.34,
    "open": 1,
    "cfg": {
@@ -19350,8 +19350,8 @@
    "pf": 0.44
   }
  },
- "now_de": "28.12.2026 18:47:52",
- "now_ny": "12:47:52",
+ "now_de": "28.12.2026 18:52:56",
+ "now_ny": "12:52:56",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
