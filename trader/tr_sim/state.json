@@ -17256,7 +17256,7 @@
    "target": 102.4,
    "risk_eur": 24.94,
    "status": "open",
-   "last_bid": 101.22,
+   "last_bid": 101.18,
    "last_time": "",
    "stop_usd": 107.16,
    "target_usd": 109.14,
@@ -17450,7 +17450,7 @@
    "target": 285.63,
    "risk_eur": 38.92,
    "status": "open",
-   "last_bid": 283.15,
+   "last_bid": 283.0,
    "last_time": "",
    "stop_usd": 296.53,
    "target_usd": 305.65,
@@ -17574,7 +17574,7 @@
    "target": 134.0,
    "risk_eur": 48.54,
    "status": "open",
-   "last_bid": 131.62,
+   "last_bid": 131.68,
    "last_time": "",
    "stop_usd": 137.94,
    "target_usd": 143.7,
@@ -17635,7 +17635,7 @@
    "target": 174.37,
    "risk_eur": 47.8,
    "status": "open",
-   "last_bid": 172.56,
+   "last_bid": 172.6,
    "last_time": "",
    "stop_usd": 178.97,
    "target_usd": 186.32,
@@ -17697,7 +17697,7 @@
    "target": 707.74,
    "risk_eur": 39.85,
    "status": "open",
-   "last_bid": 696.6,
+   "last_bid": 695.8,
    "last_time": "",
    "stop_usd": 731.91,
    "target_usd": 756.18,
@@ -17764,7 +17764,7 @@
    "target": 153.54,
    "risk_eur": 49.96,
    "status": "open",
-   "last_bid": 149.54,
+   "last_bid": 149.68,
    "last_time": "",
    "stop_usd": 157.28,
    "target_usd": 164.27,
@@ -18040,7 +18040,7 @@
    "target": 32.34,
    "risk_eur": 49.72,
    "status": "open",
-   "last_bid": 31.51,
+   "last_bid": 31.56,
    "last_time": "",
    "stop_usd": 33.2,
    "target_usd": 34.52,
@@ -18166,8 +18166,8 @@
    "stop": 129.53,
    "target": 132.98,
    "risk_eur": 34.2,
-   "status": "open",
-   "last_bid": 132.68,
+   "status": "closed",
+   "last_bid": 133.02,
    "last_time": "",
    "stop_usd": 138.56,
    "target_usd": 142.25,
@@ -18212,16 +18212,19 @@
      "in": false,
      "note": "nicht genug freies Geld (15.29 EUR frei, 1 Stueck kostet 130.68 EUR)"
     }
-   }
+   },
+   "exit": 133.02,
+   "exit_reason": "Ziel",
+   "exit_time": "21:02:07",
+   "pnl": 63.52,
+   "r": 1.86
   }
  ],
  "log": [
-  "28.12. 20:56:51  Cloud-Lauf beendet.",
-  "28.12. 20:56:31  Scan 14:55 NY: 49 Ausbrueche bisher, 0 neu",
-  "28.12. 20:51:37  Scan 14:50 NY: 50 Ausbrueche bisher, 0 neu",
-  "28.12. 20:46:42  Scan 14:45 NY: 50 Ausbrueche bisher, 0 neu",
-  "28.12. 20:41:46  Scan 14:40 NY: 50 Ausbrueche bisher, 0 neu",
-  "28.12. 20:36:12  Scan 14:35 NY: 50 Ausbrueche bisher, 0 neu",
+  "28.12. 21:02:07  VERKAUF 28 NVDA zu 133.02 EUR (Ziel): +63.52 EUR nach Gebuehren",
+  "28.12. 21:01:35  Scan 15:00 NY: 48 Ausbrueche bisher, 0 neu",
+  "28.12. 20:57:50  Scan 14:55 NY: 49 Ausbrueche bisher, 0 neu",
+  "28.12. 20:57:07  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "28.12. 20:31:17  Scan 14:30 NY: 51 Ausbrueche bisher, 1 neu",
   "28.12. 20:26:22  Scan 14:25 NY: 51 Ausbrueche bisher, 1 neu",
   "28.12. 20:21:25  Scan 14:20 NY: 49 Ausbrueche bisher, 1 neu",
@@ -18415,7 +18418,9 @@
   "25.12. 18:45:37  Scan 12:45 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 18:40:35  Scan 12:40 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 18:35:33  Scan 12:35 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 18:30:31  Scan 12:30 NY: 0 Ausbrueche bisher, 0 neu"
+  "25.12. 18:30:31  Scan 12:30 NY: 0 Ausbrueche bisher, 0 neu",
+  "25.12. 18:25:29  Scan 12:25 NY: 0 Ausbrueche bisher, 0 neu",
+  "25.12. 18:20:27  Scan 12:20 NY: 0 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -19152,11 +19157,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-28 14:55:46",
- "status": "Cloud-Lauf pausiert, der naechste Lauf uebernimmt",
+ "clock_ny": "2026-12-28 15:01:55",
+ "status": "Handel offen",
  "last_scan": {
-  "at": "14:55",
-  "hits": 49,
+  "at": "15:00",
+  "hits": 48,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
