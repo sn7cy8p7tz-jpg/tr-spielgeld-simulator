@@ -17235,9 +17235,78 @@
    "exit_time": "21:55:38",
    "pnl": -9.15,
    "r": -0.27
+  },
+  {
+   "id": "20261228-SBUX",
+   "day": "2026-12-28",
+   "symbol": "SBUX",
+   "name": "STARBUCKS CORP.",
+   "isin": "US8552441094",
+   "ls_id": 41906,
+   "link": "/de/aktie/starbucks-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 107.82,
+   "or_high": 107.71,
+   "or_low": 106.61,
+   "qty": 37,
+   "entry": 101.16,
+   "entry_time": "15:50:56",
+   "spread_entry": 0.26,
+   "stop": 100.54,
+   "target": 102.4,
+   "risk_eur": 24.94,
+   "status": "open",
+   "last_bid": 100.9,
+   "last_time": "",
+   "stop_usd": 107.16,
+   "target_usd": 109.14,
+   "forecast": {
+    "p_target": 0.3041,
+    "p_stop": 0.6085,
+    "p_neither": 0.0874,
+    "avg_r": 0.04,
+    "hist_triggered": 34,
+    "hist_target": 7,
+    "hist_stop": 11,
+    "hist_avg_r": 0.364,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 33 % (target first 30.4 % vs stop first 60.9 %)."
+   },
+   "news": {
+    "count": 0,
+    "tags": [],
+    "top": []
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 2,
+     "risk": 3.24
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 33,
+     "risk": 22.46
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 68,
+     "risk": 44.16
+    }
+   }
   }
  ],
  "log": [
+  "28.12. 15:50:58  TTD uebersprungen: Stop zu eng fuer den Spread (0.11 EUR Risiko, 0.07 EUR Spread)",
+  "28.12. 15:50:56  KAUF 37 SBUX zu 101.16 EUR (Brief), Stop 100.54, Ziel 102.40, Risiko 24.94 EUR, 200 EUR: nein, 500 EUR: 2 Stk, 5.000 EUR: 33 Stk, 10.000 EUR: 68 Stk | Prognose: Ziel 30 % / Stop 61 %, Ø +0.04 R",
+  "28.12. 15:50:52  RBLX uebersprungen: Stop zu eng fuer den Spread (0.87 EUR Risiko, 0.50 EUR Spread)",
+  "28.12. 15:50:50  MCD uebersprungen: Stop zu eng fuer den Spread (0.91 EUR Risiko, 0.50 EUR Spread)",
+  "28.12. 15:50:49  HON uebersprungen: Stop zu eng fuer den Spread (0.51 EUR Risiko, 0.85 EUR Spread)",
+  "28.12. 15:50:47  ENPH uebersprungen: Stop zu eng fuer den Spread (0.23 EUR Risiko, 0.12 EUR Spread)",
+  "28.12. 15:50:45  Scan 09:50 NY: 6 Ausbrueche bisher, 6 neu",
   "28.12. 15:06:14  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "25.12. 22:05:06  Cloud-Lauf beendet.",
   "25.12. 21:30:34  Scan 15:30 NY: 0 Ausbrueche bisher, 0 neu",
@@ -17430,16 +17499,39 @@
   "23.12. 21:55:07  VERKAUF 37 MSTR zu 57.14 EUR (Glattstellen 15:55 NY): -10.88 EUR nach Gebuehren",
   "23.12. 21:55:06  VERKAUF 11 AAPL zu 320.30 EUR (Glattstellen 15:55 NY): -14.65 EUR nach Gebuehren",
   "23.12. 21:30:57  Scan 15:30 NY: 45 Ausbrueche bisher, 0 neu",
-  "23.12. 21:26:13  Scan 15:25 NY: 46 Ausbrueche bisher, 0 neu",
-  "23.12. 21:21:03  Scan 15:20 NY: 47 Ausbrueche bisher, 0 neu",
-  "23.12. 21:16:18  Scan 15:15 NY: 47 Ausbrueche bisher, 0 neu",
-  "23.12. 21:11:10  Scan 15:10 NY: 47 Ausbrueche bisher, 0 neu",
-  "23.12. 21:06:01  Scan 15:05 NY: 47 Ausbrueche bisher, 0 neu",
-  "23.12. 21:01:16  KAUF 33 ORCL zu 110.88 EUR (Brief), Stop 109.54, Ziel 113.56, Risiko 46.22 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 0 % / Stop 13 %, Ø -0.03 R",
-  "23.12. 21:01:14  Scan 15:00 NY: 47 Ausbrueche bisher, 1 neu",
-  "23.12. 20:55:56  Scan 14:55 NY: 45 Ausbrueche bisher, 0 neu"
+  "23.12. 21:26:13  Scan 15:25 NY: 46 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
+  {
+   "day": "2026-12-28",
+   "symbol": "TTD",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (0.11 EUR Risiko, 0.07 EUR Spread)"
+  },
+  {
+   "day": "2026-12-28",
+   "symbol": "RBLX",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (0.87 EUR Risiko, 0.50 EUR Spread)"
+  },
+  {
+   "day": "2026-12-28",
+   "symbol": "MCD",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (0.91 EUR Risiko, 0.50 EUR Spread)"
+  },
+  {
+   "day": "2026-12-28",
+   "symbol": "HON",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (0.51 EUR Risiko, 0.85 EUR Spread)"
+  },
+  {
+   "day": "2026-12-28",
+   "symbol": "ENPH",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (0.23 EUR Risiko, 0.12 EUR Spread)"
+  },
   {
    "day": "2026-12-24",
    "symbol": "PEP",
@@ -18078,12 +18170,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-28 09:46:07",
- "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
+ "clock_ny": "2026-12-28 09:51:18",
+ "status": "Handel offen",
  "last_scan": {
-  "at": "15:30",
-  "hits": 0,
-  "fresh": 0,
-  "note": "scan.py: No session on Fri 2026-12-25 (NYSE holiday: Christmas Day): the market is closed. Run orb on a trading day after the opening range, or replay a past day with --offline."
+  "at": "09:50",
+  "hits": 6,
+  "fresh": 6,
+  "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
