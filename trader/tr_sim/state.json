@@ -18444,8 +18444,8 @@
    "stop": 584.05,
    "target": 595.9,
    "risk_eur": 25.7,
-   "status": "open",
-   "last_bid": 590.8,
+   "status": "closed",
+   "last_bid": 590.4,
    "last_time": "",
    "stop_usd": 622.66,
    "target_usd": 635.29,
@@ -18490,7 +18490,12 @@
      "in": false,
      "note": "nicht genug freies Geld (47.57 EUR frei, 1 Stueck kostet 588.00 EUR)"
     }
-   }
+   },
+   "exit": 590.4,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:11",
+   "pnl": 12.4,
+   "r": 0.48
   },
   {
    "id": "20261229-PANW",
@@ -18511,8 +18516,8 @@
    "stop": 470.01,
    "target": 484.67,
    "risk_eur": 36.23,
-   "status": "open",
-   "last_bid": 476.8,
+   "status": "closed",
+   "last_bid": 476.7,
    "last_time": "",
    "stop_usd": 503.11,
    "target_usd": 518.8,
@@ -18556,7 +18561,12 @@
      "in": false,
      "note": "nicht genug freies Geld (47.57 EUR frei, 1 Stueck kostet 474.90 EUR)"
     }
-   }
+   },
+   "exit": 476.7,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:12",
+   "pnl": 10.6,
+   "r": 0.29
   },
   {
    "id": "20261229-WMT",
@@ -18648,8 +18658,8 @@
    "stop": 124.7,
    "target": 127.69,
    "risk_eur": 31.0,
-   "status": "open",
-   "last_bid": 127.0,
+   "status": "closed",
+   "last_bid": 126.7,
    "last_time": "",
    "stop_usd": 132.83,
    "target_usd": 136.01,
@@ -18693,7 +18703,12 @@
      "in": false,
      "note": "nicht genug freies Geld (47.57 EUR frei, 1 Stueck kostet 125.70 EUR)"
     }
-   }
+   },
+   "exit": 126.7,
+   "exit_reason": "Glattstellen 15:55 NY",
+   "exit_time": "21:55:13",
+   "pnl": 27.0,
+   "r": 0.87
   },
   {
    "id": "20261229-OXY",
@@ -19337,6 +19352,9 @@
   }
  ],
  "log": [
+  "29.12. 21:55:13  VERKAUF 29 CSCO zu 126.70 EUR (Glattstellen 15:55 NY): +27.00 EUR nach Gebuehren",
+  "29.12. 21:55:12  VERKAUF 7 PANW zu 476.70 EUR (Glattstellen 15:55 NY): +10.60 EUR nach Gebuehren",
+  "29.12. 21:55:11  VERKAUF 6 LMT zu 590.40 EUR (Glattstellen 15:55 NY): +12.40 EUR nach Gebuehren",
   "29.12. 21:30:57  Scan 15:30 NY: 34 Ausbrueche bisher, 0 neu",
   "29.12. 21:25:48  Scan 15:25 NY: 20 Ausbrueche bisher, 0 neu",
   "29.12. 21:21:11  Scan 15:20 NY: 35 Ausbrueche bisher, 0 neu",
@@ -19533,10 +19551,7 @@
   "28.12. 17:29:23  Kurs NKE nicht lesbar: could not convert string to float: '-'",
   "28.12. 17:28:45  Kurs NKE nicht lesbar: could not convert string to float: '-'",
   "28.12. 17:28:08  Kurs NKE nicht lesbar: could not convert string to float: '-'",
-  "28.12. 17:26:54  Scan 11:25 NY: 51 Ausbrueche bisher, 1 neu",
-  "28.12. 17:23:05  Kurs NKE nicht lesbar: could not convert string to float: '-'",
-  "28.12. 17:21:52  Scan 11:20 NY: 51 Ausbrueche bisher, 1 neu",
-  "28.12. 17:21:01  VERKAUF 185 ENPH zu 20.68 EUR (Ziel): +84.95 EUR nach Gebuehren"
+  "28.12. 17:26:54  Scan 11:25 NY: 51 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -20489,7 +20504,7 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-29 15:51:34",
+ "clock_ny": "2026-12-29 15:56:53",
  "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
  "last_scan": {
   "at": "15:30",
