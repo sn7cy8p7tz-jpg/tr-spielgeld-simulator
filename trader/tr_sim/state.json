@@ -18445,7 +18445,7 @@
    "target": 595.9,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 590.2,
+   "last_bid": 590.4,
    "last_time": "",
    "stop_usd": 622.66,
    "target_usd": 635.29,
@@ -18512,7 +18512,7 @@
    "target": 484.67,
    "risk_eur": 36.23,
    "status": "open",
-   "last_bid": 475.45,
+   "last_bid": 476.3,
    "last_time": "",
    "stop_usd": 503.11,
    "target_usd": 518.8,
@@ -18649,7 +18649,7 @@
    "target": 127.69,
    "risk_eur": 31.0,
    "status": "open",
-   "last_bid": 126.52,
+   "last_bid": 126.72,
    "last_time": "",
    "stop_usd": 132.83,
    "target_usd": 136.01,
@@ -19337,6 +19337,7 @@
   }
  ],
  "log": [
+  "29.12. 20:40:55  Scan 14:40 NY: 31 Ausbrueche bisher, 0 neu",
   "29.12. 20:36:13  Scan 14:35 NY: 33 Ausbrueche bisher, 0 neu",
   "29.12. 20:31:05  Scan 14:30 NY: 35 Ausbrueche bisher, 0 neu",
   "29.12. 20:25:57  Scan 14:25 NY: 32 Ausbrueche bisher, 0 neu",
@@ -19535,8 +19536,7 @@
   "28.12. 17:06:04  Kurs NKE nicht lesbar: could not convert string to float: '-'",
   "28.12. 17:05:24  Kurs NKE nicht lesbar: could not convert string to float: '-'",
   "28.12. 17:02:43  VERKAUF 133 DKNG zu 16.45 EUR (Stop): -55.20 EUR nach Gebuehren",
-  "28.12. 17:02:02  VERKAUF 5 META zu 679.00 EUR (Stop): -28.50 EUR nach Gebuehren",
-  "28.12. 17:01:25  Scan 11:00 NY: 50 Ausbrueche bisher, 0 neu"
+  "28.12. 17:02:02  VERKAUF 5 META zu 679.00 EUR (Stop): -28.50 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -20489,11 +20489,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-29 14:38:32",
+ "clock_ny": "2026-12-29 14:43:37",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:35",
-  "hits": 33,
+  "at": "14:40",
+  "hits": 31,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
