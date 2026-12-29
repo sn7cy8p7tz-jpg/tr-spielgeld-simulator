@@ -18295,7 +18295,7 @@
    "target": 128.07,
    "risk_eur": 16.21,
    "status": "open",
-   "last_bid": 127.04,
+   "last_bid": 126.82,
    "last_time": "",
    "stop_usd": 135.12,
    "target_usd": 136.68,
@@ -18434,7 +18434,7 @@
    "target": 595.9,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 589.2,
+   "last_bid": 587.4,
    "last_time": "",
    "stop_usd": 622.66,
    "target_usd": 635.29,
@@ -18501,7 +18501,7 @@
    "target": 484.67,
    "risk_eur": 36.23,
    "status": "open",
-   "last_bid": 472.45,
+   "last_bid": 472.75,
    "last_time": "",
    "stop_usd": 503.11,
    "target_usd": 518.8,
@@ -18566,8 +18566,8 @@
    "stop": 116.48,
    "target": 117.5,
    "risk_eur": 12.88,
-   "status": "open",
-   "last_bid": 116.56,
+   "status": "closed",
+   "last_bid": 116.46,
    "last_time": "",
    "stop_usd": 124.09,
    "target_usd": 125.17,
@@ -18611,7 +18611,12 @@
      "in": false,
      "note": "nicht genug freies Geld (47.57 EUR frei, 1 Stueck kostet 116.82 EUR)"
     }
-   }
+   },
+   "exit": 116.46,
+   "exit_reason": "Stop",
+   "exit_time": "16:12:00",
+   "pnl": -13.52,
+   "r": -1.05
   },
   {
    "id": "20261229-CSCO",
@@ -18633,7 +18638,7 @@
    "target": 127.69,
    "risk_eur": 31.0,
    "status": "open",
-   "last_bid": 125.6,
+   "last_bid": 125.64,
    "last_time": "",
    "stop_usd": 132.83,
    "target_usd": 136.01,
@@ -18699,7 +18704,7 @@
    "target": 51.13,
    "risk_eur": 26.42,
    "status": "open",
-   "last_bid": 50.31,
+   "last_bid": 50.2,
    "last_time": "",
    "stop_usd": 53.44,
    "target_usd": 54.49,
@@ -18765,7 +18770,7 @@
    "target": 55.48,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 52.8,
+   "last_bid": 52.5,
    "last_time": "",
    "stop_usd": 55.32,
    "target_usd": 59.13,
@@ -18831,7 +18836,7 @@
    "target": 130.15,
    "risk_eur": 12.36,
    "status": "open",
-   "last_bid": 129.12,
+   "last_bid": 129.16,
    "last_time": "",
    "stop_usd": 137.81,
    "target_usd": 139.01,
@@ -18896,7 +18901,7 @@
    "target": 155.52,
    "risk_eur": 23.36,
    "status": "open",
-   "last_bid": 153.34,
+   "last_bid": 153.12,
    "last_time": "",
    "stop_usd": 163.01,
    "target_usd": 165.86,
@@ -18957,8 +18962,8 @@
    "stop": 25.81,
    "target": 28.18,
    "risk_eur": 49.4,
-   "status": "open",
-   "last_bid": 26.05,
+   "status": "closed",
+   "last_bid": 25.8,
    "last_time": "",
    "stop_usd": 27.45,
    "target_usd": 29.97,
@@ -18998,9 +19003,16 @@
     "10.000 EUR": {
      "in": true,
      "qty": 1,
-     "risk": 2.79
+     "risk": 2.79,
+     "pnl": -2.8,
+     "r": -1.0
     }
-   }
+   },
+   "exit": 25.8,
+   "exit_reason": "Stop",
+   "exit_time": "16:10:40",
+   "pnl": -50.0,
+   "r": -1.01
   },
   {
    "id": "20261229-PEP",
@@ -19021,8 +19033,8 @@
    "stop": 132.35,
    "target": 133.34,
    "risk_eur": 11.24,
-   "status": "open",
-   "last_bid": 132.5,
+   "status": "closed",
+   "last_bid": 132.34,
    "last_time": "",
    "stop_usd": 141.05,
    "target_usd": 142.1,
@@ -19067,10 +19079,94 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 132.34,
+   "exit_reason": "Stop",
+   "exit_time": "16:13:12",
+   "pnl": -11.52,
+   "r": -1.02
+  },
+  {
+   "id": "20261229-CAT",
+   "day": "2026-12-29",
+   "symbol": "CAT",
+   "name": "CATERPILLAR INC. DL 1",
+   "isin": "US1491231015",
+   "ls_id": 49055,
+   "link": "/de/aktie/caterpillar-dl-1-aktie",
+   "signal_at": "10:05 AM",
+   "signal_usd": 587.38,
+   "or_high": 587.0,
+   "or_low": 584.49,
+   "qty": 6,
+   "entry": 550.0,
+   "entry_time": "16:10:59",
+   "spread_entry": 0.6,
+   "stop": 548.47,
+   "target": 553.05,
+   "risk_eur": 11.18,
+   "status": "closed",
+   "last_bid": 548.4,
+   "last_time": "",
+   "stop_usd": 585.75,
+   "target_usd": 590.64,
+   "forecast": {
+    "p_target": 0.295,
+    "p_stop": 0.705,
+    "p_neither": 0.0,
+    "avg_r": -0.115,
+    "hist_triggered": 30,
+    "hist_target": 11,
+    "hist_stop": 18,
+    "hist_avg_r": 0.139,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 30 % (target first 29.5 % vs stop first 70.5 %)."
+   },
+   "news": {
+    "count": 3,
+    "tags": [
+     "capital"
+    ],
+    "top": [
+     "The stock market's geopolitical blind spot may cost it a year-end rally",
+     "Why Caterpillar Is More Than A Data-Center Power Stock",
+     "CubeSmart Just Hiked Its Dividend by Under 2%. If You Buy CUBE Stock, Prepare for a Slow Climb Higher."
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (4.79 EUR frei, 1 Stueck kostet 550.00 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   },
+   "exit": 548.4,
+   "exit_reason": "Stop",
+   "exit_time": "16:12:41",
+   "pnl": -11.6,
+   "r": -1.04
   }
  ],
  "log": [
+  "29.12. 16:13:12  VERKAUF 28 PEP zu 132.34 EUR (Stop): -11.52 EUR nach Gebuehren",
+  "29.12. 16:12:41  VERKAUF 6 CAT zu 548.40 EUR (Stop): -11.60 EUR nach Gebuehren",
+  "29.12. 16:12:00  VERKAUF 32 WMT zu 116.46 EUR (Stop): -13.52 EUR nach Gebuehren",
+  "29.12. 16:11:01  WFC uebersprungen: Stop zu eng fuer den Spread (0.19 EUR Risiko, 0.28 EUR Spread)",
+  "29.12. 16:11:00  JPM uebersprungen: Stop zu eng fuer den Spread (0.63 EUR Risiko, 0.45 EUR Spread)",
+  "29.12. 16:10:59  KAUF 6 CAT zu 550.00 EUR (Brief), Stop 548.47, Ziel 553.05, Risiko 11.18 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 30 % / Stop 70 %, Ø -0.12 R",
+  "29.12. 16:10:55  BAC uebersprungen: Stop zu eng fuer den Spread (0.07 EUR Risiko, 0.05 EUR Spread)",
+  "29.12. 16:10:54  Scan 10:10 NY: 15 Ausbrueche bisher, 4 neu",
+  "29.12. 16:10:40  VERKAUF 60 ASTS zu 25.80 EUR (Stop): -50.00 EUR nach Gebuehren",
   "29.12. 16:09:20  VERKAUF 14 IBM zu 265.55 EUR (Stop): -25.80 EUR nach Gebuehren",
   "29.12. 16:06:39  WFC uebersprungen: Stop zu eng fuer den Spread (0.19 EUR Risiko, 0.37 EUR Spread)",
   "29.12. 16:06:37  SLB uebersprungen: Stop zu eng fuer den Spread (0.26 EUR Risiko, 0.14 EUR Spread)",
@@ -19261,18 +19357,27 @@
   "28.12. 16:05:30  Kurs NKE nicht lesbar: could not convert string to float: '-'",
   "28.12. 16:05:23  Kurs MU nicht lesbar: could not convert string to float: '-'",
   "28.12. 16:05:12  Kurs SBUX nicht lesbar: could not convert string to float: '-'",
-  "28.12. 16:04:41  Kurs MU nicht lesbar: could not convert string to float: '-'",
-  "28.12. 16:03:16  Kurs MU nicht lesbar: could not convert string to float: '-'",
-  "28.12. 16:01:58  KAUF 19 PLTR zu 193.48 EUR (Brief), Stop 191.88, Ziel 196.67, Risiko 32.40 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 29 % / Stop 68 %, Ø -0.09 R",
-  "28.12. 16:01:54  PDD uebersprungen: Stop zu eng fuer den Spread (0.52 EUR Risiko, 0.60 EUR Spread)",
-  "28.12. 16:01:52  KAUF 115 NKE zu 31.52 EUR (Brief), Stop 31.10, Ziel 32.34, Risiko 49.72 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 9 % / Stop 40 %, Ø -0.02 R",
-  "28.12. 16:01:48  KAUF 5 META zu 684.30 EUR (Brief), Stop 679.61, Ziel 693.69, Risiko 25.45 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 25 % / Stop 69 %, Ø -0.17 R",
-  "28.12. 16:01:44  JD uebersprungen: Stop zu eng fuer den Spread (0.12 EUR Risiko, 0.35 EUR Spread)",
-  "28.12. 16:01:43  KAUF 133 DKNG zu 16.85 EUR (Brief), Stop 16.49, Ziel 17.56, Risiko 49.88 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 13 % / Stop 43 %, Ø +0.04 R",
-  "28.12. 16:01:39  KAUF 18 CVX zu 198.64 EUR (Brief), Stop 197.94, Ziel 200.05, Risiko 14.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 29 % / Stop 68 %, Ø -0.09 R",
-  "28.12. 16:01:35  KAUF 22 MRVL zu 149.18 EUR (Brief), Stop 147.00, Ziel 153.54, Risiko 49.96 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 70 %, Ø -0.19 R"
+  "28.12. 16:04:41  Kurs MU nicht lesbar: could not convert string to float: '-'"
  ],
  "rejected": [
+  {
+   "day": "2026-12-29",
+   "symbol": "WFC",
+   "at": "10:05 AM",
+   "reason": "Stop zu eng fuer den Spread (0.19 EUR Risiko, 0.28 EUR Spread)"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "JPM",
+   "at": "10:05 AM",
+   "reason": "Stop zu eng fuer den Spread (0.63 EUR Risiko, 0.45 EUR Spread)"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "BAC",
+   "at": "10:05 AM",
+   "reason": "Stop zu eng fuer den Spread (0.07 EUR Risiko, 0.05 EUR Spread)"
+  },
   {
    "day": "2026-12-29",
    "symbol": "WFC",
@@ -20199,12 +20304,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-29 10:09:18",
+ "clock_ny": "2026-12-29 10:14:32",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:05",
-  "hits": 35,
-  "fresh": 14,
+  "at": "10:10",
+  "hits": 15,
+  "fresh": 4,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
