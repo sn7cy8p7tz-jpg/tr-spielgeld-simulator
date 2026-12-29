@@ -18445,7 +18445,7 @@
    "target": 595.9,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 590.4,
+   "last_bid": 590.2,
    "last_time": "",
    "stop_usd": 622.66,
    "target_usd": 635.29,
@@ -18649,7 +18649,7 @@
    "target": 127.69,
    "risk_eur": 31.0,
    "status": "open",
-   "last_bid": 127.06,
+   "last_bid": 126.98,
    "last_time": "",
    "stop_usd": 132.83,
    "target_usd": 136.01,
@@ -19337,6 +19337,8 @@
   }
  ],
  "log": [
+  "29.12. 21:30:57  Scan 15:30 NY: 34 Ausbrueche bisher, 0 neu",
+  "29.12. 21:25:48  Scan 15:25 NY: 20 Ausbrueche bisher, 0 neu",
   "29.12. 21:21:11  Scan 15:20 NY: 35 Ausbrueche bisher, 0 neu",
   "29.12. 21:16:00  Scan 15:15 NY: 26 Ausbrueche bisher, 1 neu",
   "29.12. 21:11:19  Scan 15:10 NY: 36 Ausbrueche bisher, 1 neu",
@@ -19534,9 +19536,7 @@
   "28.12. 17:26:54  Scan 11:25 NY: 51 Ausbrueche bisher, 1 neu",
   "28.12. 17:23:05  Kurs NKE nicht lesbar: could not convert string to float: '-'",
   "28.12. 17:21:52  Scan 11:20 NY: 51 Ausbrueche bisher, 1 neu",
-  "28.12. 17:21:01  VERKAUF 185 ENPH zu 20.68 EUR (Ziel): +84.95 EUR nach Gebuehren",
-  "28.12. 17:16:39  Scan 11:15 NY: 49 Ausbrueche bisher, 0 neu",
-  "28.12. 17:14:41  Kurs NKE nicht lesbar: could not convert string to float: '-'"
+  "28.12. 17:21:01  VERKAUF 185 ENPH zu 20.68 EUR (Ziel): +84.95 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -20489,11 +20489,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-29 15:25:05",
+ "clock_ny": "2026-12-29 15:30:29",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:20",
-  "hits": 35,
+  "at": "15:30",
+  "hits": 34,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
