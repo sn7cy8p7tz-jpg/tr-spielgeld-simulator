@@ -18274,9 +18274,353 @@
    "exit_time": "21:02:07",
    "pnl": 63.52,
    "r": 1.86
+  },
+  {
+   "id": "20261229-DIS",
+   "day": "2026-12-29",
+   "symbol": "DIS",
+   "name": "DISNEY (WALT) CO.",
+   "isin": "US2546871060",
+   "ls_id": 43844,
+   "link": "/de/aktie/disney-walt-co-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 135.64,
+   "or_high": 135.37,
+   "or_low": 134.88,
+   "qty": 29,
+   "entry": 127.1,
+   "entry_time": "15:51:06",
+   "spread_entry": 0.14,
+   "stop": 126.61,
+   "target": 128.07,
+   "risk_eur": 16.21,
+   "status": "open",
+   "last_bid": 127.1,
+   "last_time": "",
+   "stop_usd": 135.12,
+   "target_usd": 136.68,
+   "forecast": {
+    "p_target": 0.3619,
+    "p_stop": 0.6168,
+    "p_neither": 0.0213,
+    "avg_r": 0.118,
+    "hist_triggered": 37,
+    "hist_target": 8,
+    "hist_stop": 9,
+    "hist_avg_r": 0.462,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 37 % (target first 36.2 % vs stop first 61.7 %)."
+   },
+   "news": {
+    "count": 4,
+    "tags": [],
+    "top": [
+     "Can NFLX's Global Growth Strategy Sustain Double-Digit Revenue Gains?",
+     "The Walt Disney Company (DIS) Is a Trending Stock: Facts to Know Before Betting on It",
+     "Avengers: Doomsday Fell 68% in Its Second Weekend. That’s a Warning for Disney’s Studio Profits"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": true,
+     "qty": 2,
+     "risk": 2.98
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 27,
+     "risk": 15.23
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 54,
+     "risk": 28.46
+    }
+   }
+  },
+  {
+   "id": "20261229-IBM",
+   "day": "2026-12-29",
+   "symbol": "IBM",
+   "name": "INTL BUS. MACH.    DL-,20",
+   "isin": "US4592001014",
+   "ls_id": 42107,
+   "link": "/de/aktie/intl-bus-mach-dl-20-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 284.7,
+   "or_high": 284.47,
+   "or_low": 281.54,
+   "qty": 14,
+   "entry": 267.25,
+   "entry_time": "15:51:10",
+   "spread_entry": 0.45,
+   "stop": 265.65,
+   "target": 270.44,
+   "risk_eur": 24.4,
+   "status": "open",
+   "last_bid": 266.65,
+   "last_time": "",
+   "stop_usd": 283.0,
+   "target_usd": 288.1,
+   "forecast": {
+    "p_target": 0.3466,
+    "p_stop": 0.6244,
+    "p_neither": 0.029,
+    "avg_r": 0.085,
+    "hist_triggered": 34,
+    "hist_target": 9,
+    "hist_stop": 14,
+    "hist_avg_r": 0.239,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 36 % (target first 34.7 % vs stop first 62.4 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [],
+    "top": [
+     "Jim Cramer calls major tech stock a 'buy, buy, buy'",
+     "What Could The U.S. Equity Stake Mean For IBM (IBM) Quantum Plans?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (106.73 EUR frei, 1 Stueck kostet 267.25 EUR)"
+    },
+    "5.000 EUR": {
+     "in": true,
+     "qty": 4,
+     "risk": 8.4
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 9,
+     "risk": 16.4
+    }
+   }
+  },
+  {
+   "id": "20261229-LMT",
+   "day": "2026-12-29",
+   "symbol": "LMT",
+   "name": "LOCKHEED MARTIN    DL 1",
+   "isin": "US5398301094",
+   "ls_id": 42698,
+   "link": "/de/aktie/lockheed-martin-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 626.87,
+   "or_high": 625.17,
+   "or_low": 620.16,
+   "qty": 6,
+   "entry": 588.0,
+   "entry_time": "15:51:14",
+   "spread_entry": 1.0,
+   "stop": 584.05,
+   "target": 595.9,
+   "risk_eur": 25.7,
+   "status": "open",
+   "last_bid": 587.4,
+   "last_time": "",
+   "stop_usd": 622.66,
+   "target_usd": 635.29,
+   "forecast": {
+    "p_target": 0.296,
+    "p_stop": 0.5393,
+    "p_neither": 0.1647,
+    "avg_r": 0.141,
+    "hist_triggered": 34,
+    "hist_target": 10,
+    "hist_stop": 15,
+    "hist_avg_r": 0.271,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 35 % (target first 29.6 % vs stop first 53.9 %)."
+   },
+   "news": {
+    "count": 4,
+    "tags": [
+     "capital",
+     "deal",
+     "earnings"
+    ],
+    "top": [
+     "Here are Dallas-Fort Worth’s top office leases of 2026",
+     "Zacks Investment Ideas feature highlights: Sunoco, Lockheed Martin and Altria Group",
+     "LMT Stock In Focus: Lockheed Martin Lands $100M For F-35 Software Amid US-Cuba Tensions"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "3.62 EUR Risiko reichen nicht fuer 1 Stueck (3.95 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (83.79 EUR frei, 1 Stueck kostet 588.00 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (47.57 EUR frei, 1 Stueck kostet 588.00 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261229-PANW",
+   "day": "2026-12-29",
+   "symbol": "PANW",
+   "name": "PALO ALTO NETWKS DL-,0001",
+   "isin": "US6974351057",
+   "ls_id": 56456,
+   "link": "/de/aktie/palo-alto-networks-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 508.34,
+   "or_high": 506.75,
+   "or_low": 499.46,
+   "qty": 7,
+   "entry": 474.9,
+   "entry_time": "15:51:22",
+   "spread_entry": 0.7,
+   "stop": 470.01,
+   "target": 484.67,
+   "risk_eur": 36.23,
+   "status": "open",
+   "last_bid": 472.55,
+   "last_time": "",
+   "stop_usd": 503.11,
+   "target_usd": 518.8,
+   "forecast": {
+    "p_target": 0.3564,
+    "p_stop": 0.605,
+    "p_neither": 0.0386,
+    "avg_r": 0.127,
+    "hist_triggered": 28,
+    "hist_target": 7,
+    "hist_stop": 17,
+    "hist_avg_r": -0.084,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 37 % (target first 35.6 % vs stop first 60.5 %)."
+   },
+   "news": {
+    "count": 5,
+    "tags": [
+     "analyst",
+     "earnings"
+    ],
+    "top": [
+     "Memory vs Cybersecurity: Which of 2026’s Top Nasdaq Stocks Should Retirees Own?",
+     "Cisco Stock's Risk Is Hiding In Its Product Margin",
+     "Could Palo Alto Networks Actually Climb to $550? Or Is Dan Ives Totally Wrong?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "3.62 EUR Risiko reichen nicht fuer 1 Stueck (4.89 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (83.79 EUR frei, 1 Stueck kostet 474.90 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (47.57 EUR frei, 1 Stueck kostet 474.90 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261229-WMT",
+   "day": "2026-12-29",
+   "symbol": "WMT",
+   "name": "WAL-MART STRS DL-,10",
+   "isin": "US9311421039",
+   "ls_id": 52763,
+   "link": "/de/aktie/wal-mart-strs-dl-10-aktie",
+   "signal_at": "9:50 AM",
+   "signal_usd": 124.45,
+   "or_high": 124.38,
+   "or_low": 123.81,
+   "qty": 32,
+   "entry": 116.82,
+   "entry_time": "15:51:29",
+   "spread_entry": 0.12,
+   "stop": 116.48,
+   "target": 117.5,
+   "risk_eur": 12.88,
+   "status": "open",
+   "last_bid": 116.68,
+   "last_time": "",
+   "stop_usd": 124.09,
+   "target_usd": 125.17,
+   "forecast": {
+    "p_target": 0.3622,
+    "p_stop": 0.6346,
+    "p_neither": 0.0032,
+    "avg_r": 0.092,
+    "hist_triggered": 33,
+    "hist_target": 5,
+    "hist_stop": 14,
+    "hist_avg_r": 0.117,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 36 % (target first 36.2 % vs stop first 63.5 %)."
+   },
+   "news": {
+    "count": 5,
+    "tags": [
+     "earnings",
+     "people"
+    ],
+    "top": [
+     "McDonald's tests out new Value Meal to give consumers some price relief",
+     "Valued at $800 Million, TRIP Enters 2027 with 396% U.S. Growth and a Kendall Jenner-fronted Campaign",
+     "Gates Foundation Trust Takes a New Stake in Dollar Tree. Is the Stock Now a Buy, Sell or Hold?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (106.73 EUR frei, 1 Stueck kostet 116.82 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (83.79 EUR frei, 1 Stueck kostet 116.82 EUR)"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (47.57 EUR frei, 1 Stueck kostet 116.82 EUR)"
+    }
+   }
   }
  ],
  "log": [
+  "29.12. 15:51:29  KAUF 32 WMT zu 116.82 EUR (Brief), Stop 116.48, Ziel 117.50, Risiko 12.88 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 36 % / Stop 63 %, Ø +0.09 R",
+  "29.12. 15:51:25  SPOT uebersprungen: Stop zu eng fuer den Spread (3.28 EUR Risiko, 2.00 EUR Spread)",
+  "29.12. 15:51:24  SHOP uebersprungen: Stop zu eng fuer den Spread (1.60 EUR Risiko, 1.10 EUR Spread)",
+  "29.12. 15:51:23  PFE uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "29.12. 15:51:22  KAUF 7 PANW zu 474.90 EUR (Brief), Stop 470.01, Ziel 484.67, Risiko 36.23 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 36 % / Stop 60 %, Ø +0.13 R",
+  "29.12. 15:51:18  NOC uebersprungen: Stop zu eng fuer den Spread (4.39 EUR Risiko, 4.80 EUR Spread)",
+  "29.12. 15:51:17  MCD uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "29.12. 15:51:16  LOW uebersprungen: Stop zu eng fuer den Spread (0.57 EUR Risiko, 1.70 EUR Spread)",
+  "29.12. 15:51:14  KAUF 6 LMT zu 588.00 EUR (Brief), Stop 584.05, Ziel 595.90, Risiko 25.70 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 30 % / Stop 54 %, Ø +0.14 R",
+  "29.12. 15:51:10  KAUF 14 IBM zu 267.25 EUR (Brief), Stop 265.65, Ziel 270.44, Risiko 24.40 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 4 Stk, 10.000 EUR: 9 Stk | Prognose: Ziel 35 % / Stop 62 %, Ø +0.09 R",
+  "29.12. 15:51:07  HD uebersprungen: Stop zu eng fuer den Spread (0.85 EUR Risiko, 1.00 EUR Spread)",
+  "29.12. 15:51:06  KAUF 29 DIS zu 127.10 EUR (Brief), Stop 126.61, Ziel 128.07, Risiko 16.21 EUR, 200 EUR: nein, 500 EUR: 2 Stk, 5.000 EUR: 27 Stk, 10.000 EUR: 54 Stk | Prognose: Ziel 36 % / Stop 62 %, Ø +0.12 R",
+  "29.12. 15:51:02  CVX uebersprungen: Stop zu eng fuer den Spread (0.37 EUR Risiko, 0.25 EUR Spread)",
+  "29.12. 15:51:01  COP uebersprungen: Stop zu eng fuer den Spread (0.67 EUR Risiko, 0.38 EUR Spread)",
+  "29.12. 15:50:59  Scan 09:50 NY: 14 Ausbrueche bisher, 14 neu",
   "29.12. 14:58:39  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "28.12. 22:05:01  Cloud-Lauf beendet.",
   "28.12. 21:55:17  VERKAUF 19 PLTR zu 193.64 EUR (Glattstellen 15:55 NY): +1.04 EUR nach Gebuehren",
@@ -18461,24 +18805,63 @@
   "25.12. 21:20:31  Scan 15:20 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 21:15:29  Scan 15:15 NY: 0 Ausbrueche bisher, 0 neu",
   "25.12. 21:10:27  Scan 15:10 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 21:05:26  Scan 15:05 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 21:00:44  Scan 15:00 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 20:55:42  Scan 14:55 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 20:50:40  Scan 14:50 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 20:45:39  Scan 14:45 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 20:44:19  Scan 14:40 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 20:44:16  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "25.12. 20:30:36  Scan 14:30 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 20:25:34  Scan 14:25 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 20:20:33  Scan 14:20 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 20:15:31  Scan 14:15 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 20:10:29  Scan 14:10 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 20:05:27  Scan 14:05 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 20:00:25  Scan 14:00 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 19:55:44  Scan 13:55 NY: 0 Ausbrueche bisher, 0 neu",
-  "25.12. 19:50:42  Scan 13:50 NY: 0 Ausbrueche bisher, 0 neu"
+  "25.12. 21:05:26  Scan 15:05 NY: 0 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
+  {
+   "day": "2026-12-29",
+   "symbol": "SPOT",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (3.28 EUR Risiko, 2.00 EUR Spread)"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "SHOP",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (1.60 EUR Risiko, 1.10 EUR Spread)"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "PFE",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "NOC",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (4.39 EUR Risiko, 4.80 EUR Spread)"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "MCD",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "LOW",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (0.57 EUR Risiko, 1.70 EUR Spread)"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "HD",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (0.85 EUR Risiko, 1.00 EUR Spread)"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "CVX",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (0.37 EUR Risiko, 0.25 EUR Spread)"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "COP",
+   "at": "9:50 AM",
+   "reason": "Stop zu eng fuer den Spread (0.67 EUR Risiko, 0.38 EUR Spread)"
+  },
   {
    "day": "2026-12-28",
    "symbol": "ANET",
@@ -19213,12 +19596,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-29 09:48:38",
- "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
+ "clock_ny": "2026-12-29 09:53:59",
+ "status": "Handel offen",
  "last_scan": {
-  "at": "15:30",
-  "hits": 48,
-  "fresh": 1,
+  "at": "09:50",
+  "hits": 14,
+  "fresh": 14,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
