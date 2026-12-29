@@ -18295,7 +18295,7 @@
    "target": 128.07,
    "risk_eur": 16.21,
    "status": "open",
-   "last_bid": 126.94,
+   "last_bid": 127.04,
    "last_time": "",
    "stop_usd": 135.12,
    "target_usd": 136.68,
@@ -18360,8 +18360,8 @@
    "stop": 265.65,
    "target": 270.44,
    "risk_eur": 24.4,
-   "status": "open",
-   "last_bid": 265.75,
+   "status": "closed",
+   "last_bid": 265.55,
    "last_time": "",
    "stop_usd": 283.0,
    "target_usd": 288.1,
@@ -18396,14 +18396,23 @@
     "5.000 EUR": {
      "in": true,
      "qty": 4,
-     "risk": 8.4
+     "risk": 8.4,
+     "pnl": -8.8,
+     "r": -1.05
     },
     "10.000 EUR": {
      "in": true,
      "qty": 9,
-     "risk": 16.4
+     "risk": 16.4,
+     "pnl": -17.3,
+     "r": -1.05
     }
-   }
+   },
+   "exit": 265.55,
+   "exit_reason": "Stop",
+   "exit_time": "16:09:20",
+   "pnl": -25.8,
+   "r": -1.06
   },
   {
    "id": "20261229-LMT",
@@ -18425,7 +18434,7 @@
    "target": 595.9,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 589.4,
+   "last_bid": 589.2,
    "last_time": "",
    "stop_usd": 622.66,
    "target_usd": 635.29,
@@ -18492,7 +18501,7 @@
    "target": 484.67,
    "risk_eur": 36.23,
    "status": "open",
-   "last_bid": 471.35,
+   "last_bid": 472.45,
    "last_time": "",
    "stop_usd": 503.11,
    "target_usd": 518.8,
@@ -18558,7 +18567,7 @@
    "target": 117.5,
    "risk_eur": 12.88,
    "status": "open",
-   "last_bid": 116.66,
+   "last_bid": 116.56,
    "last_time": "",
    "stop_usd": 124.09,
    "target_usd": 125.17,
@@ -18624,7 +18633,7 @@
    "target": 127.69,
    "risk_eur": 31.0,
    "status": "open",
-   "last_bid": 125.8,
+   "last_bid": 125.6,
    "last_time": "",
    "stop_usd": 132.83,
    "target_usd": 136.01,
@@ -18690,7 +18699,7 @@
    "target": 51.13,
    "risk_eur": 26.42,
    "status": "open",
-   "last_bid": 50.36,
+   "last_bid": 50.31,
    "last_time": "",
    "stop_usd": 53.44,
    "target_usd": 54.49,
@@ -18756,7 +18765,7 @@
    "target": 55.48,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 53.1,
+   "last_bid": 52.8,
    "last_time": "",
    "stop_usd": 55.32,
    "target_usd": 59.13,
@@ -18801,9 +18810,283 @@
      "note": "nicht genug freies Geld (47.57 EUR frei, 1 Stueck kostet 53.10 EUR)"
     }
    }
+  },
+  {
+   "id": "20261229-MRK",
+   "day": "2026-12-29",
+   "symbol": "MRK",
+   "name": "MERCK & CO",
+   "isin": "US58933Y1055",
+   "ls_id": 43436,
+   "link": "/de/aktie/merck-co-aktie",
+   "signal_at": "10:00 AM",
+   "signal_usd": 138.21,
+   "or_high": 138.13,
+   "or_low": 137.5,
+   "qty": 28,
+   "entry": 129.4,
+   "entry_time": "16:06:16",
+   "spread_entry": 0.18,
+   "stop": 129.03,
+   "target": 130.15,
+   "risk_eur": 12.36,
+   "status": "open",
+   "last_bid": 129.12,
+   "last_time": "",
+   "stop_usd": 137.81,
+   "target_usd": 139.01,
+   "forecast": {
+    "p_target": 0.3,
+    "p_stop": 0.6999,
+    "p_neither": 0.0001,
+    "avg_r": -0.1,
+    "hist_triggered": 27,
+    "hist_target": 2,
+    "hist_stop": 12,
+    "hist_avg_r": -0.126,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 30 % (target first 30.0 % vs stop first 70.0 %)."
+   },
+   "news": {
+    "count": 3,
+    "tags": [
+     "capital"
+    ],
+    "top": [
+     "The biggest stock winners of 2026",
+     "RLI or Merck: Only One Gets My Dividend Dollars for the Next 20 Years",
+     "Moderna (MRNA) Hits a Wall Before 2027 After an 858% Run"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (4.79 EUR frei, 1 Stueck kostet 129.40 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (47.57 EUR frei, 1 Stueck kostet 129.40 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261229-QCOM",
+   "day": "2026-12-29",
+   "symbol": "QCOM",
+   "name": "QUALCOMM INC.    DL-,0001",
+   "isin": "US7475251036",
+   "ls_id": 41753,
+   "link": "/de/aktie/qualcomm-dl-0001-aktie",
+   "signal_at": "10:00 AM",
+   "signal_usd": 163.96,
+   "or_high": 163.57,
+   "or_low": 162.45,
+   "qty": 24,
+   "entry": 153.74,
+   "entry_time": "16:06:20",
+   "spread_entry": 0.36,
+   "stop": 152.85,
+   "target": 155.52,
+   "risk_eur": 23.36,
+   "status": "open",
+   "last_bid": 153.34,
+   "last_time": "",
+   "stop_usd": 163.01,
+   "target_usd": 165.86,
+   "forecast": {
+    "p_target": 0.2876,
+    "p_stop": 0.7122,
+    "p_neither": 0.0002,
+    "avg_r": -0.137,
+    "hist_triggered": 36,
+    "hist_target": 10,
+    "hist_stop": 23,
+    "hist_avg_r": -0.078,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 29 % (target first 28.8 % vs stop first 71.2 %)."
+   },
+   "news": {
+    "count": 2,
+    "tags": [],
+    "top": [
+     "QUALCOMM Incorporated (QCOM) is Attracting Investor Attention: Here is What You Should Know",
+     "Apple Stock At $344: What If China Hits Back?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (4.79 EUR frei, 1 Stueck kostet 153.74 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (47.57 EUR frei, 1 Stueck kostet 153.74 EUR)"
+    }
+   }
+  },
+  {
+   "id": "20261229-ASTS",
+   "day": "2026-12-29",
+   "symbol": "ASTS",
+   "name": "AST SPACEMOBIL.A DL-,0001",
+   "isin": "US00217D1000",
+   "ls_id": 3537840,
+   "link": "/de/aktie/3537840",
+   "signal_at": "10:05 AM",
+   "signal_usd": 28.29,
+   "or_high": 28.25,
+   "or_low": 26.64,
+   "qty": 60,
+   "entry": 26.6,
+   "entry_time": "16:06:27",
+   "spread_entry": 0.2,
+   "stop": 25.81,
+   "target": 28.18,
+   "risk_eur": 49.4,
+   "status": "open",
+   "last_bid": 26.05,
+   "last_time": "",
+   "stop_usd": 27.45,
+   "target_usd": 29.97,
+   "forecast": {
+    "p_target": 0.116,
+    "p_stop": 0.5596,
+    "p_neither": 0.3244,
+    "avg_r": -0.202,
+    "hist_triggered": 25,
+    "hist_target": 4,
+    "hist_stop": 7,
+    "hist_avg_r": 0.088,
+    "verdict": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 17 % (target first 11.6 % vs stop first 56.0 %)."
+   },
+   "news": {
+    "count": 3,
+    "tags": [],
+    "top": [
+     "Jim Cramer’s Trust Bought SpaceX This Week, Calling It ‘Small but to Build.’ The Stock Has Gained 15% in a Month After Starship’s First Full Catch",
+     "AST SpaceMobile Holders Could Lose More In A Sell-Off",
+     "6 Space Stocks, Ranked From Best to Worst for 2027"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (4.79 EUR frei, 1 Stueck kostet 26.60 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": true,
+     "qty": 1,
+     "risk": 2.79
+    }
+   }
+  },
+  {
+   "id": "20261229-PEP",
+   "day": "2026-12-29",
+   "symbol": "PEP",
+   "name": "PEPSICO INC.     DL-,0166",
+   "isin": "US7134481081",
+   "ls_id": 58808,
+   "link": "/de/aktie/pepsico-aktie",
+   "signal_at": "10:05 AM",
+   "signal_usd": 141.4,
+   "or_high": 141.34,
+   "or_low": 140.76,
+   "qty": 28,
+   "entry": 132.68,
+   "entry_time": "16:06:36",
+   "spread_entry": 0.16,
+   "stop": 132.35,
+   "target": 133.34,
+   "risk_eur": 11.24,
+   "status": "open",
+   "last_bid": 132.5,
+   "last_time": "",
+   "stop_usd": 141.05,
+   "target_usd": 142.1,
+   "forecast": {
+    "p_target": 0.3568,
+    "p_stop": 0.6424,
+    "p_neither": 0.0008,
+    "avg_r": 0.072,
+    "hist_triggered": 36,
+    "hist_target": 15,
+    "hist_stop": 21,
+    "hist_avg_r": 0.25,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 36 % (target first 35.7 % vs stop first 64.2 %)."
+   },
+   "news": {
+    "count": 3,
+    "tags": [
+     "analyst",
+     "earnings",
+     "people"
+    ],
+    "top": [
+     "Can Coca-Cola Capitalize on Rising Demand for Sugar-Free Drinks?",
+     "PepsiCo Trades at 17x Earnings, Below Its 21x Average. Is Freedom Broker Wrong to Downgrade It?",
+     "Does Elliott Pressure Change The Bull Case For PepsiCo Stock (PEP)?"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (4.79 EUR frei, 1 Stueck kostet 132.68 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "29.12. 16:09:20  VERKAUF 14 IBM zu 265.55 EUR (Stop): -25.80 EUR nach Gebuehren",
+  "29.12. 16:06:39  WFC uebersprungen: Stop zu eng fuer den Spread (0.19 EUR Risiko, 0.37 EUR Spread)",
+  "29.12. 16:06:37  SLB uebersprungen: Stop zu eng fuer den Spread (0.26 EUR Risiko, 0.14 EUR Spread)",
+  "29.12. 16:06:36  KAUF 28 PEP zu 132.68 EUR (Brief), Stop 132.35, Ziel 133.34, Risiko 11.24 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 36 % / Stop 64 %, Ø +0.07 R",
+  "29.12. 16:06:32  JPM uebersprungen: Stop zu eng fuer den Spread (0.63 EUR Risiko, 0.35 EUR Spread)",
+  "29.12. 16:06:31  CAT uebersprungen: Stop zu eng fuer den Spread (1.53 EUR Risiko, 0.80 EUR Spread)",
+  "29.12. 16:06:29  BAC uebersprungen: Stop zu eng fuer den Spread (0.07 EUR Risiko, 0.05 EUR Spread)",
+  "29.12. 16:06:28  BA uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "29.12. 16:06:27  KAUF 60 ASTS zu 26.60 EUR (Brief), Stop 25.81, Ziel 28.18, Risiko 49.40 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: 1 Stk | Prognose: Ziel 12 % / Stop 56 %, Ø -0.20 R",
+  "29.12. 16:06:23  TXN uebersprungen: Stop zu eng fuer den Spread (2.09 EUR Risiko, 1.80 EUR Spread)",
+  "29.12. 16:06:22  SBUX uebersprungen: Stop zu eng fuer den Spread (0.18 EUR Risiko, 0.16 EUR Spread)",
+  "29.12. 16:06:21  RTX uebersprungen: Stop zu eng fuer den Spread (0.85 EUR Risiko, 0.50 EUR Spread)",
+  "29.12. 16:06:20  KAUF 24 QCOM zu 153.74 EUR (Brief), Stop 152.85, Ziel 155.52, Risiko 23.36 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 29 % / Stop 71 %, Ø -0.14 R",
+  "29.12. 16:06:16  KAUF 28 MRK zu 129.40 EUR (Brief), Stop 129.03, Ziel 130.15, Risiko 12.36 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 30 % / Stop 70 %, Ø -0.10 R",
+  "29.12. 16:06:11  AXP uebersprungen: Stop zu eng fuer den Spread (0.80 EUR Risiko, 0.70 EUR Spread)",
+  "29.12. 16:06:11  Scan 10:05 NY: 35 Ausbrueche bisher, 14 neu",
   "29.12. 16:00:43  Scan 10:00 NY: 1 Ausbrueche bisher, 0 neu",
   "29.12. 15:56:41  KAUF 40 RKLB zu 53.10 EUR (Brief), Stop 51.91, Ziel 55.48, Risiko 49.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 18 % / Stop 54 %, Ø -0.04 R",
   "29.12. 15:56:38  KAUF 74 OXY zu 50.47 EUR (Brief), Stop 50.14, Ziel 51.13, Risiko 26.42 EUR, 200 EUR: nein, 500 EUR: 2 Stk, 5.000 EUR: 1 Stk, 10.000 EUR: nein | Prognose: Ziel 21 % / Stop 63 %, Ø -0.16 R",
@@ -18987,25 +19270,69 @@
   "28.12. 16:01:44  JD uebersprungen: Stop zu eng fuer den Spread (0.12 EUR Risiko, 0.35 EUR Spread)",
   "28.12. 16:01:43  KAUF 133 DKNG zu 16.85 EUR (Brief), Stop 16.49, Ziel 17.56, Risiko 49.88 EUR, 200 EUR: nein, 500 EUR: 1 Stk, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 13 % / Stop 43 %, Ø +0.04 R",
   "28.12. 16:01:39  KAUF 18 CVX zu 198.64 EUR (Brief), Stop 197.94, Ziel 200.05, Risiko 14.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 29 % / Stop 68 %, Ø -0.09 R",
-  "28.12. 16:01:35  KAUF 22 MRVL zu 149.18 EUR (Brief), Stop 147.00, Ziel 153.54, Risiko 49.96 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 70 %, Ø -0.19 R",
-  "28.12. 16:01:31  FSLR uebersprungen: Stop zu eng fuer den Spread (0.96 EUR Risiko, 0.60 EUR Spread)",
-  "28.12. 16:01:30  Scan 10:00 NY: 20 Ausbrueche bisher, 9 neu",
-  "28.12. 16:00:54  Kurs SBUX nicht lesbar: could not convert string to float: '-'",
-  "28.12. 16:00:21  Kurs SBUX nicht lesbar: could not convert string to float: '-'",
-  "28.12. 15:59:48  Kurs SBUX nicht lesbar: could not convert string to float: '-'",
-  "28.12. 15:59:13  Kurs SBUX nicht lesbar: could not convert string to float: '-'",
-  "28.12. 15:56:37  KAUF 5 MU zu 692.60 EUR (Brief), Stop 685.03, Ziel 707.74, Risiko 39.85 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 27 % / Stop 71 %, Ø -0.15 R",
-  "28.12. 15:56:34  MRVL uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "28.12. 15:56:32  KAUF 20 LRCX zu 169.78 EUR (Brief), Stop 167.49, Ziel 174.37, Risiko 47.80 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 20 % / Stop 69 %, Ø -0.23 R",
-  "28.12. 15:56:28  KAUF 26 KLAC zu 130.42 EUR (Brief), Stop 128.63, Ziel 134.00, Risiko 48.54 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 21 % / Stop 65 %, Ø -0.17 R",
-  "28.12. 15:56:24  FSLR uebersprungen: Stop zu eng fuer den Spread (0.96 EUR Risiko, 0.80 EUR Spread)",
-  "28.12. 15:56:23  KAUF 17 ARM zu 169.00 EUR (Brief), Stop 166.29, Ziel 174.43, Risiko 48.07 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 64 %, Ø -0.10 R",
-  "28.12. 15:56:19  KAUF 13 AMAT zu 279.95 EUR (Brief), Stop 277.11, Ziel 285.63, Risiko 38.92 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 23 % / Stop 74 %, Ø -0.25 R",
-  "28.12. 15:56:15  TTD uebersprungen: Stop zu eng fuer den Spread (0.11 EUR Risiko, 0.06 EUR Spread)",
-  "28.12. 15:56:13  RBLX uebersprungen: Stop zu eng fuer den Spread (0.87 EUR Risiko, 0.50 EUR Spread)",
-  "28.12. 15:56:11  KAUF 13 MCD zu 270.30 EUR (Brief), Stop 269.39, Ziel 272.12, Risiko 13.83 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 40 % / Stop 57 %, Ø +0.25 R"
+  "28.12. 16:01:35  KAUF 22 MRVL zu 149.18 EUR (Brief), Stop 147.00, Ziel 153.54, Risiko 49.96 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 24 % / Stop 70 %, Ø -0.19 R"
  ],
  "rejected": [
+  {
+   "day": "2026-12-29",
+   "symbol": "WFC",
+   "at": "10:05 AM",
+   "reason": "Stop zu eng fuer den Spread (0.19 EUR Risiko, 0.37 EUR Spread)"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "SLB",
+   "at": "10:05 AM",
+   "reason": "Stop zu eng fuer den Spread (0.26 EUR Risiko, 0.14 EUR Spread)"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "JPM",
+   "at": "10:05 AM",
+   "reason": "Stop zu eng fuer den Spread (0.63 EUR Risiko, 0.35 EUR Spread)"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "CAT",
+   "at": "10:05 AM",
+   "reason": "Stop zu eng fuer den Spread (1.53 EUR Risiko, 0.80 EUR Spread)"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "BAC",
+   "at": "10:05 AM",
+   "reason": "Stop zu eng fuer den Spread (0.07 EUR Risiko, 0.05 EUR Spread)"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "BA",
+   "at": "10:05 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "TXN",
+   "at": "10:00 AM",
+   "reason": "Stop zu eng fuer den Spread (2.09 EUR Risiko, 1.80 EUR Spread)"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "SBUX",
+   "at": "10:00 AM",
+   "reason": "Stop zu eng fuer den Spread (0.18 EUR Risiko, 0.16 EUR Spread)"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "RTX",
+   "at": "10:00 AM",
+   "reason": "Stop zu eng fuer den Spread (0.85 EUR Risiko, 0.50 EUR Spread)"
+  },
+  {
+   "day": "2026-12-29",
+   "symbol": "AXP",
+   "at": "10:00 AM",
+   "reason": "Stop zu eng fuer den Spread (0.80 EUR Risiko, 0.70 EUR Spread)"
+  },
   {
    "day": "2026-12-29",
    "symbol": "JNJ",
@@ -19872,12 +20199,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-29 10:04:02",
+ "clock_ny": "2026-12-29 10:09:18",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:00",
-  "hits": 1,
-  "fresh": 0,
+  "at": "10:05",
+  "hits": 35,
+  "fresh": 14,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
