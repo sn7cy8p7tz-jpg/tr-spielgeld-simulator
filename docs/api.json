@@ -18445,7 +18445,7 @@
    "target": 595.9,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 590.2,
+   "last_bid": 590.6,
    "last_time": "",
    "stop_usd": 622.66,
    "target_usd": 635.29,
@@ -18512,7 +18512,7 @@
    "target": 484.67,
    "risk_eur": 36.23,
    "status": "open",
-   "last_bid": 476.8,
+   "last_bid": 476.95,
    "last_time": "",
    "stop_usd": 503.11,
    "target_usd": 518.8,
@@ -18649,7 +18649,7 @@
    "target": 127.69,
    "risk_eur": 31.0,
    "status": "open",
-   "last_bid": 126.66,
+   "last_bid": 126.58,
    "last_time": "",
    "stop_usd": 132.83,
    "target_usd": 136.01,
@@ -19337,6 +19337,7 @@
   }
  ],
  "log": [
+  "29.12. 21:01:12  Scan 15:00 NY: 34 Ausbrueche bisher, 1 neu",
   "29.12. 20:56:01  Scan 14:55 NY: 34 Ausbrueche bisher, 2 neu",
   "29.12. 20:51:09  Scan 14:50 NY: 34 Ausbrueche bisher, 2 neu",
   "29.12. 20:49:33  Scan 14:45 NY: 33 Ausbrueche bisher, 1 neu",
@@ -19535,8 +19536,7 @@
   "28.12. 17:13:42  Kurs SBUX nicht lesbar: could not convert string to float: '-'",
   "28.12. 17:13:03  Kurs SBUX nicht lesbar: could not convert string to float: '-'",
   "28.12. 17:11:22  Scan 11:10 NY: 49 Ausbrueche bisher, 0 neu",
-  "28.12. 17:06:48  Scan 11:05 NY: 50 Ausbrueche bisher, 0 neu",
-  "28.12. 17:06:04  Kurs NKE nicht lesbar: could not convert string to float: '-'"
+  "28.12. 17:06:48  Scan 11:05 NY: 50 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -20489,12 +20489,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-29 14:59:07",
+ "clock_ny": "2026-12-29 15:04:19",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:55",
+  "at": "15:00",
   "hits": 34,
-  "fresh": 2,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -20694,8 +20694,8 @@
    "pf": 0.49
   }
  },
- "now_de": "29.12.2026 20:59:30",
- "now_ny": "14:59:30",
+ "now_de": "29.12.2026 21:04:42",
+ "now_ny": "15:04:42",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
