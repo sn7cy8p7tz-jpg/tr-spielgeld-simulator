@@ -18295,7 +18295,7 @@
    "target": 128.07,
    "risk_eur": 16.21,
    "status": "open",
-   "last_bid": 127.14,
+   "last_bid": 126.94,
    "last_time": "",
    "stop_usd": 135.12,
    "target_usd": 136.68,
@@ -18361,7 +18361,7 @@
    "target": 270.44,
    "risk_eur": 24.4,
    "status": "open",
-   "last_bid": 266.9,
+   "last_bid": 265.75,
    "last_time": "",
    "stop_usd": 283.0,
    "target_usd": 288.1,
@@ -18425,7 +18425,7 @@
    "target": 595.9,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 588.0,
+   "last_bid": 589.4,
    "last_time": "",
    "stop_usd": 622.66,
    "target_usd": 635.29,
@@ -18492,7 +18492,7 @@
    "target": 484.67,
    "risk_eur": 36.23,
    "status": "open",
-   "last_bid": 472.1,
+   "last_bid": 471.35,
    "last_time": "",
    "stop_usd": 503.11,
    "target_usd": 518.8,
@@ -18624,7 +18624,7 @@
    "target": 127.69,
    "risk_eur": 31.0,
    "status": "open",
-   "last_bid": 125.72,
+   "last_bid": 125.8,
    "last_time": "",
    "stop_usd": 132.83,
    "target_usd": 136.01,
@@ -18690,7 +18690,7 @@
    "target": 51.13,
    "risk_eur": 26.42,
    "status": "open",
-   "last_bid": 50.28,
+   "last_bid": 50.36,
    "last_time": "",
    "stop_usd": 53.44,
    "target_usd": 54.49,
@@ -18756,7 +18756,7 @@
    "target": 55.48,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 52.5,
+   "last_bid": 53.1,
    "last_time": "",
    "stop_usd": 55.32,
    "target_usd": 59.13,
@@ -18804,6 +18804,7 @@
   }
  ],
  "log": [
+  "29.12. 16:00:43  Scan 10:00 NY: 1 Ausbrueche bisher, 0 neu",
   "29.12. 15:56:41  KAUF 40 RKLB zu 53.10 EUR (Brief), Stop 51.91, Ziel 55.48, Risiko 49.60 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 18 % / Stop 54 %, Ø -0.04 R",
   "29.12. 15:56:38  KAUF 74 OXY zu 50.47 EUR (Brief), Stop 50.14, Ziel 51.13, Risiko 26.42 EUR, 200 EUR: nein, 500 EUR: 2 Stk, 5.000 EUR: 1 Stk, 10.000 EUR: nein | Prognose: Ziel 21 % / Stop 63 %, Ø -0.16 R",
   "29.12. 15:56:34  JNJ uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
@@ -19002,8 +19003,7 @@
   "28.12. 15:56:19  KAUF 13 AMAT zu 279.95 EUR (Brief), Stop 277.11, Ziel 285.63, Risiko 38.92 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 23 % / Stop 74 %, Ø -0.25 R",
   "28.12. 15:56:15  TTD uebersprungen: Stop zu eng fuer den Spread (0.11 EUR Risiko, 0.06 EUR Spread)",
   "28.12. 15:56:13  RBLX uebersprungen: Stop zu eng fuer den Spread (0.87 EUR Risiko, 0.50 EUR Spread)",
-  "28.12. 15:56:11  KAUF 13 MCD zu 270.30 EUR (Brief), Stop 269.39, Ziel 272.12, Risiko 13.83 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 40 % / Stop 57 %, Ø +0.25 R",
-  "28.12. 15:56:07  HON uebersprungen: Stop zu eng fuer den Spread (0.51 EUR Risiko, 0.85 EUR Spread)"
+  "28.12. 15:56:11  KAUF 13 MCD zu 270.30 EUR (Brief), Stop 269.39, Ziel 272.12, Risiko 13.83 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 40 % / Stop 57 %, Ø +0.25 R"
  ],
  "rejected": [
   {
@@ -19872,12 +19872,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-29 09:58:59",
+ "clock_ny": "2026-12-29 10:04:02",
  "status": "Handel offen",
  "last_scan": {
-  "at": "09:55",
-  "hits": 21,
-  "fresh": 16,
+  "at": "10:00",
+  "hits": 1,
+  "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -19929,8 +19929,8 @@
    "realized": -138.07,
    "cash": 4.79,
    "invested": 357.14,
-   "equity": 357.63,
-   "return_pct": -28.47,
+   "equity": 357.39,
+   "return_pct": -28.52,
    "risk_eur": 3.62,
    "open": 2,
    "cfg": {
@@ -19959,8 +19959,8 @@
    "realized": -413.51,
    "cash": 32.32,
    "invested": 4554.17,
-   "equity": 4579.98,
-   "return_pct": -8.4,
+   "equity": 4570.06,
+   "return_pct": -8.6,
    "risk_eur": 45.86,
    "open": 3,
    "cfg": {
@@ -19989,8 +19989,8 @@
    "realized": -681.78,
    "cash": 47.57,
    "invested": 9270.65,
-   "equity": 9313.23,
-   "return_pct": -6.87,
+   "equity": 9292.08,
+   "return_pct": -7.08,
    "risk_eur": 93.18,
    "open": 2,
    "cfg": {
@@ -20077,8 +20077,8 @@
    "pf": 0.51
   }
  },
- "now_de": "29.12.2026 15:59:29",
- "now_ny": "09:59:29",
+ "now_de": "29.12.2026 16:04:31",
+ "now_ny": "10:04:31",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
