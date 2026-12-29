@@ -18295,7 +18295,7 @@
    "target": 128.07,
    "risk_eur": 16.21,
    "status": "open",
-   "last_bid": 126.72,
+   "last_bid": 126.68,
    "last_time": "",
    "stop_usd": 135.12,
    "target_usd": 136.68,
@@ -18434,7 +18434,7 @@
    "target": 595.9,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 586.6,
+   "last_bid": 586.2,
    "last_time": "",
    "stop_usd": 622.66,
    "target_usd": 635.29,
@@ -18501,7 +18501,7 @@
    "target": 484.67,
    "risk_eur": 36.23,
    "status": "open",
-   "last_bid": 474.2,
+   "last_bid": 474.05,
    "last_time": "",
    "stop_usd": 503.11,
    "target_usd": 518.8,
@@ -18638,7 +18638,7 @@
    "target": 127.69,
    "risk_eur": 31.0,
    "status": "open",
-   "last_bid": 125.9,
+   "last_bid": 125.8,
    "last_time": "",
    "stop_usd": 132.83,
    "target_usd": 136.01,
@@ -18779,7 +18779,7 @@
    "target": 55.48,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 52.2,
+   "last_bid": 52.7,
    "last_time": "",
    "stop_usd": 55.32,
    "target_usd": 59.13,
@@ -18915,7 +18915,7 @@
    "target": 155.52,
    "risk_eur": 23.36,
    "status": "open",
-   "last_bid": 153.08,
+   "last_bid": 153.2,
    "last_time": "",
    "stop_usd": 163.01,
    "target_usd": 165.86,
@@ -19190,7 +19190,7 @@
    "target": 686.47,
    "risk_eur": 12.9,
    "status": "open",
-   "last_bid": 681.7,
+   "last_bid": 681.5,
    "last_time": "",
    "stop_usd": 725.19,
    "target_usd": 732.18,
@@ -19237,9 +19237,78 @@
      "note": "schon 3 Trades heute"
     }
    }
+  },
+  {
+   "id": "20261229-PLTR",
+   "day": "2026-12-29",
+   "symbol": "PLTR",
+   "name": "PALANTIR TECHNOLOGIES INC",
+   "isin": "US69608A1088",
+   "ls_id": 1241119,
+   "link": "/de/aktie/1241119",
+   "signal_at": "10:30 AM",
+   "signal_usd": 209.32,
+   "or_high": 209.1,
+   "or_low": 206.84,
+   "qty": 19,
+   "entry": 196.14,
+   "entry_time": "16:31:03",
+   "spread_entry": 0.14,
+   "stop": 194.88,
+   "target": 198.67,
+   "risk_eur": 25.94,
+   "status": "open",
+   "last_bid": 196.0,
+   "last_time": "",
+   "stop_usd": 207.97,
+   "target_usd": 212.02,
+   "forecast": {
+    "p_target": 0.3131,
+    "p_stop": 0.6738,
+    "p_neither": 0.0131,
+    "avg_r": -0.041,
+    "hist_triggered": 31,
+    "hist_target": 8,
+    "hist_stop": 19,
+    "hist_avg_r": -0.059,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 32 % (target first 31.3 % vs stop first 67.4 %)."
+   },
+   "news": {
+    "count": 7,
+    "tags": [
+     "earnings",
+     "people"
+    ],
+    "top": [
+     "Palantir CEO has an answer for why ordinary Americans dislike AI",
+     "Michael Burry Warns AI Spending Could Peak in 2027",
+     "Cathie Wood Dumps $4 Million Worth of Palantir Stock"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "nicht genug freies Geld (104.07 EUR frei, 1 Stueck kostet 196.14 EUR)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "29.12. 16:31:03  KAUF 19 PLTR zu 196.14 EUR (Brief), Stop 194.88, Ziel 198.67, Risiko 25.94 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 31 % / Stop 67 %, Ø -0.04 R",
+  "29.12. 16:31:00  Scan 10:30 NY: 28 Ausbrueche bisher, 1 neu",
+  "29.12. 16:25:51  Scan 10:25 NY: 19 Ausbrueche bisher, 0 neu",
   "29.12. 16:22:42  VERKAUF 74 OXY zu 50.14 EUR (Stop): -26.42 EUR nach Gebuehren",
   "29.12. 16:21:17  Scan 10:20 NY: 37 Ausbrueche bisher, 0 neu",
   "29.12. 16:17:47  VERKAUF 28 MRK zu 129.02 EUR (Stop): -12.64 EUR nach Gebuehren",
@@ -19436,10 +19505,7 @@
   "28.12. 16:08:13  Kurs NKE nicht lesbar: could not convert string to float: '-'",
   "28.12. 16:07:28  Kurs NKE nicht lesbar: could not convert string to float: '-'",
   "28.12. 16:06:46  KAUF 28 NVDA zu 130.68 EUR (Brief), Stop 129.53, Ziel 132.98, Risiko 34.20 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 23 % / Stop 73 %, Ø -0.24 R",
-  "28.12. 16:06:43  ANET uebersprungen: Stop zu eng fuer den Spread (1.04 EUR Risiko, 0.75 EUR Spread)",
-  "28.12. 16:06:41  PDD uebersprungen: Stop zu eng fuer den Spread (0.52 EUR Risiko, 0.60 EUR Spread)",
-  "28.12. 16:06:40  JD uebersprungen: Stop zu eng fuer den Spread (0.12 EUR Risiko, 0.35 EUR Spread)",
-  "28.12. 16:06:38  Scan 10:05 NY: 23 Ausbrueche bisher, 4 neu"
+  "28.12. 16:06:43  ANET uebersprungen: Stop zu eng fuer den Spread (1.04 EUR Risiko, 0.75 EUR Spread)"
  ],
  "rejected": [
   {
@@ -20392,12 +20458,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-29 10:25:00",
+ "clock_ny": "2026-12-29 10:30:27",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:20",
-  "hits": 37,
-  "fresh": 0,
+  "at": "10:30",
+  "hits": 28,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
