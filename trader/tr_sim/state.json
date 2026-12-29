@@ -19352,6 +19352,7 @@
   }
  ],
  "log": [
+  "29.12. 22:05:17  Cloud-Lauf beendet.",
   "29.12. 21:55:13  VERKAUF 29 CSCO zu 126.70 EUR (Glattstellen 15:55 NY): +27.00 EUR nach Gebuehren",
   "29.12. 21:55:12  VERKAUF 7 PANW zu 476.70 EUR (Glattstellen 15:55 NY): +10.60 EUR nach Gebuehren",
   "29.12. 21:55:11  VERKAUF 6 LMT zu 590.40 EUR (Glattstellen 15:55 NY): +12.40 EUR nach Gebuehren",
@@ -19550,8 +19551,7 @@
   "28.12. 17:29:57  Kurs MU nicht lesbar: could not convert string to float: '-'",
   "28.12. 17:29:23  Kurs NKE nicht lesbar: could not convert string to float: '-'",
   "28.12. 17:28:45  Kurs NKE nicht lesbar: could not convert string to float: '-'",
-  "28.12. 17:28:08  Kurs NKE nicht lesbar: could not convert string to float: '-'",
-  "28.12. 17:26:54  Scan 11:25 NY: 51 Ausbrueche bisher, 1 neu"
+  "28.12. 17:28:08  Kurs NKE nicht lesbar: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -20504,8 +20504,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-29 16:01:55",
- "status": "Boerse zu, wartet auf 9:50 New York (15:50 Uhr bei uns)",
+ "clock_ny": "2026-12-29 16:04:57",
+ "status": "Boerse zu, naechster Cloud-Lauf ab 15:20 Uhr (Mo-Fr)",
  "last_scan": {
   "at": "15:30",
   "hits": 34,
