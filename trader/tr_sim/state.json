@@ -18445,7 +18445,7 @@
    "target": 595.9,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 589.0,
+   "last_bid": 589.2,
    "last_time": "",
    "stop_usd": 622.66,
    "target_usd": 635.29,
@@ -18512,7 +18512,7 @@
    "target": 484.67,
    "risk_eur": 36.23,
    "status": "open",
-   "last_bid": 475.1,
+   "last_bid": 474.45,
    "last_time": "",
    "stop_usd": 503.11,
    "target_usd": 518.8,
@@ -18649,7 +18649,7 @@
    "target": 127.69,
    "risk_eur": 31.0,
    "status": "open",
-   "last_bid": 126.32,
+   "last_bid": 126.34,
    "last_time": "",
    "stop_usd": 132.83,
    "target_usd": 136.01,
@@ -19284,7 +19284,7 @@
    "target": 198.67,
    "risk_eur": 25.94,
    "status": "open",
-   "last_bid": 195.06,
+   "last_bid": 194.92,
    "last_time": "",
    "stop_usd": 207.97,
    "target_usd": 212.02,
@@ -19332,6 +19332,7 @@
   }
  ],
  "log": [
+  "29.12. 20:21:08  Scan 14:20 NY: 35 Ausbrueche bisher, 0 neu",
   "29.12. 20:16:10  Scan 14:15 NY: 35 Ausbrueche bisher, 0 neu",
   "29.12. 20:10:47  Scan 14:10 NY: 26 Ausbrueche bisher, 1 neu",
   "29.12. 20:05:56  Scan 14:05 NY: 35 Ausbrueche bisher, 1 neu",
@@ -19530,8 +19531,7 @@
   "28.12. 17:00:04  Kurs NKE nicht lesbar: could not convert string to float: '-'",
   "28.12. 16:59:24  Kurs NVDA nicht lesbar: could not convert string to float: '-'",
   "28.12. 16:59:22  Kurs NKE nicht lesbar: could not convert string to float: '-'",
-  "28.12. 16:58:38  Kurs NKE nicht lesbar: could not convert string to float: '-'",
-  "28.12. 16:57:56  Kurs NKE nicht lesbar: could not convert string to float: '-'"
+  "28.12. 16:58:38  Kurs NKE nicht lesbar: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -20484,10 +20484,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-29 14:17:44",
+ "clock_ny": "2026-12-29 14:23:07",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:15",
+  "at": "14:20",
   "hits": 35,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
