@@ -18294,8 +18294,8 @@
    "stop": 126.61,
    "target": 128.07,
    "risk_eur": 16.21,
-   "status": "open",
-   "last_bid": 126.66,
+   "status": "closed",
+   "last_bid": 126.58,
    "last_time": "",
    "stop_usd": 135.12,
    "target_usd": 136.68,
@@ -18327,19 +18327,30 @@
     "500 EUR": {
      "in": true,
      "qty": 2,
-     "risk": 2.98
+     "risk": 2.98,
+     "pnl": -3.04,
+     "r": -1.02
     },
     "5.000 EUR": {
      "in": true,
      "qty": 27,
-     "risk": 15.23
+     "risk": 15.23,
+     "pnl": -16.04,
+     "r": -1.05
     },
     "10.000 EUR": {
      "in": true,
      "qty": 54,
-     "risk": 28.46
+     "risk": 28.46,
+     "pnl": -30.08,
+     "r": -1.06
     }
-   }
+   },
+   "exit": 126.58,
+   "exit_reason": "Stop",
+   "exit_time": "16:53:55",
+   "pnl": -17.08,
+   "r": -1.05
   },
   {
    "id": "20261229-IBM",
@@ -18434,7 +18445,7 @@
    "target": 595.9,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 586.6,
+   "last_bid": 586.0,
    "last_time": "",
    "stop_usd": 622.66,
    "target_usd": 635.29,
@@ -18501,7 +18512,7 @@
    "target": 484.67,
    "risk_eur": 36.23,
    "status": "open",
-   "last_bid": 476.8,
+   "last_bid": 479.2,
    "last_time": "",
    "stop_usd": 503.11,
    "target_usd": 518.8,
@@ -18638,7 +18649,7 @@
    "target": 127.69,
    "risk_eur": 31.0,
    "status": "open",
-   "last_bid": 125.96,
+   "last_bid": 126.0,
    "last_time": "",
    "stop_usd": 132.83,
    "target_usd": 136.01,
@@ -18779,7 +18790,7 @@
    "target": 55.48,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 52.3,
+   "last_bid": 52.2,
    "last_time": "",
    "stop_usd": 55.32,
    "target_usd": 59.13,
@@ -18915,7 +18926,7 @@
    "target": 155.52,
    "risk_eur": 23.36,
    "status": "open",
-   "last_bid": 153.24,
+   "last_bid": 153.4,
    "last_time": "",
    "stop_usd": 163.01,
    "target_usd": 165.86,
@@ -19190,7 +19201,7 @@
    "target": 686.47,
    "risk_eur": 12.9,
    "status": "open",
-   "last_bid": 680.9,
+   "last_bid": 680.5,
    "last_time": "",
    "stop_usd": 725.19,
    "target_usd": 732.18,
@@ -19258,7 +19269,7 @@
    "target": 198.67,
    "risk_eur": 25.94,
    "status": "open",
-   "last_bid": 196.2,
+   "last_bid": 196.46,
    "last_time": "",
    "stop_usd": 207.97,
    "target_usd": 212.02,
@@ -19306,6 +19317,8 @@
   }
  ],
  "log": [
+  "29.12. 16:56:26  Scan 10:55 NY: 36 Ausbrueche bisher, 0 neu",
+  "29.12. 16:53:55  VERKAUF 29 DIS zu 126.58 EUR (Stop): -17.08 EUR nach Gebuehren",
   "29.12. 16:51:04  Scan 10:50 NY: 34 Ausbrueche bisher, 0 neu",
   "29.12. 16:46:09  Scan 10:45 NY: 34 Ausbrueche bisher, 1 neu",
   "29.12. 16:41:15  Scan 10:40 NY: 17 Ausbrueche bisher, 1 neu",
@@ -19503,9 +19516,7 @@
   "28.12. 16:13:03  Kurs NKE nicht lesbar: could not convert string to float: '-'",
   "28.12. 16:12:55  Kurs MU nicht lesbar: could not convert string to float: '-'",
   "28.12. 16:11:39  Scan 10:10 NY: 26 Ausbrueche bisher, 4 neu",
-  "28.12. 16:11:02  Kurs MU nicht lesbar: could not convert string to float: '-'",
-  "28.12. 16:10:18  Kurs MU nicht lesbar: could not convert string to float: '-'",
-  "28.12. 16:09:42  Kurs NKE nicht lesbar: could not convert string to float: '-'"
+  "28.12. 16:11:02  Kurs MU nicht lesbar: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -20458,11 +20469,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-29 10:52:24",
+ "clock_ny": "2026-12-29 10:57:42",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:50",
-  "hits": 34,
+  "at": "10:55",
+  "hits": 36,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
