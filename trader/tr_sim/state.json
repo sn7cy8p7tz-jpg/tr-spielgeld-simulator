@@ -18434,7 +18434,7 @@
    "target": 595.9,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 588.0,
+   "last_bid": 587.0,
    "last_time": "",
    "stop_usd": 622.66,
    "target_usd": 635.29,
@@ -18501,7 +18501,7 @@
    "target": 484.67,
    "risk_eur": 36.23,
    "status": "open",
-   "last_bid": 475.25,
+   "last_bid": 476.2,
    "last_time": "",
    "stop_usd": 503.11,
    "target_usd": 518.8,
@@ -18638,7 +18638,7 @@
    "target": 127.69,
    "risk_eur": 31.0,
    "status": "open",
-   "last_bid": 126.02,
+   "last_bid": 126.1,
    "last_time": "",
    "stop_usd": 132.83,
    "target_usd": 136.01,
@@ -18779,7 +18779,7 @@
    "target": 55.48,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 52.6,
+   "last_bid": 52.5,
    "last_time": "",
    "stop_usd": 55.32,
    "target_usd": 59.13,
@@ -18915,7 +18915,7 @@
    "target": 155.52,
    "risk_eur": 23.36,
    "status": "open",
-   "last_bid": 153.34,
+   "last_bid": 153.4,
    "last_time": "",
    "stop_usd": 163.01,
    "target_usd": 165.86,
@@ -19190,7 +19190,7 @@
    "target": 686.47,
    "risk_eur": 12.9,
    "status": "open",
-   "last_bid": 680.6,
+   "last_bid": 681.7,
    "last_time": "",
    "stop_usd": 725.19,
    "target_usd": 732.18,
@@ -19258,7 +19258,7 @@
    "target": 198.67,
    "risk_eur": 25.94,
    "status": "open",
-   "last_bid": 195.92,
+   "last_bid": 196.4,
    "last_time": "",
    "stop_usd": 207.97,
    "target_usd": 212.02,
@@ -19306,6 +19306,7 @@
   }
  ],
  "log": [
+  "29.12. 16:41:15  Scan 10:40 NY: 17 Ausbrueche bisher, 1 neu",
   "29.12. 16:36:30  Scan 10:35 NY: 36 Ausbrueche bisher, 1 neu",
   "29.12. 16:31:03  KAUF 19 PLTR zu 196.14 EUR (Brief), Stop 194.88, Ziel 198.67, Risiko 25.94 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 31 % / Stop 67 %, Ø -0.04 R",
   "29.12. 16:31:00  Scan 10:30 NY: 28 Ausbrueche bisher, 1 neu",
@@ -19504,8 +19505,7 @@
   "28.12. 16:10:18  Kurs MU nicht lesbar: could not convert string to float: '-'",
   "28.12. 16:09:42  Kurs NKE nicht lesbar: could not convert string to float: '-'",
   "28.12. 16:08:13  Kurs NKE nicht lesbar: could not convert string to float: '-'",
-  "28.12. 16:07:28  Kurs NKE nicht lesbar: could not convert string to float: '-'",
-  "28.12. 16:06:46  KAUF 28 NVDA zu 130.68 EUR (Brief), Stop 129.53, Ziel 132.98, Risiko 34.20 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 23 % / Stop 73 %, Ø -0.24 R"
+  "28.12. 16:07:28  Kurs NKE nicht lesbar: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -20458,11 +20458,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-29 10:35:51",
+ "clock_ny": "2026-12-29 10:41:35",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:35",
-  "hits": 36,
+  "at": "10:40",
+  "hits": 17,
   "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
