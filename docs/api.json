@@ -18445,7 +18445,7 @@
    "target": 595.9,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 589.0,
+   "last_bid": 588.8,
    "last_time": "",
    "stop_usd": 622.66,
    "target_usd": 635.29,
@@ -18512,7 +18512,7 @@
    "target": 484.67,
    "risk_eur": 36.23,
    "status": "open",
-   "last_bid": 478.25,
+   "last_bid": 477.9,
    "last_time": "",
    "stop_usd": 503.11,
    "target_usd": 518.8,
@@ -18649,7 +18649,7 @@
    "target": 127.69,
    "risk_eur": 31.0,
    "status": "open",
-   "last_bid": 126.54,
+   "last_bid": 126.5,
    "last_time": "",
    "stop_usd": 132.83,
    "target_usd": 136.01,
@@ -19211,7 +19211,7 @@
    "target": 686.47,
    "risk_eur": 12.9,
    "status": "open",
-   "last_bid": 681.1,
+   "last_bid": 680.5,
    "last_time": "",
    "stop_usd": 725.19,
    "target_usd": 732.18,
@@ -19279,7 +19279,7 @@
    "target": 198.67,
    "risk_eur": 25.94,
    "status": "open",
-   "last_bid": 195.78,
+   "last_bid": 195.52,
    "last_time": "",
    "stop_usd": 207.97,
    "target_usd": 212.02,
@@ -19327,6 +19327,7 @@
   }
  ],
  "log": [
+  "29.12. 18:31:12  Scan 12:30 NY: 39 Ausbrueche bisher, 0 neu",
   "29.12. 18:25:57  Scan 12:25 NY: 21 Ausbrueche bisher, 0 neu",
   "29.12. 18:20:52  Scan 12:20 NY: 17 Ausbrueche bisher, 0 neu",
   "29.12. 18:16:18  Scan 12:15 NY: 39 Ausbrueche bisher, 0 neu",
@@ -19525,8 +19526,7 @@
   "28.12. 16:31:28  Scan 10:30 NY: 46 Ausbrueche bisher, 8 neu",
   "28.12. 16:30:34  Kurs SBUX nicht lesbar: could not convert string to float: '-'",
   "28.12. 16:28:39  Kurs NKE nicht lesbar: could not convert string to float: '-'",
-  "28.12. 16:28:19  Kurs SBUX nicht lesbar: could not convert string to float: '-'",
-  "28.12. 16:27:35  Kurs SBUX nicht lesbar: could not convert string to float: '-'"
+  "28.12. 16:28:19  Kurs SBUX nicht lesbar: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -20479,11 +20479,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-29 12:27:09",
+ "clock_ny": "2026-12-29 12:32:24",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:25",
-  "hits": 21,
+  "at": "12:30",
+  "hits": 39,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -20684,8 +20684,8 @@
    "pf": 0.49
   }
  },
- "now_de": "29.12.2026 18:27:35",
- "now_ny": "12:27:35",
+ "now_de": "29.12.2026 18:32:50",
+ "now_ny": "12:32:50",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
