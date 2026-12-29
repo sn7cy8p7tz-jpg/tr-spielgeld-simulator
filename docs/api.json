@@ -18445,7 +18445,7 @@
    "target": 595.9,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 589.0,
+   "last_bid": 589.2,
    "last_time": "",
    "stop_usd": 622.66,
    "target_usd": 635.29,
@@ -18512,7 +18512,7 @@
    "target": 484.67,
    "risk_eur": 36.23,
    "status": "open",
-   "last_bid": 477.4,
+   "last_bid": 477.6,
    "last_time": "",
    "stop_usd": 503.11,
    "target_usd": 518.8,
@@ -18649,7 +18649,7 @@
    "target": 127.69,
    "risk_eur": 31.0,
    "status": "open",
-   "last_bid": 126.86,
+   "last_bid": 126.84,
    "last_time": "",
    "stop_usd": 132.83,
    "target_usd": 136.01,
@@ -19210,8 +19210,8 @@
    "stop": 679.92,
    "target": 686.47,
    "risk_eur": 12.9,
-   "status": "open",
-   "last_bid": 680.1,
+   "status": "closed",
+   "last_bid": 679.9,
    "last_time": "",
    "stop_usd": 725.19,
    "target_usd": 732.18,
@@ -19257,7 +19257,12 @@
      "in": false,
      "note": "schon 3 Trades heute"
     }
-   }
+   },
+   "exit": 679.9,
+   "exit_reason": "Stop",
+   "exit_time": "19:30:11",
+   "pnl": -13.0,
+   "r": -1.01
   },
   {
    "id": "20261229-PLTR",
@@ -19279,7 +19284,7 @@
    "target": 198.67,
    "risk_eur": 25.94,
    "status": "open",
-   "last_bid": 195.76,
+   "last_bid": 195.48,
    "last_time": "",
    "stop_usd": 207.97,
    "target_usd": 212.02,
@@ -19327,6 +19332,8 @@
   }
  ],
  "log": [
+  "29.12. 19:30:55  Scan 13:30 NY: 25 Ausbrueche bisher, 1 neu",
+  "29.12. 19:30:11  VERKAUF 5 META zu 679.90 EUR (Stop): -13.00 EUR nach Gebuehren",
   "29.12. 19:26:18  Scan 13:25 NY: 36 Ausbrueche bisher, 0 neu",
   "29.12. 19:20:40  Scan 13:20 NY: 2 Ausbrueche bisher, 0 neu",
   "29.12. 19:16:15  Scan 13:15 NY: 35 Ausbrueche bisher, 0 neu",
@@ -19524,9 +19531,7 @@
   "28.12. 16:48:13  Kurs NKE nicht lesbar: could not convert string to float: '-'",
   "28.12. 16:47:55  Kurs SBUX nicht lesbar: could not convert string to float: '-'",
   "28.12. 16:46:49  Scan 10:45 NY: 49 Ausbrueche bisher, 2 neu",
-  "28.12. 16:41:56  Scan 10:40 NY: 49 Ausbrueche bisher, 3 neu",
-  "28.12. 16:41:19  Kurs NKE nicht lesbar: could not convert string to float: '-'",
-  "28.12. 16:41:02  Kurs SBUX nicht lesbar: could not convert string to float: '-'"
+  "28.12. 16:41:56  Scan 10:40 NY: 49 Ausbrueche bisher, 3 neu"
  ],
  "rejected": [
   {
@@ -20479,23 +20484,23 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-29 13:29:39",
+ "clock_ny": "2026-12-29 13:34:59",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:25",
-  "hits": 36,
-  "fresh": 0,
+  "at": "13:30",
+  "hits": 25,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
-  "n": 268,
+  "n": 269,
   "wins": 74,
-  "winrate": 27.6,
+  "winrate": 27.5,
   "targets": 24,
-  "stops": 145,
+  "stops": 146,
   "flat": 99,
-  "pnl": -3549.89,
-  "fees": 536.0,
+  "pnl": -3562.89,
+  "fees": 538.0,
   "avg_r": -0.37,
   "pf": 0.47
  },
@@ -20622,11 +20627,11 @@
   }
  ],
  "forecast_eval": {
-  "n": 253,
-  "pred_target": 17.5,
-  "real_target": 9.5,
+  "n": 254,
+  "pred_target": 17.6,
+  "real_target": 9.4,
   "pred_stop": 51.6,
-  "real_stop": 57.3,
+  "real_stop": 57.5,
   "pred_r": -0.06,
   "real_r": -0.38,
   "buckets": [
@@ -20646,10 +20651,10 @@
    },
    {
     "range": "30–40 %",
-    "n": 19,
-    "pred": 32.6,
-    "real": 21.1,
-    "pnl": -98.61
+    "n": 20,
+    "pred": 32.5,
+    "real": 20.0,
+    "pnl": -111.61
    },
    {
     "range": "40–100 %",
@@ -20672,20 +20677,20 @@
    "pf": 0.42
   },
   "tm_neg": {
-   "n": 182,
+   "n": 183,
    "wins": 54,
-   "winrate": 29.7,
+   "winrate": 29.5,
    "targets": 18,
-   "stops": 110,
+   "stops": 111,
    "flat": 54,
-   "pnl": -2520.79,
-   "fees": 364.0,
+   "pnl": -2533.79,
+   "fees": 366.0,
    "avg_r": -0.37,
    "pf": 0.49
   }
  },
- "now_de": "29.12.2026 19:30:05",
- "now_ny": "13:30:05",
+ "now_de": "29.12.2026 19:35:23",
+ "now_ny": "13:35:23",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
