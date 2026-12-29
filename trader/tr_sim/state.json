@@ -18295,7 +18295,7 @@
    "target": 128.07,
    "risk_eur": 16.21,
    "status": "open",
-   "last_bid": 126.82,
+   "last_bid": 126.68,
    "last_time": "",
    "stop_usd": 135.12,
    "target_usd": 136.68,
@@ -18434,7 +18434,7 @@
    "target": 595.9,
    "risk_eur": 25.7,
    "status": "open",
-   "last_bid": 587.4,
+   "last_bid": 586.4,
    "last_time": "",
    "stop_usd": 622.66,
    "target_usd": 635.29,
@@ -18501,7 +18501,7 @@
    "target": 484.67,
    "risk_eur": 36.23,
    "status": "open",
-   "last_bid": 472.75,
+   "last_bid": 473.2,
    "last_time": "",
    "stop_usd": 503.11,
    "target_usd": 518.8,
@@ -18638,7 +18638,7 @@
    "target": 127.69,
    "risk_eur": 31.0,
    "status": "open",
-   "last_bid": 125.64,
+   "last_bid": 125.92,
    "last_time": "",
    "stop_usd": 132.83,
    "target_usd": 136.01,
@@ -18704,7 +18704,7 @@
    "target": 51.13,
    "risk_eur": 26.42,
    "status": "open",
-   "last_bid": 50.2,
+   "last_bid": 50.23,
    "last_time": "",
    "stop_usd": 53.44,
    "target_usd": 54.49,
@@ -18770,7 +18770,7 @@
    "target": 55.48,
    "risk_eur": 49.6,
    "status": "open",
-   "last_bid": 52.5,
+   "last_bid": 52.6,
    "last_time": "",
    "stop_usd": 55.32,
    "target_usd": 59.13,
@@ -18835,8 +18835,8 @@
    "stop": 129.03,
    "target": 130.15,
    "risk_eur": 12.36,
-   "status": "open",
-   "last_bid": 129.16,
+   "status": "closed",
+   "last_bid": 129.02,
    "last_time": "",
    "stop_usd": 137.81,
    "target_usd": 139.01,
@@ -18879,7 +18879,12 @@
      "in": false,
      "note": "nicht genug freies Geld (47.57 EUR frei, 1 Stueck kostet 129.40 EUR)"
     }
-   }
+   },
+   "exit": 129.02,
+   "exit_reason": "Stop",
+   "exit_time": "16:17:47",
+   "pnl": -12.64,
+   "r": -1.02
   },
   {
    "id": "20261229-QCOM",
@@ -18901,7 +18906,7 @@
    "target": 155.52,
    "risk_eur": 23.36,
    "status": "open",
-   "last_bid": 153.12,
+   "last_bid": 153.38,
    "last_time": "",
    "stop_usd": 163.01,
    "target_usd": 165.86,
@@ -19155,9 +19160,81 @@
    "exit_time": "16:12:41",
    "pnl": -11.6,
    "r": -1.04
+  },
+  {
+   "id": "20261229-META",
+   "day": "2026-12-29",
+   "symbol": "META",
+   "name": "META PLATF.  A DL-,000006",
+   "isin": "US30303M1027",
+   "ls_id": 41765,
+   "link": "/de/aktie/facebook-aktie",
+   "signal_at": "10:15 AM",
+   "signal_usd": 727.52,
+   "or_high": 727.42,
+   "or_low": 722.96,
+   "qty": 5,
+   "entry": 682.1,
+   "entry_time": "16:16:15",
+   "spread_entry": 0.4,
+   "stop": 679.92,
+   "target": 686.47,
+   "risk_eur": 12.9,
+   "status": "open",
+   "last_bid": 681.6,
+   "last_time": "",
+   "stop_usd": 725.19,
+   "target_usd": 732.18,
+   "forecast": {
+    "p_target": 0.3051,
+    "p_stop": 0.6949,
+    "p_neither": 0.0,
+    "avg_r": -0.085,
+    "hist_triggered": 28,
+    "hist_target": 2,
+    "hist_stop": 13,
+    "hist_avg_r": -0.234,
+    "verdict": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 31 % (target first 30.5 % vs stop first 69.5 %)."
+   },
+   "news": {
+    "count": 20,
+    "tags": [
+     "deal",
+     "earnings",
+     "legal",
+     "risk"
+    ],
+    "top": [
+     "1 Stock That Could Deliver Monster Returns in 2027",
+     "How to protect your portfolio from AI trade 'whiplash'",
+     "Everli Is Building Autonomous Grocery Shopping for the Age of AI Agents"
+    ]
+   },
+   "konten": {
+    "200 EUR": {
+     "in": false,
+     "note": "Gebuehren (2 EUR) fressen das Risiko von 2.00 EUR auf"
+    },
+    "500 EUR": {
+     "in": false,
+     "note": "3.62 EUR Risiko reichen nicht fuer 1 Stueck (2.18 EUR Risiko/Stueck)"
+    },
+    "5.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    },
+    "10.000 EUR": {
+     "in": false,
+     "note": "schon 3 Trades heute"
+    }
+   }
   }
  ],
  "log": [
+  "29.12. 16:17:47  VERKAUF 28 MRK zu 129.02 EUR (Stop): -12.64 EUR nach Gebuehren",
+  "29.12. 16:16:15  KAUF 5 META zu 682.10 EUR (Brief), Stop 679.92, Ziel 686.47, Risiko 12.90 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 31 % / Stop 69 %, Ø -0.09 R",
+  "29.12. 16:16:12  APP uebersprungen: Stop zu eng fuer den Spread (2.33 EUR Risiko, 1.25 EUR Spread)",
+  "29.12. 16:16:11  Scan 10:15 NY: 37 Ausbrueche bisher, 2 neu",
   "29.12. 16:13:12  VERKAUF 28 PEP zu 132.34 EUR (Stop): -11.52 EUR nach Gebuehren",
   "29.12. 16:12:41  VERKAUF 6 CAT zu 548.40 EUR (Stop): -11.60 EUR nach Gebuehren",
   "29.12. 16:12:00  VERKAUF 32 WMT zu 116.46 EUR (Stop): -13.52 EUR nach Gebuehren",
@@ -19353,13 +19430,15 @@
   "28.12. 16:06:40  JD uebersprungen: Stop zu eng fuer den Spread (0.12 EUR Risiko, 0.35 EUR Spread)",
   "28.12. 16:06:38  Scan 10:05 NY: 23 Ausbrueche bisher, 4 neu",
   "28.12. 16:06:04  Kurs MU nicht lesbar: could not convert string to float: '-'",
-  "28.12. 16:05:53  Kurs SBUX nicht lesbar: could not convert string to float: '-'",
-  "28.12. 16:05:30  Kurs NKE nicht lesbar: could not convert string to float: '-'",
-  "28.12. 16:05:23  Kurs MU nicht lesbar: could not convert string to float: '-'",
-  "28.12. 16:05:12  Kurs SBUX nicht lesbar: could not convert string to float: '-'",
-  "28.12. 16:04:41  Kurs MU nicht lesbar: could not convert string to float: '-'"
+  "28.12. 16:05:53  Kurs SBUX nicht lesbar: could not convert string to float: '-'"
  ],
  "rejected": [
+  {
+   "day": "2026-12-29",
+   "symbol": "APP",
+   "at": "10:10 AM",
+   "reason": "Stop zu eng fuer den Spread (2.33 EUR Risiko, 1.25 EUR Spread)"
+  },
   {
    "day": "2026-12-29",
    "symbol": "WFC",
@@ -20304,12 +20383,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-29 10:14:32",
+ "clock_ny": "2026-12-29 10:19:38",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:10",
-  "hits": 15,
-  "fresh": 4,
+  "at": "10:15",
+  "hits": 37,
+  "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
