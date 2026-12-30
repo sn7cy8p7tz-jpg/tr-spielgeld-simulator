@@ -19352,6 +19352,7 @@
   }
  ],
  "log": [
+  "30.12. 17:56:07  Scan 11:55 NY: 33 Ausbrueche bisher, 0 neu",
   "30.12. 17:50:59  Scan 11:50 NY: 33 Ausbrueche bisher, 0 neu",
   "30.12. 17:46:12  Scan 11:45 NY: 33 Ausbrueche bisher, 0 neu",
   "30.12. 17:41:03  Scan 11:40 NY: 33 Ausbrueche bisher, 0 neu",
@@ -19550,8 +19551,7 @@
   "29.12. 16:06:27  KAUF 60 ASTS zu 26.60 EUR (Brief), Stop 25.81, Ziel 28.18, Risiko 49.40 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: 1 Stk | Prognose: Ziel 12 % / Stop 56 %, Ø -0.20 R",
   "29.12. 16:06:23  TXN uebersprungen: Stop zu eng fuer den Spread (2.09 EUR Risiko, 1.80 EUR Spread)",
   "29.12. 16:06:22  SBUX uebersprungen: Stop zu eng fuer den Spread (0.18 EUR Risiko, 0.16 EUR Spread)",
-  "29.12. 16:06:21  RTX uebersprungen: Stop zu eng fuer den Spread (0.85 EUR Risiko, 0.50 EUR Spread)",
-  "29.12. 16:06:20  KAUF 24 QCOM zu 153.74 EUR (Brief), Stop 152.85, Ziel 155.52, Risiko 23.36 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 29 % / Stop 71 %, Ø -0.14 R"
+  "29.12. 16:06:21  RTX uebersprungen: Stop zu eng fuer den Spread (0.85 EUR Risiko, 0.50 EUR Spread)"
  ],
  "rejected": [
   {
@@ -20948,10 +20948,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-30 11:53:40",
+ "clock_ny": "2026-12-30 11:58:47",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:50",
+  "at": "11:55",
   "hits": 33,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
@@ -21153,8 +21153,8 @@
    "pf": 0.49
   }
  },
- "now_de": "30.12.2026 17:54:00",
- "now_ny": "11:54:00",
+ "now_de": "30.12.2026 17:59:07",
+ "now_ny": "11:59:07",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
