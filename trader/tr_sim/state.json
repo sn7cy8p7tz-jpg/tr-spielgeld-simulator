@@ -19352,6 +19352,7 @@
   }
  ],
  "log": [
+  "30.12. 18:45:55  Scan 12:45 NY: 29 Ausbrueche bisher, 0 neu",
   "30.12. 18:40:49  Scan 12:40 NY: 31 Ausbrueche bisher, 0 neu",
   "30.12. 18:36:03  Scan 12:35 NY: 32 Ausbrueche bisher, 0 neu",
   "30.12. 18:30:55  Scan 12:30 NY: 31 Ausbrueche bisher, 0 neu",
@@ -19550,8 +19551,7 @@
   "29.12. 16:10:54  Scan 10:10 NY: 15 Ausbrueche bisher, 4 neu",
   "29.12. 16:10:40  VERKAUF 60 ASTS zu 25.80 EUR (Stop): -50.00 EUR nach Gebuehren",
   "29.12. 16:09:20  VERKAUF 14 IBM zu 265.55 EUR (Stop): -25.80 EUR nach Gebuehren",
-  "29.12. 16:06:39  WFC uebersprungen: Stop zu eng fuer den Spread (0.19 EUR Risiko, 0.37 EUR Spread)",
-  "29.12. 16:06:37  SLB uebersprungen: Stop zu eng fuer den Spread (0.26 EUR Risiko, 0.14 EUR Spread)"
+  "29.12. 16:06:39  WFC uebersprungen: Stop zu eng fuer den Spread (0.19 EUR Risiko, 0.37 EUR Spread)"
  ],
  "rejected": [
   {
@@ -20948,11 +20948,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-30 12:44:49",
+ "clock_ny": "2026-12-30 12:49:56",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:40",
-  "hits": 31,
+  "at": "12:45",
+  "hits": 29,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
