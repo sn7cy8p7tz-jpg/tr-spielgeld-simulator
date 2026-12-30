@@ -19352,6 +19352,7 @@
   }
  ],
  "log": [
+  "30.12. 20:48:56  Cloud-Lauf beendet.",
   "30.12. 20:45:55  Scan 14:45 NY: 24 Ausbrueche bisher, 0 neu",
   "30.12. 20:40:53  Scan 14:40 NY: 23 Ausbrueche bisher, 0 neu",
   "30.12. 20:35:52  Scan 14:35 NY: 23 Ausbrueche bisher, 0 neu",
@@ -19550,8 +19551,7 @@
   "29.12. 17:10:59  Scan 11:10 NY: 33 Ausbrueche bisher, 4 neu",
   "29.12. 17:06:19  Scan 11:05 NY: 35 Ausbrueche bisher, 0 neu",
   "29.12. 17:01:03  Scan 11:00 NY: 28 Ausbrueche bisher, 0 neu",
-  "29.12. 16:56:26  Scan 10:55 NY: 36 Ausbrueche bisher, 0 neu",
-  "29.12. 16:53:55  VERKAUF 29 DIS zu 126.58 EUR (Stop): -17.08 EUR nach Gebuehren"
+  "29.12. 16:56:26  Scan 10:55 NY: 36 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -20948,8 +20948,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-30 14:47:15",
- "status": "Handel offen",
+ "clock_ny": "2026-12-30 14:48:36",
+ "status": "Cloud-Lauf pausiert, der naechste Lauf uebernimmt",
  "last_scan": {
   "at": "14:45",
   "hits": 24,
@@ -21153,8 +21153,8 @@
    "pf": 0.49
   }
  },
- "now_de": "30.12.2026 20:47:35",
- "now_ny": "14:47:35",
+ "now_de": "30.12.2026 20:48:56",
+ "now_ny": "14:48:56",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
