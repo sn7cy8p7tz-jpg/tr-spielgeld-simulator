@@ -19352,6 +19352,7 @@
   }
  ],
  "log": [
+  "30.12. 20:55:53  Scan 14:55 NY: 24 Ausbrueche bisher, 0 neu",
   "30.12. 20:50:51  Scan 14:50 NY: 24 Ausbrueche bisher, 0 neu",
   "30.12. 20:49:32  Scan 14:45 NY: 24 Ausbrueche bisher, 0 neu",
   "30.12. 20:49:09  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
@@ -19550,8 +19551,7 @@
   "29.12. 17:11:23  VERKAUF 40 RKLB zu 51.90 EUR (Stop): -50.00 EUR nach Gebuehren",
   "29.12. 17:10:59  Scan 11:10 NY: 33 Ausbrueche bisher, 4 neu",
   "29.12. 17:06:19  Scan 11:05 NY: 35 Ausbrueche bisher, 0 neu",
-  "29.12. 17:01:03  Scan 11:00 NY: 28 Ausbrueche bisher, 0 neu",
-  "29.12. 16:56:26  Scan 10:55 NY: 36 Ausbrueche bisher, 0 neu"
+  "29.12. 17:01:03  Scan 11:00 NY: 28 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -20948,10 +20948,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-30 14:54:11",
+ "clock_ny": "2026-12-30 14:59:33",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:50",
+  "at": "14:55",
   "hits": 24,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
