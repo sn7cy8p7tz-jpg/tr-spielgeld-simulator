@@ -19352,6 +19352,7 @@
   }
  ],
  "log": [
+  "30.12. 16:56:06  Scan 10:55 NY: 33 Ausbrueche bisher, 0 neu",
   "30.12. 16:50:57  Scan 10:50 NY: 33 Ausbrueche bisher, 0 neu",
   "30.12. 16:46:07  Scan 10:45 NY: 34 Ausbrueche bisher, 0 neu",
   "30.12. 16:40:58  Scan 10:40 NY: 34 Ausbrueche bisher, 0 neu",
@@ -19550,8 +19551,7 @@
   "29.12. 15:56:30  CVS uebersprungen: Stop zu eng fuer den Spread (0.23 EUR Risiko, 0.30 EUR Spread)",
   "29.12. 15:56:29  KAUF 29 CSCO zu 125.70 EUR (Brief), Stop 124.70, Ziel 127.69, Risiko 31.00 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 28 % / Stop 58 %, Ø +0.04 R",
   "29.12. 15:56:26  SPOT uebersprungen: Stop zu eng fuer den Spread (3.28 EUR Risiko, 2.00 EUR Spread)",
-  "29.12. 15:56:24  SHOP uebersprungen: Stop zu eng fuer den Spread (1.60 EUR Risiko, 0.96 EUR Spread)",
-  "29.12. 15:56:22  PFE uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  "29.12. 15:56:24  SHOP uebersprungen: Stop zu eng fuer den Spread (1.60 EUR Risiko, 0.96 EUR Spread)"
  ],
  "rejected": [
   {
@@ -20936,10 +20936,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-30 10:51:57",
+ "clock_ny": "2026-12-30 10:57:06",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:50",
+  "at": "10:55",
   "hits": 33,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
