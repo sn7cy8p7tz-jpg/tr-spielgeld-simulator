@@ -19352,6 +19352,11 @@
   }
  ],
  "log": [
+  "30.12. 16:06:12  CSCO uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:06:10  RGTI uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:06:09  QBTS uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:06:08  NBIS uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:06:07  Scan 10:05 NY: 27 Ausbrueche bisher, 4 neu",
   "30.12. 16:01:21  RGTI uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 16:01:20  QBTS uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 16:01:19  NBIS uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
@@ -19546,14 +19551,33 @@
   "29.12. 14:58:39  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "28.12. 22:05:01  Cloud-Lauf beendet.",
   "28.12. 21:55:17  VERKAUF 19 PLTR zu 193.64 EUR (Glattstellen 15:55 NY): +1.04 EUR nach Gebuehren",
-  "28.12. 21:55:16  VERKAUF 115 NKE zu 31.57 EUR (Glattstellen 15:55 NY): +4.32 EUR nach Gebuehren",
-  "28.12. 21:55:15  VERKAUF 22 MRVL zu 151.60 EUR (Glattstellen 15:55 NY): +51.24 EUR nach Gebuehren",
-  "28.12. 21:55:14  VERKAUF 5 MU zu 700.90 EUR (Glattstellen 15:55 NY): +39.50 EUR nach Gebuehren",
-  "28.12. 21:55:13  VERKAUF 20 LRCX zu 173.88 EUR (Glattstellen 15:55 NY): +80.00 EUR nach Gebuehren",
-  "28.12. 21:55:11  VERKAUF 26 KLAC zu 132.48 EUR (Glattstellen 15:55 NY): +51.56 EUR nach Gebuehren",
-  "28.12. 21:55:10  VERKAUF 17 ARM zu 167.00 EUR (Glattstellen 15:55 NY): -36.00 EUR nach Gebuehren"
+  "28.12. 21:55:16  VERKAUF 115 NKE zu 31.57 EUR (Glattstellen 15:55 NY): +4.32 EUR nach Gebuehren"
  ],
  "rejected": [
+  {
+   "day": "2026-12-30",
+   "symbol": "CSCO",
+   "at": "10:05 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "RGTI",
+   "at": "10:00 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "QBTS",
+   "at": "10:00 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "NBIS",
+   "at": "10:00 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
   {
    "day": "2026-12-30",
    "symbol": "RGTI",
@@ -20810,12 +20834,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-30 10:04:42",
+ "clock_ny": "2026-12-30 10:09:52",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:00",
-  "hits": 26,
-  "fresh": 12,
+  "at": "10:05",
+  "hits": 27,
+  "fresh": 4,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
