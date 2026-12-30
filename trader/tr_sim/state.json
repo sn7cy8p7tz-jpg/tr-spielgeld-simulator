@@ -19352,6 +19352,31 @@
   }
  ],
  "log": [
+  "30.12. 15:56:21  ZS uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:56:20  PANW uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:56:19  MSFT uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:56:18  IBM uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:56:16  DOCU uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:56:15  CRWD uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:56:14  CRM uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:56:13  ANET uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:56:12  ADBE uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:56:11  ZM uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:56:09  SNOW uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:56:08  SNAP uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:56:07  RTX uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:56:06  RKLB uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:56:05  PLTR uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:56:04  ORCL uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:56:03  NOC uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:56:02  NET uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:56:00  LMT uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:55:59  IONQ uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:55:58  HPE uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:55:57  DELL uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:55:56  DDOG uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:55:55  AAL uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 15:55:54  Scan 09:55 NY: 24 Ausbrueche bisher, 24 neu",
   "30.12. 15:51:11  ZM uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 15:51:09  SNOW uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 15:51:08  SNAP uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
@@ -19526,34 +19551,153 @@
   "28.12. 21:02:07  VERKAUF 28 NVDA zu 133.02 EUR (Ziel): +63.52 EUR nach Gebuehren",
   "28.12. 21:01:35  Scan 15:00 NY: 48 Ausbrueche bisher, 0 neu",
   "28.12. 20:57:50  Scan 14:55 NY: 49 Ausbrueche bisher, 0 neu",
-  "28.12. 20:57:07  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
-  "28.12. 20:31:17  Scan 14:30 NY: 51 Ausbrueche bisher, 1 neu",
-  "28.12. 20:26:22  Scan 14:25 NY: 51 Ausbrueche bisher, 1 neu",
-  "28.12. 20:21:25  Scan 14:20 NY: 49 Ausbrueche bisher, 1 neu",
-  "28.12. 20:16:32  Scan 14:15 NY: 52 Ausbrueche bisher, 1 neu",
-  "28.12. 20:11:36  Scan 14:10 NY: 49 Ausbrueche bisher, 0 neu",
-  "28.12. 20:06:41  Scan 14:05 NY: 52 Ausbrueche bisher, 0 neu",
-  "28.12. 20:01:46  Scan 14:00 NY: 53 Ausbrueche bisher, 0 neu",
-  "28.12. 19:56:47  Scan 13:55 NY: 53 Ausbrueche bisher, 1 neu",
-  "28.12. 19:51:46  Scan 13:50 NY: 53 Ausbrueche bisher, 3 neu",
-  "28.12. 19:46:48  Scan 13:45 NY: 53 Ausbrueche bisher, 2 neu",
-  "28.12. 19:41:48  Scan 13:40 NY: 53 Ausbrueche bisher, 2 neu",
-  "28.12. 19:36:48  Scan 13:35 NY: 53 Ausbrueche bisher, 2 neu",
-  "28.12. 19:31:51  Scan 13:30 NY: 51 Ausbrueche bisher, 0 neu",
-  "28.12. 19:26:12  Scan 13:25 NY: 43 Ausbrueche bisher, 0 neu",
-  "28.12. 19:21:16  Scan 13:20 NY: 53 Ausbrueche bisher, 0 neu",
-  "28.12. 19:16:13  Scan 13:15 NY: 43 Ausbrueche bisher, 0 neu",
-  "28.12. 19:11:19  Scan 13:10 NY: 53 Ausbrueche bisher, 0 neu",
-  "28.12. 19:06:19  Scan 13:05 NY: 53 Ausbrueche bisher, 0 neu",
-  "28.12. 19:01:19  Scan 13:00 NY: 53 Ausbrueche bisher, 0 neu",
-  "28.12. 18:56:19  Scan 12:55 NY: 53 Ausbrueche bisher, 1 neu",
-  "28.12. 18:51:20  Scan 12:50 NY: 54 Ausbrueche bisher, 1 neu",
-  "28.12. 18:46:54  Scan 12:45 NY: 53 Ausbrueche bisher, 0 neu",
-  "28.12. 18:41:52  Scan 12:40 NY: 53 Ausbrueche bisher, 0 neu",
-  "28.12. 18:36:47  Scan 12:35 NY: 53 Ausbrueche bisher, 0 neu",
-  "28.12. 18:31:46  Scan 12:30 NY: 53 Ausbrueche bisher, 1 neu"
+  "28.12. 20:57:07  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar."
  ],
  "rejected": [
+  {
+   "day": "2026-12-30",
+   "symbol": "ZS",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "PANW",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "MSFT",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "IBM",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "DOCU",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "CRWD",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "CRM",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "ANET",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "ADBE",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "ZM",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "SNOW",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "SNAP",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "RTX",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "RKLB",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "PLTR",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "ORCL",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "NOC",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "NET",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "LMT",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "IONQ",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "HPE",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "DELL",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "DDOG",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "AAL",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
   {
    "day": "2026-12-30",
    "symbol": "ZM",
@@ -20594,12 +20738,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-30 09:54:11",
+ "clock_ny": "2026-12-30 09:59:22",
  "status": "Handel offen",
  "last_scan": {
-  "at": "09:50",
-  "hits": 15,
-  "fresh": 15,
+  "at": "09:55",
+  "hits": 24,
+  "fresh": 24,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
