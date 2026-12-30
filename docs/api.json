@@ -19352,6 +19352,7 @@
   }
  ],
  "log": [
+  "30.12. 16:46:07  Scan 10:45 NY: 34 Ausbrueche bisher, 0 neu",
   "30.12. 16:40:58  Scan 10:40 NY: 34 Ausbrueche bisher, 0 neu",
   "30.12. 16:36:08  Scan 10:35 NY: 34 Ausbrueche bisher, 0 neu",
   "30.12. 16:30:59  XYZ uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
@@ -19550,8 +19551,7 @@
   "29.12. 15:56:26  SPOT uebersprungen: Stop zu eng fuer den Spread (3.28 EUR Risiko, 2.00 EUR Spread)",
   "29.12. 15:56:24  SHOP uebersprungen: Stop zu eng fuer den Spread (1.60 EUR Risiko, 0.96 EUR Spread)",
   "29.12. 15:56:22  PFE uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "29.12. 15:56:21  NOC uebersprungen: Stop zu eng fuer den Spread (4.39 EUR Risiko, 4.80 EUR Spread)",
-  "29.12. 15:56:20  MCD uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  "29.12. 15:56:21  NOC uebersprungen: Stop zu eng fuer den Spread (4.39 EUR Risiko, 4.80 EUR Spread)"
  ],
  "rejected": [
   {
@@ -20936,10 +20936,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-30 10:41:38",
+ "clock_ny": "2026-12-30 10:46:47",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:40",
+  "at": "10:45",
   "hits": 34,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
@@ -21141,8 +21141,8 @@
    "pf": 0.49
   }
  },
- "now_de": "30.12.2026 16:41:58",
- "now_ny": "10:41:58",
+ "now_de": "30.12.2026 16:47:07",
+ "now_ny": "10:47:07",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
