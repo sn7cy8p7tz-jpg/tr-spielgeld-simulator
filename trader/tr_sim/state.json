@@ -19352,6 +19352,19 @@
   }
  ],
  "log": [
+  "30.12. 16:01:21  RGTI uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:01:20  QBTS uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:01:19  NBIS uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:01:18  ZS uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:01:17  PANW uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:01:16  MSFT uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:01:15  IBM uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:01:13  DOCU uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:01:12  CRWD uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:01:11  CRM uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:01:10  ANET uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:01:09  ADBE uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:01:08  Scan 10:00 NY: 26 Ausbrueche bisher, 12 neu",
   "30.12. 15:56:21  ZS uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 15:56:20  PANW uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 15:56:19  MSFT uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
@@ -19538,22 +19551,81 @@
   "28.12. 21:55:14  VERKAUF 5 MU zu 700.90 EUR (Glattstellen 15:55 NY): +39.50 EUR nach Gebuehren",
   "28.12. 21:55:13  VERKAUF 20 LRCX zu 173.88 EUR (Glattstellen 15:55 NY): +80.00 EUR nach Gebuehren",
   "28.12. 21:55:11  VERKAUF 26 KLAC zu 132.48 EUR (Glattstellen 15:55 NY): +51.56 EUR nach Gebuehren",
-  "28.12. 21:55:10  VERKAUF 17 ARM zu 167.00 EUR (Glattstellen 15:55 NY): -36.00 EUR nach Gebuehren",
-  "28.12. 21:55:09  VERKAUF 13 AMAT zu 284.35 EUR (Glattstellen 15:55 NY): +55.20 EUR nach Gebuehren",
-  "28.12. 21:55:08  VERKAUF 13 MCD zu 270.10 EUR (Glattstellen 15:55 NY): -4.60 EUR nach Gebuehren",
-  "28.12. 21:55:06  VERKAUF 37 SBUX zu 100.96 EUR (Glattstellen 15:55 NY): -9.40 EUR nach Gebuehren",
-  "28.12. 21:31:09  Scan 15:30 NY: 48 Ausbrueche bisher, 1 neu",
-  "28.12. 21:26:25  Scan 15:25 NY: 49 Ausbrueche bisher, 1 neu",
-  "28.12. 21:21:09  Scan 15:20 NY: 50 Ausbrueche bisher, 1 neu",
-  "28.12. 21:16:24  Scan 15:15 NY: 49 Ausbrueche bisher, 1 neu",
-  "28.12. 21:11:08  Scan 15:10 NY: 49 Ausbrueche bisher, 0 neu",
-  "28.12. 21:06:23  Scan 15:05 NY: 47 Ausbrueche bisher, 0 neu",
-  "28.12. 21:02:07  VERKAUF 28 NVDA zu 133.02 EUR (Ziel): +63.52 EUR nach Gebuehren",
-  "28.12. 21:01:35  Scan 15:00 NY: 48 Ausbrueche bisher, 0 neu",
-  "28.12. 20:57:50  Scan 14:55 NY: 49 Ausbrueche bisher, 0 neu",
-  "28.12. 20:57:07  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar."
+  "28.12. 21:55:10  VERKAUF 17 ARM zu 167.00 EUR (Glattstellen 15:55 NY): -36.00 EUR nach Gebuehren"
  ],
  "rejected": [
+  {
+   "day": "2026-12-30",
+   "symbol": "RGTI",
+   "at": "10:00 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "QBTS",
+   "at": "10:00 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "NBIS",
+   "at": "10:00 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "ZS",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "PANW",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "MSFT",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "IBM",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "DOCU",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "CRWD",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "CRM",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "ANET",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "ADBE",
+   "at": "9:55 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
   {
    "day": "2026-12-30",
    "symbol": "ZS",
@@ -20738,12 +20810,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-30 09:59:22",
+ "clock_ny": "2026-12-30 10:04:42",
  "status": "Handel offen",
  "last_scan": {
-  "at": "09:55",
-  "hits": 24,
-  "fresh": 24,
+  "at": "10:00",
+  "hits": 26,
+  "fresh": 12,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
