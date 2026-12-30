@@ -19352,6 +19352,7 @@
   }
  ],
  "log": [
+  "30.12. 20:30:51  Scan 14:30 NY: 24 Ausbrueche bisher, 0 neu",
   "30.12. 20:25:49  Scan 14:25 NY: 25 Ausbrueche bisher, 0 neu",
   "30.12. 20:20:47  Scan 14:20 NY: 25 Ausbrueche bisher, 0 neu",
   "30.12. 20:15:45  Scan 14:15 NY: 26 Ausbrueche bisher, 0 neu",
@@ -19550,8 +19551,7 @@
   "29.12. 16:53:55  VERKAUF 29 DIS zu 126.58 EUR (Stop): -17.08 EUR nach Gebuehren",
   "29.12. 16:51:04  Scan 10:50 NY: 34 Ausbrueche bisher, 0 neu",
   "29.12. 16:46:09  Scan 10:45 NY: 34 Ausbrueche bisher, 1 neu",
-  "29.12. 16:41:15  Scan 10:40 NY: 17 Ausbrueche bisher, 1 neu",
-  "29.12. 16:36:30  Scan 10:35 NY: 36 Ausbrueche bisher, 1 neu"
+  "29.12. 16:41:15  Scan 10:40 NY: 17 Ausbrueche bisher, 1 neu"
  ],
  "rejected": [
   {
@@ -20948,11 +20948,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-30 14:26:29",
+ "clock_ny": "2026-12-30 14:31:31",
  "status": "Handel offen",
  "last_scan": {
-  "at": "14:25",
-  "hits": 25,
+  "at": "14:30",
+  "hits": 24,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
