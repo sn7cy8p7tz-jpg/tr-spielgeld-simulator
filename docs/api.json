@@ -19352,6 +19352,7 @@
   }
  ],
  "log": [
+  "30.12. 20:00:59  Scan 14:00 NY: 27 Ausbrueche bisher, 0 neu",
   "30.12. 19:55:53  Scan 13:55 NY: 28 Ausbrueche bisher, 0 neu",
   "30.12. 19:50:49  Scan 13:50 NY: 28 Ausbrueche bisher, 0 neu",
   "30.12. 19:45:46  Scan 13:45 NY: 28 Ausbrueche bisher, 0 neu",
@@ -19550,8 +19551,7 @@
   "29.12. 16:31:00  Scan 10:30 NY: 28 Ausbrueche bisher, 1 neu",
   "29.12. 16:25:51  Scan 10:25 NY: 19 Ausbrueche bisher, 0 neu",
   "29.12. 16:22:42  VERKAUF 74 OXY zu 50.14 EUR (Stop): -26.42 EUR nach Gebuehren",
-  "29.12. 16:21:17  Scan 10:20 NY: 37 Ausbrueche bisher, 0 neu",
-  "29.12. 16:17:47  VERKAUF 28 MRK zu 129.02 EUR (Stop): -12.64 EUR nach Gebuehren"
+  "29.12. 16:21:17  Scan 10:20 NY: 37 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -20948,11 +20948,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-30 13:56:13",
+ "clock_ny": "2026-12-30 14:01:19",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:55",
-  "hits": 28,
+  "at": "14:00",
+  "hits": 27,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -21153,8 +21153,8 @@
    "pf": 0.49
   }
  },
- "now_de": "30.12.2026 19:56:33",
- "now_ny": "13:56:33",
+ "now_de": "30.12.2026 20:01:39",
+ "now_ny": "14:01:39",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
