@@ -19352,6 +19352,8 @@
   }
  ],
  "log": [
+  "30.12. 21:15:48  RCL uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 21:15:47  Scan 15:15 NY: 25 Ausbrueche bisher, 1 neu",
   "30.12. 21:11:05  Scan 15:10 NY: 24 Ausbrueche bisher, 0 neu",
   "30.12. 21:05:57  Scan 15:05 NY: 24 Ausbrueche bisher, 0 neu",
   "30.12. 21:00:54  Scan 15:00 NY: 23 Ausbrueche bisher, 0 neu",
@@ -19549,11 +19551,15 @@
   "29.12. 17:30:56  Scan 11:30 NY: 18 Ausbrueche bisher, 0 neu",
   "29.12. 17:26:19  Scan 11:25 NY: 37 Ausbrueche bisher, 0 neu",
   "29.12. 17:21:03  Scan 11:20 NY: 34 Ausbrueche bisher, 0 neu",
-  "29.12. 17:16:16  Scan 11:15 NY: 38 Ausbrueche bisher, 4 neu",
-  "29.12. 17:11:24  VERKAUF 24 QCOM zu 152.60 EUR (Stop): -29.36 EUR nach Gebuehren",
-  "29.12. 17:11:23  VERKAUF 40 RKLB zu 51.90 EUR (Stop): -50.00 EUR nach Gebuehren"
+  "29.12. 17:16:16  Scan 11:15 NY: 38 Ausbrueche bisher, 4 neu"
  ],
  "rejected": [
+  {
+   "day": "2026-12-30",
+   "symbol": "RCL",
+   "at": "3:15 PM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
   {
    "day": "2026-12-30",
    "symbol": "DAL",
@@ -20948,12 +20954,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-30 15:15:05",
+ "clock_ny": "2026-12-30 15:20:09",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:10",
-  "hits": 24,
-  "fresh": 0,
+  "at": "15:15",
+  "hits": 25,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
