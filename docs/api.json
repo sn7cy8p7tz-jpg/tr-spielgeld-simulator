@@ -19352,6 +19352,10 @@
   }
  ],
  "log": [
+  "30.12. 16:16:14  COP uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:16:12  SHOP uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:16:11  BA uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "30.12. 16:16:10  Scan 10:15 NY: 29 Ausbrueche bisher, 3 neu",
   "30.12. 16:11:02  SHOP uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 16:11:00  BA uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 16:10:59  CSCO uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
@@ -19547,13 +19551,27 @@
   "29.12. 15:51:16  LOW uebersprungen: Stop zu eng fuer den Spread (0.57 EUR Risiko, 1.70 EUR Spread)",
   "29.12. 15:51:14  KAUF 6 LMT zu 588.00 EUR (Brief), Stop 584.05, Ziel 595.90, Risiko 25.70 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: nein, 10.000 EUR: nein | Prognose: Ziel 30 % / Stop 54 %, Ø +0.14 R",
   "29.12. 15:51:10  KAUF 14 IBM zu 267.25 EUR (Brief), Stop 265.65, Ziel 270.44, Risiko 24.40 EUR, 200 EUR: nein, 500 EUR: nein, 5.000 EUR: 4 Stk, 10.000 EUR: 9 Stk | Prognose: Ziel 35 % / Stop 62 %, Ø +0.09 R",
-  "29.12. 15:51:07  HD uebersprungen: Stop zu eng fuer den Spread (0.85 EUR Risiko, 1.00 EUR Spread)",
-  "29.12. 15:51:06  KAUF 29 DIS zu 127.10 EUR (Brief), Stop 126.61, Ziel 128.07, Risiko 16.21 EUR, 200 EUR: nein, 500 EUR: 2 Stk, 5.000 EUR: 27 Stk, 10.000 EUR: 54 Stk | Prognose: Ziel 36 % / Stop 62 %, Ø +0.12 R",
-  "29.12. 15:51:02  CVX uebersprungen: Stop zu eng fuer den Spread (0.37 EUR Risiko, 0.25 EUR Spread)",
-  "29.12. 15:51:01  COP uebersprungen: Stop zu eng fuer den Spread (0.67 EUR Risiko, 0.38 EUR Spread)",
-  "29.12. 15:50:59  Scan 09:50 NY: 14 Ausbrueche bisher, 14 neu"
+  "29.12. 15:51:07  HD uebersprungen: Stop zu eng fuer den Spread (0.85 EUR Risiko, 1.00 EUR Spread)"
  ],
  "rejected": [
+  {
+   "day": "2026-12-30",
+   "symbol": "COP",
+   "at": "10:15 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "SHOP",
+   "at": "10:10 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-30",
+   "symbol": "BA",
+   "at": "10:10 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
   {
    "day": "2026-12-30",
    "symbol": "SHOP",
@@ -20852,10 +20870,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-30 10:15:02",
+ "clock_ny": "2026-12-30 10:20:14",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:10",
+  "at": "10:15",
   "hits": 29,
   "fresh": 3,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
@@ -21057,8 +21075,8 @@
    "pf": 0.49
   }
  },
- "now_de": "30.12.2026 16:15:22",
- "now_ny": "10:15:22",
+ "now_de": "30.12.2026 16:20:34",
+ "now_ny": "10:20:34",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
