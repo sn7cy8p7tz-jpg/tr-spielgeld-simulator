@@ -19352,6 +19352,9 @@
   }
  ],
  "log": [
+  "31.12. 21:15:57  NFLX uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "31.12. 21:15:56  GM uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "31.12. 21:15:54  Scan 15:15 NY: 15 Ausbrueche bisher, 2 neu",
   "31.12. 21:10:52  NFLX uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "31.12. 21:10:51  GM uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "31.12. 21:10:50  Scan 15:10 NY: 15 Ausbrueche bisher, 2 neu",
@@ -19548,12 +19551,21 @@
   "30.12. 16:10:59  Scan 10:10 NY: 29 Ausbrueche bisher, 3 neu",
   "30.12. 16:06:12  CSCO uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 16:06:10  RGTI uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 16:06:09  QBTS uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 16:06:08  NBIS uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 16:06:07  Scan 10:05 NY: 27 Ausbrueche bisher, 4 neu",
-  "30.12. 16:01:21  RGTI uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  "30.12. 16:06:09  QBTS uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
  ],
  "rejected": [
+  {
+   "day": "2026-12-31",
+   "symbol": "NFLX",
+   "at": "3:10 PM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-31",
+   "symbol": "GM",
+   "at": "3:10 PM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
   {
    "day": "2026-12-31",
    "symbol": "NFLX",
@@ -21212,10 +21224,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-31 15:15:13",
+ "clock_ny": "2026-12-31 15:20:18",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:10",
+  "at": "15:15",
   "hits": 15,
   "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
