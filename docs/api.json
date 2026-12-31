@@ -19352,6 +19352,7 @@
   }
  ],
  "log": [
+  "31.12. 18:15:54  Scan 12:15 NY: 13 Ausbrueche bisher, 0 neu",
   "31.12. 18:10:49  Scan 12:10 NY: 14 Ausbrueche bisher, 0 neu",
   "31.12. 18:06:05  Scan 12:05 NY: 14 Ausbrueche bisher, 0 neu",
   "31.12. 18:01:01  Scan 12:00 NY: 16 Ausbrueche bisher, 0 neu",
@@ -19550,8 +19551,7 @@
   "30.12. 15:55:54  Scan 09:55 NY: 24 Ausbrueche bisher, 24 neu",
   "30.12. 15:51:11  ZM uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 15:51:09  SNOW uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 15:51:08  SNAP uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 15:51:06  RTX uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  "30.12. 15:51:08  SNAP uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -21176,11 +21176,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-31 12:12:09",
+ "clock_ny": "2026-12-31 12:17:14",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:10",
-  "hits": 14,
+  "at": "12:15",
+  "hits": 13,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
@@ -21381,8 +21381,8 @@
    "pf": 0.49
   }
  },
- "now_de": "31.12.2026 18:12:29",
- "now_ny": "12:12:29",
+ "now_de": "31.12.2026 18:17:34",
+ "now_ny": "12:17:34",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
