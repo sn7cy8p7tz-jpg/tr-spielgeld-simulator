@@ -19352,6 +19352,7 @@
   }
  ],
  "log": [
+  "31.12. 17:26:02  Scan 11:25 NY: 16 Ausbrueche bisher, 0 neu",
   "31.12. 17:20:56  Scan 11:20 NY: 16 Ausbrueche bisher, 0 neu",
   "31.12. 17:15:49  Scan 11:15 NY: 14 Ausbrueche bisher, 0 neu",
   "31.12. 17:11:06  Scan 11:10 NY: 16 Ausbrueche bisher, 0 neu",
@@ -19550,8 +19551,7 @@
   "30.12. 15:50:59  LMT uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 15:50:58  IONQ uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 15:50:57  HPE uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 15:50:56  DELL uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 15:50:55  DDOG uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  "30.12. 15:50:56  DELL uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -21176,10 +21176,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-31 11:21:16",
+ "clock_ny": "2026-12-31 11:26:22",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:20",
+  "at": "11:25",
   "hits": 16,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
