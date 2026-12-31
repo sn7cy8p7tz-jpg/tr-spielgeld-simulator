@@ -19352,6 +19352,7 @@
   }
  ],
  "log": [
+  "31.12. 19:26:03  Scan 13:25 NY: 13 Ausbrueche bisher, 0 neu",
   "31.12. 19:21:02  Scan 13:20 NY: 13 Ausbrueche bisher, 0 neu",
   "31.12. 19:16:00  Scan 13:15 NY: 13 Ausbrueche bisher, 0 neu",
   "31.12. 19:10:57  Scan 13:10 NY: 13 Ausbrueche bisher, 0 neu",
@@ -19550,8 +19551,7 @@
   "30.12. 15:56:09  SNOW uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 15:56:08  SNAP uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 15:56:07  RTX uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 15:56:06  RKLB uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 15:56:05  PLTR uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  "30.12. 15:56:06  RKLB uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -21176,10 +21176,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-31 13:23:22",
+ "clock_ny": "2026-12-31 13:28:23",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:20",
+  "at": "13:25",
   "hits": 13,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
