@@ -19352,6 +19352,15 @@
   }
  ],
  "log": [
+  "31.12. 15:50:49  ZS uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "31.12. 15:50:47  SNOW uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "31.12. 15:50:46  RBLX uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "31.12. 15:50:44  PANW uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "31.12. 15:50:43  NET uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "31.12. 15:50:41  DOCU uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "31.12. 15:50:39  DDOG uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "31.12. 15:50:38  CRWD uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "31.12. 15:50:37  Scan 09:50 NY: 8 Ausbrueche bisher, 8 neu",
   "31.12. 14:58:49  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "30.12. 22:05:05  Cloud-Lauf beendet.",
   "30.12. 21:30:55  Scan 15:30 NY: 23 Ausbrueche bisher, 0 neu",
@@ -19542,18 +19551,57 @@
   "29.12. 18:45:42  Scan 12:45 NY: 13 Ausbrueche bisher, 0 neu",
   "29.12. 18:41:09  Scan 12:40 NY: 39 Ausbrueche bisher, 0 neu",
   "29.12. 18:35:55  Scan 12:35 NY: 34 Ausbrueche bisher, 0 neu",
-  "29.12. 18:31:12  Scan 12:30 NY: 39 Ausbrueche bisher, 0 neu",
-  "29.12. 18:25:57  Scan 12:25 NY: 21 Ausbrueche bisher, 0 neu",
-  "29.12. 18:20:52  Scan 12:20 NY: 17 Ausbrueche bisher, 0 neu",
-  "29.12. 18:16:18  Scan 12:15 NY: 39 Ausbrueche bisher, 0 neu",
-  "29.12. 18:10:37  Scan 12:10 NY: 3 Ausbrueche bisher, 0 neu",
-  "29.12. 18:06:11  Scan 12:05 NY: 36 Ausbrueche bisher, 1 neu",
-  "29.12. 18:01:26  Scan 12:00 NY: 38 Ausbrueche bisher, 0 neu",
-  "29.12. 17:56:10  Scan 11:55 NY: 38 Ausbrueche bisher, 1 neu",
-  "29.12. 17:50:55  Scan 11:50 NY: 33 Ausbrueche bisher, 1 neu",
-  "29.12. 17:46:10  Scan 11:45 NY: 37 Ausbrueche bisher, 0 neu"
+  "29.12. 18:31:12  Scan 12:30 NY: 39 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
+  {
+   "day": "2026-12-31",
+   "symbol": "ZS",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-31",
+   "symbol": "SNOW",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-31",
+   "symbol": "RBLX",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-31",
+   "symbol": "PANW",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-31",
+   "symbol": "NET",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-31",
+   "symbol": "DOCU",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-31",
+   "symbol": "DDOG",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-31",
+   "symbol": "CRWD",
+   "at": "9:50 AM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
   {
    "day": "2026-12-30",
    "symbol": "RCL",
@@ -20960,12 +21008,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-31 09:48:46",
- "status": "keine neuen Einstiege mehr, ueberwacht offene Trades",
+ "clock_ny": "2026-12-31 09:53:49",
+ "status": "Handel offen",
  "last_scan": {
-  "at": "15:30",
-  "hits": 23,
-  "fresh": 0,
+  "at": "09:50",
+  "hits": 8,
+  "fresh": 8,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
