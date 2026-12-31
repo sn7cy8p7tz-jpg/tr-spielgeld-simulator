@@ -19352,6 +19352,9 @@
   }
  ],
  "log": [
+  "31.12. 21:10:52  NFLX uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "31.12. 21:10:51  GM uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "31.12. 21:10:50  Scan 15:10 NY: 15 Ausbrueche bisher, 2 neu",
   "31.12. 21:05:49  Scan 15:05 NY: 13 Ausbrueche bisher, 0 neu",
   "31.12. 21:00:48  Scan 15:00 NY: 13 Ausbrueche bisher, 0 neu",
   "31.12. 20:55:46  LYFT uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
@@ -19548,12 +19551,21 @@
   "30.12. 16:06:09  QBTS uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 16:06:08  NBIS uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 16:06:07  Scan 10:05 NY: 27 Ausbrueche bisher, 4 neu",
-  "30.12. 16:01:21  RGTI uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 16:01:20  QBTS uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 16:01:19  NBIS uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 16:01:18  ZS uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  "30.12. 16:01:21  RGTI uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
  ],
  "rejected": [
+  {
+   "day": "2026-12-31",
+   "symbol": "NFLX",
+   "at": "3:10 PM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
+  {
+   "day": "2026-12-31",
+   "symbol": "GM",
+   "at": "3:10 PM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
   {
    "day": "2026-12-31",
    "symbol": "LYFT",
@@ -21200,12 +21212,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-31 15:10:09",
+ "clock_ny": "2026-12-31 15:15:13",
  "status": "Handel offen",
  "last_scan": {
-  "at": "15:05",
-  "hits": 13,
-  "fresh": 0,
+  "at": "15:10",
+  "hits": 15,
+  "fresh": 2,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -21405,8 +21417,8 @@
    "pf": 0.49
   }
  },
- "now_de": "31.12.2026 21:10:29",
- "now_ny": "15:10:29",
+ "now_de": "31.12.2026 21:15:33",
+ "now_ny": "15:15:33",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
