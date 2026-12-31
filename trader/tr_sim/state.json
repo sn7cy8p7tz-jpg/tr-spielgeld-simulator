@@ -19352,6 +19352,7 @@
   }
  ],
  "log": [
+  "31.12. 20:48:52  Cloud-Lauf beendet.",
   "31.12. 20:45:50  Scan 14:45 NY: 13 Ausbrueche bisher, 0 neu",
   "31.12. 20:40:50  Scan 14:40 NY: 13 Ausbrueche bisher, 0 neu",
   "31.12. 20:35:51  Scan 14:35 NY: 13 Ausbrueche bisher, 0 neu",
@@ -19550,8 +19551,7 @@
   "30.12. 16:01:17  PANW uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 16:01:16  MSFT uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 16:01:15  IBM uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 16:01:13  DOCU uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 16:01:12  CRWD uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  "30.12. 16:01:13  DOCU uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -21188,8 +21188,8 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-31 14:47:50",
- "status": "Handel offen",
+ "clock_ny": "2026-12-31 14:48:32",
+ "status": "Cloud-Lauf pausiert, der naechste Lauf uebernimmt",
  "last_scan": {
   "at": "14:45",
   "hits": 13,
