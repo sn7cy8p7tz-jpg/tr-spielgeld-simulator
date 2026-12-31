@@ -19352,6 +19352,8 @@
   }
  ],
  "log": [
+  "31.12. 19:35:48  APP uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "31.12. 19:35:46  Scan 13:35 NY: 14 Ausbrueche bisher, 1 neu",
   "31.12. 19:30:44  Scan 13:30 NY: 12 Ausbrueche bisher, 0 neu",
   "31.12. 19:26:03  Scan 13:25 NY: 13 Ausbrueche bisher, 0 neu",
   "31.12. 19:21:02  Scan 13:20 NY: 13 Ausbrueche bisher, 0 neu",
@@ -19549,11 +19551,15 @@
   "30.12. 15:56:13  ANET uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 15:56:12  ADBE uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 15:56:11  ZM uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 15:56:09  SNOW uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 15:56:08  SNAP uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 15:56:07  RTX uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  "30.12. 15:56:09  SNOW uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
  ],
  "rejected": [
+  {
+   "day": "2026-12-31",
+   "symbol": "APP",
+   "at": "1:35 PM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
   {
    "day": "2026-12-31",
    "symbol": "F",
@@ -21176,12 +21182,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-31 13:33:44",
+ "clock_ny": "2026-12-31 13:38:48",
  "status": "Handel offen",
  "last_scan": {
-  "at": "13:30",
-  "hits": 12,
-  "fresh": 0,
+  "at": "13:35",
+  "hits": 14,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  },
  "stats_all": {
@@ -21381,8 +21387,8 @@
    "pf": 0.49
   }
  },
- "now_de": "31.12.2026 19:34:04",
- "now_ny": "13:34:04",
+ "now_de": "31.12.2026 19:39:08",
+ "now_ny": "13:39:08",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
