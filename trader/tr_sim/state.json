@@ -19352,6 +19352,7 @@
   }
  ],
  "log": [
+  "31.12. 17:46:05  Scan 11:45 NY: 16 Ausbrueche bisher, 0 neu",
   "31.12. 17:41:00  Scan 11:40 NY: 16 Ausbrueche bisher, 0 neu",
   "31.12. 17:35:54  Scan 11:35 NY: 16 Ausbrueche bisher, 0 neu",
   "31.12. 17:31:08  Scan 11:30 NY: 16 Ausbrueche bisher, 0 neu",
@@ -19550,8 +19551,7 @@
   "30.12. 15:51:04  PLTR uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 15:51:03  ORCL uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 15:51:02  NOC uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 15:51:00  NET uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 15:50:59  LMT uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  "30.12. 15:51:00  NET uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -21176,10 +21176,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-31 11:41:40",
+ "clock_ny": "2026-12-31 11:46:46",
  "status": "Handel offen",
  "last_scan": {
-  "at": "11:40",
+  "at": "11:45",
   "hits": 16,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
