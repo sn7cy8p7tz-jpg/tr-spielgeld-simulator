@@ -19352,10 +19352,10 @@
   }
  ],
  "log": [
-  "31.12. 20:48:52  Cloud-Lauf beendet.",
-  "31.12. 20:45:50  Scan 14:45 NY: 13 Ausbrueche bisher, 0 neu",
-  "31.12. 20:40:50  Scan 14:40 NY: 13 Ausbrueche bisher, 0 neu",
-  "31.12. 20:35:51  Scan 14:35 NY: 13 Ausbrueche bisher, 0 neu",
+  "31.12. 20:51:05  LYFT uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
+  "31.12. 20:51:03  Scan 14:50 NY: 14 Ausbrueche bisher, 1 neu",
+  "31.12. 20:49:24  Scan 14:45 NY: 13 Ausbrueche bisher, 0 neu",
+  "31.12. 20:49:04  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "31.12. 20:30:51  Scan 14:30 NY: 13 Ausbrueche bisher, 0 neu",
   "31.12. 20:25:51  Scan 14:25 NY: 13 Ausbrueche bisher, 0 neu",
   "31.12. 20:20:50  Scan 14:20 NY: 13 Ausbrueche bisher, 0 neu",
@@ -19554,6 +19554,12 @@
   "30.12. 16:01:13  DOCU uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
  ],
  "rejected": [
+  {
+   "day": "2026-12-31",
+   "symbol": "LYFT",
+   "at": "2:50 PM",
+   "reason": "Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
+  },
   {
    "day": "2026-12-31",
    "symbol": "APP",
@@ -21188,12 +21194,12 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-31 14:48:32",
- "status": "Cloud-Lauf pausiert, der naechste Lauf uebernimmt",
+ "clock_ny": "2026-12-31 14:54:06",
+ "status": "Handel offen",
  "last_scan": {
-  "at": "14:45",
-  "hits": 13,
-  "fresh": 0,
+  "at": "14:50",
+  "hits": 14,
+  "fresh": 1,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
 }
