@@ -19352,6 +19352,8 @@
   }
  ],
  "log": [
+  "31.12. 16:55:47  Scan 10:55 NY: 6 Ausbrueche bisher, 0 neu",
+  "31.12. 16:51:09  Scan 10:50 NY: 17 Ausbrueche bisher, 0 neu",
   "31.12. 16:46:02  Scan 10:45 NY: 18 Ausbrueche bisher, 0 neu",
   "31.12. 16:40:55  Scan 10:40 NY: 18 Ausbrueche bisher, 0 neu",
   "31.12. 16:36:09  Scan 10:35 NY: 18 Ausbrueche bisher, 0 neu",
@@ -19549,9 +19551,7 @@
   "30.12. 15:50:53  Scan 09:50 NY: 15 Ausbrueche bisher, 15 neu",
   "30.12. 14:58:53  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "29.12. 22:05:17  Cloud-Lauf beendet.",
-  "29.12. 21:55:13  VERKAUF 29 CSCO zu 126.70 EUR (Glattstellen 15:55 NY): +27.00 EUR nach Gebuehren",
-  "29.12. 21:55:12  VERKAUF 7 PANW zu 476.70 EUR (Glattstellen 15:55 NY): +10.60 EUR nach Gebuehren",
-  "29.12. 21:55:11  VERKAUF 6 LMT zu 590.40 EUR (Glattstellen 15:55 NY): +12.40 EUR nach Gebuehren"
+  "29.12. 21:55:13  VERKAUF 29 CSCO zu 126.70 EUR (Glattstellen 15:55 NY): +27.00 EUR nach Gebuehren"
  ],
  "rejected": [
   {
@@ -21176,11 +21176,11 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2026-12-31 10:50:22",
+ "clock_ny": "2026-12-31 10:55:29",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:45",
-  "hits": 18,
+  "at": "10:55",
+  "hits": 6,
   "fresh": 0,
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy."
  }
