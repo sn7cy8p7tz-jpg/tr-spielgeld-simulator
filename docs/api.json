@@ -19352,10 +19352,9 @@
   }
  ],
  "log": [
-  "01.01. 20:46:18  Cloud-Lauf beendet.",
-  "01.01. 20:45:38  Scan 14:45 NY: 0 Ausbrueche bisher, 0 neu",
-  "01.01. 20:40:36  Scan 14:40 NY: 0 Ausbrueche bisher, 0 neu",
-  "01.01. 20:35:34  Scan 14:35 NY: 0 Ausbrueche bisher, 0 neu",
+  "01.01. 20:50:31  Scan 14:50 NY: 0 Ausbrueche bisher, 0 neu",
+  "01.01. 20:46:31  Scan 14:45 NY: 0 Ausbrueche bisher, 0 neu",
+  "01.01. 20:46:28  Cloud-Lauf gestartet (GitHub Actions): 135 Aktien bei Trade Republic handelbar.",
   "01.01. 20:30:33  Scan 14:30 NY: 0 Ausbrueche bisher, 0 neu",
   "01.01. 20:25:31  Scan 14:25 NY: 0 Ausbrueche bisher, 0 neu",
   "01.01. 20:20:30  Scan 14:20 NY: 0 Ausbrueche bisher, 0 neu",
@@ -19551,7 +19550,8 @@
   "30.12. 20:15:45  Scan 14:15 NY: 26 Ausbrueche bisher, 0 neu",
   "30.12. 20:11:03  Scan 14:10 NY: 25 Ausbrueche bisher, 0 neu",
   "30.12. 20:06:01  Scan 14:05 NY: 27 Ausbrueche bisher, 0 neu",
-  "30.12. 20:00:59  Scan 14:00 NY: 27 Ausbrueche bisher, 0 neu"
+  "30.12. 20:00:59  Scan 14:00 NY: 27 Ausbrueche bisher, 0 neu",
+  "30.12. 19:55:53  Scan 13:55 NY: 28 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -21236,10 +21236,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2027-01-01 14:45:58",
- "status": "Cloud-Lauf pausiert, der naechste Lauf uebernimmt",
+ "clock_ny": "2027-01-01 14:51:11",
+ "status": "Handel offen",
  "last_scan": {
-  "at": "14:45",
+  "at": "14:50",
   "hits": 0,
   "fresh": 0,
   "note": "scan.py: No session on Fri 2027-01-01 (NYSE holiday: New Year's Day): the market is closed. Run orb on a trading day after the opening range, or replay a past day with --offline."
@@ -21441,8 +21441,8 @@
    "pf": 0.49
   }
  },
- "now_de": "01.01.2027 20:46:28",
- "now_ny": "14:46:28",
+ "now_de": "01.01.2027 20:51:31",
+ "now_ny": "14:51:31",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
