@@ -19352,6 +19352,7 @@
   }
  ],
  "log": [
+  "01.01. 16:30:34  Scan 10:30 NY: 0 Ausbrueche bisher, 0 neu",
   "01.01. 16:25:32  Scan 10:25 NY: 0 Ausbrueche bisher, 0 neu",
   "01.01. 16:20:30  Scan 10:20 NY: 0 Ausbrueche bisher, 0 neu",
   "01.01. 16:15:29  Scan 10:15 NY: 0 Ausbrueche bisher, 0 neu",
@@ -19550,8 +19551,7 @@
   "30.12. 16:26:05  APP uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 16:26:03  AMZN uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
   "30.12. 16:26:02  SBUX uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 16:26:01  NCLH uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'",
-  "30.12. 16:26:00  Scan 10:25 NY: 34 Ausbrueche bisher, 5 neu"
+  "30.12. 16:26:01  NCLH uebersprungen: Kursabruf L&S fehlgeschlagen: could not convert string to float: '-'"
  ],
  "rejected": [
   {
@@ -21236,10 +21236,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2027-01-01 10:26:12",
+ "clock_ny": "2027-01-01 10:31:14",
  "status": "Handel offen",
  "last_scan": {
-  "at": "10:25",
+  "at": "10:30",
   "hits": 0,
   "fresh": 0,
   "note": "scan.py: No session on Fri 2027-01-01 (NYSE holiday: New Year's Day): the market is closed. Run orb on a trading day after the opening range, or replay a past day with --offline."
