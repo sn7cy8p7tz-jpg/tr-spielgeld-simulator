@@ -19352,6 +19352,7 @@
   }
  ],
  "log": [
+  "01.01. 19:00:43  Scan 13:00 NY: 0 Ausbrueche bisher, 0 neu",
   "01.01. 18:55:42  Scan 12:55 NY: 0 Ausbrueche bisher, 0 neu",
   "01.01. 18:50:40  Scan 12:50 NY: 0 Ausbrueche bisher, 0 neu",
   "01.01. 18:45:39  Scan 12:45 NY: 0 Ausbrueche bisher, 0 neu",
@@ -19550,8 +19551,7 @@
   "30.12. 18:26:09  Scan 12:25 NY: 32 Ausbrueche bisher, 0 neu",
   "30.12. 18:21:02  Scan 12:20 NY: 33 Ausbrueche bisher, 0 neu",
   "30.12. 18:15:55  Scan 12:15 NY: 33 Ausbrueche bisher, 0 neu",
-  "30.12. 18:11:08  Scan 12:10 NY: 33 Ausbrueche bisher, 0 neu",
-  "30.12. 18:05:59  Scan 12:05 NY: 33 Ausbrueche bisher, 0 neu"
+  "30.12. 18:11:08  Scan 12:10 NY: 33 Ausbrueche bisher, 0 neu"
  ],
  "rejected": [
   {
@@ -21236,10 +21236,10 @@
   }
  ],
  "watchlist": 135,
- "clock_ny": "2027-01-01 12:57:02",
+ "clock_ny": "2027-01-01 13:02:03",
  "status": "Handel offen",
  "last_scan": {
-  "at": "12:55",
+  "at": "13:00",
   "hits": 0,
   "fresh": 0,
   "note": "scan.py: No session on Fri 2027-01-01 (NYSE holiday: New Year's Day): the market is closed. Run orb on a trading day after the opening range, or replay a past day with --offline."
@@ -21441,8 +21441,8 @@
    "pf": 0.49
   }
  },
- "now_de": "01.01.2027 18:57:22",
- "now_ny": "12:57:22",
+ "now_de": "01.01.2027 19:02:23",
+ "now_ny": "13:02:23",
  "cfg": {
   "fee_eur": 1.0,
   "max_position_pct": 75.0,
